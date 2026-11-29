@@ -3,7 +3,7 @@
 <a href="https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-seedance-2.0-prompts"><img src="../assets/banner.jpg" alt="Awesome Seedance 2.0 Prompts" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-175_cases-111111)](../README.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-215_cases-111111)](../README.md#menu)
 [![Try Seedance 2.0 on APIKO](https://img.shields.io/badge/Try_Seedance_2.0-on_APIKO-4F46E5)](https://apiko.app/models/seedance-2.0?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.0-prompts&utm_content=model_try)
 [![Seedance 2.0 API docs](https://img.shields.io/badge/Seedance_2.0-API_docs-111111)](https://apiko.app/docs/api-manual/video-series/seedance/seedance-2.0?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.0-prompts&utm_content=docs)
 
@@ -11,12 +11,13 @@
 [![🇨🇳 简体中文](https://img.shields.io/badge/%F0%9F%87%A8%F0%9F%87%B3_%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](action_zh-CN.md)
 [![🇹🇼 繁體中文](https://img.shields.io/badge/%F0%9F%87%B9%F0%9F%87%BC_%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](action_zh-TW.md)
 [![🇰🇷 한국어](https://img.shields.io/badge/%F0%9F%87%B0%F0%9F%87%B7_%ED%95%9C%EA%B5%AD%EC%96%B4-%EB%B3%B4%EA%B8%B0-4F46E5)](action_ko.md)
+[![🇯🇵 日本語](https://img.shields.io/badge/%F0%9F%87%AF%F0%9F%87%B5_%E6%97%A5%E6%9C%AC%E8%AA%9E-%E8%A6%8B%E3%82%8B-4F46E5)](action_ja.md)
 
 </div>
 
 # 🥊 Action · Awesome Seedance 2.0 Prompts
 
-[← Back to the README](../README.md) · 25 cases on this page. The prompts are not translated.
+[← Back to the README](../README.md) · 26 cases on this page. The prompts are not translated.
 
 > Fights, chases and stunts, from wuxia duels to motorcycle escapes.
 
@@ -45,9 +46,10 @@
 - [Two boxers sparring, handheld](#action-23)
 - [A WWII motorcycle escape](#action-24)
 - [A duel through a bamboo forest at dusk](#action-25)
+- [Hand-to-hand fight in a tiled subway station](#action-26)
 
 <a id="action-01"></a>
-### 21. Running with a bag of gold, diving off a ship
+### 22. Running with a bag of gold, diving off a ship
 
 by [@CoffeeVectors](https://x.com/CoffeeVectors) · 14s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-01#action-01)** · [Original post](https://x.com/CoffeeVectors/status/2021713445855355226)
 
@@ -61,7 +63,7 @@ camera follow him underwater.
 ```
 
 <a id="action-02"></a>
-### 22. A martial arts fight inside a jewelry boutique
+### 23. A martial arts fight inside a jewelry boutique
 
 by [@mimu_ai1](https://x.com/mimu_ai1) · 10s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-02#action-02)** · [Original post](https://x.com/mimu_ai1/status/2091215411341930633)
 
@@ -74,7 +76,7 @@ A dynamic, cinematic action sequence inside a luxury jewelry boutique at night. 
 ```
 
 <a id="action-03"></a>
-### 23. A motorcycle carving a mountain road
+### 24. A motorcycle carving a mountain road
 
 by [@Just_sharon7](https://x.com/Just_sharon7) · 17s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-03#action-03)** · [Original post](https://x.com/Just_sharon7/status/2091546827212636576)
 
@@ -156,7 +158,7 @@ Premium AAA quality, photorealistic cinematic rendering, pure speed and freedom 
 ```
 
 <a id="action-04"></a>
-### 24. An action heroine bursts out of a subway pillar
+### 25. An action heroine bursts out of a subway pillar
 
 by [@ayzalnooor24521](https://x.com/ayzalnooor24521) · 20s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-04#action-04)** · [Original post](https://x.com/ayzalnooor24521/status/2099725642736845113)
 
@@ -169,7 +171,7 @@ Created a 20-second cinematic video in a realistic Korean action-drama style, fe
 ```
 
 <a id="action-05"></a>
-### 25. A dragon rider strikes an armored giant
+### 26. A dragon rider strikes an armored giant
 
 by [@Zyrellix](https://x.com/Zyrellix) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-05#action-05)** · [Original post](https://x.com/Zyrellix/status/2092828997662978051)
 
@@ -182,7 +184,7 @@ A low-angle dynamic action tracking shot in a apocalyptic, ruined city modern ur
 ```
 
 <a id="action-06"></a>
-### 26. A heroine with mechanical wings fights a giant beast
+### 27. A heroine with mechanical wings fights a giant beast
 
 by [@Aiwithmaha](https://x.com/Aiwithmaha) · 32s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-06#action-06)** · [Original post](https://x.com/Aiwithmaha/status/2104390191352103147)
 
@@ -195,7 +197,7 @@ Create a 31-second ultra-realistic cinematic action sequence set in a destroyed 
 ```
 
 <a id="action-07"></a>
-### 27. An acrobat leaps across poles above a lake
+### 28. An acrobat leaps across poles above a lake
 
 by [@ayzalnooor24521](https://x.com/ayzalnooor24521) · 30s · 9:16 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-07#action-07)** · [Original post](https://x.com/ayzalnooor24521/status/2113128549930729895)
 
@@ -208,7 +210,7 @@ Create it 30-second video featuring a breathtaking cinematic acrobatic performan
 ```
 
 <a id="action-08"></a>
-### 28. A martial artist in a Korean courtyard
+### 29. A martial artist in a Korean courtyard
 
 by [@AIwithMinal](https://x.com/AIwithMinal) · 30s · 21:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-08#action-08)** · [Original post](https://x.com/AIwithMinal/status/2100444829880914240)
 
@@ -221,7 +223,7 @@ Ultra-realistic cinematic scene of a fierce young woman standing confidently in 
 ```
 
 <a id="action-09"></a>
-### 29. A lion leaps at a woman taking photos at the zoo
+### 30. A lion leaps at a woman taking photos at the zoo
 
 by [@Aiwithmaha](https://x.com/Aiwithmaha) · 20s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-09#action-09)** · [Original post](https://x.com/Aiwithmaha/status/2111646777187450940)
 
@@ -234,7 +236,7 @@ Create a 20-second cinematic, ultra-realistic AI video featuring a young Korean 
 ```
 
 <a id="action-10"></a>
-### 30. A dragon chases a woman through a container port
+### 31. A dragon chases a woman through a container port
 
 by [@Aiwithmaha](https://x.com/Aiwithmaha) · 46s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-10#action-10)** · [Original post](https://x.com/Aiwithmaha/status/2108380075796418791)
 
@@ -247,7 +249,7 @@ Create a 45-second ultra-realistic cinematic action video set in a large shippin
 ```
 
 <a id="action-11"></a>
-### 31. A struggle and chase on a rainy street
+### 32. A struggle and chase on a rainy street
 
 by [@Lianaalane](https://x.com/Lianaalane) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-11#action-11)** · [Original post](https://x.com/Lianaalane/status/2100088243492385019)
 
@@ -260,7 +262,7 @@ Create a 30-second cinematic, ultra-realistic live-action video set on a rainy c
 ```
 
 <a id="action-12"></a>
-### 32. Escaping a war-torn city with a rifle
+### 33. Escaping a war-torn city with a rifle
 
 by [@Aiwithmaha](https://x.com/Aiwithmaha) · 28s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-12#action-12)** · [Original post](https://x.com/Aiwithmaha/status/2112389039341113538)
 
@@ -282,7 +284,7 @@ Avoid cartoon effects, distorted anatomy, extra fingers, flickering, unwanted te
 ```
 
 <a id="action-13"></a>
-### 33. A tiger warrior fights in burning ruins
+### 34. A tiger warrior fights in burning ruins
 
 by [@Aiwithmaha](https://x.com/Aiwithmaha) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-13#action-13)** · [Original post](https://x.com/Aiwithmaha/status/2106938584431526162)
 
@@ -295,7 +297,7 @@ Create a cinematic 14.6-second action scene featuring a powerful anthropomorphic
 ```
 
 <a id="action-14"></a>
-### 34. Running through an old Korean market in hanbok
+### 35. Running through an old Korean market in hanbok
 
 by [@Aiwithmaha](https://x.com/Aiwithmaha) · 50s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-14#action-14)** · [Original post](https://x.com/Aiwithmaha/status/2102260032348078455)
 
@@ -308,7 +310,7 @@ Created a beautiful Korean girl walking confidently through a traditional Korean
 ```
 
 <a id="action-15"></a>
-### 35. A silver-haired warrior charges with a flaming spear
+### 36. A silver-haired warrior charges with a flaming spear
 
 by [@Aiwithmaha](https://x.com/Aiwithmaha) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-15#action-15)** · [Original post](https://x.com/Aiwithmaha/status/2109137173224337478)
 
@@ -321,7 +323,7 @@ Created a 15-second ultra-realistic cinematic fantasy action video featuring a p
 ```
 
 <a id="action-16"></a>
-### 36. A swordswoman in red fights at night in a village
+### 37. A swordswoman in red fights at night in a village
 
 by [@Aiwithmaha](https://x.com/Aiwithmaha) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-16#action-16)** · [Original post](https://x.com/Aiwithmaha/status/2105162931847807476)
 
@@ -334,7 +336,7 @@ Create a 30-second cinematic, ultra-realistic wuxia-style video set at night in 
 ```
 
 <a id="action-17"></a>
-### 37. One-shot jet attack on a sea monster
+### 38. One-shot jet attack on a sea monster
 
 by [@Weeleey6](https://x.com/Weeleey6) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-17#action-17)** · [Original post](https://x.com/Weeleey6/status/2089244905960821226)
 
@@ -368,7 +370,7 @@ RULES: References are appearance only, do not recreate. The monster is a stylize
 ```
 
 <a id="action-18"></a>
-### 38. Close-quarters combat at the Shibuya crossing
+### 39. Close-quarters combat at the Shibuya crossing
 
 by [@yourPlugAI](https://x.com/yourPlugAI) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-18#action-18)** · [Original post](https://x.com/yourPlugAI/status/2089009512854200745)
 
@@ -426,7 +428,7 @@ Flow: rapid circular redirects (Tai Chi) into lightning-fast hard strikes (Muay 
 ```
 
 <a id="action-19"></a>
-### 39. A parkour sequence written in YAML
+### 40. A parkour sequence written in YAML
 
 by [@yudotanaka](https://x.com/yudotanaka) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-19#action-19)** · [Original post](https://x.com/yudotanaka/status/2079900274064490842)
 
@@ -580,7 +582,7 @@ output_rules:
 ```
 
 <a id="action-20"></a>
-### 40. A cyberpunk blade fight in 7 seconds
+### 41. A cyberpunk blade fight in 7 seconds
 
 by [@luxaios](https://x.com/luxaios) · 9s · 9:16 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-20#action-20)** · [Original post](https://x.com/luxaios/status/2080628740955218120)
 
@@ -621,7 +623,7 @@ Negative prompt: blood, gore, wounds, severed limbs, visible injury, slow clumsy
 ```
 
 <a id="action-21"></a>
-### 41. A convoy breakout between two walls of water
+### 42. A convoy breakout between two walls of water
 
 by [@DanaGreenAI](https://x.com/DanaGreenAI) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-21#action-21)** · [Original post](https://x.com/DanaGreenAI/status/2022060390411383290)
 
@@ -634,7 +636,7 @@ A multi shot high action epic video about exodus story in the style of mad max
 ```
 
 <a id="action-22"></a>
-### 42. A warrior clears a hanbok-era street
+### 43. A warrior clears a hanbok-era street
 
 by [@AIwithMinal](https://x.com/AIwithMinal) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-22#action-22)** · [Original post](https://x.com/AIwithMinal/status/2113849008812872170)
 
@@ -647,7 +649,7 @@ Create a cinematic, ultra-realistic video of a fearless warrior with intense eye
 ```
 
 <a id="action-23"></a>
-### 43. Two boxers sparring, handheld
+### 44. Two boxers sparring, handheld
 
 by [@AIVideoDotCom](https://x.com/AIVideoDotCom) · 7s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-23#action-23)** · [Original post](https://x.com/AIVideoDotCom/status/2021708002286501951)
 
@@ -664,7 +666,7 @@ movement: smooth parallax, consistent objects, stable faces; no text
 ```
 
 <a id="action-24"></a>
-### 44. A WWII motorcycle escape
+### 45. A WWII motorcycle escape
 
 by [@pewdenai](https://x.com/pewdenai) · 20s · 21:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-24#action-24)** · [Original post](https://x.com/pewdenai/status/2021648907915411795)
 
@@ -677,7 +679,7 @@ Create a cinematic WW2 motorcycle escape sequence that makes sora and veo questi
 ```
 
 <a id="action-25"></a>
-### 45. A duel through a bamboo forest at dusk
+### 46. A duel through a bamboo forest at dusk
 
 by [@hckinz](https://x.com/hckinz) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-25#action-25)** · [Original post](https://x.com/hckinz/status/2022062799732777214)
 
@@ -694,6 +696,19 @@ their mud-splattering footsteps. The precise moment their weapons clash, the foo
 ultra-slow motion, clearly displaying the ring-shaped shockwaves of rainwater blasted away by the
 blades, along with bamboo leaves sliced by sword aura. Normal speed resumes as they land
 back-to-back. The straw-caped blademaster's bamboo hat splits open, and the scene cuts abruptly.
+```
+
+<a id="action-26"></a>
+### 47. Hand-to-hand fight in a tiled subway station
+
+by [@laviniavelle](https://x.com/laviniavelle) · 20s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-26#action-26)** · [Original post](https://x.com/laviniavelle/status/2093162800747282739)
+
+<a href="https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-26#action-26"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/action-26.webp" width="560" alt="Hand-to-hand fight in a tiled subway station – Seedance 2.0"></a>
+
+**Prompt:**
+
+```text
+A dynamic, cinematic action scene set inside a underground subway station. A young East Asian woman with long black hair, wearing a white tank top and blue jeans, is launched back-first into a large tiled column, causing the pillar to crack violently, sending concrete debris, dust, and rubble flying across the floor She recovers, crouching low into a combat stance with an intense look, then charges forward Fast-paced tracking camera follows her as she fights hand-to-hand against a man in a dark business suit, exchanging rapid punches and dodges. Cinematic camera motion, martial arts action, gritty lighting, photorealistic, 8k resolution, filmic quality.
 ```
 
 [← Back to the README](../README.md)

@@ -3,7 +3,7 @@
 <a href="https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-seedance-2.0-prompts"><img src="../assets/banner.jpg" alt="Awesome Seedance 2.0 Prompts" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-175_cases-111111)](../README.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-215_cases-111111)](../README.md#menu)
 [![Try Seedance 2.0 on APIKO](https://img.shields.io/badge/Try_Seedance_2.0-on_APIKO-4F46E5)](https://apiko.app/models/seedance-2.0?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.0-prompts&utm_content=model_try)
 [![Seedance 2.0 API docs](https://img.shields.io/badge/Seedance_2.0-API_docs-111111)](https://apiko.app/docs/api-manual/video-series/seedance/seedance-2.0?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.0-prompts&utm_content=docs)
 
@@ -11,12 +11,13 @@
 [![🇨🇳 简体中文](https://img.shields.io/badge/%F0%9F%87%A8%F0%9F%87%B3_%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](animation_zh-CN.md)
 [![🇹🇼 繁體中文](https://img.shields.io/badge/%F0%9F%87%B9%F0%9F%87%BC_%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](animation_zh-TW.md)
 [![🇰🇷 한국어](https://img.shields.io/badge/%F0%9F%87%B0%F0%9F%87%B7_%ED%95%9C%EA%B5%AD%EC%96%B4-%EB%B3%B4%EA%B8%B0-4F46E5)](animation_ko.md)
+[![🇯🇵 日本語](https://img.shields.io/badge/%F0%9F%87%AF%F0%9F%87%B5_%E6%97%A5%E6%9C%AC%E8%AA%9E-%E8%A6%8B%E3%82%8B-4F46E5)](animation_ja.md)
 
 </div>
 
 # 🧸 Animation · Awesome Seedance 2.0 Prompts
 
-[← Back to the README](../README.md) · 34 cases on this page. The prompts are not translated.
+[← Back to the README](../README.md) · 39 cases on this page. The prompts are not translated.
 
 > Anime, 3D cartoon, claymation, ink wash and hand-painted stop motion.
 
@@ -54,9 +55,14 @@
 - [A diner milkshake from a storyboard poster](#animation-32)
 - [A Kyoto travel vlog animated from 12 frames](#animation-33)
 - [A hand-drawn forest picnic gone wrong](#animation-34)
+- [Four women in gowns on a twilight rooftop terrace](#animation-35)
+- [Cooking wild fish soup by a sunlit forest stream](#animation-36)
+- [Sky battle VFX with a live 16-panel camera grid](#animation-37)
+- [Stop-motion potato chips stack into a brand logo](#animation-38)
+- [Desert outpost sentinel fights with a green plasma blade](#animation-39)
 
 <a id="animation-01"></a>
-### 77. An otter pilots a mech against an octopus
+### 80. An otter pilots a mech against an octopus
 
 by [@emollick](https://x.com/emollick) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-01#animation-01)** · [Original post](https://x.com/emollick/status/2021412306291392535)
 
@@ -69,7 +75,7 @@ An anime where an otter goes into a large mech, with lots of quick shots of mech
 ```
 
 <a id="animation-02"></a>
-### 78. One prompt, ten animation styles
+### 81. One prompt, ten animation styles
 
 by [@Framer_X](https://x.com/Framer_X) · 10s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-02#animation-02)** · [Original post](https://x.com/Framer_X/status/2028144981631029408)
 
@@ -86,7 +92,7 @@ Seedance 2.0 nails style consistency.
 ```
 
 <a id="animation-03"></a>
-### 79. A beaver and a gorilla feud over fruit
+### 82. A beaver and a gorilla feud over fruit
 
 by [@Zarnab_with_Ai](https://x.com/Zarnab_with_Ai) · 53s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-03#animation-03)** · [Original post](https://x.com/Zarnab_with_Ai/status/2105256819623129130)
 
@@ -135,7 +141,7 @@ Use cinematic establishing shots, extreme close-ups, medium shots, tracking shot
 ```
 
 <a id="animation-04"></a>
-### 80. A curly high bun pops loose
+### 83. A curly high bun pops loose
 
 by [@soulful__ai](https://x.com/soulful__ai) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-04#animation-04)** · [Original post](https://x.com/soulful__ai/status/2100050884835332169)
 
@@ -195,7 +201,7 @@ No text, subtitles, logos, watermark, extra characters, or changes to her appear
 ```
 
 <a id="animation-05"></a>
-### 81. Two kids and a kite in 2D anime
+### 84. Two kids and a kite in 2D anime
 
 by [@Lianaalane](https://x.com/Lianaalane) · 16s · 2:3 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-05#animation-05)** · [Original post](https://x.com/Lianaalane/status/2089563357074559014)
 
@@ -208,7 +214,7 @@ Create a cute cinematic 14-second 2D anime-style video featuring two completely 
 ```
 
 <a id="animation-06"></a>
-### 82. A motion-graphics character reveal
+### 85. A motion-graphics character reveal
 
 by [@ChillaiKalan__](https://x.com/ChillaiKalan__) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-06#animation-06)** · [Original post](https://x.com/ChillaiKalan__/status/2095005119134020059)
 
@@ -257,7 +263,7 @@ Premium AAA quality, anime-inspired cinematic rendering, stylish and explosive, 
 ```
 
 <a id="animation-07"></a>
-### 83. A blindfolded heroine leaps into a neon city
+### 86. A blindfolded heroine leaps into a neon city
 
 by [@laviniavelle](https://x.com/laviniavelle) · 18s · 9:16 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-07#animation-07)** · [Original post](https://x.com/laviniavelle/status/2092793943599755621)
 
@@ -270,7 +276,7 @@ A cinematic 3D anime action sequence featuring a blindfolded woman with long pas
 ```
 
 <a id="animation-08"></a>
-### 84. A girl and her white wolf cross a magical land
+### 87. A girl and her white wolf cross a magical land
 
 by [@ayzalnooor24521](https://x.com/ayzalnooor24521) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-08#animation-08)** · [Original post](https://x.com/ayzalnooor24521/status/2100036712873488488)
 
@@ -283,7 +289,7 @@ Created a 30-second cinematic 3D animated video in a premium fantasy-adventure s
 ```
 
 <a id="animation-09"></a>
-### 85. A silver-haired rider's neon highway escape
+### 88. A silver-haired rider's neon highway escape
 
 by [@Zyrellix](https://x.com/Zyrellix) · 30s · 9:16 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-09#animation-09)** · [Original post](https://x.com/Zyrellix/status/2093340253755232681)
 
@@ -296,7 +302,7 @@ High-octane 3D animated cinematic action scene. A young female protagonist with 
 ```
 
 <a id="animation-10"></a>
-### 86. Hand-drawn comfort cooking: grilled chicken
+### 89. Hand-drawn comfort cooking: grilled chicken
 
 by [@AiwithLariab](https://x.com/AiwithLariab) · 11s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-10#animation-10)** · [Original post](https://x.com/AiwithLariab/status/2088848553863233935)
 
@@ -309,7 +315,7 @@ A cozy Studio Ghibli-inspired cinematic cooking animation showing a delicious gr
 ```
 
 <a id="animation-11"></a>
-### 87. A stone figure dances clumsily in a tide pool
+### 90. A stone figure dances clumsily in a tide pool
 
 by [@arsalannazir07](https://x.com/arsalannazir07) · 21s · 9:16 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-11#animation-11)** · [Original post](https://x.com/arsalannazir07/status/2096791786807275583)
 
@@ -338,7 +344,7 @@ Negative prompt: cartoon, plastic-looking stones, exaggerated facial features, s
 ```
 
 <a id="animation-12"></a>
-### 88. Two cartoon characters chase a butterfly
+### 91. Two cartoon characters chase a butterfly
 
 by [@ayzalnooor24521](https://x.com/ayzalnooor24521) · 15s · 3:2 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-12#animation-12)** · [Original post](https://x.com/ayzalnooor24521/status/2089559741718548578)
 
@@ -353,7 +359,7 @@ Create a cute cinematic 14-second 3D cartoon using the two reference characters,
 ```
 
 <a id="animation-13"></a>
-### 89. A magical-girl battle in a rainy city
+### 92. A magical-girl battle in a rainy city
 
 by [@haruuraeadss](https://x.com/haruuraeadss) · 8s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-13#animation-13)** · [Original post](https://x.com/haruuraeadss/status/2080976327231107259)
 
@@ -391,7 +397,7 @@ https://github.com/user-attachments/assets/781372e6-14b1-4faf-b0ef-5e9e8b3585f2
 ```
 
 <a id="animation-14"></a>
-### 90. A fluffy white cat's soft anime morning
+### 93. A fluffy white cat's soft anime morning
 
 by [@ayzalnooor24521](https://x.com/ayzalnooor24521) · 25s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-14#animation-14)** · [Original post](https://x.com/ayzalnooor24521/status/2096085776735912274)
 
@@ -404,7 +410,7 @@ Created a video in soft anime style of a fluffy white cat with big sparkling tea
 ```
 
 <a id="animation-15"></a>
-### 91. Mapo tofu cooked in hand-drawn anime
+### 94. Mapo tofu cooked in hand-drawn anime
 
 by [@ozuozuai99](https://x.com/ozuozuai99) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-15#animation-15)** · [Original post](https://x.com/ozuozuai99/status/2078854293818622124)
 
@@ -441,7 +447,7 @@ https://github.com/user-attachments/assets/93b16300-bd28-43e5-8faf-94b4ec558f7f
 ```
 
 <a id="animation-16"></a>
-### 92. A 3D cartoon girl bakes cupcakes
+### 95. A 3D cartoon girl bakes cupcakes
 
 by [@HaniaAi12](https://x.com/HaniaAi12) · 10s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-16#animation-16)** · [Original post](https://x.com/HaniaAi12/status/2076979039747920309)
 
@@ -478,7 +484,7 @@ Important: Treat the uploaded storyboard only as a reference. Never animate the 
 ```
 
 <a id="animation-17"></a>
-### 93. Hand-painted stop motion: a blizzard camp
+### 96. Hand-painted stop motion: a blizzard camp
 
 by [@piotrbinkowski](https://x.com/piotrbinkowski) · 15s · 21:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-17#animation-17)** · [Original post](https://x.com/piotrbinkowski/status/2078515110855753844)
 
@@ -493,7 +499,7 @@ Style: STOP-MOTION ANIMATION — stepped, frame-by-frame motion brought to a HAN
 ```
 
 <a id="animation-18"></a>
-### 94. An anime sword battle on a rooftop
+### 97. An anime sword battle on a rooftop
 
 by [@haruuraeadss](https://x.com/haruuraeadss) · 8s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-18#animation-18)** · [Original post](https://x.com/haruuraeadss/status/2080539077603172597)
 
@@ -560,7 +566,7 @@ Aの攻撃色とBの防御色が別々に立ち上がり、中心の狭い白熱
 ```
 
 <a id="animation-19"></a>
-### 95. Claymation Odysseus meets the Cyclops
+### 98. Claymation Odysseus meets the Cyclops
 
 by [@miilesus](https://x.com/miilesus) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-19#animation-19)** · [Original post](https://x.com/miilesus/status/2080744222571848176)
 
@@ -573,7 +579,7 @@ Create a 3D claymation style animation of a cute caricature of Odysseus, wearing
 ```
 
 <a id="animation-20"></a>
-### 96. A face glitches through 2D and 3D styles
+### 99. A face glitches through 2D and 3D styles
 
 by [@Ushizaru_LAB](https://x.com/Ushizaru_LAB) · 10s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-20#animation-20)** · [Original post](https://x.com/Ushizaru_LAB/status/2081258810405175362)
 
@@ -586,7 +592,7 @@ https://github.com/user-attachments/assets/7d5b926e-f77b-4c43-a69b-22e364f2710d
 ```
 
 <a id="animation-21"></a>
-### 97. Making a pressed-flower bookmark, anime ASMR
+### 100. Making a pressed-flower bookmark, anime ASMR
 
 by [@noorwithwifi](https://x.com/noorwithwifi) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-21#animation-21)** · [Original post](https://x.com/noorwithwifi/status/2076415711375970372)
 
@@ -599,7 +605,7 @@ ASMR anime scene of hands creating a pressed-flower bookmark on a warm wooden de
 ```
 
 <a id="animation-22"></a>
-### 98. A claymation cat paints the world in color
+### 101. A claymation cat paints the world in color
 
 by [@noorwithwifi](https://x.com/noorwithwifi) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-22#animation-22)** · [Original post](https://x.com/noorwithwifi/status/2078535850745626926)
 
@@ -612,7 +618,7 @@ Create a whimsical, cinematic claymation-style animation of a playful black-and-
 ```
 
 <a id="animation-23"></a>
-### 99. A 2D pirate duel in ink-outline style
+### 102. A 2D pirate duel in ink-outline style
 
 by [@itsshara_ai](https://x.com/itsshara_ai) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-23#animation-23)** · [Original post](https://x.com/itsshara_ai/status/2079565454436426187)
 
@@ -653,7 +659,7 @@ Overall: premium stylized 2D/cel-shaded animated quality throughout, bold consis
 ```
 
 <a id="animation-24"></a>
-### 100. A ronin and a paper crane at a snowy shrine
+### 103. A ronin and a paper crane at a snowy shrine
 
 by [@yourPlugAI](https://x.com/yourPlugAI) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-24#animation-24)** · [Original post](https://x.com/yourPlugAI/status/2092269036167934445)
 
@@ -689,7 +695,7 @@ Fast camera tracking, dynamic angle cuts, close-up blade clangs, wide dramatic e
 ```
 
 <a id="animation-25"></a>
-### 101. Hand-painted stop motion: wolves on a ridge
+### 104. Hand-painted stop motion: wolves on a ridge
 
 by [@ai_animer](https://x.com/ai_animer) · 15s · 21:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-25#animation-25)** · [Original post](https://x.com/ai_animer/status/2078023536992735573)
 
@@ -731,7 +737,7 @@ Constraints: stop-motion stepped cadence on twos at 12fps with painterly boil, f
 ```
 
 <a id="animation-26"></a>
-### 102. A clay pirate duck sails a bathtub
+### 105. A clay pirate duck sails a bathtub
 
 by [@CharaspowerAI](https://x.com/CharaspowerAI) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-26#animation-26)** · [Original post](https://x.com/CharaspowerAI/status/2078072313686184334)
 
@@ -747,7 +753,7 @@ Bathroom fantasy world with bubbles, towels as cliffs and warm light reflecting 
 ```
 
 <a id="animation-27"></a>
-### 103. A chaotic morning in 3D cartoon
+### 106. A chaotic morning in 3D cartoon
 
 by [@noorwithwifi](https://x.com/noorwithwifi) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-27#animation-27)** · [Original post](https://x.com/noorwithwifi/status/2080354151750668360)
 
@@ -760,7 +766,7 @@ Create a humorous animated short showing a chaotic morning where a man oversleep
 ```
 
 <a id="animation-28"></a>
-### 104. Pork-wrapped asparagus from an anime storyboard
+### 107. Pork-wrapped asparagus from an anime storyboard
 
 by [@tanabe_fragm](https://x.com/tanabe_fragm) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-28#animation-28)** · [Original post](https://x.com/tanabe_fragm/status/2076508810190225846)
 
@@ -844,7 +850,7 @@ NO UI ELEMENTS. NO SPEECH BUBBLES.
 ```
 
 <a id="animation-29"></a>
-### 105. Stop motion on a stack of playing cards
+### 108. Stop motion on a stack of playing cards
 
 by [@bmx_ai13](https://x.com/bmx_ai13) · 8s · 1:1 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-29#animation-29)** · [Original post](https://x.com/bmx_ai13/status/2077208527840391188)
 
@@ -873,7 +879,7 @@ Avoid: moving camera, zooming, human hands, floating cards, cards flying away, m
 ```
 
 <a id="animation-30"></a>
-### 106. A tiger leaps through an ink-wash painting
+### 109. A tiger leaps through an ink-wash painting
 
 by [@AllaAisling](https://x.com/AllaAisling) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-30#animation-30)** · [Original post](https://x.com/AllaAisling/status/2118872216741749097)
 
@@ -893,7 +899,7 @@ Mountain wind, creaking rope bridge, rustling bamboo, a brush sweeping across pa
 ```
 
 <a id="animation-31"></a>
-### 107. A Showa-era living room, grandma calls for bath time
+### 110. A Showa-era living room, grandma calls for bath time
 
 by [@SanShiroH_X](https://x.com/SanShiroH_X) · 6s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-31#animation-31)** · [Original post](https://x.com/SanShiroH_X/status/2081189582553657528)
 
@@ -906,7 +912,7 @@ https://github.com/user-attachments/assets/d8087cb6-26da-4a66-8f87-da1ee4baf4d0
 ```
 
 <a id="animation-32"></a>
-### 108. A diner milkshake from a storyboard poster
+### 111. A diner milkshake from a storyboard poster
 
 by [@gptproto](https://x.com/gptproto) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-32#animation-32)** · [Original post](https://x.com/gptproto/status/2071501518679998922)
 
@@ -919,7 +925,7 @@ Create a crisp, clean infographic storyboard poster for THE MILKSHAKE MAKER. Wid
 ```
 
 <a id="animation-33"></a>
-### 109. A Kyoto travel vlog animated from 12 frames
+### 112. A Kyoto travel vlog animated from 12 frames
 
 by [@MrDasCreates](https://x.com/MrDasCreates) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-33#animation-33)** · [Original post](https://x.com/MrDasCreates/status/2080908954079760476)
 
@@ -934,7 +940,7 @@ https://github.com/user-attachments/assets/81e87b95-53c2-4b0c-ba89-167339009639
 ```
 
 <a id="animation-34"></a>
-### 110. A hand-drawn forest picnic gone wrong
+### 113. A hand-drawn forest picnic gone wrong
 
 by [@samaote](https://x.com/samaote) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-34#animation-34)** · [Original post](https://x.com/samaote/status/2080638821557731785)
 
@@ -944,6 +950,125 @@ https://github.com/user-attachments/assets/bad6adc9-17e2-4f51-b96e-945b7e8afd39
 
 ```text
 Classic 1990s Disney-style hand-drawn animation, colorful forest, expressive animal faces, exaggerated physical comedy, smooth cinematic motion, family-friendly humor. Scene 1 — 0–3s: A mischievous raccoon spots a picnic basket hanging from a tree. He stands on a sleepy turtle’s curved shell, stretching upward and saying, “Stay still!” Scene 2 — 3–6s: A tiny butterfly lands on the turtle’s nose. The turtle’s eyes cross, his cheeks puff up, and he desperately tries not to sneeze. The raccoon wobbles above him. Scene 3 — 6–10s: The turtle releases a huge sneeze and pulls into his shell. The shell suddenly rolls forward like a wheel, carrying the terrified raccoon around the pond as he shouts, “Wrong way!” Scene 4 — 10–13s: The shell hits a tree root, launching the raccoon through the air and directly into the hanging picnic basket. Food and fruit explode everywhere. Scene 5 — 13–15s: The raccoon lands face-first in a cream pie. The turtle calmly catches a falling sandwich, takes a bite, and asks, “Did we get it?” The raccoon silently gives him a cream-covered thumbs-up. Fast pacing, clear visual storytelling, natural character motion, playful sound effects, no subtitles, no watermark.
+```
+
+<a id="animation-35"></a>
+### 114. Four women in gowns on a twilight rooftop terrace
+
+by [@lanshu](https://x.com/lanshu) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-35#animation-35)** · [Original post](https://x.com/lanshu/status/2081365529101815987)
+
+<a href="https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-35#animation-35"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/animation-35.webp" width="560" alt="Four women in gowns on a twilight rooftop terrace – Seedance 2.0"></a>
+
+**Prompt:**
+
+```text
+8K 超清，超精细照片；场景位于高层玻璃护栏露天观景露台，黄昏蓝调时刻，远处是灯火初亮的现代化摩天都市天际线，背景半空悬浮一架黑色民用直升机，直升机灯光亮起，柔和黄昏环境光，氛围感奢华财阀聚会风，深景深效果，城市远景朦胧虚化做背景烘托，斯皮尔伯格级精致镜头美学，画面构图均衡大气，无背景音乐无字幕。
+
+分镜 1 | 00:00-00:02 中景起幅・弧形左移
+中景起幅，镜头平稳起幅后缓慢向左侧做弧形横移；女二【@图 1】超模气质的女性身着香槟米调闪钻长款晚礼服，裙摆蓬松拖地，礼服肩部点缀蓬松白色羽毛，斜身站立呈一只手轻托下颌低头沉思状态，随即抬眼看向镜头，眼神充满疏离感；前景预留失焦埋伏区域，焦点稳定锁定女二，前景自然虚化，景深层次分明；
+
+分镜 2 | 00:02-00:06 拉焦切镜・女一【@图 2】贴脸特写，镜头持续向左弧形横移，同步执行极速前景拉焦；女一同样穿着香槟米调闪钻长款晚礼服，裙摆蓬松拖地，礼服肩部点缀蓬松白色羽毛；画面前景原本完全失焦的区域，女一转过头，以由下而上的低角度形成极度贴脸的大特写，撞满画面前景，眼神慵懒灵动，唇色粉嫩自然；背景女二低头闭眼彻底虚化甩至远端，前后景形成极强空间拉扯张力；焦点精准锁死女一面部，背景全虚；
+
+分镜 3 | 00:06-00:12 斜向后撤升起・镜头不间断执行大范围斜向后撤 + 升起的摇臂运动，画面空间逐级拓展；视野随镜头运动呈倍数级放大，女一从侧转身正对镜头同时双手交叉抱在胸前，站在画面中央，掌控全局的霸气，女三【@图 3】倚靠露台栏杆站在画面最左侧，女四【@图 4】单手叉腰站立在画面左侧第二位，女二侧身回眸站在女一右侧，女三和女四也穿着香槟米调闪钻长款晚礼服；随镜头后撤逐步拉远，半空悬浮一架黑色民用直升机，直升机灯光亮起；
+分镜 4 | 00:12-00:15 大全景落幅 权力定格
+
+大全景落幅，镜头完全拉远后
+视频时长：15秒
+```
+
+<a id="animation-36"></a>
+### 115. Cooking wild fish soup by a sunlit forest stream
+
+by [@0xluffy_eth](https://x.com/0xluffy_eth) · 11s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-36#animation-36)** · [Original post](https://x.com/0xluffy_eth/status/2079374857159270882)
+
+<a href="https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-36#animation-36"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/animation-36.webp" width="560" alt="Cooking wild fish soup by a sunlit forest stream – Seedance 2.0"></a>
+
+**Prompt:**
+
+```text
+宁静的动画风河边森林野炊场景，新鲜食材直接从自然采集。
+
+手从清澈溪流捞出银鱼，采摘洗净青菜叶，砧板上切鱼片和蔬菜。
+
+篝火上的铁锅里撒香料，放入鱼、青菜和蘑菇，在陶土锅里炖成浓郁热汤。
+
+在木桌上盛饭，配一杯新鲜椰汁，头顶撒下温暖的树影斑驳阳光。
+
+电影级动画画画风、鲜艳色彩、柔和自然光线、超细节、宁静氛围、4K
+```
+
+<a id="animation-37"></a>
+### 116. Sky battle VFX with a live 16-panel camera grid
+
+by [@noorwithwifi](https://x.com/noorwithwifi) · 15s · 9:16 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-37#animation-37)** · [Original post](https://x.com/noorwithwifi/status/2079150941648150607)
+
+<a href="https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-37#animation-37"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/animation-37.webp" width="320" alt="Sky battle VFX with a live 16-panel camera grid – Seedance 2.0"></a>
+
+**Prompt:**
+
+```text
+Create an epic cinematic 3D animation/VFX camera showcase featuring a golden Garuda-like mythical warrior battling a celestial masked goddess above floating islands and glowing clouds. Demonstrate a sequence of cinematic camera techniques including extreme wide aerial shots, low-angle monster introductions, tracking circles, dynamic orbits, spirals, close-ups, and fast action angles as both characters unleash fiery orange and cyan energy attacks that culminate in a colossal mid-air beam clash and shockwave explosion. Display a 16-panel storyboard reference grid along the bottom of the screen labeled with each camera move and lens focal length, with the active camera technique highlighted by a glowing white border as the sequence progresses.
+```
+
+<a id="animation-38"></a>
+### 117. Stop-motion potato chips stack into a brand logo
+
+by [@abs_crea8or](https://x.com/abs_crea8or) · 10s · 9:16 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-38#animation-38)** · [Original post](https://x.com/abs_crea8or/status/2074744763505324502)
+
+<a href="https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-38#animation-38"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/animation-38.webp" width="320" alt="Stop-motion potato chips stack into a brand logo – Seedance 2.0"></a>
+
+**Prompt:**
+
+```text
+Stop-Motion Chip Stacking — Chips stack themselves into the logo shape or brand initials, then explode apart — playful, highly shareable.
+```
+
+<a id="animation-39"></a>
+### 118. Desert outpost sentinel fights with a green plasma blade
+
+by [@itsPixieVerse](https://x.com/itsPixieVerse) · 15s · 4:5 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-39#animation-39)** · [Original post](https://x.com/itsPixieVerse/status/2081161446671651074)
+
+<a href="https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-39#animation-39"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/animation-39.webp" width="320" alt="Desert outpost sentinel fights with a green plasma blade – Seedance 2.0"></a>
+
+**Prompt:**
+
+```text
+KAEL DRAYN @[Image] — "Frontier Justice" | Action Sequence. 15-second montage, hyper-kinetic rhythmic editing, variable frame
+rates.
+
+Art Direction & Vibe: Premium key art. Unified style: high-end gritty sci-fi
+anime render, sharp graphic linework, cinematic spatial lighting. Setting:
+lawless outer-rim outpost, dusty streets, rusted corrugated metal, harsh desert
+sun.
+
+Color Discipline: Suppressed palette: sun-bleached beige, dry ochre, rusted
+iron, muted olive. Accents: his terra-cotta skin/markings, searing crimson enemy
+blaster bolts, and the blinding neon-green of his plasma sword. High contrast;
+the plasma blade casts stark green rim-light on kicking dust. Atmosphere:
+blowing sand, heat distortion, flying sparks, kinetic motion blur.
+
+The Character: Locked design (match reference): KAEL DRAYN, Outer Rim Sentinel.
+Patterned alien head-tails, dark facial markings, calm focused eyes. Earth-toned
+tactical gear, draped olive cowl, utility belts, combat boots. Wields a
+mechanical hilt emitting a neon-green plasma blade. Demeanor: disciplined,
+precise, unshakeable — zero wasted movement amidst chaos.
+
+Shot Design: Rotate combat grammar. Macros (thumb igniting hilt, green blade
+melting a crimson blaster bolt, tactical boot pivoting in sand) to wide
+acrobatic leaping strikes. Hard diagonals, dirty over-the-shoulder perspectives,
+dynamic low-angle hero framing. Lighting: blistering harsh daylight, intense
+neon-green ambient glow during strikes. 3 environmental combat frames: a
+scorching blast-mark on an adobe wall, sliced metal debris falling, wind
+sweeping dust over footprints.
+
+Story Arc: Open on tense stillness. Omens: shifting shadows, a mercenary's
+weapon clicking. Introduce in defense: mechanical hilt snaps up, blade ignites,
+tight macro framing of rapid blaster deflection. Escalate through the
+counter-attack: Kael fluidly advances through the crossfire, a blur of leaping
+strikes and spinning green light trails carving through the dust. Resolve
+climactic frame: Kael in a grounded low stance, sword sheathed, cowl blowing in
+the wind, completely unbothered amidst fallen adversaries. High-velocity
+whip-pans between beats; kinetic precision.
 ```
 
 [← Back to the README](../README.md)

@@ -3,7 +3,7 @@
 <a href="https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-seedance-2.0-prompts"><img src="../assets/banner.jpg" alt="Awesome Seedance 2.0 提示词" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-175_cases-111111)](../README_zh-CN.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-215_cases-111111)](../README_zh-CN.md#menu)
 [![Try Seedance 2.0 on APIKO](https://img.shields.io/badge/Try_Seedance_2.0-on_APIKO-4F46E5)](https://apiko.app/zh/models/seedance-2.0?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.0-prompts&utm_content=model_try)
 [![Seedance 2.0 API docs](https://img.shields.io/badge/Seedance_2.0-API_docs-111111)](https://apiko.app/zh/docs/api-manual/video-series/seedance/seedance-2.0?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.0-prompts&utm_content=docs)
 
@@ -11,6 +11,7 @@
 [![🇨🇳 简体中文](https://img.shields.io/badge/%F0%9F%87%A8%F0%9F%87%B3_%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-Current-111111)](fantasy-scifi_zh-CN.md)
 [![🇹🇼 繁體中文](https://img.shields.io/badge/%F0%9F%87%B9%F0%9F%87%BC_%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](fantasy-scifi_zh-TW.md)
 [![🇰🇷 한국어](https://img.shields.io/badge/%F0%9F%87%B0%F0%9F%87%B7_%ED%95%9C%EA%B5%AD%EC%96%B4-%EB%B3%B4%EA%B8%B0-4F46E5)](fantasy-scifi_ko.md)
+[![🇯🇵 日本語](https://img.shields.io/badge/%F0%9F%87%AF%F0%9F%87%B5_%E6%97%A5%E6%9C%AC%E8%AA%9E-%E8%A6%8B%E3%82%8B-4F46E5)](fantasy-scifi_ja.md)
 
 </div>
 
@@ -46,7 +47,7 @@
 - [从太阳坠向齿轮浮岛](#fantasy-scifi-24)
 
 <a id="fantasy-scifi-01"></a>
-### 53. 晾衣女子与藏在布下的小龙
+### 56. 晾衣女子与藏在布下的小龙
 
 作者 [@ayzalnooor24521](https://x.com/ayzalnooor24521) · 25 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=fantasy-scifi-01#fantasy-scifi-01)** · [原帖](https://x.com/ayzalnooor24521/status/2108503425277391053)
 
@@ -59,7 +60,7 @@ Create a 25-second cinematic, ultra-realistic fantasy video featuring a beautifu
 ```
 
 <a id="fantasy-scifi-02"></a>
-### 54. 海怪袭击海盗船
+### 57. 海怪袭击海盗船
 
 作者 [@markgadala](https://x.com/markgadala) · 15 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=fantasy-scifi-02#fantasy-scifi-02)** · [原帖](https://x.com/markgadala/status/2021615497670737953)
 
@@ -73,7 +74,7 @@ cinematic movie scene
 ```
 
 <a id="fantasy-scifi-03"></a>
-### 55. 古殿中舞出金色能量
+### 58. 古殿中舞出金色能量
 
 作者 [@Inshrah_ali_](https://x.com/Inshrah_ali_) · 15 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=fantasy-scifi-03#fantasy-scifi-03)** · [原帖](https://x.com/Inshrah_ali_/status/2082761095538790899)
 
@@ -86,7 +87,7 @@ Inside an enormous ancient temple with towering stone pillars, cracked marble fl
 ```
 
 <a id="fantasy-scifi-04"></a>
-### 56. 女武士与白龙击碎熔岩星球
+### 59. 女武士与白龙击碎熔岩星球
 
 作者 [@Zyrellix](https://x.com/Zyrellix) · 30 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=fantasy-scifi-04#fantasy-scifi-04)** · [原帖](https://x.com/Zyrellix/status/2092121112746287527)
 
@@ -99,7 +100,7 @@ A cinematic dark fantasy epic video in 8K resolution. Extreme macro close-up of 
 ```
 
 <a id="fantasy-scifi-05"></a>
-### 57. 红袍法师冻结风暴、倒转森林
+### 60. 红袍法师冻结风暴、倒转森林
 
 作者 [@minuitIA](https://x.com/minuitIA) · 21 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=fantasy-scifi-05#fantasy-scifi-05)** · [原帖](https://x.com/minuitIA/status/2092285935056568787)
 
@@ -133,7 +134,7 @@ no music, no subtitle
 ```
 
 <a id="fantasy-scifi-06"></a>
-### 58. 雷暴中浮空岛上的战斗
+### 61. 雷暴中浮空岛上的战斗
 
 作者 [@Dheepanratnam](https://x.com/Dheepanratnam) · 15 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=fantasy-scifi-06#fantasy-scifi-06)** · [原帖](https://x.com/Dheepanratnam/status/2021689626092589532)
 
@@ -155,7 +156,7 @@ and clears the sky in a blinding flash. 720p 16:9 15 seconds
 ```
 
 <a id="fantasy-scifi-07"></a>
-### 59. 河里的玩具龙长成巨龙
+### 62. 河里的玩具龙长成巨龙
 
 作者 [@RuzainaMeer](https://x.com/RuzainaMeer) · 15 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=fantasy-scifi-07#fantasy-scifi-07)** · [原帖](https://x.com/RuzainaMeer/status/2092195435385630983)
 
@@ -168,7 +169,7 @@ https://github.com/user-attachments/assets/ac56f7e2-e9bd-4114-ae6b-5d110111e5ea
 ```
 
 <a id="fantasy-scifi-08"></a>
-### 60. 粉发女孩坠落后金瞳觉醒
+### 63. 粉发女孩坠落后金瞳觉醒
 
 作者 [@Aiwithmaha](https://x.com/Aiwithmaha) · 53 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=fantasy-scifi-08#fantasy-scifi-08)** · [原帖](https://x.com/Aiwithmaha/status/2102572922674225517)
 
@@ -181,7 +182,7 @@ Created a dramatic top-down shot of a pink-haired anime-style girl falling throu
 ```
 
 <a id="fantasy-scifi-09"></a>
-### 61. 风暴天空中的战士与巨龙
+### 64. 风暴天空中的战士与巨龙
 
 作者 [@Aiwithmaha](https://x.com/Aiwithmaha) · 15 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=fantasy-scifi-09#fantasy-scifi-09)** · [原帖](https://x.com/Aiwithmaha/status/2100417339716141116)
 
@@ -196,7 +197,7 @@ Create a 15-second cinematic fantasy battle video matching the reference: 0–1s
 ```
 
 <a id="fantasy-scifi-10"></a>
-### 62. 夕阳废墟中水火对决
+### 65. 夕阳废墟中水火对决
 
 作者 [@Aiwithmaha](https://x.com/Aiwithmaha) · 15 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=fantasy-scifi-10#fantasy-scifi-10)** · [原帖](https://x.com/Aiwithmaha/status/2104754431434887271)
 
@@ -209,7 +210,7 @@ Created a 15-second cinematic fantasy battle scene in a ruined ancient city at s
 ```
 
 <a id="fantasy-scifi-11"></a>
-### 63. 震后城市里挡住飞石的女子
+### 66. 震后城市里挡住飞石的女子
 
 作者 [@AIwithMinal](https://x.com/AIwithMinal) · 20 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=fantasy-scifi-11#fantasy-scifi-11)** · [原帖](https://x.com/AIwithMinal/status/2094297733175902349)
 
@@ -222,7 +223,7 @@ Ultra-realistic cinematic disaster scene in a modern city, a brave young woman i
 ```
 
 <a id="fantasy-scifi-12"></a>
-### 64. 飞船驾驶舱第一视角穿越太空
+### 67. 飞船驾驶舱第一视角穿越太空
 
 作者 [@LudovicCreator](https://x.com/LudovicCreator) · 15 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=fantasy-scifi-12#fantasy-scifi-12)** · [原帖](https://x.com/LudovicCreator/status/2080593896451473497)
 
@@ -235,7 +236,7 @@ Immersive first-person spaceship cockpit perspective, no visible pilot, no HUD, 
 ```
 
 <a id="fantasy-scifi-13"></a>
-### 65. 街头女孩变身机甲迎战恶魔
+### 68. 街头女孩变身机甲迎战恶魔
 
 作者 [@AvelyrahnAI](https://x.com/AvelyrahnAI) · 30 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=fantasy-scifi-13#fantasy-scifi-13)** · [原帖](https://x.com/AvelyrahnAI/status/2090083594622435553)
 
@@ -256,7 +257,7 @@ Aesthetics: High-end blockbuster movie style, photorealistic textures, dramatic 
 ```
 
 <a id="fantasy-scifi-14"></a>
-### 66. 凤凰骑士变身
+### 69. 凤凰骑士变身
 
 作者 [@LudovicCreator](https://x.com/LudovicCreator) · 15 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=fantasy-scifi-14#fantasy-scifi-14)** · [原帖](https://x.com/LudovicCreator/status/2081092171428401560)
 
@@ -271,7 +272,7 @@ Made  in @LumaLabsAI #LumaCPP
 ```
 
 <a id="fantasy-scifi-15"></a>
-### 67. 冰封山谷中苏醒的冰霜泰坦
+### 70. 冰封山谷中苏醒的冰霜泰坦
 
 作者 [@abxxai](https://x.com/abxxai) · 15 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=fantasy-scifi-15#fantasy-scifi-15)** · [原帖](https://x.com/abxxai/status/2081023473305162165)
 
@@ -354,7 +355,7 @@ One shared valley, one @titan, same @wardens and @warhorn across all five cuts, 
 ```
 
 <a id="fantasy-scifi-16"></a>
-### 68. 身后追来楼一样高的巨兽
+### 71. 身后追来楼一样高的巨兽
 
 作者 [@dipperdao](https://x.com/dipperdao) · 15 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=fantasy-scifi-16#fantasy-scifi-16)** · [原帖](https://x.com/dipperdao/status/2021689147485040917)
 
@@ -368,7 +369,7 @@ is coming close, using Arcane style.
 ```
 
 <a id="fantasy-scifi-17"></a>
-### 69. 女武神从碎冰中腾起
+### 72. 女武神从碎冰中腾起
 
 作者 [@IqrasaifiAI](https://x.com/IqrasaifiAI) · 15 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=fantasy-scifi-17#fantasy-scifi-17)** · [原帖](https://x.com/IqrasaifiAI/status/2113351475015610871)
 
@@ -385,7 +386,7 @@ Timeline:
 ```
 
 <a id="fantasy-scifi-18"></a>
-### 70. 女巫夜飞霓虹都市
+### 73. 女巫夜飞霓虹都市
 
 作者 [@AIwithMinal](https://x.com/AIwithMinal) · 14 秒 · 4:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=fantasy-scifi-18#fantasy-scifi-18)** · [原帖](https://x.com/AIwithMinal/status/2117120914139619479)
 
@@ -398,7 +399,7 @@ Create an ultra-realistic cinematic fantasy video featuring a mysterious young w
 ```
 
 <a id="fantasy-scifi-19"></a>
-### 71. 风暴中渔船旁升起海怪
+### 74. 风暴中渔船旁升起海怪
 
 作者 [@creativesinner2](https://x.com/creativesinner2) · 15 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=fantasy-scifi-19#fantasy-scifi-19)** · [原帖](https://x.com/creativesinner2/status/2021644275201507502)
 
@@ -412,7 +413,7 @@ bites the boat with its' teeth and drags it into the ocean"
 ```
 
 <a id="fantasy-scifi-20"></a>
-### 72. 两位武者召唤龙与凤凰对决
+### 75. 两位武者召唤龙与凤凰对决
 
 作者 [@zaviaanroy](https://x.com/zaviaanroy) · 14 秒 · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=fantasy-scifi-20#fantasy-scifi-20)** · [原帖](https://x.com/zaviaanroy/status/2117760569201848392)
 
@@ -439,7 +440,7 @@ No cartoon style, no blurry faces, no distorted bodies, no extra limbs, no water
 ```
 
 <a id="fantasy-scifi-21"></a>
-### 73. 女子眼中发光后腾空而起
+### 76. 女子眼中发光后腾空而起
 
 作者 [@CoffeeVectors](https://x.com/CoffeeVectors) · 15 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=fantasy-scifi-21#fantasy-scifi-21)** · [原帖](https://x.com/CoffeeVectors/status/2021463701421699374)
 
@@ -454,7 +455,7 @@ rapidly zooms out as she launches powerfully upward into the air, her body
 ```
 
 <a id="fantasy-scifi-22"></a>
-### 74. 蛛网森林里的蜘蛛女王
+### 77. 蛛网森林里的蜘蛛女王
 
 作者 [@ScaleCheck](https://x.com/ScaleCheck) · 9 秒 · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=fantasy-scifi-22#fantasy-scifi-22)** · [原帖](https://x.com/ScaleCheck/status/2119220329570762887)
 
@@ -467,7 +468,7 @@ Cinematic horror, tense and suspenseful. Dark forest at night, thick spider webs
 ```
 
 <a id="fantasy-scifi-23"></a>
-### 75. 骑手与飞行坐骑穿越峡谷
+### 78. 骑手与飞行坐骑穿越峡谷
 
 作者 [@MxCaptures](https://x.com/MxCaptures) · 15 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=fantasy-scifi-23#fantasy-scifi-23)** · [原帖](https://x.com/MxCaptures/status/2114387454757134521)
 
@@ -480,7 +481,7 @@ Sera Nyx again, and this time her creature flies. A canyon, a swing on a cable o
 ```
 
 <a id="fantasy-scifi-24"></a>
-### 76. 从太阳坠向齿轮浮岛
+### 79. 从太阳坠向齿轮浮岛
 
 作者 [@MxCaptures](https://x.com/MxCaptures) · 15 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=fantasy-scifi-24#fantasy-scifi-24)** · [原帖](https://x.com/MxCaptures/status/2113525990592848305)
 

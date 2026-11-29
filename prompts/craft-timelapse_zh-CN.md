@@ -3,7 +3,7 @@
 <a href="https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-seedance-2.0-prompts"><img src="../assets/banner.jpg" alt="Awesome Seedance 2.0 提示词" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-175_cases-111111)](../README_zh-CN.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-215_cases-111111)](../README_zh-CN.md#menu)
 [![Try Seedance 2.0 on APIKO](https://img.shields.io/badge/Try_Seedance_2.0-on_APIKO-4F46E5)](https://apiko.app/zh/models/seedance-2.0?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.0-prompts&utm_content=model_try)
 [![Seedance 2.0 API docs](https://img.shields.io/badge/Seedance_2.0-API_docs-111111)](https://apiko.app/zh/docs/api-manual/video-series/seedance/seedance-2.0?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.0-prompts&utm_content=docs)
 
@@ -11,12 +11,13 @@
 [![🇨🇳 简体中文](https://img.shields.io/badge/%F0%9F%87%A8%F0%9F%87%B3_%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-Current-111111)](craft-timelapse_zh-CN.md)
 [![🇹🇼 繁體中文](https://img.shields.io/badge/%F0%9F%87%B9%F0%9F%87%BC_%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](craft-timelapse_zh-TW.md)
 [![🇰🇷 한국어](https://img.shields.io/badge/%F0%9F%87%B0%F0%9F%87%B7_%ED%95%9C%EA%B5%AD%EC%96%B4-%EB%B3%B4%EA%B8%B0-4F46E5)](craft-timelapse_ko.md)
+[![🇯🇵 日本語](https://img.shields.io/badge/%F0%9F%87%AF%F0%9F%87%B5_%E6%97%A5%E6%9C%AC%E8%AA%9E-%E8%A6%8B%E3%82%8B-4F46E5)](craft-timelapse_ja.md)
 
 </div>
 
-# • DIY 与延时 · Awesome Seedance 2.0 提示词
+# ⏳ DIY 与延时 · Awesome Seedance 2.0 提示词
 
-[← 返回 README](../README_zh-CN.md) · 本页共 13 条。提示词保持原文，未翻译。
+[← 返回 README](../README_zh-CN.md) · 本页共 23 条。提示词保持原文，未翻译。
 
 > 环氧地坪、翻新、手作和烹饪，从开始拍到完成。
 
@@ -33,9 +34,19 @@
 - [旧轮胎改成无限镜茶几](#craft-timelapse-11)
 - [心形图案环氧地坪](#craft-timelapse-12)
 - [玫瑰花瓣环氧地坪](#craft-timelapse-13)
+- [10 秒酸种面包揉面发酵烘焙延时](#craft-timelapse-14)
+- [手绘 2D 四人女团舞曲 MV](#craft-timelapse-15)
+- [女生跃出窗外荡着蛛丝穿过纽约街头](#craft-timelapse-16)
+- [黏土微缩咖啡馆逐层搭建短片](#craft-timelapse-17)
+- [汤姆·索亚哄本·罗杰斯替自己刷白栅栏](#craft-timelapse-18)
+- [日落一镜到底 FPV 穿行纽约](#craft-timelapse-19)
+- [高空坠落连续穿越五重画风传送门](#craft-timelapse-20)
+- [按九步分镜图连续烹制韩式烤肉拼盘](#craft-timelapse-21)
+- [粉嫩厨房第一视角与小兔帮厨煎蛋卷](#craft-timelapse-22)
+- [屋顶跑酷接霓虹街区摩托警匪追逐](#craft-timelapse-23)
 
 <a id="craft-timelapse-01"></a>
-### 163. 披萨店从清晨备料到晚间爆满
+### 193. 披萨店从清晨备料到晚间爆满
 
 作者 [@heyfatema](https://x.com/heyfatema) · 15 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=craft-timelapse-01#craft-timelapse-01)** · [原帖](https://x.com/heyfatema/status/2093288705448685975)
 
@@ -58,7 +69,7 @@ A warm, energetic 15-second ultra-realistic food commercial opens wide on a sunl
 ```
 
 <a id="craft-timelapse-02"></a>
-### 164. 现代咖啡馆的咖啡时光
+### 194. 现代咖啡馆的咖啡时光
 
 作者 [@Lianaalane](https://x.com/Lianaalane) · 27 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=craft-timelapse-02#craft-timelapse-02)** · [原帖](https://x.com/Lianaalane/status/2102330407404572896)
 
@@ -71,7 +82,7 @@ Created this cozy cinematic coffee video, featuring the beautiful atmosphere of 
 ```
 
 <a id="craft-timelapse-03"></a>
-### 165. 固定机位的空房翻新
+### 195. 固定机位的空房翻新
 
 作者 [@Naiknelofar788](https://x.com/Naiknelofar788) · 15 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=craft-timelapse-03#craft-timelapse-03)** · [原帖](https://x.com/Naiknelofar788/status/2081371164728041980)
 
@@ -107,7 +118,7 @@ People, workers, text, logos, watermarks, camera movement, zoom, panning, rotati
 ```
 
 <a id="craft-timelapse-04"></a>
-### 166. 从户型图到建成的房子
+### 196. 从户型图到建成的房子
 
 作者 [@craftian_keskin](https://x.com/craftian_keskin) · 13 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=craft-timelapse-04#craft-timelapse-04)** · [原帖](https://x.com/craftian_keskin/status/2075669026508853393)
 
@@ -138,7 +149,7 @@ Audio: Soft relaxing jazz with brushed drums, upright bass, warm piano, and mell
 ```
 
 <a id="craft-timelapse-05"></a>
-### 167. 红色分形环氧地坪
+### 197. 红色分形环氧地坪
 
 作者 [@Rajrana12476547](https://x.com/Rajrana12476547) · 30 秒 · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=craft-timelapse-05#craft-timelapse-05)** · [原帖](https://x.com/Rajrana12476547/status/2115506584159969679)
 
@@ -151,7 +162,7 @@ Static camera framed through a doorway looking into an empty bedroom with white 
 ```
 
 <a id="craft-timelapse-06"></a>
-### 168. 手工浇筑水磨石洗手盆
+### 198. 手工浇筑水磨石洗手盆
 
 作者 [@Rajrana12476547](https://x.com/Rajrana12476547) · 37 秒 · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=craft-timelapse-06#craft-timelapse-06)** · [原帖](https://x.com/Rajrana12476547/status/2116908365364256821)
 
@@ -164,7 +175,7 @@ A realistic DIY craft video filmed on a covered patio with a concrete wall and w
 ```
 
 <a id="craft-timelapse-07"></a>
-### 169. 向日葵环氧地坪
+### 199. 向日葵环氧地坪
 
 作者 [@Ruslanchain](https://x.com/Ruslanchain) · 24 秒 · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=craft-timelapse-07#craft-timelapse-07)** · [原帖](https://x.com/Ruslanchain/status/2116426434025504817)
 
@@ -177,7 +188,7 @@ Vertical video in a bright empty room with white walls, a large window and a raw
 ```
 
 <a id="craft-timelapse-08"></a>
-### 170. 抹出蓝金色艺术墙面
+### 200. 抹出蓝金色艺术墙面
 
 作者 [@Rajrana12476547](https://x.com/Rajrana12476547) · 12 秒 · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=craft-timelapse-08#craft-timelapse-08)** · [原帖](https://x.com/Rajrana12476547/status/2118803488159518901)
 
@@ -190,7 +201,7 @@ Vertical smartphone-style video, close-up shot: a hand grips a wide stainless st
 ```
 
 <a id="craft-timelapse-09"></a>
-### 171. 用液态铬漆刷出镜面门
+### 201. 用液态铬漆刷出镜面门
 
 作者 [@Rajrana12476547](https://x.com/Rajrana12476547) · 12 秒 · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=craft-timelapse-09#craft-timelapse-09)** · [原帖](https://x.com/Rajrana12476547/status/2116533263543984512)
 
@@ -203,7 +214,7 @@ Vertical photorealistic video in a bright modern home interior. A man in a fitte
 ```
 
 <a id="craft-timelapse-10"></a>
-### 172. 黑胶唱片环氧地坪
+### 202. 黑胶唱片环氧地坪
 
 作者 [@Ruslanchain](https://x.com/Ruslanchain) · 24 秒 · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=craft-timelapse-10#craft-timelapse-10)** · [原帖](https://x.com/Ruslanchain/status/2116161380516601859)
 
@@ -216,7 +227,7 @@ Vertical video, static wide shot of an empty white room with a large window show
 ```
 
 <a id="craft-timelapse-11"></a>
-### 173. 旧轮胎改成无限镜茶几
+### 203. 旧轮胎改成无限镜茶几
 
 作者 [@Ruslanchain](https://x.com/Ruslanchain) · 24 秒 · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=craft-timelapse-11#craft-timelapse-11)** · [原帖](https://x.com/Ruslanchain/status/2118023608815571361)
 
@@ -229,7 +240,7 @@ Vertical DIY video, photorealistic style. A man in a black baseball cap, gray t-
 ```
 
 <a id="craft-timelapse-12"></a>
-### 174. 心形图案环氧地坪
+### 204. 心形图案环氧地坪
 
 作者 [@Ruslanchain](https://x.com/Ruslanchain) · 24 秒 · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=craft-timelapse-12#craft-timelapse-12)** · [原帖](https://x.com/Ruslanchain/status/2118975574861336982)
 
@@ -242,7 +253,7 @@ A satisfying DIY renovation video inside a bright empty room with white walls an
 ```
 
 <a id="craft-timelapse-13"></a>
-### 175. 玫瑰花瓣环氧地坪
+### 205. 玫瑰花瓣环氧地坪
 
 作者 [@Ruslanchain](https://x.com/Ruslanchain) · 24 秒 · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=craft-timelapse-13#craft-timelapse-13)** · [原帖](https://x.com/Ruslanchain/status/2119093181585179086)
 
@@ -252,6 +263,311 @@ https://github.com/user-attachments/assets/530479d8-0a7a-4c7f-93fa-d34032cc76e5
 
 ```text
 A fast-motion timelapse inside an empty modern room with white walls, polished concrete floor, recessed ceiling lights and a large glass sliding door overlooking greenery. Two workers in blue shirts carry huge buckets of red roses, dump them in the center, and quickly spread thousands of roses and petals evenly across the entire floor. Workers in white hazmat suits and respirators pour milky white liquid epoxy resin over the roses, spreading it with brooms and squeegees until the flowers are fully coated and flattened. A team in gray uniforms operates rotary floor polishers, buffing the surface in circular patterns until the resin cures into a glossy, mirror-like floor with red roses permanently embedded beneath a crystal-clear finish, reflecting the lights. One worker kneels polishing edges by hand while others stand proudly with their machines. The scene then transitions to furnishing: workers assemble a beige upholstered bed frame, add a red rose-patterned duvet and pillows, place matching nightstands with red rose lamps, hang red rose curtains and a large framed red rose painting above the headboard. Final cinematic reveal: a stunning romantic bedroom where the entire floor is a glossy red rose epoxy artwork, soft warm lighting, reflections gleaming on the rose floor, camera slowly panning across the finished luxurious space. Photorealistic, high detail, smooth timelapse transitions, vertical 9:16 format.
+```
+
+<a id="craft-timelapse-14"></a>
+### 206. 10 秒酸种面包揉面发酵烘焙延时
+
+作者 [@Caden_Flux](https://x.com/Caden_Flux) · 10 秒 · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=craft-timelapse-14#craft-timelapse-14)** · [原帖](https://x.com/Caden_Flux/status/2070862852735594771)
+
+<a href="https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=craft-timelapse-14#craft-timelapse-14"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/craft-timelapse-14.webp" width="320" alt="10 秒酸种面包揉面发酵烘焙延时 – Seedance 2.0"></a>
+
+**提示词:**
+
+```text
+Cinematic 10-sec sourdough recipe timelapse. 
+Hands + ingredients only, NO faces. 
+Warm natural kitchen lighting throughout.
+
+[0:00-0:02] Overhead: Hands mixing flour and water 
+in silver bowl, flour clouds puffing, shaggy dough forming.
+
+[0:02-0:04] Side shot: Hands kneading smooth dough 
+on floured wooden board, rhythmic push-fold motion.
+
+[0:04-0:05.5] Overhead timelapse: Dough rising in 
+clear glass bowl on marble counter, doubling in size.
+
+[0:05.5-0:07] Close-up: Blade scoring confident slash 
+across round dough boule, surface opening cleanly.
+
+[0:07-0:08.5] Oven interior: Loaf baking on rack, 
+warm amber glow, steam rising, crust turning golden.
+
+[0:08.5-0:10] Slow push-in: Baked boule on wire rack, 
+steam rising, rustic ear crack, cinematic beauty shot.
+
+STYLE: Warm film tones, smooth dissolve cuts, 
+slow push-ins, no shaky cam, wrists/hands only, 
+soft window light from left, 9:16 widescreen.
+```
+
+<a id="craft-timelapse-15"></a>
+### 207. 手绘 2D 四人女团舞曲 MV
+
+作者 [@aimikoda](https://x.com/aimikoda) · 15 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=craft-timelapse-15#craft-timelapse-15)** · [原帖](https://x.com/aimikoda/status/2079968108303818827)
+
+<a href="https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=craft-timelapse-15#craft-timelapse-15"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/craft-timelapse-15.webp" width="560" alt="手绘 2D 四人女团舞曲 MV – Seedance 2.0"></a>
+
+**提示词:**
+
+```text
+Create a music video; the images are exclusive appearance references and @[blackout video] is the editorial clock. Keep four distinct members, continuous choreography, and an open rightward exit.
+
+Use @[image1] only for Vocal 1's final identity and wardrobe.
+Use @[image2] only for Vocal 2's final identity and wardrobe.
+Use @[image3] only for Vocal 3's final identity and wardrobe.
+Use @[image4] only for Vocal 4's final identity and wardrobe.
+Use @[blackout video]  only for vocal order, lip sync, hits and mix; add no words or voices.
+Only four performers exist: one instance each of @[image1], @[image2], @[image3] and @[image4]; no doubles, extras, reflections, shadow figures, partial bodies or spare limbs.
+
+LOOK + WORLD: Textured hand-painted 2D anime K-pop video with silhouettes, paper grain. Cycle through a crimson tunnel, cream-coral room, blue-gray rooftop, silver workshop and matte-black moon stage; nonreflective floors, red, cream and cyan light, wide-lens depth, mist.
+ACTION + CAMERA: Sharp weighted idol choreography locks to 148 BPM subdivisions. Cut on action with pose-matched set swaps and one stutter edit; rise from solo snaps through a three-cut burst into the chorus, then carry rightward without a final pose.
+VFX SYSTEM: Red-cyan light smears, tape-bloom halos and flat geometric flash panels appear only in P06, P07 and P11, never covering faces or lip sync.
+SOUND: Use @[blackout video]  unchanged: four distinct female vocals, syncopated snares, 16th-note hi-hats, synth stabs, sub-bass drops and frame-drum pulse; preserve tape saturation and plate reverb.
+
+BEATS:
+P01: Low front 3/4 WS, track: exactly four performers; Vocal 1 leads in the crimson tunnel with cap taps and elbow punches while the other three dance behind her.
+P02: Dutch profile MCU, push: Vocal 2 dances alone in the cream-coral room through alternating shoulder switches.
+P03: High front 3/4 FS, crane: Vocal 3 dances alone on the rooftop and lands a fast heel-toe chain.
+P04: Ground frontal MLS, tilt: Vocal 4 dances alone in the silver workshop and drops into a wide weighted step.
+P05: Frontal WS, locked: exactly four performers form one diamond in the crimson tunnel and load crossed forearms on the selected snare.
+P06: High front 3/4 WS, pull: exactly the same four burst-cut to the cream-coral room, open their elbows and widen the diamond as coral-white panels flash, then vanish.
+P07: Low frontal WS, push: exactly the same four burst-cut to the rooftop and release into a low stance; red-cyan smears rise from four floor contacts, then dissolve.
+P08: Rear 3/4 WS, track: exactly the same four cut to the silver workshop; three torso hits break the diamond and each member enters her assigned lane.
+P09: Top-down WS, crane: exactly four complete bodies kick-cut to the matte-black moon stage, cross in one X, two front and two rear, then open into one line.
+P10: Dutch side FS, track: exactly four members travel screen right through the chorus hook; the only stutter repeats one motion slice, never people or body parts.
+P11: Low front 3/4 WS, push: exactly four members connect an arm wave, chest hit and stomp beneath the full moon; its tape-bloom halo swells clear of faces, then settles.
+P12: Front 3/4 WS, pull: exactly the same four turn clockwise and dance screen right as the world cools into a moon-blue horizon; cut in motion, no final pose.
+```
+
+<a id="craft-timelapse-16"></a>
+### 208. 女生跃出窗外荡着蛛丝穿过纽约街头
+
+作者 [@MayaAiCreator](https://x.com/MayaAiCreator) · 10 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=craft-timelapse-16#craft-timelapse-16)** · [原帖](https://x.com/MayaAiCreator/status/2089326041105915906)
+
+<a href="https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=craft-timelapse-16#craft-timelapse-16"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/craft-timelapse-16.webp" width="560" alt="女生跃出窗外荡着蛛丝穿过纽约街头 – Seedance 2.0"></a>
+
+**提示词:**
+
+```text
+A young East Asian woman with a short bob haircut sits on a wide windowsill in a messy Brooklyn-style apartment bedroom. She wears a black long-sleeve top, red collared shirt with a dark tie, gray cargo pants with a light blue sweater tied around her waist, pink-and-red arm sleeves, bright white socks, and teal sneakers. Purple over-ear headphones rest around her neck. The room is cluttered with anime posters (including Dragon Ball), comic books, a Monster Energy can, Funko Pops, clothes scattered on the floor, and a bed to the right. Outside the large open window is a cloudy New York City skyline of red-brick buildings.
+She looks at the camera with a slight smile, puts the headphones on, leans back, then suddenly swings out the window on a thin white web line. Dynamic tracking shots follow her web-slinging through the streets of New York: she flies between brick apartment buildings with fire escapes, over busy intersections filled with yellow taxis and pedestrians, past corner stores and traffic lights, diving and twisting acrobatically. The camera moves with her — low angles looking up, high angles looking down, fast motion blur on the city.
+She lands on a rooftop, stands with arms outstretched in triumph, hair blowing, looking out over the golden-hour skyline. The view includes water towers, dense rooftops, the East River, and the distant One World Trade Center glowing in the soft sunset light. Cinematic, realistic live-action style, vibrant colors, energetic movement, inspired by superhero web-slinging sequences.
+```
+
+<a id="craft-timelapse-17"></a>
+### 209. 黏土微缩咖啡馆逐层搭建短片
+
+作者 [@MayaAiCreator](https://x.com/MayaAiCreator) · 10 秒 · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=craft-timelapse-17#craft-timelapse-17)** · [原帖](https://x.com/MayaAiCreator/status/2091397686104588650)
+
+<a href="https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=craft-timelapse-17#craft-timelapse-17"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/craft-timelapse-17.webp" width="320" alt="黏土微缩咖啡馆逐层搭建短片 – Seedance 2.0"></a>
+
+**提示词:**
+
+```text
+A prompt to recreate this stop-motion claymation style AI video:
+Seedance 2.0. 
+​Style & Aesthetics
+3D stop-motion claymation style, plasticine texture with visible soft fingerprint smudges, warm soft-box lighting, cozy pastel brown, cream, and warm wooden tones. Miniature diorama scale, tilt-shift depth of field, playful frame-by-frame animation feel.
+​Scene Sequence & Action
+​Scene 1 (Base Construction): A minimalist clay base and street tile platform build themselves layer by layer on a beige studio backdrop. Streetlamps and small potted plants pop up around the corners.
+​Scene 2 (Structure & Branding): A small cafe building forms with brown walls and a striped awning. A large clay Nutella jar drops smoothly onto the top, transforming into the main "Nutella" illuminated store logo and roof structure.
+​Scene 3 (Interior Details): A close-up pan inside showing a miniature espresso machine, shelves lined with mini Nutella jars, and a counter featuring a stack of pancakes topped with chocolate spread, a croissant, and a coffee cup.
+​Scene 4 (Character Animation): Cute, chibi-style clay characters enter. A young boy and girl sit outside at a tiny wooden table. The boy uses a small knife to spread smooth, glossy Nutella over a stack of fluffy pancakes.
+​Scene 5 (Final Reveal): Camera zooms out to reveal the full animated diorama: a vibrant, bustling miniature Nutella cafe with outdoor seating, streetlamps glowing, and multiple adorable characters enjoying their treats.
+​Technical Camera & Lighting
+Smooth isometric and eye-level camera transitions, macro lens perspective, warm interior glow mixed with soft ambient studio lighting, high-detail clay texture rendering, 4k resolution, 24fps stop-motion rhythm
+```
+
+<a id="craft-timelapse-18"></a>
+### 210. 汤姆·索亚哄本·罗杰斯替自己刷白栅栏
+
+作者 [@airina_xyz](https://x.com/airina_xyz) · 15 秒 · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=craft-timelapse-18#craft-timelapse-18)** · [原帖](https://x.com/airina_xyz/status/2081078057386021026)
+
+<a href="https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=craft-timelapse-18#craft-timelapse-18"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/craft-timelapse-18.webp" width="320" alt="汤姆·索亚哄本·罗杰斯替自己刷白栅栏 – Seedance 2.0"></a>
+
+**提示词:**
+
+```text
+The Adventures of Tom Sawyer — Whitewashing the Fence
+
+Characters:
+
+* Tom Sawyer — cheerful twelve-year-old boy with messy brown hair, straw hat, rolled-up sleeves.
+* Ben Rogers — energetic boy wearing suspenders and carrying an apple.
+
+Scene: Sunny morning outside a wooden house in a small Missouri town. Tom slowly paints a long white fence with exaggerated concentration while Ben walks up eating an apple. Ben laughs at Tom’s punishment, but Tom calmly insists that painting such an important fence is a rare privilege. Curious, Ben eventually offers his apple just for the chance to paint a few strokes himself. Tom casually hands him the brush and relaxes in the shade, smiling as Ben eagerly does the work. No music. Pay attention to maintain spatial consistency and respect 180 degree rule in cinematography.
+```
+
+<a id="craft-timelapse-19"></a>
+### 211. 日落一镜到底 FPV 穿行纽约
+
+作者 [@KrevixAi](https://x.com/KrevixAi) · 10 秒 · 4:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=craft-timelapse-19#craft-timelapse-19)** · [原帖](https://x.com/KrevixAi/status/2081427105435255093)
+
+<a href="https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=craft-timelapse-19#craft-timelapse-19"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/craft-timelapse-19.webp" width="560" alt="日落一镜到底 FPV 穿行纽约 – Seedance 2.0"></a>
+
+**提示词:**
+
+```text
+Ultra-cinematic FPV drone flight through New York City during golden hour, hyper-realistic, seamless continuous camera movement, one uninterrupted shot, no cuts, no teleportation, aggressive speed ramp transitions, realistic inertia, dynamic acceleration and smooth deceleration. Begin with a breathtaking ultra-wide aerial establishing shot of the entire Manhattan skyline from above the harbor. The camera instantly accelerates toward Lower Manhattan, descending between skyscrapers at extreme speed. Approach One World Trade Center, smoothly slow down and perform a precise cinematic 360° orbit around the tower, then immediately accelerate through the urban canyon with intense parallax and motion blur. Continue flying at high speed above streets and between buildings toward the Statue of Liberty, rapidly decelerate and execute a smooth 360° orbit around the monument before accelerating once again across New York Harbor back toward Midtown Manhattan. Fly low above avenues and skyscrapers, racing directly into Times Square. Smoothly reduce speed for a spectacular 360° orbit around the giant LED billboards and surrounding towers, preserving fluid camera motion. Exit the orbit with an explosive speed ramp, rapidly climbing above Manhattan into a magnificent panoramic aerial view of the skyline at sunset. End with the camera continuing forward over the city as the skyline fills the frame. Ultra-smooth FPV motion, premium travel commercial, IMAX cinematic quality, HDR, 8K, volumetric sunlight, realistic reflections, atmospheric haze, high-detail architecture, natural colors, dynamic motion blur, stable horizon, seamless transitions, no people focus, no text, no logos, no glitches, no flickering, continuous cinematic flight.
+```
+
+<a id="craft-timelapse-20"></a>
+### 212. 高空坠落连续穿越五重画风传送门
+
+作者 [@NababUddin2](https://x.com/NababUddin2) · 15 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=craft-timelapse-20#craft-timelapse-20)** · [原帖](https://x.com/NababUddin2/status/2079428121133240602)
+
+<a href="https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=craft-timelapse-20#craft-timelapse-20"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/craft-timelapse-20.webp" width="560" alt="高空坠落连续穿越五重画风传送门 – Seedance 2.0"></a>
+
+**提示词:**
+
+```text
+STYLE
+Ultra-realistic cinematic adventure, live-action quality, blockbuster filmmaking, photorealistic, seamless visual transitions, grounded physics, natural daylight, HDR, immersive storytelling.
+
+CHARACTER
+A handsome young adult male with short dark hair, athletic build, wearing a black jacket over a gray T-shirt, dark jeans, and sneakers. Natural facial expressions and believable reactions.
+
+CAMERA
+Shot on an ARRI Alexa 65 with anamorphic lenses. Smooth cinematic tracking, aerial camera movements, realistic motion blur, shallow depth of field, seamless transitions.
+
+LIGHTING
+Bright natural daylight with physically accurate sunlight, realistic shadows and atmospheric haze.
+
+TIMELINE
+
+0.0–4.0s | Scene 1
+Real life like realistic style, natural lighting, The man standing on the rooftop of a tall building overlooking a busy modern city. A massive glowing dimensional portal suddenly opens high in the sky beyond the rooftop in front of him. The camera smoothly circles behind him into an over-the-shoulder view. Curious, he begins running toward the mysterious phenomenon. As he reaches it, gravity suddenly shifts, lifting him off the rooftop and pulling him into the portal. He immediately enters a continuous high-speed freefall through an endless sky. His expression changes from curiosity to complete shock. 4.0–8.0s | Scene 2, Still falling with realistic body movement and accurate wind interaction, a glowing portal appears below him. He passes smoothly through it without interruption. Instantly, the entire environment transforms into a vibrant animated city. Buildings, streets, vehicles, people, and even the character become high-quality animation while preserving his hairstyle, facial features, and clothing design. He looks at his animated hands and outfit in amazement while continuing to fall naturally. Another glowing portal appears below.
+8.0–12.0s | Scene 3
+He falls through the next portal in one seamless motion. The world instantly transforms into a detailed voxel-style universe with block-built cities, roads, trees, clouds, vehicles, and people. His appearance changes into the same voxel style while keeping the same exact outfit and proportions. He continues falling with believable physics, examining his transformed body before spotting another portal beneath him.
+12.0–16.0s | Scene 4
+Passing through the next portal, everything transforms into a realistic futuristic sci-fi metropolis with advanced architecture, hovering vehicles, holographic displays, and cutting-edge technology. His clothing naturally changes into a sleek high-tech suit matching the environment, still his face and hands visible as the same character . Still falling continuously, he looks at his futuristic gloves and suit with disbelief while another glowing portal forms below.
+16.0–20.0s | Scene 5
+He enters the final portal in one perfectly smooth transition. The environment transforms into a beautiful pastel-colored world with soft dreamy lighting, elegant architecture, colorful trees, and peaceful surroundings. His original casual outfit returns, reimagined in the same pastel artistic style. Still falling naturally, he looks at his hands, clothing, and surroundings in astonishment as life in every world continues normally, unaware of his journey. The sequence ends with him continuing his descent toward the vibrant landscape.
+DIRECTOR NOTES
+Maintain one continuous freefall throughout the entire sequence with accurate gravity, momentum, and natural body movement. Every portal transition should be fluid with no cuts or visual jumps. Each world should instantly transform around the character while preserving continuity. The character's appearance should adapt to each world's style while remaining instantly recognizable. Prioritize cinematic realism, believable reactions, and seamless world transitions.
+```
+
+<a id="craft-timelapse-21"></a>
+### 213. 按九步分镜图连续烹制韩式烤肉拼盘
+
+作者 [@Strength04_X](https://x.com/Strength04_X) · 13 秒 · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=craft-timelapse-21#craft-timelapse-21)** · [原帖](https://x.com/Strength04_X/status/2070471862522695793)
+
+<a href="https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=craft-timelapse-21#craft-timelapse-21"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/craft-timelapse-21.webp" width="320" alt="按九步分镜图连续烹制韩式烤肉拼盘 – Seedance 2.0"></a>
+
+> 📎 这条需要你自己上传参考图或参考视频。
+
+**提示词:**
+
+```text
+CRITICAL INSTRUCTION: The reference image contains a 9-step chronological cooking storyboard for a Korean BBQ Platter. Animate the chef seamlessly through these exact 9 steps in order. Start at Step 1 (Slice marinated galbi beef ribs), flow into Step 2 (Heat stone grill pan with oil), then Step 3 (Grill galbi strips). Continue through Step 4 (Add pork belly to grill), Step 5 (Flip meats to caramelize), Step 6 (Arrange banchan side dishes), Step 7 (Build ssam lettuce wrap), Step 8 (Cut grilled meat with scissors), finishing on Step 9 (Full BBQ spread hero shot). Prioritize the strict sequence of actions.
+No music. No subtitle.
+Location: Traditional Korean BBQ restaurant with stone tabletop grill.
+15 seconds, 16:9, realistic, cinematic, smoky, appetizing, natural camera movement.
+```
+
+<a id="craft-timelapse-22"></a>
+### 214. 粉嫩厨房第一视角与小兔帮厨煎蛋卷
+
+作者 [@Jiade05](https://x.com/Jiade05) · 15 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=craft-timelapse-22#craft-timelapse-22)** · [原帖](https://x.com/Jiade05/status/2080643134011412961)
+
+<a href="https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=craft-timelapse-22#craft-timelapse-22"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/craft-timelapse-22.webp" width="560" alt="粉嫩厨房第一视角与小兔帮厨煎蛋卷 – Seedance 2.0"></a>
+
+**提示词:**
+
+```text
+Create a 15-second Ultra HD 4K anime cooking show POV video inspired exactly by the provided cute omelet recipe image.
+
+STYLE:
+Premium Japanese kawaii anime cooking commercial. Pastel pink/cream chibi kitchen, warm soft lighting, cozy magical breakfast mood, highly detailed food animation.
+
+POV:
+First-person chef perspective. Only show cute female hands and arms (no face, head, or body). Delicate hands with pastel pink nails and frilly chef sleeves. Pink checkered countertop, cinematic camera movement, macro food shots, shallow depth of field.
+
+RECIPE:
+Follow the reference omelet recipe:
+Crack 3 eggs, add 2 tbsp milk, salt and pepper, whisk fluffy. Melt butter in pan, pour eggs, add cheese, mushrooms, red tomatoes, and green herbs. Fold into a golden fluffy omelet and garnish with herbs.
+
+FOOD:
+Make it extremely delicious: soft airy egg texture, melted cheese stretch, glossy mushrooms, juicy tomatoes, fresh herbs, gentle steam, satisfying cooking sounds.
+
+BUNNY HELPER:
+Add a tiny fluffy white anime bunny chef wearing a mini chef hat and apron. Cute, clumsy, playful helper:
+tries carrying ingredients, drops a mushroom then fixes it, struggles with a spoon, helps sprinkle herbs, gives a tiny thumbs-up, happily hops beside the finished omelet. Cute mascot style, not realistic.
+
+SEQUENCE:
+0-5s: Female hands start cooking, crack eggs, bunny joins excitedly.
+5-10s: Whisk eggs, butter melts, omelet cooks with fillings and close-up sizzling shots.
+10-15s: Hands fold omelet, bunny celebrates, final hero shot of beautiful fluffy omelet with cozy sparkles.
+
+QUALITY:
+4K UHD 3840x2160, 24fps cinematic animation, smooth hand movement, premium anime rendering, crisp textures, beautiful lighting, cinematic depth of field.
+
+MOOD:
+Fluffy • Savory • Cute • Playful • Heartwarming • Cozy.
+
+NEGATIVE:
+No face, no full body, no realistic human, no scary bunny, no dark mood, no burnt food, no wrong ingredients, no extra fingers, no deformed hands, no distorted bunny, no text, no watermark, no blur.
+```
+
+<a id="craft-timelapse-23"></a>
+### 215. 屋顶跑酷接霓虹街区摩托警匪追逐
+
+作者 [@LANDCASTER_92](https://x.com/LANDCASTER_92) · 49 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=craft-timelapse-23#craft-timelapse-23)** · [原帖](https://x.com/LANDCASTER_92/status/2081432738683314614)
+
+<a href="https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=craft-timelapse-23#craft-timelapse-23"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/craft-timelapse-23.webp" width="560" alt="屋顶跑酷接霓虹街区摩托警匪追逐 – Seedance 2.0"></a>
+
+**提示词:**
+
+```text
+Urban Escape Scene
+
+Models ( GPT Image-2 + Seedance 2.0)
+
+Seedance Prompts 2/3
+
+MOTION PHRASES:
+
+P01: Continuation wide. Vex crouches at the rooftop edge, spotlight sweeping over her as police close in behind.
+
+P02: She commits—launching across a rooftop gap in a full-extension jump, hair and bag whipping in the wind.
+
+P03: Hard landing on a slick roof. She catches herself in a low slide through rainwater and instantly regains control.
+
+P04: She redirects to a vertical pipe and fire-escape corner, using them to descend fast and fluidly.
+
+P05: She drops onto a slanted lower roof and slides down it, controlling speed with one hand while police appear above in pursuit.
+
+P06: Vex lands in a narrow alley at street level, absorbing the impact in a three-point landing as steam vents around her.
+
+P07: She spots her parked sleek Japanese motorcycle ahead, turns, and sprints toward it while lights flare behind her.
+
+P08: She swings onto the bike, starts it fast, and snaps into riding position as pursuing officers spill into the alley.
+
+P09: Final getaway shot. Vex rockets forward on the motorcycle, spraying water from the rear tire and blasting out of the alley as police lights chase behind. End on her accelerating into the neon-lit street.
+
+Seedance Prompts 3/3
+
+MOTION PHRASES:
+
+P01: Rear chase wide. Vex accelerates down the flooded neon street as a police cruiser gains behind her.
+
+P02: Low front three-quarter shot. She leans aggressively through a sharp turn, rear tire sliding slightly while the cruiser struggles to follow.
+
+P03: Vex cuts into a narrow market alley, threading between stacked crates and wet barriers with inches to spare.
+
+P04: She hits a makeshift ramp and launches the motorcycle over a construction divider as the pursuing cruiser brakes below.
+
+P05: Hard landing. The suspension compresses, the underside throws sparks, and Vex regains perfect control without slowing.
+
+P06: She enters an even tighter service passage, folding low over the tank and slipping through a gap too narrow for the police car.
+
+P07: The cruiser attempts the turn, clips the entrance barrier, and becomes blocked behind her. Sirens remain trapped in the distance.
+
+P08: Wide waterfront road. Vex emerges onto an open elevated route, checks behind her, and sees no police vehicles remaining on her trail.
+
+P09: Final victory shot. She accelerates toward the glowing skyline on the empty rain-slick road. The sirens fade completely as the camera holds on her taillight disappearing into the neon night.
 ```
 
 [← 返回 README](../README_zh-CN.md)

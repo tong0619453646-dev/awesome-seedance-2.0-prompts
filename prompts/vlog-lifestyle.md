@@ -3,7 +3,7 @@
 <a href="https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-seedance-2.0-prompts"><img src="../assets/banner.jpg" alt="Awesome Seedance 2.0 Prompts" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-175_cases-111111)](../README.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-215_cases-111111)](../README.md#menu)
 [![Try Seedance 2.0 on APIKO](https://img.shields.io/badge/Try_Seedance_2.0-on_APIKO-4F46E5)](https://apiko.app/models/seedance-2.0?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.0-prompts&utm_content=model_try)
 [![Seedance 2.0 API docs](https://img.shields.io/badge/Seedance_2.0-API_docs-111111)](https://apiko.app/docs/api-manual/video-series/seedance/seedance-2.0?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.0-prompts&utm_content=docs)
 
@@ -11,12 +11,13 @@
 [![🇨🇳 简体中文](https://img.shields.io/badge/%F0%9F%87%A8%F0%9F%87%B3_%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](vlog-lifestyle_zh-CN.md)
 [![🇹🇼 繁體中文](https://img.shields.io/badge/%F0%9F%87%B9%F0%9F%87%BC_%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](vlog-lifestyle_zh-TW.md)
 [![🇰🇷 한국어](https://img.shields.io/badge/%F0%9F%87%B0%F0%9F%87%B7_%ED%95%9C%EA%B5%AD%EC%96%B4-%EB%B3%B4%EA%B8%B0-4F46E5)](vlog-lifestyle_ko.md)
+[![🇯🇵 日本語](https://img.shields.io/badge/%F0%9F%87%AF%F0%9F%87%B5_%E6%97%A5%E6%9C%AC%E8%AA%9E-%E8%A6%8B%E3%82%8B-4F46E5)](vlog-lifestyle_ja.md)
 
 </div>
 
-# • Vlogs and lifestyle · Awesome Seedance 2.0 Prompts
+# 🤳 Vlogs and lifestyle · Awesome Seedance 2.0 Prompts
 
-[← Back to the README](../README.md) · 31 cases on this page. The prompts are not translated.
+[← Back to the README](../README.md) · 35 cases on this page. The prompts are not translated.
 
 > Phone and MiniDV footage, travel walks and slow everyday moments.
 
@@ -51,9 +52,13 @@
 - [A paragliding travel vlog](#vlog-lifestyle-29)
 - [A rainy riverside documentary shot](#vlog-lifestyle-30)
 - [A capybara's soothing hot-spring ASMR](#vlog-lifestyle-31)
+- [Claymation Haaland plants a giant leek and takes a selfie](#vlog-lifestyle-32)
+- [Live-action dancer swaps places with her 2D mirror self](#vlog-lifestyle-33)
+- [Fast-cut handheld vlog of a Hongdae tattoo and waffle tour](#vlog-lifestyle-34)
+- [Fisheye one-take anime clip of a club sailor-uniform DJ](#vlog-lifestyle-35)
 
 <a id="vlog-lifestyle-01"></a>
-### 111. A MiniDV tour of a palace above the clouds
+### 119. A MiniDV tour of a palace above the clouds
 
 by [@john87445528](https://x.com/john87445528) · 115s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=vlog-lifestyle-01#vlog-lifestyle-01)** · [Original post](https://x.com/john87445528/status/2085045466719232351)
 
@@ -70,7 +75,7 @@ xin1_CG_realistic_style_high-angle_overhead_composition_epic__9a2eb3ce-7708-4506
 ```
 
 <a id="vlog-lifestyle-02"></a>
-### 112. A beach day filmed on a phone
+### 120. A beach day filmed on a phone
 
 by [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=vlog-lifestyle-02#vlog-lifestyle-02)** · [Original post](https://x.com/Goodmanprotocol/status/2079189509586260101)
 
@@ -133,7 +138,7 @@ IMPORTANT GENERATION REQUIREMENTS:
 ```
 
 <a id="vlog-lifestyle-03"></a>
-### 113. A 16mm gym diary vlog
+### 121. A 16mm gym diary vlog
 
 by [@YourAlphaMom](https://x.com/YourAlphaMom) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=vlog-lifestyle-03#vlog-lifestyle-03)** · [Original post](https://x.com/YourAlphaMom/status/2085035378151510274)
 
@@ -176,7 +181,7 @@ She stands, throws the bag over her shoulder, and gives the camera a small wave.
 ```
 
 <a id="vlog-lifestyle-04"></a>
-### 114. A morning beauty and café routine
+### 122. A morning beauty and café routine
 
 by [@aiwithaayat](https://x.com/aiwithaayat) · 31s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=vlog-lifestyle-04#vlog-lifestyle-04)** · [Original post](https://x.com/aiwithaayat/status/2100070781174907387)
 
@@ -189,7 +194,7 @@ Created a video of a Korean girl enjoying a calm, realistic morning beauty and c
 ```
 
 <a id="vlog-lifestyle-05"></a>
-### 115. Late-night ramen at a convenience store
+### 123. Late-night ramen at a convenience store
 
 by [@aiwithaayat](https://x.com/aiwithaayat) · 30s · 9:16 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=vlog-lifestyle-05#vlog-lifestyle-05)** · [Original post](https://x.com/aiwithaayat/status/2109852187186827283)
 
@@ -202,7 +207,7 @@ Created a video 30 seconds, Beautiful Korean girls enjoying a late-night ramen b
 ```
 
 <a id="vlog-lifestyle-06"></a>
-### 116. Snowboarding and catching air in the Alps
+### 124. Snowboarding and catching air in the Alps
 
 by [@ayzalnooor24521](https://x.com/ayzalnooor24521) · 15s · 9:16 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=vlog-lifestyle-06#vlog-lifestyle-06)** · [Original post](https://x.com/ayzalnooor24521/status/2094243156225315270)
 
@@ -219,7 +224,7 @@ High-energy, professional ski-film aesthetic, smooth camera movement, crisp deta
 ```
 
 <a id="vlog-lifestyle-07"></a>
-### 117. An autumn day in Seoul
+### 125. An autumn day in Seoul
 
 by [@Lianaalane](https://x.com/Lianaalane) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=vlog-lifestyle-07#vlog-lifestyle-07)** · [Original post](https://x.com/Lianaalane/status/2116042775007474169)
 
@@ -248,7 +253,7 @@ Maintain exactly the same face, hairstyle, outfit, and body proportions in every
 ```
 
 <a id="vlog-lifestyle-08"></a>
-### 118. A backstage fitting vlog on a MiniDV
+### 126. A backstage fitting vlog on a MiniDV
 
 by [@doctorwasif](https://x.com/doctorwasif) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=vlog-lifestyle-08#vlog-lifestyle-08)** · [Original post](https://x.com/doctorwasif/status/2081353850779550056)
 
@@ -261,7 +266,7 @@ DV 16mm handheld camcorder POV, CHASE filming herself, occasionally propped agai
 ```
 
 <a id="vlog-lifestyle-09"></a>
-### 119. Watermelon by a stream on a summer day
+### 127. Watermelon by a stream on a summer day
 
 by [@Lianaalane](https://x.com/Lianaalane) · 19s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=vlog-lifestyle-09#vlog-lifestyle-09)** · [Original post](https://x.com/Lianaalane/status/2096465196856340515)
 
@@ -274,7 +279,7 @@ A graceful young Korean woman with soft short wavy brown hair, delicate features
 ```
 
 <a id="vlog-lifestyle-10"></a>
-### 120. Rain, coffee and vinyl on a quiet afternoon
+### 128. Rain, coffee and vinyl on a quiet afternoon
 
 by [@Lianaalane](https://x.com/Lianaalane) · 10s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=vlog-lifestyle-10#vlog-lifestyle-10)** · [Original post](https://x.com/Lianaalane/status/2096105365419209139)
 
@@ -287,7 +292,7 @@ A beautiful young East Asian woman with long straight black hair, wearing a soft
 ```
 
 <a id="vlog-lifestyle-11"></a>
-### 121. Three friends explore a Japanese market street
+### 129. Three friends explore a Japanese market street
 
 by [@Lianaalane](https://x.com/Lianaalane) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=vlog-lifestyle-11#vlog-lifestyle-11)** · [Original post](https://x.com/Lianaalane/status/2093213626664706410)
 
@@ -318,7 +323,7 @@ NEGATIVE PROMPT: No text overlays, no subtitles, no watermark, no distorted face
 ```
 
 <a id="vlog-lifestyle-12"></a>
-### 122. A coastal village walk at sunset
+### 130. A coastal village walk at sunset
 
 by [@ayzalnooor24521](https://x.com/ayzalnooor24521) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=vlog-lifestyle-12#vlog-lifestyle-12)** · [Original post](https://x.com/ayzalnooor24521/status/2109121097803374790)
 
@@ -345,7 +350,7 @@ Audio: Natural ocean waves, soft sea breeze, footsteps on the stone path, and su
 ```
 
 <a id="vlog-lifestyle-13"></a>
-### 123. A productive day as a university student
+### 131. A productive day as a university student
 
 by [@ayzalnooor24521](https://x.com/ayzalnooor24521) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=vlog-lifestyle-13#vlog-lifestyle-13)** · [Original post](https://x.com/ayzalnooor24521/status/2099369971206013374)
 
@@ -368,7 +373,7 @@ Style: photorealistic Korean lifestyle, cinematic storytelling, premium commerci
 ```
 
 <a id="vlog-lifestyle-14"></a>
-### 124. A slow morning: bed, waffles and the sea
+### 132. A slow morning: bed, waffles and the sea
 
 by [@AiwithElisia](https://x.com/AiwithElisia) · 20s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=vlog-lifestyle-14#vlog-lifestyle-14)** · [Original post](https://x.com/AiwithElisia/status/2088846290130190784)
 
@@ -409,7 +414,7 @@ No text, no subtitles, no watermark, no logo, no distorted hands, no extra finge
 ```
 
 <a id="vlog-lifestyle-15"></a>
-### 125. A peaceful day in Seoul
+### 133. A peaceful day in Seoul
 
 by [@Lianaalane](https://x.com/Lianaalane) · 27s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=vlog-lifestyle-15#vlog-lifestyle-15)** · [Original post](https://x.com/Lianaalane/status/2113502626016825590)
 
@@ -422,7 +427,7 @@ Create a 27-second photorealistic cinematic lifestyle film featuring a young Kor
 ```
 
 <a id="vlog-lifestyle-16"></a>
-### 126. Shopping a Korean fashion market
+### 134. Shopping a Korean fashion market
 
 by [@ayzalnooor24521](https://x.com/ayzalnooor24521) · 15s · 1:1 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=vlog-lifestyle-16#vlog-lifestyle-16)** · [Original post](https://x.com/ayzalnooor24521/status/2095356156487127394)
 
@@ -464,7 +469,7 @@ Important: Keep the same girl's identity and appearance consistent in every shot
 ```
 
 <a id="vlog-lifestyle-17"></a>
-### 127. A day at a village vegetable stall
+### 135. A day at a village vegetable stall
 
 by [@ayzalnooor24521](https://x.com/ayzalnooor24521) · 33s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=vlog-lifestyle-17#vlog-lifestyle-17)** · [Original post](https://x.com/ayzalnooor24521/status/2103702041365557449)
 
@@ -497,7 +502,7 @@ The overall feeling should be wholesome, peaceful, authentic and intimate — li
 ```
 
 <a id="vlog-lifestyle-18"></a>
-### 128. Slow winter days in a snowy cabin
+### 136. Slow winter days in a snowy cabin
 
 by [@Lianaalane](https://x.com/Lianaalane) · 16s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=vlog-lifestyle-18#vlog-lifestyle-18)** · [Original post](https://x.com/Lianaalane/status/2103359307874226667)
 
@@ -510,7 +515,7 @@ Create a highly realistic cinematic winter video of a peaceful woman staying in 
 ```
 
 <a id="vlog-lifestyle-19"></a>
-### 129. A gym vlog with continuous dialogue
+### 137. A gym vlog with continuous dialogue
 
 by [@noorlewisx](https://x.com/noorlewisx) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=vlog-lifestyle-19#vlog-lifestyle-19)** · [Original post](https://x.com/noorlewisx/status/2089573549044568375)
 
@@ -547,7 +552,7 @@ Important: Continuous talking from start to finish, natural lip-sync matching ev
 ```
 
 <a id="vlog-lifestyle-20"></a>
-### 130. A golden-hour road trip with friends
+### 138. A golden-hour road trip with friends
 
 by [@aiwithaayat](https://x.com/aiwithaayat) · 32s · 3:2 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=vlog-lifestyle-20#vlog-lifestyle-20)** · [Original post](https://x.com/aiwithaayat/status/2103701422252683461)
 
@@ -560,7 +565,7 @@ Creative 30-second video, cinematic lifestyle road-trip short film with a warm, 
 ```
 
 <a id="vlog-lifestyle-21"></a>
-### 131. Tokyo from sunset to neon
+### 139. Tokyo from sunset to neon
 
 by [@Aiwithmaha](https://x.com/Aiwithmaha) · 26s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=vlog-lifestyle-21#vlog-lifestyle-21)** · [Original post](https://x.com/Aiwithmaha/status/2110597035502272787)
 
@@ -573,7 +578,7 @@ Create a 26-second ultra-realistic cinematic travel video featuring a beautiful 
 ```
 
 <a id="vlog-lifestyle-22"></a>
-### 132. Chasing a chicken through a village
+### 140. Chasing a chicken through a village
 
 by [@Lianaalane](https://x.com/Lianaalane) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=vlog-lifestyle-22#vlog-lifestyle-22)** · [Original post](https://x.com/Lianaalane/status/2107326795750281669)
 
@@ -591,7 +596,7 @@ Created on seedance 2.0
 ```
 
 <a id="vlog-lifestyle-23"></a>
-### 133. Slow days in a vintage countryside
+### 141. Slow days in a vintage countryside
 
 by [@ayzalnooor24521](https://x.com/ayzalnooor24521) · 25s · 4:3 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=vlog-lifestyle-23#vlog-lifestyle-23)** · [Original post](https://x.com/ayzalnooor24521/status/2101911177962090931)
 
@@ -613,7 +618,7 @@ Create a beautiful 25-second cinematic montage with realistic details, natural m
 ```
 
 <a id="vlog-lifestyle-24"></a>
-### 134. A 360° selfie reel in a bakery
+### 142. A 360° selfie reel in a bakery
 
 by [@NACHOS2D_](https://x.com/NACHOS2D_) · 12s · 9:16 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=vlog-lifestyle-24#vlog-lifestyle-24)** · [Original post](https://x.com/NACHOS2D_/status/2022003177369776414)
 
@@ -628,7 +633,7 @@ different props.
 ```
 
 <a id="vlog-lifestyle-25"></a>
-### 135. A 2000s MiniDV bike ride by the Han River
+### 143. A 2000s MiniDV bike ride by the Han River
 
 by [@ZephyraLeigh](https://x.com/ZephyraLeigh) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=vlog-lifestyle-25#vlog-lifestyle-25)** · [Original post](https://x.com/ZephyraLeigh/status/2081195428922708039)
 
@@ -668,7 +673,7 @@ Goal: A forgotten MiniDV home video from 2004 capturing a peaceful afternoon bic
 ```
 
 <a id="vlog-lifestyle-26"></a>
-### 136. A dreamy day at the playground
+### 144. A dreamy day at the playground
 
 by [@Lianaalane](https://x.com/Lianaalane) · 20s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=vlog-lifestyle-26#vlog-lifestyle-26)** · [Original post](https://x.com/Lianaalane/status/2101889590621536594)
 
@@ -689,7 +694,7 @@ Keep the Korean girl’s identity and appearance consistent throughout the entir
 ```
 
 <a id="vlog-lifestyle-27"></a>
-### 137. A retro Japanese POV vlog
+### 145. A retro Japanese POV vlog
 
 by [@SimplyAnnisa](https://x.com/SimplyAnnisa) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=vlog-lifestyle-27#vlog-lifestyle-27)** · [Original post](https://x.com/SimplyAnnisa/status/2081342566524486102)
 
@@ -734,7 +739,7 @@ Cozy, wholesome, funny, spontaneous, highly realistic, authentic camcorder diary
 ```
 
 <a id="vlog-lifestyle-28"></a>
-### 138. A 16mm aerobics workout vlog
+### 146. A 16mm aerobics workout vlog
 
 by [@saniaspeaks_](https://x.com/saniaspeaks_) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=vlog-lifestyle-28#vlog-lifestyle-28)** · [Original post](https://x.com/saniaspeaks_/status/2080999754859991152)
 
@@ -747,7 +752,7 @@ DV 16mm handheld tape camcorder POV by CHASE, who occasionally props the camera 
 ```
 
 <a id="vlog-lifestyle-29"></a>
-### 139. A paragliding travel vlog
+### 147. A paragliding travel vlog
 
 by [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=vlog-lifestyle-29#vlog-lifestyle-29)** · [Original post](https://x.com/Goodmanprotocol/status/2081028788771815678)
 
@@ -760,7 +765,7 @@ Ultra-realistic live-action cinematic travel vlog, absolutely NO CGI, NO animati
 ```
 
 <a id="vlog-lifestyle-30"></a>
-### 140. A rainy riverside documentary shot
+### 148. A rainy riverside documentary shot
 
 by [@iamrealsnow](https://x.com/iamrealsnow) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=vlog-lifestyle-30#vlog-lifestyle-30)** · [Original post](https://x.com/iamrealsnow/status/2080938085081403765)
 
@@ -804,7 +809,7 @@ Goal: A forgotten MiniDV home video from the mid-2000s capturing an ordinary aft
 ```
 
 <a id="vlog-lifestyle-31"></a>
-### 141. A capybara's soothing hot-spring ASMR
+### 149. A capybara's soothing hot-spring ASMR
 
 by [@sebatheepan](https://x.com/sebatheepan) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=vlog-lifestyle-31#vlog-lifestyle-31)** · [Original post](https://x.com/sebatheepan/status/2080942778293313949)
 
@@ -814,6 +819,119 @@ https://github.com/user-attachments/assets/34b50e0d-91a8-4b06-9716-b40e3a57467c
 
 ```text
 CAMERA / LOOK: Propped Mini DV camera on a wooden deck ledge, surrounded by rising steam. Extremely smooth pan, ultra-relaxed pacing, natural soft warm sunlight through mist, calm consumer vlog framing. STYLE: Ultra-chill ASMR meditation vlog. Zero stress, monotonic deep voice, soothing water ripples, zen atmosphere. SUBJECT: Unbothered, majestic Capybara sitting submerged up to its neck in a steaming wooden hot tub, with a yellow Yuzu citrus fruit balanced perfectly on its flat head. SETTING: Outdoor Japanese hot spring (Onsen) tub surrounded by smooth stones, bamboo stalks, rising steam mist, soft morning sunbeams. STORYBOARD: → (2s, static medium shot) Capybara sitting in steam, looking directly into lens. "Welcome. Breathe in peace. Breathe out drama." → (1.5s, detail shot) Yuzu fruit wobbles slightly on head, but capybara remains motionless. Soft water ripple ASMR. → (1.5s, close-up) Takes slow, deep breath in through nose, nostrils expanding gently. Deep exhalation sound into microphone. → (2s, medium shot) A yellow rubber duck drifts into frame and bumps into capybara's cheek. Capybara doesn't even flinch. "Accept the duck. Become the duck." → (1.5s, macro detail shot) Takes a slow bite of a bamboo leaf floating by. Soft leaf crunch ASMR sound. → (1.5s, low angle shot) A small sparrow alights on his head right next to the fruit. "New subscriber just dropped. Welcome, bird." → (1.5s, close-up) Ear twitches once to shake off a drop of condensation. Soft water droplet splash sound. → (1.5s, medium shot) Sinks 1 inch deeper into warm water, eyelids dropping halfway. "Stress is optional. Water is warm." → (1s, warm ending shot) Looks at camera with ultimate tranquility. "Stay unbothered, my friends." → (1s, final shot) Steam rises, enveloping lens smoothly until screen fades to warm white mist. AUDIO NOTES: Soothing water trickling, deep slow breathing, soft leaf crunching, ultra-calm monotonic baritone voice synced smoothly to jaw movement. REALISM & COMEDY NOTES: Photorealistic Capybara coarse fur texture with water droplets, steady calm expression, hilarious comedic contrast between extreme zen energy and absurd head balance.
+```
+
+<a id="vlog-lifestyle-32"></a>
+### 150. Claymation Haaland plants a giant leek and takes a selfie
+
+by [@noorwithwifi](https://x.com/noorwithwifi) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=vlog-lifestyle-32#vlog-lifestyle-32)** · [Original post](https://x.com/noorwithwifi/status/2079818537137475762)
+
+<a href="https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=vlog-lifestyle-32#vlog-lifestyle-32"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/vlog-lifestyle-32.webp" width="560" alt="Claymation Haaland plants a giant leek and takes a selfie – Seedance 2.0"></a>
+
+**Prompt:**
+
+```text
+Create a 3D claymation-style animation of a cute caricature of Erling Haaland wearing Norway's red number 9 football kit, white shorts, red socks, and red boots, with his signature blonde ponytail, walking across a simple muted green background while carrying a giant leek on his shoulder and a bucket of harvested leeks. He stops at a dirt mound, digs a deep hole with a hand trowel, plants the giant leek firmly into the soil, pats it down, then takes out his smartphone, flashes a peace sign with a playful wink, and captures a celebratory selfie. Smooth, expressive character animation with whimsical, humorous, cinematic lighting.
+```
+
+<a id="vlog-lifestyle-33"></a>
+### 151. Live-action dancer swaps places with her 2D mirror self
+
+by [@johnAGI168](https://x.com/johnAGI168) · 12s · 9:16 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=vlog-lifestyle-33#vlog-lifestyle-33)** · [Original post](https://x.com/johnAGI168/status/2080168687072379128)
+
+<a href="https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=vlog-lifestyle-33#vlog-lifestyle-33"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/vlog-lifestyle-33.webp" width="320" alt="Live-action dancer swaps places with her 2D mirror self – Seedance 2.0"></a>
+
+> 📎 Upload your own reference image or clip for this one.
+
+**Prompt:**
+
+```text
+【风格】真人+二维手绘混合创意短视频（Live-Action × 2D Hand-drawn Animation），竖屏9:16，真实家居实拍质感（Photorealistic Home Vlog）+ 镜中倒影为扁平赛璐璐手绘动画（Flat Cel-Shading, Clean Linework），俏皮反转，8K超清
+【时长】12秒
+【场景】明亮的现代家居客厅：浅木地板、奶白墙面，墙边立一面黑色粗框全身穿衣镜，镜旁挂一顶草帽，背景有矮柜和钢琴一角，柔和室内自然光
+【角色】主角@图片1（严格保持参考图容貌、发型与粉色连衣裙高跟鞋造型）；镜中倒影为同一主角的二维手绘动画版：同脸型同发型同穿搭，扁平色块+干净线稿，动作与真人镜像同步但带轻微卡通夸张（肢体弹性、幅度放大10%）
+【规则】真人始终在镜子外的现实空间，倒影始终是手绘动画；两次身份反转时空间互换但风格规则不变；换装在节拍瞬间完成，镜内外同步换装
+
+[00:00-00:01] 镜头1：开场钩子（Hook Close-up）
+近景：主角@图片1对镜头露出狡黠一笑，侧身指向身后的穿衣镜；快速甩镜（Whip Pan）转到镜子正面。
+
+[00:01-00:04] 镜头2：镜前共舞（Mirror Duet）
+中景固定机位，画面同时容纳真人侧背影与镜面：主角穿参考图粉色连衣裙对镜起舞——指镜、侧踢、转身、摸头发卡点动作。
+镜中倒影是二维手绘版的她，同款粉裙，动作镜像同步，但每个动作末尾带一点Q弹的卡通余摆，脚下白袜配的是手绘平底鞋。
+音效：轻快流行舞曲起，鼓点与每个动作卡点。
+
+[00:04-00:05.5] 镜头3：反转一·走出镜子（Role Swap）
+节拍重音上：手绘女孩单脚迈出镜框站到现实房间前景，线稿风格保持不变，与实拍地板形成风格反差；同一瞬间真人主角出现在镜子里面，扶着镜框探头张望，一脸惊讶。
+音效：重音"咚"+俏皮"啵"的出框音。
+
+[00:05.5-00:08] 镜头4：换装二·灰调街头（Outfit Swap 2）
+再次重音，两人瞬间互回原位并同步换装：主角换灰色短款卫衣+灰色迷你裙+运动鞋（脸 and 发型不变），高马尾。
+真人与手绘倒影继续镜前共舞：扭胯、交叉步、抬膝，卡通版动作幅度更夸张，裙摆甩出弹性弧线。
+音效：节拍延续，换装瞬间配"唰"声。
+
+[00:08-00:11] 镜头5：换装三·奶油裙（Outfit Swap 3）
+第三次重音换装：淡黄色泡泡袖蓬蓬连衣裙+棕色短靴，双马尾。
+两人隔着镜面对拍呼应：真人叉腰摆胯，手绘版单脚跳配夸张笑脸；最后一拍两人同时定格同一姿势。
+音效：节拍推向最高点。
+
+[00:11-00:12] 镜头6：卡通收尾（2D Ending）
+手绘女孩再次跨出镜框、大步走近镜头占据前景半个画面，对镜头做一个俏皮的"嘘"手势并眨眼；背景镜子里真人主角笑着摆手。
+画面戛然定格收尾，不淡出。
+音效：音乐急停+一声手绘风"叮"。
+```
+
+<a id="vlog-lifestyle-34"></a>
+### 152. Fast-cut handheld vlog of a Hongdae tattoo and waffle tour
+
+by [@Ziha_ai](https://x.com/Ziha_ai) · 15s · 9:16 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=vlog-lifestyle-34#vlog-lifestyle-34)** · [Original post](https://x.com/Ziha_ai/status/2079066277650600170)
+
+<a href="https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=vlog-lifestyle-34#vlog-lifestyle-34"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/vlog-lifestyle-34.webp" width="320" alt="Fast-cut handheld vlog of a Hongdae tattoo and waffle tour – Seedance 2.0"></a>
+
+> 📎 Upload your own reference image or clip for this one.
+
+**Prompt:**
+
+```text
+Character Consistency: The subject is the young male influencer from the reference image @Image 1. In every time period and from every angle, the face shape, facial features, and skin tone must match @Image 1 exactly. Do not alter or distort the face.
+
+Outfit: In every scene, wear stylish and luxurious black casual, streetwear, or suit outfits. Do not wear the outfit from the character reference sheet. Completely change the outfit and hairstyle for each segment.
+
+Format: 9:16 vertical.
+
+Camera / Style: Fast editing rhythm with cuts every 0.5 to 1 second. iPhone handheld vertical shooting texture. Mix digital zoom in, zoom out, and tilt up, with natural camera shake. Include autofocus hunting, indoor and outdoor lighting exposure changes, and image quality degradation during zoom adjustments. Preserve real skin texture including pores, beard shadow, flyaway hairs, and natural skin oil. Do not use beauty filters, excessive skin retouching, CGI textures, or cinematic color grading. Do not merge cuts or omit scenes. Do not insert on screen text.
+
+Sound: Trendy hip hop or R&B background music mixed with natural environmental sounds such as street noise, footsteps, and everyday ambient sounds.
+
+---
+
+M-01. Hongdae Busking Street & Tattoo Shop Tour
+
+0 to 2 seconds: [Hongdae Walking Street] A low angle shot holding a selfie stick high above while quickly spinning to capture both yourself and the crowd in the middle of a busy busking street.
+
+2 to 4 seconds: [Tattoo Shop Waiting Room] A tight shot pointing at the tattoo designs hanging on the wall with your finger, followed by a quick transition to your face looking at the camera while lightly biting your lip with a slightly nervous expression.
+
+4 to 6 seconds: [Tattoo Workstation] A forearm shot rolling up the sleeve of an oversized black T shirt, rapidly cross edited with a shot of your face smiling while enduring the pain.
+
+6 to 8 seconds: [In Front of the Shop Mirror] A tight shot checking the linework of the newly completed tattoo in the mirror, followed by your face making eye contact with the camera through the mirror and nodding with satisfaction.
+
+8 to 10 seconds: [Hongdae Alley] A close up taking one bite of a street waffle, then blowing on it because it is hot while smiling at the camera.
+
+10 to 12 seconds: [Select Shop Hallway] A handheld tracking shot from behind as you walk slowly with a shopping bag over one shoulder. The screen naturally shakes in sync with your footsteps.
+
+12 to 15 seconds: [Hongdae Station Entrance] In front of the station exit, playfully extend your fiste toward the camera in a fist bump pose. End with a front facing full body shot frozen on the final frame.
+```
+
+<a id="vlog-lifestyle-35"></a>
+### 153. Fisheye one-take anime clip of a club sailor-uniform DJ
+
+by [@Yuupapa_free](https://x.com/Yuupapa_free) · 10s · 3:4 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=vlog-lifestyle-35#vlog-lifestyle-35)** · [Original post](https://x.com/Yuupapa_free/status/2080550617043587535)
+
+<a href="https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=vlog-lifestyle-35#vlog-lifestyle-35"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/vlog-lifestyle-35.webp" width="320" alt="Fisheye one-take anime clip of a club sailor-uniform DJ – Seedance 2.0"></a>
+
+**Prompt:**
+
+```text
+anime style、10秒、one-take、カットなし。少女を主役として同一人物を厳密に維持する。淡い金髪の長いツインテール、赤いリボン、ややダークな瞳、白と紺のセーラー服、胸元の赤いリボン、首にかけた黒いヘッドホン。場所はクラブ内部のDJブース。巨大なウーファーと縦積みスピーカーが背後にそびえ、奥には観客のシルエット。赤、青、紫、黄緑のスポットライトが煙を切り裂き、明るいパーティーの熱気を作る。全編を一貫したスタイル、完璧な視覚的統一感で描く。塗りは光沢なしのマットなベタ塗りを基本にしつつ、線画はわずかにちらつき・揺らぎがあり、陰影は揺れるハッチング、画材のかすれを感じる半スケッチ調、伝統的な画材風の質感で統一する。カメラはfisheye lens、斜め上から少し見下ろす handheld。0.0s-2.5s、左右に大きく揺れながら前後に規則的に弾み、ビートに身を委ねる感覚でdolly in。少女は右手でターンテーブルをスクラッチし、左手でフェーダーとノブを刻む。肩、腰、膝でリズムを取り、上半身をしなやかにくねらせる。2.5s-5.5s、カメラは彼女の正面から少し右へ流れ、前後に周回するような滑らかな半円運動。風が吹き抜けるようにツインテールとリボンが跳ね、彼女は手を上げ、非言語的な手のダンスで音を操る。5.5s-7.5s、指先が首元、肩、腕をなぞる流れを見せ、カメラはその手を追ってclose-upし、遠近法の強い魚眼で指の軌跡を強調する。7.5s-10.0s、重低音の盛り上がりでカメラが上下しつつ後方へ引き、再び前へ寄る。少女は一瞬だけ視聴者へ向けて手で短いジェスチャーを見せ、その直後にカメラを見上げる。最後はスクラッチを決め、体を弾ませながら笑みに近い高揚感で締める。音声は歌なし。EDM寄りのテックハウス、重いキック、深いベース、スクラッチ音、フロアの歓声のみ。全体にダイナミックで不安定だが、動きは滑らかで優雅、洗練された流れを保つ。
 ```
 
 [← Back to the README](../README.md)
