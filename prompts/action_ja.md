@@ -3,7 +3,7 @@
 <a href="https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-seedance-2.0-prompts"><img src="../assets/banner.jpg" alt="Awesome Seedance 2.0 プロンプト集" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-215_cases-111111)](../README_ja.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-277_cases-111111)](../README_ja.md#menu)
 [![Try Seedance 2.0 on APIKO](https://img.shields.io/badge/Try_Seedance_2.0-on_APIKO-4F46E5)](https://apiko.app/ja/models/seedance-2.0?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.0-prompts&utm_content=model_try)
 [![Seedance 2.0 API docs](https://img.shields.io/badge/Seedance_2.0-API_docs-111111)](https://apiko.app/ja/docs/api-manual/video-series/seedance/seedance-2.0?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.0-prompts&utm_content=docs)
 
@@ -17,7 +17,7 @@
 
 # 🥊 アクション · Awesome Seedance 2.0 プロンプト集
 
-[← README に戻る](../README_ja.md) · このページには 26 件掲載しています。プロンプトは翻訳せず原文のままです。
+[← README に戻る](../README_ja.md) · このページには 49 件掲載しています。プロンプトは翻訳せず原文のままです。
 
 > 武侠の決闘からバイクの逃走まで、格闘、チェイス、スタント。
 
@@ -47,9 +47,32 @@
 - [第二次大戦のバイク逃走劇](#action-24)
 - [夕暮れの竹林での決闘](#action-25)
 - [地下鉄駅での激しい格闘アクション](#action-26)
+- [歯磨き後の鏡像がフリーズしてニヤつくホラーコメディ](#action-27)
+- [巨大な手が青空のジッパーを開くと広がる電脳都市](#action-28)
+- [青い水龍と黄金の雷撃が激突する実写剣戟バトル](#action-29)
+- [豪邸結婚式の破談書を破る瞬間にヘリが轟く逆転劇](#action-30)
+- [重慶の高層ビルに挟まったゴジラ級茶トラ猫Vlog](#action-31)
+- [ホホジロザメの包囲網に落ちた水上バイクとシャチの救出](#action-32)
+- [人物参照付き・洗面台の鏡が遅延するホラーVlog](#action-33)
+- [ネオン街でラップを刻む80歳銀髪グランマのストリートMV](#action-34)
+- [ネオン点滅の地下鉄で電撃大鎌を振るう無双コンボ](#action-35)
+- [夕暮れの旧式列車内で繰り広げるリアルタイム鎖バトル](#action-36)
+- [荒廃の荒野で溶岩の巨獣に挑む黒鎧の騎士](#action-37)
+- [屈強な男二人を相手に逆転する10カット実時間格闘](#action-38)
+- [氷雪の嵐空で炎剣を交える竜騎士たちの空中決戦](#action-39)
+- [火山戦場で小竜の宝珠を掲げる黒銀竜鎧の魔術師](#action-40)
+- [泥濘の荒野を進む近未来装甲部隊のSF戦場](#action-41)
+- [炎の戦場で竜鎧魔術師の背後に現れる多腕の影魔神](#action-42)
+- [蒼き電撃の大剣で赤い巨大触手モンスターへ突撃](#action-43)
+- [編み込み髪の女性格闘家が体格差を覆す10カット実時間戦](#action-44)
+- [土砂降りの深夜路地裏で金属棒を奪い返すリアル乱闘](#action-45)
+- [民国長衫の達人が二人組を制する10カット伝統功夫バトル](#action-46)
+- [布団でスマホを見る茶トラと柴犬、見回りのゴールデンをごまかす](#action-47)
+- [草原で炎剣を舞わせ影の獣群を吹き飛ばすダーク武侠](#action-48)
+- [スパイ映画風の緑スーツ対黒スーツ・コミカル乱闘](#action-49)
 
 <a id="action-01"></a>
-### 22. 金貨の袋を抱えて走り、船から飛び込む
+### 32. 金貨の袋を抱えて走り、船から飛び込む
 
 作成者 [@CoffeeVectors](https://x.com/CoffeeVectors) · 14 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-01#action-01)** · [元の投稿](https://x.com/CoffeeVectors/status/2021713445855355226)
 
@@ -63,7 +86,7 @@ camera follow him underwater.
 ```
 
 <a id="action-02"></a>
-### 23. ジュエリーブティックでの格闘
+### 33. ジュエリーブティックでの格闘
 
 作成者 [@mimu_ai1](https://x.com/mimu_ai1) · 10 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-02#action-02)** · [元の投稿](https://x.com/mimu_ai1/status/2091215411341930633)
 
@@ -76,7 +99,7 @@ A dynamic, cinematic action sequence inside a luxury jewelry boutique at night. 
 ```
 
 <a id="action-03"></a>
-### 24. 山道を攻めるバイク
+### 34. 山道を攻めるバイク
 
 作成者 [@Just_sharon7](https://x.com/Just_sharon7) · 17 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-03#action-03)** · [元の投稿](https://x.com/Just_sharon7/status/2091546827212636576)
 
@@ -158,7 +181,7 @@ Premium AAA quality, photorealistic cinematic rendering, pure speed and freedom 
 ```
 
 <a id="action-04"></a>
-### 25. 地下鉄の柱から飛び出すアクションヒロイン
+### 35. 地下鉄の柱から飛び出すアクションヒロイン
 
 作成者 [@ayzalnooor24521](https://x.com/ayzalnooor24521) · 20 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-04#action-04)** · [元の投稿](https://x.com/ayzalnooor24521/status/2099725642736845113)
 
@@ -171,7 +194,7 @@ Created a 20-second cinematic video in a realistic Korean action-drama style, fe
 ```
 
 <a id="action-05"></a>
-### 26. 竜騎士が鎧の巨人に一撃
+### 36. 竜騎士が鎧の巨人に一撃
 
 作成者 [@Zyrellix](https://x.com/Zyrellix) · 15 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-05#action-05)** · [元の投稿](https://x.com/Zyrellix/status/2092828997662978051)
 
@@ -184,7 +207,7 @@ A low-angle dynamic action tracking shot in a apocalyptic, ruined city modern ur
 ```
 
 <a id="action-06"></a>
-### 27. 機械の翼を持つヒロインと巨大な獣の戦い
+### 37. 機械の翼を持つヒロインと巨大な獣の戦い
 
 作成者 [@Aiwithmaha](https://x.com/Aiwithmaha) · 32 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-06#action-06)** · [元の投稿](https://x.com/Aiwithmaha/status/2104390191352103147)
 
@@ -197,7 +220,7 @@ Create a 31-second ultra-realistic cinematic action sequence set in a destroyed 
 ```
 
 <a id="action-07"></a>
-### 28. 湖の上の柱を跳び移る軽業師
+### 38. 湖の上の柱を跳び移る軽業師
 
 作成者 [@ayzalnooor24521](https://x.com/ayzalnooor24521) · 30 秒 · 9:16 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-07#action-07)** · [元の投稿](https://x.com/ayzalnooor24521/status/2113128549930729895)
 
@@ -210,7 +233,7 @@ Create it 30-second video featuring a breathtaking cinematic acrobatic performan
 ```
 
 <a id="action-08"></a>
-### 29. 韓国の中庭に立つ武道家
+### 39. 韓国の中庭に立つ武道家
 
 作成者 [@AIwithMinal](https://x.com/AIwithMinal) · 30 秒 · 21:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-08#action-08)** · [元の投稿](https://x.com/AIwithMinal/status/2100444829880914240)
 
@@ -223,7 +246,7 @@ Ultra-realistic cinematic scene of a fierce young woman standing confidently in 
 ```
 
 <a id="action-09"></a>
-### 30. 動物園で写真を撮る女性にライオンが飛びかかる
+### 40. 動物園で写真を撮る女性にライオンが飛びかかる
 
 作成者 [@Aiwithmaha](https://x.com/Aiwithmaha) · 20 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-09#action-09)** · [元の投稿](https://x.com/Aiwithmaha/status/2111646777187450940)
 
@@ -236,7 +259,7 @@ Create a 20-second cinematic, ultra-realistic AI video featuring a young Korean 
 ```
 
 <a id="action-10"></a>
-### 31. コンテナ港で女性を追うドラゴン
+### 41. コンテナ港で女性を追うドラゴン
 
 作成者 [@Aiwithmaha](https://x.com/Aiwithmaha) · 46 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-10#action-10)** · [元の投稿](https://x.com/Aiwithmaha/status/2108380075796418791)
 
@@ -249,7 +272,7 @@ Create a 45-second ultra-realistic cinematic action video set in a large shippin
 ```
 
 <a id="action-11"></a>
-### 32. 雨の通りでのもみ合いと追跡
+### 42. 雨の通りでのもみ合いと追跡
 
 作成者 [@Lianaalane](https://x.com/Lianaalane) · 30 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-11#action-11)** · [元の投稿](https://x.com/Lianaalane/status/2100088243492385019)
 
@@ -262,7 +285,7 @@ Create a 30-second cinematic, ultra-realistic live-action video set on a rainy c
 ```
 
 <a id="action-12"></a>
-### 33. ライフルを手に戦火の街から脱出
+### 43. ライフルを手に戦火の街から脱出
 
 作成者 [@Aiwithmaha](https://x.com/Aiwithmaha) · 28 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-12#action-12)** · [元の投稿](https://x.com/Aiwithmaha/status/2112389039341113538)
 
@@ -284,7 +307,7 @@ Avoid cartoon effects, distorted anatomy, extra fingers, flickering, unwanted te
 ```
 
 <a id="action-13"></a>
-### 34. 燃える廃墟で戦う虎の戦士
+### 44. 燃える廃墟で戦う虎の戦士
 
 作成者 [@Aiwithmaha](https://x.com/Aiwithmaha) · 15 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-13#action-13)** · [元の投稿](https://x.com/Aiwithmaha/status/2106938584431526162)
 
@@ -297,7 +320,7 @@ Create a cinematic 14.6-second action scene featuring a powerful anthropomorphic
 ```
 
 <a id="action-14"></a>
-### 35. 韓服で古い韓国の市場を駆け抜ける
+### 45. 韓服で古い韓国の市場を駆け抜ける
 
 作成者 [@Aiwithmaha](https://x.com/Aiwithmaha) · 50 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-14#action-14)** · [元の投稿](https://x.com/Aiwithmaha/status/2102260032348078455)
 
@@ -310,7 +333,7 @@ Created a beautiful Korean girl walking confidently through a traditional Korean
 ```
 
 <a id="action-15"></a>
-### 36. 炎の槍で突撃する銀髪の戦士
+### 46. 炎の槍で突撃する銀髪の戦士
 
 作成者 [@Aiwithmaha](https://x.com/Aiwithmaha) · 15 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-15#action-15)** · [元の投稿](https://x.com/Aiwithmaha/status/2109137173224337478)
 
@@ -323,7 +346,7 @@ Created a 15-second ultra-realistic cinematic fantasy action video featuring a p
 ```
 
 <a id="action-16"></a>
-### 37. 夜の村で戦う赤い衣の女剣士
+### 47. 夜の村で戦う赤い衣の女剣士
 
 作成者 [@Aiwithmaha](https://x.com/Aiwithmaha) · 30 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-16#action-16)** · [元の投稿](https://x.com/Aiwithmaha/status/2105162931847807476)
 
@@ -336,7 +359,7 @@ Create a 30-second cinematic, ultra-realistic wuxia-style video set at night in 
 ```
 
 <a id="action-17"></a>
-### 38. 海の怪物へのジェット攻撃をワンカットで
+### 48. 海の怪物へのジェット攻撃をワンカットで
 
 作成者 [@Weeleey6](https://x.com/Weeleey6) · 15 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-17#action-17)** · [元の投稿](https://x.com/Weeleey6/status/2089244905960821226)
 
@@ -370,7 +393,7 @@ RULES: References are appearance only, do not recreate. The monster is a stylize
 ```
 
 <a id="action-18"></a>
-### 39. 渋谷スクランブル交差点での近接戦闘
+### 49. 渋谷スクランブル交差点での近接戦闘
 
 作成者 [@yourPlugAI](https://x.com/yourPlugAI) · 30 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-18#action-18)** · [元の投稿](https://x.com/yourPlugAI/status/2089009512854200745)
 
@@ -428,7 +451,7 @@ Flow: rapid circular redirects (Tai Chi) into lightning-fast hard strikes (Muay 
 ```
 
 <a id="action-19"></a>
-### 40. YAML で書いたパルクール
+### 50. YAML で書いたパルクール
 
 作成者 [@yudotanaka](https://x.com/yudotanaka) · 15 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-19#action-19)** · [元の投稿](https://x.com/yudotanaka/status/2079900274064490842)
 
@@ -582,7 +605,7 @@ output_rules:
 ```
 
 <a id="action-20"></a>
-### 41. 7秒のサイバーパンク剣戟
+### 51. 7秒のサイバーパンク剣戟
 
 作成者 [@luxaios](https://x.com/luxaios) · 9 秒 · 9:16 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-20#action-20)** · [元の投稿](https://x.com/luxaios/status/2080628740955218120)
 
@@ -623,7 +646,7 @@ Negative prompt: blood, gore, wounds, severed limbs, visible injury, slow clumsy
 ```
 
 <a id="action-21"></a>
-### 42. 2つの水の壁の間を突破する車列
+### 52. 2つの水の壁の間を突破する車列
 
 作成者 [@DanaGreenAI](https://x.com/DanaGreenAI) · 15 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-21#action-21)** · [元の投稿](https://x.com/DanaGreenAI/status/2022060390411383290)
 
@@ -636,7 +659,7 @@ A multi shot high action epic video about exodus story in the style of mad max
 ```
 
 <a id="action-22"></a>
-### 43. 朝鮮時代の通りを制圧する戦士
+### 53. 朝鮮時代の通りを制圧する戦士
 
 作成者 [@AIwithMinal](https://x.com/AIwithMinal) · 15 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-22#action-22)** · [元の投稿](https://x.com/AIwithMinal/status/2113849008812872170)
 
@@ -649,7 +672,7 @@ Create a cinematic, ultra-realistic video of a fearless warrior with intense eye
 ```
 
 <a id="action-23"></a>
-### 44. 2人のボクサーのスパーリング、手持ちカメラ
+### 54. 2人のボクサーのスパーリング、手持ちカメラ
 
 作成者 [@AIVideoDotCom](https://x.com/AIVideoDotCom) · 7 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-23#action-23)** · [元の投稿](https://x.com/AIVideoDotCom/status/2021708002286501951)
 
@@ -666,7 +689,7 @@ movement: smooth parallax, consistent objects, stable faces; no text
 ```
 
 <a id="action-24"></a>
-### 45. 第二次大戦のバイク逃走劇
+### 55. 第二次大戦のバイク逃走劇
 
 作成者 [@pewdenai](https://x.com/pewdenai) · 20 秒 · 21:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-24#action-24)** · [元の投稿](https://x.com/pewdenai/status/2021648907915411795)
 
@@ -679,7 +702,7 @@ Create a cinematic WW2 motorcycle escape sequence that makes sora and veo questi
 ```
 
 <a id="action-25"></a>
-### 46. 夕暮れの竹林での決闘
+### 56. 夕暮れの竹林での決闘
 
 作成者 [@hckinz](https://x.com/hckinz) · 15 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-25#action-25)** · [元の投稿](https://x.com/hckinz/status/2022062799732777214)
 
@@ -699,7 +722,7 @@ back-to-back. The straw-caped blademaster's bamboo hat splits open, and the scen
 ```
 
 <a id="action-26"></a>
-### 47. 地下鉄駅での激しい格闘アクション
+### 57. 地下鉄駅での激しい格闘アクション
 
 作成者 [@laviniavelle](https://x.com/laviniavelle) · 20 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-26#action-26)** · [元の投稿](https://x.com/laviniavelle/status/2093162800747282739)
 
@@ -709,6 +732,718 @@ back-to-back. The straw-caped blademaster's bamboo hat splits open, and the scen
 
 ```text
 A dynamic, cinematic action scene set inside a underground subway station. A young East Asian woman with long black hair, wearing a white tank top and blue jeans, is launched back-first into a large tiled column, causing the pillar to crack violently, sending concrete debris, dust, and rubble flying across the floor She recovers, crouching low into a combat stance with an intense look, then charges forward Fast-paced tracking camera follows her as she fights hand-to-hand against a man in a dark business suit, exchanging rapid punches and dodges. Cinematic camera motion, martial arts action, gritty lighting, photorealistic, 8k resolution, filmic quality.
+```
+
+<a id="action-27"></a>
+### 58. 歯磨き後の鏡像がフリーズしてニヤつくホラーコメディ
+
+作成者 [@johnAGI168](https://x.com/johnAGI168) · 15 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-27#action-27)** · [元の投稿](https://x.com/johnAGI168/status/2020788951678607813)
+
+歯磨きを終えて立ち去った後も鏡の中の自分だけが2秒居残り、ニヤリと眉を上げてから慌てて早送りで追いかける15秒のモキュメンタリーです。
+
+<a href="https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-27#action-27"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/action-27.webp" width="560" alt="歯磨き後の鏡像がフリーズしてニヤつくホラーコメディ – Seedance 2.0"></a>
+
+**プロンプト:**
+
+```text
+【风格】伪纪录片（Vlog Style），超写实主义，固定机位实拍感，自然光，带有一点点悬疑喜剧色彩。 【时长】15秒 【主角】一个普通的年轻人美女，在自家卫生间洗漱台前。 [00:00-00:06] 镜头1：日常铺垫（Normalcy）。 场景：普通的卫生间大镜子前。 动作：主角正在对着镜子刷牙，满嘴泡沫。她一边刷牙一边对着镜子做各种搞怪的鬼脸（挤眉弄眼）。 关键细节：此时镜子里的倒影完全正常，动作同步。 [00:06-00:11] 镜头2：BUG出现（The Glitch）。 动作：主角刷完牙，低头吐掉泡沫，然后转身准备离开卫生间。 高能时刻（核心爆点）：就在主角真身已经转身离开镜子画面范围的时候，镜子里的那个“倒影”竟然**没有动**！那个“倒影”依然保持着刷牙的姿势，甚至还坏笑着冲着镜头挑了一下眉毛，停留了整整2秒钟，才突然惊慌失措地“快进”追上本体的动作消失。 导演备注：要做出极其真实的“网络延迟”感，倒影有独立意识的感觉。 [00:11-00:15] 镜头3：喜剧回马枪（The Punchline）。 动作：已经走到门口的主角似乎感觉到了不对劲，猛地回头看向镜子。 结果：镜子此时已经完全恢复正常，空空荡荡，只照出对面的墙壁。主角一脸懵逼地挠头，对着镜头露出怀疑人生的表情。画面在主角的懵逼脸中定格（喜剧效果）。
+```
+
+<a id="action-28"></a>
+### 59. 巨大な手が青空のジッパーを開くと広がる電脳都市
+
+作成者 [@johnAGI168](https://x.com/johnAGI168) · 15 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-28#action-28)** · [元の投稿](https://x.com/johnAGI168/status/2020727853281628276)
+
+快晴の空を走る銀色の巨大ジッパーを半透明の手が引き開けると、布のように垂れた空の奥にネオン輝くサイバーパンク世界が現れる15秒の超現実VFXです。
+
+<a href="https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-28#action-28"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/action-28.webp" width="560" alt="巨大な手が青空のジッパーを開くと広がる電脳都市 – Seedance 2.0"></a>
+
+**プロンプト:**
+
+```text
+【风格】超现实主义（Surrealism），巨物恐惧症（Megalophobia），史诗级视觉奇观，好莱坞特效质感，光影渲染极其真实。
+【时长】15秒
+【场景】晴朗的城市上空，或者一片开阔的麦田。
+
+[00:00-00:05] 镜头1：平静的假象（The Calm）。
+画面是一片万里无云的绝美蓝天，阳光明媚，鸟儿飞过。镜头慢慢向上仰拍，给人一种岁月静好的感觉。
+关键细节：突然，天空中出现了一道巨大的、银色的金属光泽——是一条贯穿天际的**“拉链”**。
+
+[00:05-00:10] 镜头2：拉链拉开（The Unzipping）。
+一只**巨大的、半透明的上帝之手**，捏住了拉链头，伴随着巨大的轰鸣声（音效感），缓缓拉开了蓝天。
+动作：随着拉链拉开，“蓝天”像布料一样褶皱、垂落。
+视觉奇观：拉链后面露出的**不是宇宙**，而是一个**充满了霓虹灯、飞行汽车和巨大机械结构的赛博朋克未来世界**（或者一个巨大的机械眼球正在注视着我们）。
+
+[00:10-00:15] 镜头3：两个世界的对视（The Revelation）。
+蓝天只剩下一角挂在天上。原来我们生活的世界只是一个被罩住的“生态箱”。
+结尾：镜头快速拉远，发现我们的整个世界（城市/麦田）其实只是巨人桌子上的一个**玻璃微缩景观球**。巨人正凑近脸在观察我们。
+```
+
+<a id="action-29"></a>
+### 60. 青い水龍と黄金の雷撃が激突する実写剣戟バトル
+
+作成者 [@johnAGI168](https://x.com/johnAGI168) · 15 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-29#action-29)** · [元の投稿](https://x.com/johnAGI168/status/2021610292979876208)
+
+月夜の森で青い水流の龍を纏う剣士と、黄金の稲妻を走る居合の使い手が高速カットで激突する15秒の実写アニメ風アクションです。
+
+<a href="https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-29#action-29"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/action-29.webp" width="560" alt="青い水龍と黄金の雷撃が激突する実写剣戟バトル – Seedance 2.0"></a>
+
+**プロンプト:**
+
+```text
+真人漫改·呼吸法决战（15秒·超燃特效版）
+【核心看点】：水之呼吸（蓝色水龙） VS 雷之呼吸（金色闪电），真人极速对决。
+
+【风格】：好莱坞真人漫改电影质感，暗黑武士风，4K超清，极速快剪，粒子光效炸裂，无血腥。
+【时长】：15秒
+【场景】：月光下的迷雾森林，地面泥泞，落叶纷飞。
+
+[00:00-00:05] 镜头1：水调歌头·起式（蓄力感）
+画面：一名身穿绿黑格子羽织（外套）的少年武士，在月光下压低重心，双手握刀。
+动作：他深吸一口气，周围的空气瞬间凝固。随着他拔刀出鞘，一条巨大的、由高压水流凝聚而成的蓝色水龙凭空出现，环绕着他的身体和刀刃高速旋转，发出流水的轰鸣声。
+特效细节：水流具有真实的水花飞溅感，照亮了黑暗的森林。
+
+[00:05-00:10] 镜头2：雷霆一闪·突进（极速感）
+画面：对面的对手，一名披着黄色三角纹羽织的金发剑客，身体压得极低，做出了居合斩（拔刀术）的姿势。
+动作：地面突然炸裂，他整个人瞬间化作一道刺眼的金色雷电残影，以肉眼无法捕捉的速度在树林间呈“之”字形极速折射突进。
+特效细节：经过的地方，空气中残留着金色的电弧和被烧焦的落叶。
+
+[00:10-00:15] 镜头3：水雷交轰·绝响（大招对撞）
+画面：极速对冲。少年武士挥舞着巨大的蓝色水龙迎面斩下，金发剑客化身雷电迎面撞上。
+动作：两把刀在画面中心猛烈碰撞。
+特效奇观：蓝色的水龙与金色的雷电瞬间炸开，形成一个巨大的水雷能量风暴向四周扩散。周围的大树被能量波拦腰震断，泥水和光芒遮蔽了镜头。画面在极致炫目的蓝黄白光中结束。
+
+#Seedance2  2.0
+```
+
+<a id="action-30"></a>
+### 61. 豪邸結婚式の破談書を破る瞬間にヘリが轟く逆転劇
+
+作成者 [@johnAGI168](https://x.com/johnAGI168) · 15 秒 · 9:16 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-30#action-30)** · [元の投稿](https://x.com/johnAGI168/status/2020688711172620665)
+
+結婚式で義母に婚約破棄状を叩きつけられた新郎が紙を破り捨てると、轟音と強風を巻き起こしてヘリが迫る15秒の縦型逆転ドラマです。
+
+<a href="https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-30#action-30"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/action-30.webp" width="320" alt="豪邸結婚式の破談書を破る瞬間にヘリが轟く逆転劇 – Seedance 2.0"></a>
+
+**プロンプト:**
+
+```text
+【风格】国产神豪爽剧（Viral CEO Drama），竖屏构图（Portrait Mode），高饱和度滤镜，极致的面部特写，情绪大开大合。 【时长】15秒 【角色】被羞辱的新郎（穿着廉价西装，眼神隐忍不发）VS 刻薄丈母娘（满身珠宝，一脸嫌弃）。 [00:00-00:05] 镜头1：极致羞辱（Humiliation）。 豪华婚礼现场。丈母娘当着众人的面，将一纸“退婚书”狠狠摔在男主胸口，周围宾客哄堂大笑。 【动作】丈母娘手指戳着男主的额头。 【对白口型指导】“没车没房还想娶我女儿？拿着这一百块滚出去！” [00:05-00:10] 镜头2：风云突变（The Turn）。 男主突然冷笑一声，撕碎退婚书。此时，巨大的螺旋桨声（音效感）盖过全场，狂风吹乱了丈母娘的发型。 【动作】男主整理了一下衣领，气场瞬间变得霸气侧漏。 【对白口型指导】“这婚，可是你们要退的。” [00:10-00:15] 镜头3：神豪降临（The Reveal）。 大门被撞开，两排黑衣保镖冲进来，单膝跪地铺上红地毯。一位老管家颤抖着捧着一件黄袍（或至尊黑卡）跑到男主面前深深鞠躬。丈母娘吓得瘫坐在地上，瞳孔地震。 【对白口型指导】老管家喊：“恭迎龙王（少爷）归位！家族资产已解冻！
+```
+
+<a id="action-31"></a>
+### 62. 重慶の高層ビルに挟まったゴジラ級茶トラ猫Vlog
+
+作成者 [@johnAGI168](https://x.com/johnAGI168) · 15 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-31#action-31)** · [元の投稿](https://x.com/johnAGI168/status/2020717903134204344)
+
+魔幻都市・重慶のビル群に太りすぎて挟まった怪獣サイズの茶トラ猫が、地上へ顔を寄せてバス運転手に撫でられる15秒の8Kモキュメンタリーです。
+
+<a href="https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-31#action-31"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/action-31.webp" width="560" alt="重慶の高層ビルに挟まったゴジラ級茶トラ猫Vlog – Seedance 2.0"></a>
+
+**プロンプト:**
+
+```text
+【风格】伪纪录片（Mockumentary），手机Vlog视角，超写实CG与实景合成，8K画质，毛发物理模拟完美。 【时长】15秒 【场景】重庆洪崖洞或繁华的立交桥路口（具有魔幻8D城市感）。 [00:00-00:05] 镜头1：视觉奇观（The Reveal）。 画面是熙熙攘攘的城市街道。镜头抬起，赫然发现一只**体型如哥斯拉般巨大的橘猫**（Orange Tabby Cat），正卡在两栋摩天大楼中间。 动作：巨猫因为太胖，被卡住了，一脸委屈地挥动着巨大的爪子，试图把自己拔出来。 细节：猫毛在阳光下清晰可见，巨大的肉垫压在玻璃幕墙上，把玻璃挤压得变形。 [00:05-00:10] 镜头2：荒诞互动（The Interaction）。 镜头切换到地面视角。街道上的车流如织，红绿灯闪烁。巨猫低头，巨大的猫脸凑近地面，好奇地嗅着一辆正在等待红灯的公交车。 动作：公交车司机淡定地伸出手，摸了摸巨猫的鼻子。巨猫打了个喷嚏，瞬间吹飞了路边的落叶和行人的帽子（风力特效）。 [00:10-00:15] 镜头3：结尾神梗（The Punchline）。 巨猫终于挤过了大楼，一屁股坐在了跨江大桥上，导致桥面微微下沉（物理反馈）。 字幕/旁白感：它懒洋洋地躺下开始舔毛，挡住了整个晚高峰的去路。镜头最后定格在它无辜的大眼睛上。
+```
+
+<a id="action-32"></a>
+### 63. ホホジロザメの包囲網に落ちた水上バイクとシャチの救出
+
+作成者 [@AvelyrahnAI](https://x.com/AvelyrahnAI) · 30 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-32#action-32)** · [元の投稿](https://x.com/AvelyrahnAI/status/2121113408485617748)
+
+海洋リグを囲むサメの群れの中を水上バイクで疾走していた金髪女性が波で投げ出され、水中へ沈む瞬間に巨大なシャチが現れる4Kアクションです。
+
+<a href="https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-32#action-32"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/action-32.webp" width="560" alt="ホホジロザメの包囲網に落ちた水上バイクとシャチの救出 – Seedance 2.0"></a>
+
+**プロンプト:**
+
+```text
+👇
+
+Cinematic 4K action shot, low-angle perspective. A young blonde woman in a school uniform and life jacket rides a high-speed jet ski tearing across the ocean surface. Encircling the area is a massive circle of dozens of great white sharks surrounding an offshore oil rig. The jet ski hits a wave, she falls off into the water, sinking underwater as sharks circle closely. Suddenly, a massive orca whale appears, protecting her as she swims up to an oil platform ladder, looking back in awe and breathless relief. Photorealistic cinematic lighting, dramatic motion blur, high-end VFX blockbuster aesthetic, 9:16 vertical ratio.
+```
+
+<a id="action-33"></a>
+### 64. 人物参照付き・洗面台の鏡が遅延するホラーVlog
+
+作成者 [@msjiaozhu](https://x.com/msjiaozhu) · 15 秒 · 4:3 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-33#action-33)** · [元の投稿](https://x.com/msjiaozhu/status/2021777584913363052)
+
+参照画像の人物が歯磨きを終えて立ち去った後も、鏡像だけが2秒間居残って不敵に笑い、グリッチを起こして追従する15秒の実写風スリラーです。
+
+<a href="https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-33#action-33"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/action-33.webp" width="560" alt="人物参照付き・洗面台の鏡が遅延するホラーVlog – Seedance 2.0"></a>
+
+> 📎 この事例では参照用の画像または動画を自分でアップロードする必要があります。
+
+**プロンプト:**
+
+```text
+【风格】伪纪录片（Vlog Style），超写实主义，固定机位实拍感，自然光，带有一点点悬疑惊悚色彩。 
+【时长】15秒 
+【主角（记得传参考图）】一个性感的年轻人美女，在自家卫生间洗漱台前准备洗漱睡觉。 
+[00:00-00:06] 镜头1：日常铺垫（Normalcy）。 场景：普通的卫生间大镜子前。 动作：主角正在对着镜子刷牙，满嘴泡沫。她一边刷牙一边对着镜子做各种搞怪的鬼脸（挤眉弄眼）。 关键细节：此时镜子里的倒影完全正常，动作同步。 
+[00:06-00:11] 镜头2：BUG出现（The Glitch）。 动作：主角刷完牙，低头吐掉泡沫，然后转身准备离开卫生间。 高能时刻（核心爆点）：就在主角真身已经转身离开镜子画面范围的时候，镜子里的那个“倒影”竟然**没有动**！那个“倒影”依然保持着刷牙的姿势，甚至还坏笑着冲着镜头挑了一下眉毛，停留了整整2秒钟，才突然惊慌失措地“闪屏”追上本体的动作消失。 导演备注：要做出极其真实的“网络延迟”感，倒影有独立意识的感觉。 
+[00:11-00:15] 镜头3：惊悚回马枪（The Punchline）。 动作：已经走到门口的主角似乎感觉到了不对劲，猛地回头看向镜子。 结果：镜子此时已经完全恢复正常，空空荡荡，只照出对面的墙壁。主角一脸茫然且后怕，对着房间里环视了一下，露出惊悚的表情。画面在主角的懵逼脸中定格（恐怖片效果）。
+
+原版提示词见原帖👇
+```
+
+<a id="action-34"></a>
+### 65. ネオン街でラップを刻む80歳銀髪グランマのストリートMV
+
+作成者 [@songguoxiansen](https://x.com/songguoxiansen) · 15 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-34#action-34)** · [元の投稿](https://x.com/songguoxiansen/status/2033175478765289598)
+
+紫と青のネオンが煌めくグラフィティ壁の前で、黒革ジャンに「YOLO」Tシャツ姿の80歳銀髪おばあちゃんがキレのあるラップを披露する16:9のMVです。
+
+<a href="https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-34#action-34"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/action-34.webp" width="560" alt="ネオン街でラップを刻む80歳銀髪グランマのストリートMV – Seedance 2.0"></a>
+
+**プロンプト:**
+
+```text
+16:9横屏，街头说唱MV风格，霓虹紫蓝冷色调，燃炸酷飒氛围。 0-3秒：中景推进，城市街头夜景霓虹闪烁，一位80岁银发老太太站在涂鸦墙前，满头银白短发利落背头型，方脸轮廓分明，剑眉斜飞入鬓，眼神凌厉如电，眼角皱纹如岁月勋章，嘴角上扬露出自信笑容，身穿黑色皮衣外套内搭白色印花T恤（胸前"YOLO"黑色大字）+黑色工装裤+白色高帮球鞋，脖子上挂着金色粗条项链，手腕戴银色手镯，双手举起麦克风，BGM强劲鼓点响起，老太太眼神一凛，嘴唇张开开始Rap。 3-7秒：中景+特写切换，老太太开始说唱，节奏感极强，银发随着点头动作飞扬，她一只手握麦克风，另一只手配合节奏做出手势——食指指向镜头、手掌上下切分节奏、比出嘻哈手势，动作行云流水，眼神犀利直视镜头，皱纹在表情中生动跳跃，嘴唇快速开合吐出歌词： 【Rap歌词】"八十岁的腿，比你们还能跳！银发飘飘，这是我的骄傲！别说我老，我的Flow比你还妙，你们玩说唱的时候，我还在听disco！"（语速快、节奏强、态度狠） 镜头快速剪辑：面部特写、手部动作、全身摇摆、侧面剪影，配合BGM卡点。 7-11秒：舞蹈段落，镜头拉远展示全身，老太太开始跳舞——先是经典的嘻哈bounce弹跳，然后是一个利落的街舞freeze定格，接着身体波浪从肩膀传导到脚尖，再接一个快速脚步workout，动作干净利落，银发在霓虹灯下飞舞，皮衣外套随风飘动，她一边跳一边继续Rap： 【Rap歌词】"腿脚利索，速度不慢，我的歌词，刻在时间！你们玩手机，我玩节拍，八十年人生，写进这verse！"（节奏加快、语气更强） 镜头低角度仰拍+360度环绕拍摄，捕捉老太太酷飒的舞姿。 11-15秒：高潮收尾，老太太一个帅气的转身，银发在空中甩出弧线，面对镜头用手指比出"嘘"的手势， 后嘴唇靠近麦克风，用低沉磁性的声音唱出最后一句： 【现实歌词】"岁月从不败美人，我只是换了一种青春..."（慢节奏、深情、收尾余韵） 镜头缓缓推进特写老太太的眼睛，眼角的皱纹都是故事，眼神依然犀利又带着一丝慈祥，BGM在最高潮处戛然而止，画面定格于老太太酷飒又带点温柔的微笑，暗角+霓虹紫光晕染。 音效：BGM强劲鼓点、Rap节奏、衣服摩擦声、脚步声、麦克风回响。 BGM：Trap电子乐+808重型鼓点，节奏从强劲到舒缓收尾。 禁止：任何文字、字幕、LOGO或水印。
+```
+
+<a id="action-35"></a>
+### 66. ネオン点滅の地下鉄で電撃大鎌を振るう無双コンボ
+
+作成者 [@liluocheng13](https://x.com/liluocheng13) · 15 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-35#action-35)** · [元の投稿](https://x.com/liluocheng13/status/2119302185263743113)
+
+薄暗い地下鉄で電撃を纏う大鎌を操るヒロインが、スライディングから360度回転斬り、衝撃波で骸骨戦士を薙ぎ倒す15秒の超高速アクションです。
+
+<a href="https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-35#action-35"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/action-35.webp" width="560" alt="ネオン点滅の地下鉄で電撃大鎌を振るう無双コンボ – Seedance 2.0"></a>
+
+**プロンプト:**
+
+```text
+0–3秒：瞬杀突进
+
+在脏乱、霓虹灯闪烁的黑暗地铁内，手持镰刀的华丽女子原地爆冲，侧后方镜头以极限速度向前推进，径向动态模糊拉满。
+
+女子挥舞电化巨镰，快速横劈骷髅战士。怪物踉跄倒飞，骨屑与金属碎光四溅。每次打击伴随镜头短暂震颤、横向推移与失焦。顶灯高频闪烁，光影切割女子的身影。
+
+3–7秒：极速连击
+
+怪物合围，女子极速侧身闪避，滑铲擦地溅出金色电火星。折返瞬间，双手挥镰施展大范围横斩、竖劈，环绕镜头高频小幅晃动，全程保持强烈动态模糊。
+
+女子砍中怪物躯干，紧接回旋踢踹退近身敌人。镜头从地面向上仰拍，女子衣服和头发随风飘动，气势凌厉，霸气十足。
+
+7–11秒：控场清剿
+
+霓虹灯高频闪烁，女子挥舞巨镰压制群怪。镰刃裹挟狂暴金色电流，倒踢衔接360度旋身斩，一击击飞三名敌人。
+
+怪物撞向立柱，广角镜头高速俯冲，画面边缘拉伸畸变，强烈动态模糊。
+
+重击触发环形能量冲击波，掀动烟尘与碎片。落地冲击引发镜头低频震颤。女子双眼锁定目标，金色光点形成拖影，所有动作无缝衔接。
+
+11–15秒：终极斩杀
+
+女子沉身侧立，右手握镰举至胸前蓄力。全身缠绕狂暴金色电流，能量核心强烈发光。
+
+镜头微俯，锁定女子全身，动态模糊拉满。
+
+女子瞬间发动终极突进，一道狂暴的金色电光残影伴随巨镰贯穿所有怪物，触发猛烈能量爆炸，冲击波掀起大量碎屑与纸屑。
+
+烟尘逐渐散去，女子右手持镰向身侧斜劈，甩出一道金色残光，随后收势伫立，面向镜头。
+```
+
+<a id="action-36"></a>
+### 67. 夕暮れの旧式列車内で繰り広げるリアルタイム鎖バトル
+
+作成者 [@Adam38363368936](https://x.com/Adam38363368936) · 15 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-36#action-36)** · [元の投稿](https://x.com/Adam38363368936/status/2123082060323754024)
+
+スローモーション一切なしの1.5秒刻みで、ポニーテールの女性が鉄鎖を振るう大柄な男を素手で制する15秒の鉄道車内リアル格闘アクションです。
+
+<a href="https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-36#action-36"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/action-36.webp" width="560" alt="夕暮れの旧式列車内で繰り広げるリアルタイム鎖バトル – Seedance 2.0"></a>
+
+**プロンプト:**
+
+```text
+生成一段15秒、16:9横屏的写实电影级动作短片，直接根据文字生成。
+
+【核心要求】
+高密度、快节奏、连续近身格斗，像顶级动作电影里最燃的一段打戏。第一帧就在交手中，没有片头、走路、对峙或摆造型。全片不使用慢动作，所有动作都是实时速度。每个镜头约1.5秒，只完成一个清楚的攻防，并能看到击中后的结果。镜头之间动作紧密衔接，上一个动作的结果就是下一个动作的开始，全片没有停顿。
+
+【人物】
+女主：约27岁的成年东亚女性，黑色长发扎成马尾，眼神锋利，身材匀称有力量。穿深棕短皮夹克、黑色针织衫、深色工装裤、黑色高帮靴，没有武器。
+对手：一名高大成年男性，短发，穿旧黑色皮夹克、深灰连帽衫、深色长裤，右手握一根铁链。
+全片只有这两个人，长相、服装和武器始终保持一致。女主全程没有被摔倒在地。
+
+【场景】
+停在站台的老式火车车厢内部，窗外是傍晚昏黄光线，车厢座椅为深绿色皮革，金属扶手有磨损，地面有灰尘和零散纸箱。全片都在同一排座椅附近，座椅、扶手、纸箱和两人的位置前后连贯。
+
+【分镜】
+镜头1（0–1.5秒）：侧面中景。对手挥动铁链横扫，女主低头躲过，铁链抽中座椅靠背。
+镜头2（1.5–3秒）：手持跟拍。对手用铁链末端甩中女主肩侧，女主弯腰后退，重心稳住，没有倒地。
+镜头3（3–4.5秒）：中景。女主闪开对手撞击，用后肘打中对手肋部，对手明显吃痛缩身。
+镜头4（4.5–6秒）：中景。对手抓住女主把她顶向金属扶手，女主侧腰受力，踉跄一下，但双脚始终踩地，没有倒地。
+镜头5（6–7.5秒）：侧面中景。对手再次挥链，女主抓住铁链中段，两人互相角力拉扯。
+镜头6（7.5–9秒）：近景。女主突然松链并踹对手膝盖，对手重心失衡，铁链落到座椅旁，不再被捡起。
+镜头7（9–10.5秒）：中景。对手挥拳，女主格开后连续短拳打中对手腹部，对手接连后退。
+镜头8（10.5–12秒）：中景。对手向前猛扑试图抱摔女主，女主立刻侧胯卸力，前臂压住对手肩颈，顺势控制对手重心，女主双脚始终不离地。
+镜头9（12–13.5秒）：稍宽中景。女主借对手前冲惯性，将对手甩向座椅扶手，对手撞击扶手后重重倒地，不再站起。
+镜头10（13.5–15秒）：女主面部近景，昏黄窗光斜照脸上，脸上有灰和擦伤，胸口起伏，眼神冰冷盯着倒地对手，画面直接结束。
+
+【动作与摄影】
+写实电影质感，老式车厢的昏黄窗光、深绿皮革座椅、磨损金属扶手，暗部保留细节，人物脸部清楚。每一拳、每一脚都要先接触目标，再出现身体受力、后退或失衡，不能打空气，也不能没碰到就提前倒下。女主动作利落凶狠，借力打力，被击打会疼、会踉跄，但全程没有摔倒。撞击瞬间可以有轻微镜头震动，但必须看清谁打中了谁。人物左右位置在相邻镜头之间保持一致，不瞬移，不穿模，不增加多余的手或武器。铁链脱手后留在座椅旁，没有人再捡起它。不使用空翻、飞踢或超能力，不出现血腥特写。镜头集中在动作上，不刻意特写身体部位。
+
+【声音】
+老式车厢空旷回响，远处站台环境声低弱。铁链抽座椅、撞扶手、铁链落地、击打、摔地、纸箱翻倒的声音都和画面准确同步。从第一秒开始就是紧张、快速、鼓点密集的动作配乐；女主被撞扶手时音乐短暂压低，反转后节奏重新爆发，在最后撞扶手倒地时达到最强，结尾留下喘息和金属轻响。
+无对白，无旁白，无字幕，无文字，无水印。
+```
+
+<a id="action-37"></a>
+### 68. 荒廃の荒野で溶岩の巨獣に挑む黒鎧の騎士
+
+作成者 [@draavenai](https://x.com/draavenai) · 31 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-37#action-37)** · [元の投稿](https://x.com/draavenai/status/2125631977210720296)
+
+曇天の廃墟で、傷んだ黒鎧と毛皮マントの孤独な騎士が、ひび割れた岩肌にマグマを宿す巨大な怪物と対峙するダークファンタジー戦闘シーンです。
+
+<a href="https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-37#action-37"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/action-37.webp" width="560" alt="荒廃の荒野で溶岩の巨獣に挑む黒鎧の騎士 – Seedance 2.0"></a>
+
+**プロンプト:**
+
+```text
+A dark cinematic medieval fantasy battle in a ruined wasteland under a cloudy grey sky. A lone fearless knight wearing weathered black armor and a fur-lined cloak stands holding a long sword, facing a gigantic lava-powered armored monster. The monster's body is covered in dark stone armor with glowing orange magma cracks, fiery eyes, and enormous powerful limbs. Several shadowy warriors surround the knight in the background. The knight slowly raises his sword as the giant monster steps forward, shaking the ground. Dust, smoke, and debris fill the battlefield. Dramatic low-angle camera shots, realistic armor textures, cinematic slow motion, epic scale, dark fantasy atmosphere, volumetric fog, high-detail CGI, photorealistic, 4K movie quality.
+```
+
+<a id="action-38"></a>
+### 69. 屈強な男二人を相手に逆転する10カット実時間格闘
+
+作成者 [@Adam38363368936](https://x.com/Adam38363368936) · 15 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-38#action-38)** · [元の投稿](https://x.com/Adam38363368936/status/2121537568961384863)
+
+スローモーションなしの15秒・10カットで、序盤の劣勢から攻勢に転じて大柄な男二人を鮮やかに仕留める東アジア人ヒロインの近接格闘劇です。
+
+<a href="https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-38#action-38"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/action-38.webp" width="560" alt="屈強な男二人を相手に逆転する10カット実時間格闘 – Seedance 2.0"></a>
+
+**プロンプト:**
+
+```text
+A girl can take on two muscle guys
+
+Seedance 2.0 prompt 
+生成一段15秒、16:9横屏的写实电影级动作短片，直接根据文字生成。
+
+【核心要求】
+高密度、快节奏、连续的近身格斗，像顶级动作电影里最燃的一段打戏，共4轮交手、10个镜头。
+第一帧就在交手中，没有片头、走路、对峙或摆造型。
+全片不使用慢动作，所有动作都是实时速度。
+每个镜头约1到2秒，只完成一个清楚的攻防，并能看到击中后的结果。
+镜头之间动作紧密衔接，上一个动作的结果就是下一个动作的开始，没有停顿。
+女主以一对二，两个对手轮流进攻，同一时间只有一人主动出手。前半段女主被压制，后半段越打越猛，最后一击结束战斗。
+
+【人物】
+女主：约26岁的成年东亚女性，五官漂亮，黑色齐肩短发，身材匀称有力。穿白色短款衬衫、黑色高腰工装短裤、黑色运动鞋。她没有武器。
+对手A：一名高大的成年男性，平头，穿黑色短袖T恤和深色牛仔裤，右手握一根木棍。
+对手B：一名精瘦的成年男性，留短卷发，穿红色运动外套和黑色运动裤，空手。
+全片只有这三个人，长相、服装和武器始终保持一致，两个对手的服装颜色清楚区分。
+
+【场景】
+黄昏时分的城市高楼天台。金色夕阳从画面一侧逆光照射，远处是城市天际线。天台上有一台灰色空调外机、一排齐腰高的水泥护栏，地面是灰色地砖。
+全片都在同一个天台，空调外机、护栏和三人的位置前后连贯。所有人远离护栏边缘作战，没有人掉下楼。
+
+【分镜】
+
+第一轮：被压制
+
+镜头1（0–1.5秒）：侧面中景。对手A挥木棍横扫，女主下蹲躲过，木棍砸中空调外机，外壳凹陷，发出巨响。
+
+镜头2（1.5–3秒）：手持跟拍。对手B从侧面冲上来，一拳打中女主肩膀，女主踉跄着后退两步。
+
+第二轮：夺棍
+
+镜头3（3–4.5秒）：中景。对手A再次抡木棍砸下，女主侧身闪开，木棍砸在地砖上。
+
+镜头4（4.5–6秒）：近景。女主踩住木棍，一记手刀砍中对手A的手腕，木棍脱手，女主一脚把它踢到远处的空调外机后面。
+
+第三轮：先打对手B
+
+镜头5（6–7.5秒）：中景。对手B挥拳扑来，女主用前臂格开，一记右拳打中他的腹部，对手B弯腰。
+
+镜头6（7.5–9秒）：中景。女主抓住对手B的肩膀，一记膝撞顶中他的胸口，对手B向后倒地，蜷缩着起不来。
+
+第四轮：对决对手A
+
+镜头7（9–10.5秒）：中景。对手A从背后抓住女主的手臂，女主回身一记肘击打中他的下颌，对手A头部后仰。
+
+镜头8（10.5–12秒）：近景跟拍。对手A挥出重拳，打中女主脸侧，女主短发甩动、踉跄半步，随即稳住并连续两记短拳打中对手A腹部。
+
+镜头9（12–13.5秒）：稍宽中景。女主抓住对手A的衣领，借他弯腰前倾的力道，把他摔倒在地砖上，对手A倒地起不来，旁边的对手B仍躺在地上。
+
+镜头10（13.5–15秒）：女主面部近景，逆光的金色夕阳勾出她的轮廓。她喘着气，发丝被风吹动，眼神锐利地看着倒地的两人。画面直接结束。
+
+【动作与摄影】
+写实电影质感，黄昏金色逆光，人物边缘有轮廓光，脸部依然看得清楚。
+每一拳、每一脚都要先接触目标，再出现身体受力、后退或失衡，不能打空气，也不能没碰到就提前倒下。
+两个对手轮流进攻，不同时缠住女主，被打倒的人倒下后不再起身参战。
+撞击瞬间可以有轻微镜头震动，但必须看清谁打中了谁。
+三个人的位置在相邻镜头之间保持一致，不瞬移，不穿模，不增加多余的手、人物或武器。
+木棍被踢走后一直留在空调外机后面，没有人再捡起它。
+不使用空翻、飞踢或超能力，不出现血腥特写。镜头集中在动作上，不刻意特写身体部位。
+
+【声音】
+天台上的风声和远处城市噪音。木棍砸外机、每一记击打、木棍被踢飞、人倒地的声音都和画面准确同步。
+从第一秒开始就是紧张、快速、鼓点密集的动作配乐，在最后一摔时达到最强，结尾留下风声和喘息。
+无对白，无旁白，无字幕，无文字，无水印。16:9。
+```
+
+<a id="action-39"></a>
+### 70. 氷雪の嵐空で炎剣を交える竜騎士たちの空中決戦
+
+作成者 [@draavenai](https://x.com/draavenai) · 15 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-39#action-39)** · [元の投稿](https://x.com/draavenai/status/2123036871651704840)
+
+凍てつく雪山の上空、稲妻走る嵐雲の中でオレンジ色の瞳を持つ黒竜に乗った二人の鎧戦士が炎の剣で激突する壮大な空戦ファンタジーです。
+
+<a href="https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-39#action-39"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/action-39.webp" width="560" alt="氷雪の嵐空で炎剣を交える竜騎士たちの空中決戦 – Seedance 2.0"></a>
+
+**プロンプト:**
+
+```text
+Epic cinematic fantasy scene of two powerful dragon riders battling in the skies above a frozen mountain kingdom. Massive dark dragons with glowing orange eyes fly through storm clouds, their wings cutting through icy winds. Two armored warriors clash in midair, wielding glowing fiery swords. Lightning flashes across the sky as dragons unleash blazing fire, illuminating the snowy mountains and dark clouds. Dramatic camera movements, realistic dragon scales, detailed medieval armor, cinematic slow motion, volumetric fog, intense atmosphere, ultra-realistic CGI, IMAX quality, dark fantasy movie aesthetic, 4K, seamless action, breathtaking visual effects.
+```
+
+<a id="action-40"></a>
+### 71. 火山戦場で小竜の宝珠を掲げる黒銀竜鎧の魔術師
+
+作成者 [@draavenai](https://x.com/draavenai) · 15 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-40#action-40)** · [元の投稿](https://x.com/draavenai/status/2123414771961872677)
+
+嵐の火山戦場に立つ黒銀の竜鎧を纏った魔術師にゆっくり寄り、手の中で炎とミニドラゴンが渦巻くオレンジの魔力球が解放される瞬間を捉えます。
+
+<a href="https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-40#action-40"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/action-40.webp" width="560" alt="火山戦場で小竜の宝珠を掲げる黒銀竜鎧の魔術師 – Seedance 2.0"></a>
+
+**プロンプト:**
+
+```text
+A powerful dark fantasy sorcerer wearing majestic black and silver dragon-themed armor stands in a mysterious volcanic battlefield under a stormy sky. He holds a glowing magical orange energy orb in his hand, containing a miniature dragon surrounded by swirling flames. The camera slowly moves closer to reveal intricate armor details and glowing dragon symbols. Suddenly, the magical orb releases an enormous fiery dragon that rises behind him, spreading its massive wings and glowing eyes. Dark armored warriors gather in the foreground as lightning illuminates the battlefield. Epic fantasy atmosphere, cinematic camera movements, realistic fire effects, dramatic lighting, ultra-detailed 3D CGI, 4K movie quality.
+```
+
+<a id="action-41"></a>
+### 72. 泥濘の荒野を進む近未来装甲部隊のSF戦場
+
+作成者 [@draavenai](https://x.com/draavenai) · 22 秒 · 4:3 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-41#action-41)** · [元の投稿](https://x.com/draavenai/status/2122648114737840216)
+
+曇天の泥濘地帯に展開する未来装甲兵のクローズアップから、遠方の巨大装甲車列を捉えるワイド、劇的な円弧旋回へと繋がるリアルSF戦場映像です。
+
+<a href="https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-41#action-41"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/action-41.webp" width="560" alt="泥濘の荒野を進む近未来装甲部隊のSF戦場 – Seedance 2.0"></a>
+
+**プロンプト:**
+
+```text
+Create an ultra-realistic cinematic dark sci-fi battlefield video. A team of futuristic armored soldiers is positioned in a vast muddy wasteland under a dramatic cloudy sky. Massive armored vehicles appear in the distant background. Start with a close-up cinematic shot of the soldiers, transition to a wide view of the battlefield, followed by a dramatic circular camera perspective framing a distant armored vehicle. A powerful explosion creates a huge cloud of dust and smoke in the distance. Suddenly, a mysterious dark-armored fantasy warrior emerges through the smoke, creating an intense cinematic standoff. Dramatic camera movements, realistic environmental details, atmospheric lighting, epic action movie aesthetics, highly detailed 3D graphics, 4K quality, realistic CGI, cinematic sound design, vertical 9:16 format.
+```
+
+<a id="action-42"></a>
+### 73. 炎の戦場で竜鎧魔術師の背後に現れる多腕の影魔神
+
+作成者 [@draavenai](https://x.com/draavenai) · 15 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-42#action-42)** · [元の投稿](https://x.com/draavenai/status/2124796323593424900)
+
+黒橙の宝珠を掲げる竜鎧の魔術師の背後で、燃え上がる嵐雲の中から巨大な多腕の影の悪魔と軍勢が姿を現すダークファンタジー映像です。
+
+<a href="https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-42#action-42"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/action-42.webp" width="560" alt="炎の戦場で竜鎧魔術師の背後に現れる多腕の影魔神 – Seedance 2.0"></a>
+
+**プロンプト:**
+
+```text
+A powerful dark fantasy sorcerer wearing magnificent black and silver dragon armor stands in the middle of a burning battlefield. His armor features glowing orange dragon patterns, and he holds a mysterious floating black-and-orange magical energy orb in his hand. Behind him, a gigantic terrifying shadow demon with multiple arms emerges from dark storm clouds, surrounded by blazing flames. An army of brave warriors prepares to face the enormous monster. The sorcerer raises his hand, releasing powerful dark magical energy as fire and smoke swirl around him. Epic fantasy atmosphere, dramatic lightning, cinematic camera movements, highly detailed armor, realistic fire effects, spectacular supernatural visual effects, ultra-realistic 3D CGI, 4K movie quality.
+```
+
+<a id="action-43"></a>
+### 74. 蒼き電撃の大剣で赤い巨大触手モンスターへ突撃
+
+作成者 [@draavenai](https://x.com/draavenai) · 17 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-43#action-43)** · [元の投稿](https://x.com/draavenai/status/2123786562139984156)
+
+荒廃した廃墟で、激しい蒼い電撃を放つ大剣を携えた若き戦士が、赤い瞳と無数の触手を持つ巨大装甲怪獣へ猛スピードで斬り込む戦闘映像です。
+
+<a href="https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-43#action-43"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/action-43.webp" width="560" alt="蒼き電撃の大剣で赤い巨大触手モンスターへ突撃 – Seedance 2.0"></a>
+
+**プロンプト:**
+
+```text
+A breathtaking cinematic fantasy battle between a fearless young warrior and a gigantic terrifying red monster in a destroyed wasteland. The warrior wears a simple dark outfit and wields a massive sword glowing with intense electric blue energy. The enormous monster has multiple powerful tentacles, glowing red eyes, and dark armored skin. The warrior charges forward at incredible speed, swinging his energy sword and releasing powerful blue lightning waves. Massive rocks and debris fly through the air as the monster attacks with its giant tentacles. Epic aerial shots, dynamic camera movements, realistic motion, spectacular energy effects, dramatic lighting, ultra-detailed 3D CGI, Hollywood action movie style, 4K cinematic quality.
+```
+
+<a id="action-44"></a>
+### 75. 編み込み髪の女性格闘家が体格差を覆す10カット実時間戦
+
+作成者 [@Adam38363368936](https://x.com/Adam38363368936) · 15 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-44#action-44)** · [元の投稿](https://x.com/Adam38363368936/status/2121952543366648318)
+
+スローモーションなしの15秒・10カット構成で、序盤に押されながらも大柄なタトゥーの男を怒涛の連打で仕留める女性ファイターの格闘シーンです。
+
+<a href="https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-44#action-44"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/action-44.webp" width="560" alt="編み込み髪の女性格闘家が体格差を覆す10カット実時間戦 – Seedance 2.0"></a>
+
+**プロンプト:**
+
+```text
+生成一段15秒、16:9横屏的写实电影级动作短片，直接根据文字生成。
+
+【核心要求】
+高密度、快节奏、连续的近身格斗，像顶级动作电影里最燃的一段打戏，共4轮交手、10个镜头。
+第一帧就在交手中，没有片头、走路、对峙或摆造型。
+全片不使用慢动作，所有动作都是实时速度。
+每个镜头约1到2秒，只完成一个清楚的攻防，并能看到击中后的结果。
+镜头之间动作紧密衔接，上一个动作的结果就是下一个动作的开始，没有停顿。
+双方都会出手、也都会挨打；前半段女主被压制，后半段越打越猛，最后一击结束战斗。
+
+【人物】
+女主：约26岁的成年东亚女性，五官漂亮，眼神凌厉，黑色长发编成一条紧贴头皮的辫子，身材健美有肌肉线条。穿黑色运动背心、黑色格斗短裤，双手戴黑色露指格斗手套，赤脚。
+对手：一名体型比女主大很多的成年男性，光头，胸前有纹身，穿红色格斗短裤，戴红色露指格斗手套，赤脚。
+全片只有这两个人，长相、服装始终保持一致。
+
+【场景】
+地下格斗场的八角铁丝网笼内。昏暗环境中，顶部一组强光灯打亮笼内，笼外是模糊的观众剪影和烟雾。笼内地面是深灰色垫子。
+全片都在同一个铁笼内，铁丝网和两人的位置前后连贯。
+
+【分镜】
+
+第一轮：被压制
+
+镜头1（0–1.5秒）：侧面中景。对手一记重拳挥来，女主低头躲过，对手顺势一记低扫腿踢中她的大腿外侧，女主身体一晃。
+
+镜头2（1.5–3秒）：手持跟拍。对手冲上来一记直拳打中女主格挡的双臂，把她整个人推撞到铁丝网上，铁丝网剧烈晃动。
+
+第二轮：脱困
+
+镜头3（3–4.5秒）：近景。对手把女主压在铁丝网上，抬拳要砸，女主双手护头挡住一拳，身体被打得一震。
+
+镜头4（4.5–6秒）：近景。女主抓住对方空档，一记膝撞顶中对手腹部，对手弯腰，女主侧身从铁丝网边脱离出来。
+
+第三轮：互殴
+
+镜头5（6–7.5秒）：中景。女主快速打出一记前手刺拳和一记后手直拳，两拳都打中对手脸部，对手头部后仰。
+
+镜头6（7.5–9秒）：中景。对手怒吼着回击，一记摆拳打中女主脸侧，辫子甩动，女主踉跄半步后立刻举起双手重新防守。
+
+第四轮：反杀
+
+镜头7（9–10.5秒）：近景跟拍。对手再次挥出大摆拳，女主低头钻过，一记肘击打中他的下颌，对手脚步踉跄。
+
+镜头8（10.5–12秒）：中景。女主双手抱住对手的后颈，连续两记膝撞顶中他的胸口，对手身体弯下。
+
+镜头9（12–13.5秒）：稍宽中景。女主松开后颈，一记重拳打中对手下颌，对手双膝一软，重重倒在垫子上，起不来。
+
+镜头10（13.5–15秒）：女主面部近景，顶光照着她汗湿的脸。她胸口剧烈起伏，双拳仍然护在身前，眼神凌厉地盯着倒地的对手。画面直接结束。
+
+【动作与摄影】
+写实电影质感，强烈顶光，笼外昏暗，汗水在灯光下发亮。
+每一拳、每一脚都要先接触目标，再出现身体受力、后退或失衡，不能打空气，也不能没碰到就提前倒下。
+动作符合真实综合格斗技术，出拳有发力和收力，脚步踩实垫子。
+撞击瞬间可以有轻微镜头震动，但必须看清谁打中了谁。
+人物左右位置在相邻镜头之间保持一致，不瞬移，不穿模，不增加多余的手或人物。
+不使用空翻、飞踢或超能力，不出现血腥特写。镜头集中在动作上，不刻意特写身体部位。
+
+【声音】
+笼外观众模糊的呐喊声作为底音。撞铁丝网、每一记拳头和膝撞击中、人倒地的声音都和画面准确同步，击打声沉闷有力。
+从第一秒开始就是紧张、快速、鼓点密集的动作配乐，在最后一拳时达到最强，结尾观众欢呼爆发，叠加女主的喘息。
+无对白，无旁白，无字幕，无文字，无水印。，16:9，15s，720p
+```
+
+<a id="action-45"></a>
+### 76. 土砂降りの深夜路地裏で金属棒を奪い返すリアル乱闘
+
+作成者 [@Adam38363368936](https://x.com/Adam38363368936) · 15 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-45#action-45)** · [元の投稿](https://x.com/Adam38363368936/status/2120891700050903324)
+
+雨の狭い裏路地で金属棒を振り回す大柄な敵の攻撃をかわし、腕を極めて武装解除した末にゴミ箱へ叩き込む15秒のリアルタイム格闘劇です。
+
+<a href="https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-45#action-45"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/action-45.webp" width="560" alt="土砂降りの深夜路地裏で金属棒を奪い返すリアル乱闘 – Seedance 2.0"></a>
+
+**プロンプト:**
+
+```text
+生成一段15秒、16:9横屏的写实电影级雨夜动作短片，直接根据文字生成。
+
+【核心要求】
+高密度、快节奏、连续的近身格斗，像顶级动作电影里最燃的一段打戏，共4轮交手、10个镜头。
+第一帧就在交手中，没有片头、走路、对峙或摆造型。
+全片不使用慢动作，所有动作都是实时速度。
+每个镜头约1到2秒，只完成一个清楚的攻防，并能看到击中后的结果。
+镜头之间动作紧密衔接，上一个动作的结果就是下一个动作的开始，没有停顿。
+双方都会出手、也都会挨打；前半段男主被压制，后半段越打越猛，最后一击结束战斗。
+
+【人物】
+男主：约30岁的成年东亚男性，短黑发，五官硬朗，身材结实灵活。黑色短夹克、深灰色T恤、深色工装裤、黑色短靴，全身被雨淋湿，右侧眉角有一道轻微擦伤。他没有武器。
+对手：一名比男主更高大的成年男性，深色连帽外套、深色长裤，右手握一根短金属棍。
+全片只有这两个人，长相、服装和武器始终保持一致。
+
+【场景】
+夜晚大雨中的狭窄城市后巷。地面积水反光，巷口有冷白色路灯，墙上有一盏暖黄色壁灯，墙边放着一个金属垃圾桶。
+全片都在同一条小巷里，墙面、垃圾桶和两人的位置前后连贯。
+
+【分镜】
+
+第一轮：被压制
+
+镜头1（0–1.5秒）：侧面中景。对手抡起金属棍横扫，男主猛地低头躲过，棍子砸中金属垃圾桶，桶身凹陷，发出巨响。
+
+镜头2（1.5–3秒）：手持跟拍。男主刚抬头，对手用肩膀狠狠撞向他，男主后背重重撞上墙壁，墙面上的雨水被震落。
+
+第二轮：夺棍
+
+镜头3（3–4.5秒）：侧面中景。对手举棍朝男主头顶砸下，男主向侧面闪开，棍子砸在墙上，碎屑飞溅。
+
+镜头4（4.5–6秒）：近景。男主双手锁住对手持棍的手腕，把对方的手猛砸向墙面，金属棍脱手，落进积水里。
+
+第三轮：徒手互殴
+
+镜头5（6–7.5秒）：侧面中景。对手怒吼着挥出右拳，男主用左前臂格开，立刻一记右拳打中对方腹部，对手弯腰。
+
+镜头6（7.5–9秒）：中景。对手顺势一记左勾拳击中男主脸侧，男主头部一偏，踉跄半步，脚下积水溅起，他马上稳住。
+
+第四轮：反杀
+
+镜头7（9–10.5秒）：近景跟拍。男主压低身体冲进对手怀里，连续打出两记短拳击中对方肋部，对手被打得后退。
+
+镜头8（10.5–12秒）：中景。对手再次挥拳，男主侧身闪过，一记重拳击中对方下颌，对手头部后仰，脚步踉跄。
+
+镜头9（12–13.5秒）：稍宽的中景。男主抓住对手的外套，顺着对方失衡的方向侧身甩出，对手撞翻金属垃圾桶，连人带桶摔进积水，激起大片水花，倒地起不来。
+
+镜头10（13.5–15秒）：男主面部近景。他站在雨中，胸口急促起伏，雨水顺着头发和脸流下，眼神凶狠地盯着倒地的对手。画面直接结束。
+
+【动作与摄影】
+写实电影质感，雨夜冷暖对比光，雨丝清楚可见。
+每一拳、每一棍都要先接触目标，再出现身体受力、后退或失衡，不能打空气，也不能没碰到就提前倒下。
+出拳有发力和收力，脚步踩实地面，撞击时积水溅起，衣服甩出水珠。
+撞击瞬间可以有轻微镜头震动，但必须看清谁打中了谁。
+人物左右位置在相邻镜头之间保持一致，不瞬移，不穿模，不增加多余的手或武器。
+金属棍掉落后一直留在地上，没有人再捡起它。
+不使用空翻、飞踢或超能力，不出现血腥特写。
+
+【声音】
+持续的大雨声。棍子砸桶、后背撞墙、棍子落水、每一记拳头击中、垃圾桶翻倒的声音都和画面准确同步，拳击声短促有力。
+从第一秒开始就是紧张、快速、鼓点密集的动作配乐，在最后一摔时达到最强，结尾留下雨声和喘息。
+无对白，无旁白，无字幕，无文字，无水印。
+```
+
+<a id="action-46"></a>
+### 77. 民国長衫の達人が二人組を制する10カット伝統功夫バトル
+
+作成者 [@Adam38363368936](https://x.com/Adam38363368936) · 15 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-46#action-46)** · [元の投稿](https://x.com/Adam38363368936/status/2122687390368284951)
+
+落ち着いた長衫姿の武術家が、木棒を手にした二人の暴漢の猛攻をキレのある伝統中国拳法で迎え撃ち逆転する15秒の実時間カンフー劇です。
+
+<a href="https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-46#action-46"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/action-46.webp" width="560" alt="民国長衫の達人が二人組を制する10カット伝統功夫バトル – Seedance 2.0"></a>
+
+**プロンプト:**
+
+```text
+生成一段15秒、16:9横屏的写实电影级民国功夫动作短片，直接根据文字生成。
+
+【核心要求】
+高密度、快节奏、连续的近身格斗，像顶级功夫电影里最燃的一段打戏，共4轮交手、10个镜头。
+第一帧就在交手中，没有片头、走路、对峙或摆造型。
+全片不使用慢动作，所有动作都是实时速度。
+每个镜头约1到2秒，只完成一个清楚的攻防，并能看到击中后的结果。
+镜头之间动作紧密衔接，上一个动作的结果就是下一个动作的开始，没有停顿。
+男主以一对二，两个打手轮流进攻，同一时间只有一人主动出手。前半段男主被压制，后半段越打越猛，最后一击结束战斗。
+
+【人物】
+男主：约30岁的成年东亚男性，短发梳向脑后，面容清俊冷静。穿深灰色长衫、黑色布鞋。他没有武器，使用干净利落的中国传统近身拳法。
+打手A：一名高大魁梧的成年男性，光头，穿黑色短打对襟上衣和黑色长裤，右手握一根木棍。
+打手B：一名精瘦的成年男性，留八字胡，穿深蓝色短打上衣和灰色长裤，空手。
+全片只有这三个人，长相、服装和武器始终保持一致，两个打手的服装颜色清楚区分。
+
+【场景】
+民国时期的老茶楼二楼大堂，此刻没有客人。暖黄色的午后阳光从木格窗斜射进来，空气中有细小的灰尘。大堂里有几张方形木桌和长条木凳，桌上摆着茶壶和茶碗。
+全片都在同一个大堂，木桌、长凳和三人的位置前后连贯。
+
+【分镜】
+
+第一轮：被压制
+
+镜头1（0–1.5秒）：侧面中景。打手A挥木棍横扫，男主后仰躲过，木棍扫中桌面，茶壶和茶碗飞落摔碎。
+
+镜头2（1.5–3秒）：手持跟拍。打手B从侧面冲上来，一拳打中男主的肩膀，男主撞上身后的木桌，桌子被撞得滑开。
+
+第二轮：夺棍
+
+镜头3（3–4.5秒）：中景。打手A举木棍向男主头顶砸下，男主侧身闪开，木棍砸在长凳上，长凳被砸断成两截。
+
+镜头4（4.5–6秒）：近景。男主一手扣住打手A持棍的手腕，另一掌劈中他的手肘，木棍脱手落地，男主一脚把木棍踢进桌子底下。
+
+第三轮：先打打手B
+
+镜头5（6–7.5秒）：中景。打手B挥拳扑来，男主用手臂格开，连续两记快速直拳打中他的胸口，打手B后退。
+
+镜头6（7.5–9秒）：中景。男主一记侧踹踢中打手B的腹部，打手B向后撞翻一张木凳，倒在地上起不来。
+
+第四轮：对决打手A
+
+镜头7（9–10.5秒）：中景。打手A从背后扑来，一拳打中男主后背，男主向前踉跄一步，扶住桌沿稳住，长衫下摆甩动。
+
+镜头8（10.5–12秒）：近景跟拍。男主转身格开打手A的第二拳，贴身连续打出三记短促的寸拳，打中他的胸口和腹部，打手A连连后退。
+
+镜头9（12–13.5秒）：稍宽中景。男主抓住打手A的手臂，借他前冲的力道一拧一送，把他摔过一张木桌，打手A连人带桌倒在地上，茶碗碎裂，起不来。
+
+镜头10（13.5–15秒）：男主面部近景，窗外阳光勾出他的侧脸轮廓。他缓缓整理长衫袖口，气息平稳下来，眼神淡定地看着倒地的两人。画面直接结束。
+
+【动作与摄影】
+写实民国电影质感，暖黄色午后侧光，木头、瓷器和布料质感真实，灰尘在光束中飘动。
+每一拳、每一脚都要先接触目标，再出现身体受力、后退或失衡，不能打空气，也不能没碰到就提前倒下。
+男主的拳法短促、精准、干净，借力打力，不是夸张的花架子。
+两个打手轮流进攻，不同时缠住男主，被打倒的人倒下后不再起身参战。
+撞击瞬间可以有轻微镜头震动，但必须看清谁打中了谁。
+三个人的位置在相邻镜头之间保持一致，不瞬移，不穿模，不增加多余的手、人物或武器。
+木棍被踢走后一直留在桌子底下，没有人再捡起它。
+不使用空翻、轻功、飞檐走壁或超能力，不出现血腥特写。
+
+【声音】
+茶楼的安静氛围中，茶碗摔碎、长凳断裂、木棍落地、每一记拳脚击中、桌子翻倒的声音都和画面准确同步，瓷器碎裂声清脆。
+从第一秒开始就是紧张、快速的中国风动作配乐，加入大鼓和琵琶，在最后一摔时达到最强，结尾音乐收住，留下瓷片落地的余音。
+无对白，无旁白，无字幕，无文字，无水印。
+```
+
+<a id="action-47"></a>
+### 78. 布団でスマホを見る茶トラと柴犬、見回りのゴールデンをごまかす
+
+作成者 [@Michell81147285](https://x.com/Michell81147285) · 15 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-47#action-47)** · [元の投稿](https://x.com/Michell81147285/status/2021625396027088907)
+
+寝室のベッドで布団に潜りスマホを見て笑う茶トラ猫と柴犬が、扉を開けたゴールデンレトリバーに寝たふりをしてやり過ごす15秒の8K癒し動物劇です。
+
+<a href="https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-47#action-47"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/action-47.webp" width="560" alt="布団でスマホを見る茶トラと柴犬、見回りのゴールデンをごまかす – Seedance 2.0"></a>
+
+**プロンプト:**
+
+```text
+【风格】 超写实电影感 CG，真实宠物纪录片质感，温馨治愈风格，毛发物理模拟真实，细节清晰，8K画质，柔和暖色调，夜晚室内氛围
+【时长】 15秒 【场景设定】 真实温馨卧室，门关闭状态，夜晚环境，主灯关闭，仅床头台灯发出暖黄色微光，房间整体偏暗。 床上有被子，两只宠物露出头部。
+🎞 分镜设计（含景别 + 景深 + 光源逻辑）
+0–3秒 【景别】中景（Medium Shot） 【运镜】轻微缓慢推进 【景深】浅景深，背景虚化
+【画面】 一只胖橘猫和一只可爱柴犬坐在床上，被子盖到脖子。 两只分别拿着手机看。 手机屏幕光很亮，冷色光照在脸上。 床头台灯发出暖光，与手机冷光形成对比。 两只宠物笑嘻嘻地盯着屏幕。
+3–6秒 【景别】特写（Close-up） 【运镜】轻微手持感 【景深】极浅景深 【画面】 橘猫耳朵突然竖起。 表情从开心变得警觉。 手机光在脸上闪动。
+6–8秒 【景别】近景 【动作】 橘猫迅速按灭手机。 冷色手机光消失。 房间只剩暖色台灯光。 橘猫钻进被窝，只露出一小撮毛。
+8–10秒 【景别】中近景 【动作】 橘猫从被窝里悄悄伸出一只小爪子，轻轻戳了戳柴犬。 柴犬愣一下。 迅速关手机。 冷光消失。 钻进被窝，闭眼装睡。
+10–13秒 【景别】门口远景 【运镜】固定镜头 【景深】深景深 【画面】 卧室门缓缓打开一条缝。 一个金毛的头探进来。 光线从走廊微弱溢入。 金毛审视床上的两只。
+13–15秒 【景别】金毛特写 【动作】 金毛满意地点头。 轻轻关门。 画面回到床上，两只宠物紧闭双眼。 柴犬偷偷睁开一只眼睛。 黑场结束。
+💡 关键生成强化词（建议加入） realistic fur simulation subtle breathing movement soft shadow transition warm and cool light contrast cinematic lighting natural micro expression quiet nighttime ambience cozy bedroom atmosphere
+```
+
+<a id="action-48"></a>
+### 79. 草原で炎剣を舞わせ影の獣群を吹き飛ばすダーク武侠
+
+作成者 [@ZDuo_MoreAi](https://x.com/ZDuo_MoreAi) · 15 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-48#action-48)** · [元の投稿](https://x.com/ZDuo_MoreAi/status/2121076838600487401)
+
+曇天の草原で黒衣の武人が燃える剣を旋回させてオレンジの火弧を描き、押し寄せる影の魔獣群を衝撃波と赤い照準グリッドで一掃する動感アクションです。
+
+<a href="https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-48#action-48"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/action-48.webp" width="560" alt="草原で炎剣を舞わせ影の獣群を吹き飛ばすダーク武侠 – Seedance 2.0"></a>
+
+**プロンプト:**
+
+```text
+👇
+
+Cinematic dark fantasy wuxia action scene, low angle dynamic tracking shot. A male warrior in black martial robes and arm guards stands in a tall grass field under an overcast gray sky. He spins dynamically, slashing a glowing fiery sword that leaves arc trails of bright orange fire and sparks. A massive swarm of black shadow beasts charges across the field. He triggers a powerful ground shockwave that blasts dirt, smoke, and embers into the air. A circular matrix of glowing red target reticles and energy lasers shoots outward into the monster swarm. The warrior then rests his blazing sword on his shoulder and walks forward in slow motion through floating embers, smoke, and dissolving black ash. Photorealistic VFX, motion blur, 8k resolution, hyper-detailed.
+```
+
+<a id="action-49"></a>
+### 80. スパイ映画風の緑スーツ対黒スーツ・コミカル乱闘
+
+作成者 [@Restlessperson1](https://x.com/Restlessperson1) · 17 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-49#action-49)** · [元の投稿](https://x.com/Restlessperson1/status/2022059501348856015)
+
+ロゴ入り緑スーツの男と黒装束の男がスパイ映画さながらに激突し、最後は床に倒れ込んで大袈裟な叫びで締めるパロディ風バトルです。
+
+<a href="https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-49#action-49"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/action-49.webp" width="560" alt="スパイ映画風の緑スーツ対黒スーツ・コミカル乱闘 – Seedance 2.0"></a>
+
+**プロンプト:**
+
+```text
+Man in green suit with logo fighting with man in black, in style of spy movies, X man beaten on the floor screaming elooooon! in the end #HiggsfieldAction
 ```
 
 [← README に戻る](../README_ja.md)

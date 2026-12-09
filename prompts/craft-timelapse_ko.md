@@ -3,7 +3,7 @@
 <a href="https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-seedance-2.0-prompts"><img src="../assets/banner.jpg" alt="Awesome Seedance 2.0 프롬프트" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-215_cases-111111)](../README_ko.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-277_cases-111111)](../README_ko.md#menu)
 [![Try Seedance 2.0 on APIKO](https://img.shields.io/badge/Try_Seedance_2.0-on_APIKO-4F46E5)](https://apiko.app/ko/models/seedance-2.0?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.0-prompts&utm_content=model_try)
 [![Seedance 2.0 API docs](https://img.shields.io/badge/Seedance_2.0-API_docs-111111)](https://apiko.app/docs/api-manual/video-series/seedance/seedance-2.0?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.0-prompts&utm_content=docs)
 
@@ -17,7 +17,7 @@
 
 # ⏳ DIY와 타임랩스 · Awesome Seedance 2.0 프롬프트
 
-[← README로 돌아가기](../README_ko.md) · 이 페이지에 23개가 있습니다. 프롬프트는 번역하지 않은 원문입니다.
+[← README로 돌아가기](../README_ko.md) · 이 페이지에 26개가 있습니다. 프롬프트는 번역하지 않은 원문입니다.
 
 > 에폭시 바닥, 리모델링, 핸드메이드, 요리를 처음부터 끝까지.
 
@@ -44,9 +44,12 @@
 - [9단계 스토리보드로 이어지는 코리안 바비큐 조리](#craft-timelapse-21)
 - [아기 토끼 조수와 함께하는 1인칭 애니 오믈렛 요리](#craft-timelapse-22)
 - [옥상 파쿠르에서 네온 밤거리 오토바이 추격전까지](#craft-timelapse-23)
+- [블랙 월 모던 룸의 청록색 유리구슬 에폭시 바닥](#craft-timelapse-24)
+- [테라코타 육각 타일 벌집 시공 에폭시 타임랩스](#craft-timelapse-25)
+- [로즈 쿼츠 원석 자갈 에폭시 침실 리노베이션 (9:16)](#craft-timelapse-26)
 
 <a id="craft-timelapse-01"></a>
-### 193. 아침 준비부터 저녁 러시까지 피자 가게
+### 252. 아침 준비부터 저녁 러시까지 피자 가게
 
 작성자 [@heyfatema](https://x.com/heyfatema) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=craft-timelapse-01#craft-timelapse-01)** · [원본 게시물](https://x.com/heyfatema/status/2093288705448685975)
 
@@ -69,7 +72,7 @@ A warm, energetic 15-second ultra-realistic food commercial opens wide on a sunl
 ```
 
 <a id="craft-timelapse-02"></a>
-### 194. 모던 카페의 커피 한 잔
+### 253. 모던 카페의 커피 한 잔
 
 작성자 [@Lianaalane](https://x.com/Lianaalane) · 27초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=craft-timelapse-02#craft-timelapse-02)** · [원본 게시물](https://x.com/Lianaalane/status/2102330407404572896)
 
@@ -82,7 +85,7 @@ Created this cozy cinematic coffee video, featuring the beautiful atmosphere of 
 ```
 
 <a id="craft-timelapse-03"></a>
-### 195. 고정 샷으로 보는 빈방 리모델링
+### 254. 고정 샷으로 보는 빈방 리모델링
 
 작성자 [@Naiknelofar788](https://x.com/Naiknelofar788) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=craft-timelapse-03#craft-timelapse-03)** · [원본 게시물](https://x.com/Naiknelofar788/status/2081371164728041980)
 
@@ -118,7 +121,7 @@ People, workers, text, logos, watermarks, camera movement, zoom, panning, rotati
 ```
 
 <a id="craft-timelapse-04"></a>
-### 196. 평면도에서 완성된 집까지
+### 255. 평면도에서 완성된 집까지
 
 작성자 [@craftian_keskin](https://x.com/craftian_keskin) · 13초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=craft-timelapse-04#craft-timelapse-04)** · [원본 게시물](https://x.com/craftian_keskin/status/2075669026508853393)
 
@@ -149,7 +152,7 @@ Audio: Soft relaxing jazz with brushed drums, upright bass, warm piano, and mell
 ```
 
 <a id="craft-timelapse-05"></a>
-### 197. 빨간 프랙탈 에폭시 바닥
+### 256. 빨간 프랙탈 에폭시 바닥
 
 작성자 [@Rajrana12476547](https://x.com/Rajrana12476547) · 30초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=craft-timelapse-05#craft-timelapse-05)** · [원본 게시물](https://x.com/Rajrana12476547/status/2115506584159969679)
 
@@ -162,7 +165,7 @@ Static camera framed through a doorway looking into an empty bedroom with white 
 ```
 
 <a id="craft-timelapse-06"></a>
-### 198. 테라조 세면대 직접 만들기
+### 257. 테라조 세면대 직접 만들기
 
 작성자 [@Rajrana12476547](https://x.com/Rajrana12476547) · 37초 · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=craft-timelapse-06#craft-timelapse-06)** · [원본 게시물](https://x.com/Rajrana12476547/status/2116908365364256821)
 
@@ -175,7 +178,7 @@ A realistic DIY craft video filmed on a covered patio with a concrete wall and w
 ```
 
 <a id="craft-timelapse-07"></a>
-### 199. 해바라기 에폭시 바닥
+### 258. 해바라기 에폭시 바닥
 
 작성자 [@Ruslanchain](https://x.com/Ruslanchain) · 24초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=craft-timelapse-07#craft-timelapse-07)** · [원본 게시물](https://x.com/Ruslanchain/status/2116426434025504817)
 
@@ -188,7 +191,7 @@ Vertical video in a bright empty room with white walls, a large window and a raw
 ```
 
 <a id="craft-timelapse-08"></a>
-### 200. 블루 골드 미장 벽 만들기
+### 259. 블루 골드 미장 벽 만들기
 
 작성자 [@Rajrana12476547](https://x.com/Rajrana12476547) · 12초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=craft-timelapse-08#craft-timelapse-08)** · [원본 게시물](https://x.com/Rajrana12476547/status/2118803488159518901)
 
@@ -201,7 +204,7 @@ Vertical smartphone-style video, close-up shot: a hand grips a wide stainless st
 ```
 
 <a id="craft-timelapse-09"></a>
-### 201. 리퀴드 크롬으로 문 칠하기
+### 260. 리퀴드 크롬으로 문 칠하기
 
 작성자 [@Rajrana12476547](https://x.com/Rajrana12476547) · 12초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=craft-timelapse-09#craft-timelapse-09)** · [원본 게시물](https://x.com/Rajrana12476547/status/2116533263543984512)
 
@@ -214,7 +217,7 @@ Vertical photorealistic video in a bright modern home interior. A man in a fitte
 ```
 
 <a id="craft-timelapse-10"></a>
-### 202. LP판 에폭시 바닥
+### 261. LP판 에폭시 바닥
 
 작성자 [@Ruslanchain](https://x.com/Ruslanchain) · 24초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=craft-timelapse-10#craft-timelapse-10)** · [원본 게시물](https://x.com/Ruslanchain/status/2116161380516601859)
 
@@ -227,7 +230,7 @@ Vertical video, static wide shot of an empty white room with a large window show
 ```
 
 <a id="craft-timelapse-11"></a>
-### 203. 폐타이어로 만든 인피니티 미러 테이블
+### 262. 폐타이어로 만든 인피니티 미러 테이블
 
 작성자 [@Ruslanchain](https://x.com/Ruslanchain) · 24초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=craft-timelapse-11#craft-timelapse-11)** · [원본 게시물](https://x.com/Ruslanchain/status/2118023608815571361)
 
@@ -240,7 +243,7 @@ Vertical DIY video, photorealistic style. A man in a black baseball cap, gray t-
 ```
 
 <a id="craft-timelapse-12"></a>
-### 204. 하트 무늬 에폭시 바닥
+### 263. 하트 무늬 에폭시 바닥
 
 작성자 [@Ruslanchain](https://x.com/Ruslanchain) · 24초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=craft-timelapse-12#craft-timelapse-12)** · [원본 게시물](https://x.com/Ruslanchain/status/2118975574861336982)
 
@@ -253,7 +256,7 @@ A satisfying DIY renovation video inside a bright empty room with white walls an
 ```
 
 <a id="craft-timelapse-13"></a>
-### 205. 장미 꽃잎 에폭시 바닥
+### 264. 장미 꽃잎 에폭시 바닥
 
 작성자 [@Ruslanchain](https://x.com/Ruslanchain) · 24초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=craft-timelapse-13#craft-timelapse-13)** · [원본 게시물](https://x.com/Ruslanchain/status/2119093181585179086)
 
@@ -266,7 +269,7 @@ A fast-motion timelapse inside an empty modern room with white walls, polished c
 ```
 
 <a id="craft-timelapse-14"></a>
-### 206. 손만 등장하는 10초 사워도우 제빵 타임랩스
+### 265. 손만 등장하는 10초 사워도우 제빵 타임랩스
 
 작성자 [@Caden_Flux](https://x.com/Caden_Flux) · 10초 · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=craft-timelapse-14#craft-timelapse-14)** · [원본 게시물](https://x.com/Caden_Flux/status/2070862852735594771)
 
@@ -303,7 +306,7 @@ soft window light from left, 9:16 widescreen.
 ```
 
 <a id="craft-timelapse-15"></a>
-### 207. 다섯 무대를 오가는 2D 핸드페인팅 K-pop 뮤비
+### 266. 다섯 무대를 오가는 2D 핸드페인팅 K-pop 뮤비
 
 작성자 [@aimikoda](https://x.com/aimikoda) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=craft-timelapse-15#craft-timelapse-15)** · [원본 게시물](https://x.com/aimikoda/status/2079968108303818827)
 
@@ -342,7 +345,7 @@ P12: Front 3/4 WS, pull: exactly the same four turn clockwise and dance screen r
 ```
 
 <a id="craft-timelapse-16"></a>
-### 208. 창밖으로 거미줄을 타고 뉴욕 거리를 누비는 샷
+### 267. 창밖으로 거미줄을 타고 뉴욕 거리를 누비는 샷
 
 작성자 [@MayaAiCreator](https://x.com/MayaAiCreator) · 10초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=craft-timelapse-16#craft-timelapse-16)** · [원본 게시물](https://x.com/MayaAiCreator/status/2089326041105915906)
 
@@ -357,7 +360,7 @@ She lands on a rooftop, stands with arms outstretched in triumph, hair blowing, 
 ```
 
 <a id="craft-timelapse-17"></a>
-### 209. 층층이 완성되는 클레이 미니어처 누텔라 카페
+### 268. 층층이 완성되는 클레이 미니어처 누텔라 카페
 
 작성자 [@MayaAiCreator](https://x.com/MayaAiCreator) · 10초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=craft-timelapse-17#craft-timelapse-17)** · [원본 게시물](https://x.com/MayaAiCreator/status/2091397686104588650)
 
@@ -381,7 +384,7 @@ Smooth isometric and eye-level camera transitions, macro lens perspective, warm 
 ```
 
 <a id="craft-timelapse-18"></a>
-### 210. 벤에게 울타리 페인트칠을 넘기는 톰 소여
+### 269. 벤에게 울타리 페인트칠을 넘기는 톰 소여
 
 작성자 [@airina_xyz](https://x.com/airina_xyz) · 15초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=craft-timelapse-18#craft-timelapse-18)** · [원본 게시물](https://x.com/airina_xyz/status/2081078057386021026)
 
@@ -401,7 +404,7 @@ Scene: Sunny morning outside a wooden house in a small Missouri town. Tom slowly
 ```
 
 <a id="craft-timelapse-19"></a>
-### 211. 노을 진 뉴욕 랜드마크를 누비는 원테이크 FPV 드론
+### 270. 노을 진 뉴욕 랜드마크를 누비는 원테이크 FPV 드론
 
 작성자 [@KrevixAi](https://x.com/KrevixAi) · 10초 · 4:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=craft-timelapse-19#craft-timelapse-19)** · [원본 게시물](https://x.com/KrevixAi/status/2081427105435255093)
 
@@ -414,7 +417,7 @@ Ultra-cinematic FPV drone flight through New York City during golden hour, hyper
 ```
 
 <a id="craft-timelapse-20"></a>
-### 212. 포털을 통과할 때마다 화풍이 바뀌는 연속 자유낙하
+### 271. 포털을 통과할 때마다 화풍이 바뀌는 연속 자유낙하
 
 작성자 [@NababUddin2](https://x.com/NababUddin2) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=craft-timelapse-20#craft-timelapse-20)** · [원본 게시물](https://x.com/NababUddin2/status/2079428121133240602)
 
@@ -450,7 +453,7 @@ Maintain one continuous freefall throughout the entire sequence with accurate gr
 ```
 
 <a id="craft-timelapse-21"></a>
-### 213. 9단계 스토리보드로 이어지는 코리안 바비큐 조리
+### 272. 9단계 스토리보드로 이어지는 코리안 바비큐 조리
 
 작성자 [@Strength04_X](https://x.com/Strength04_X) · 13초 · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=craft-timelapse-21#craft-timelapse-21)** · [원본 게시물](https://x.com/Strength04_X/status/2070471862522695793)
 
@@ -468,7 +471,7 @@ Location: Traditional Korean BBQ restaurant with stone tabletop grill.
 ```
 
 <a id="craft-timelapse-22"></a>
-### 214. 아기 토끼 조수와 함께하는 1인칭 애니 오믈렛 요리
+### 273. 아기 토끼 조수와 함께하는 1인칭 애니 오믈렛 요리
 
 작성자 [@Jiade05](https://x.com/Jiade05) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=craft-timelapse-22#craft-timelapse-22)** · [원본 게시물](https://x.com/Jiade05/status/2080643134011412961)
 
@@ -512,7 +515,7 @@ No face, no full body, no realistic human, no scary bunny, no dark mood, no burn
 ```
 
 <a id="craft-timelapse-23"></a>
-### 215. 옥상 파쿠르에서 네온 밤거리 오토바이 추격전까지
+### 274. 옥상 파쿠르에서 네온 밤거리 오토바이 추격전까지
 
 작성자 [@LANDCASTER_92](https://x.com/LANDCASTER_92) · 49초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=craft-timelapse-23#craft-timelapse-23)** · [원본 게시물](https://x.com/LANDCASTER_92/status/2081432738683314614)
 
@@ -568,6 +571,51 @@ P07: The cruiser attempts the turn, clips the entrance barrier, and becomes bloc
 P08: Wide waterfront road. Vex emerges onto an open elevated route, checks behind her, and sees no police vehicles remaining on her trail.
 
 P09: Final victory shot. She accelerates toward the glowing skyline on the empty rain-slick road. The sirens fade completely as the camera holds on her taillight disappearing into the neon night.
+```
+
+<a id="craft-timelapse-24"></a>
+### 275. 블랙 월 모던 룸의 청록색 유리구슬 에폭시 바닥
+
+작성자 [@Ruslanchain](https://x.com/Ruslanchain) · 24초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=craft-timelapse-24#craft-timelapse-24)** · [원본 게시물](https://x.com/Ruslanchain/status/2119023496684618046)
+
+검은 벽면과 창밖 녹음이 어우러진 방에서 영롱한 청록빛 유리구슬 산을 고르게 펴고 우윳빛 에폭시를 스퀴지로 도포해 마감하는 고정 와이드 타임랩스입니다.
+
+<a href="https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=craft-timelapse-24#craft-timelapse-24"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/craft-timelapse-24.webp" width="320" alt="블랙 월 모던 룸의 청록색 유리구슬 에폭시 바닥 – Seedance 2.0"></a>
+
+**프롬프트:**
+
+```text
+A fixed wide shot of a modern room with black walls, a large window showing greenery, and a concrete floor. A worker in orange overalls rakes a huge mountain of shiny turquoise glass marbles, spreading the pile evenly across the floor. Another worker in red overalls pours milky white epoxy resin from a bucket over the marbles while the first worker spreads the liquid with a squeegee, the resin seeping between the beads and covering the floor edge to edge. The scene transitions: workers in yellow safety vests use industrial grinding machines and a vacuum to sand the cured surface, revealing circular spiral patterns of turquoise marble dots emerging from white terrazzo. They polish the floor until it becomes glossy, a smooth reflective surface densely speckled with blue-green glass pebbles. A woman in red kneels wiping the gleaming floor by hand. Finally, the workers carry in a wooden bed frame, and the room is instantly styled into a designer bedroom: a large upholstered bed with white and charcoal bedding, a black nightstand with a brass lamp, a potted olive tree by the window, all reflected in the mirror-glossy turquoise terrazzo floor. Time-lapse style transformation, satisfying ASMR renovation aesthetic, photorealistic, smooth transitions, vertical composition.
+```
+
+<a id="craft-timelapse-25"></a>
+### 276. 테라코타 육각 타일 벌집 시공 에폭시 타임랩스
+
+작성자 [@Ruslanchain](https://x.com/Ruslanchain) · 26초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=craft-timelapse-25#craft-timelapse-25)** · [원본 게시물](https://x.com/Ruslanchain/status/2118804474567205302)
+
+테라코타 육각 타일 더미를 바닥에 펼친 뒤 작업자들이 무릎을 꿇고 정갈한 벌집 패턴으로 맞춰 화이트 셀프 레벨링 에폭시로 마감하는 세로 타임랩스입니다.
+
+<a href="https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=craft-timelapse-25#craft-timelapse-25"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/craft-timelapse-25.webp" width="320" alt="테라코타 육각 타일 벌집 시공 에폭시 타임랩스 – Seedance 2.0"></a>
+
+**프롬프트:**
+
+```text
+Vertical hyperrealistic timelapse video of a floor renovation in a bright empty room with white walls, white ceiling and a large black-framed window. It opens on a bare concrete floor with a tall pile of terracotta hexagonal tiles in the center. A man in denim overalls and gloves spreads the pile with a long rake, scattering the hexagon tiles evenly across the room. More workers in overalls join, kneeling to align the terracotta hex tiles into a neat honeycomb pattern, then pouring thick white self-leveling compound from buckets over the tiles and spreading it with trowels and squeegees until the floor is smooth white with hexagons peeking through. The crew grinds and polishes the surface with rotary floor sanders, angle grinders and industrial vacuums, gradually revealing a glossy terrazzo-like floor with terracotta hexagons embedded in white. Workers and machines exit, leaving the gleaming empty room. Fast-motion movers then assemble a light wooden bed frame, dress it with white and rust-orange bedding, add nightstands, a lamp, a vase with branches and framed art. Final wide shot of a cozy minimalist bedroom in warm natural daylight, the polished terracotta hexagon tile floor shining softly. Smooth continuous transitions, consistent soft daylight, photorealistic textures, 4K quality.
+```
+
+<a id="craft-timelapse-26"></a>
+### 277. 로즈 쿼츠 원석 자갈 에폭시 침실 리노베이션 (9:16)
+
+작성자 [@Ruslanchain](https://x.com/Ruslanchain) · 27초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=craft-timelapse-26#craft-timelapse-26)** · [원본 게시물](https://x.com/Ruslanchain/status/2117571161642893460)
+
+매끈하게 연마된 분홍 장미수정 자갈을 바닥 가득 펴 바른 뒤 우윳빛 에폭시를 부어 잠기게 하고 황색 조끼 작업팀이 연마하는 9:16 실사 타임랩스입니다.
+
+<a href="https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=craft-timelapse-26#craft-timelapse-26"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/craft-timelapse-26.webp" width="320" alt="로즈 쿼츠 원석 자갈 에폭시 침실 리노베이션 (9:16) – Seedance 2.0"></a>
+
+**프롬프트:**
+
+```text
+Vertical 9:16 photorealistic renovation timelapse. In a bright empty white bedroom with a large sunlit window and blue painter tape along the floor edges, a bearded man in blue overalls rakes a huge mound of polished rose quartz pebbles, spreading them evenly across the entire floor. Two workers in red overalls and black gloves pour milky white epoxy resin from metal buckets over the stones and rake it smooth until every pebble is submerged. Next, a crew in high-visibility yellow vests grind the cured surface with floor polishing machines and vacuum away dust, revealing a glossy white terrazzo floor with round rose quartz stones embedded inside; include a close-up of the polished pink circles gleaming. Workers then assemble a light oak bed frame, place a mattress with blush pink and cream bedding, wooden nightstands, a table lamp, a vase of greenery and framed artwork above the headboard. End with a slow pan across the finished minimalist bedroom, the mirror-glossy pink pebble floor reflecting soft daylight, satisfying smooth transitions, natural window light, no text overlays.
 ```
 
 [← README로 돌아가기](../README_ko.md)

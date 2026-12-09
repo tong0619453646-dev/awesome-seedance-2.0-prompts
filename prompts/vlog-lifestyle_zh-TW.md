@@ -3,7 +3,7 @@
 <a href="https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-seedance-2.0-prompts"><img src="../assets/banner.jpg" alt="Awesome Seedance 2.0 提示詞" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-215_cases-111111)](../README_zh-TW.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-277_cases-111111)](../README_zh-TW.md#menu)
 [![Try Seedance 2.0 on APIKO](https://img.shields.io/badge/Try_Seedance_2.0-on_APIKO-4F46E5)](https://apiko.app/zh-tw/models/seedance-2.0?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.0-prompts&utm_content=model_try)
 [![Seedance 2.0 API docs](https://img.shields.io/badge/Seedance_2.0-API_docs-111111)](https://apiko.app/zh-tw/docs/api-manual/video-series/seedance/seedance-2.0?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.0-prompts&utm_content=docs)
 
@@ -58,7 +58,7 @@
 - [魚眼一鏡到底的動漫少女 DJ 現場](#vlog-lifestyle-35)
 
 <a id="vlog-lifestyle-01"></a>
-### 119. DV 鏡頭裡的雲上宮殿之旅
+### 162. DV 鏡頭裡的雲上宮殿之旅
 
 作者 [@john87445528](https://x.com/john87445528) · 115 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=vlog-lifestyle-01#vlog-lifestyle-01)** · [原帖](https://x.com/john87445528/status/2085045466719232351)
 
@@ -75,7 +75,7 @@ xin1_CG_realistic_style_high-angle_overhead_composition_epic__9a2eb3ce-7708-4506
 ```
 
 <a id="vlog-lifestyle-02"></a>
-### 120. 手機拍的海灘出遊
+### 163. 手機拍的海灘出遊
 
 作者 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 15 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=vlog-lifestyle-02#vlog-lifestyle-02)** · [原帖](https://x.com/Goodmanprotocol/status/2079189509586260101)
 
@@ -138,7 +138,7 @@ IMPORTANT GENERATION REQUIREMENTS:
 ```
 
 <a id="vlog-lifestyle-03"></a>
-### 121. 16mm 質感健身日記
+### 164. 16mm 質感健身日記
 
 作者 [@YourAlphaMom](https://x.com/YourAlphaMom) · 15 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=vlog-lifestyle-03#vlog-lifestyle-03)** · [原帖](https://x.com/YourAlphaMom/status/2085035378151510274)
 
@@ -181,7 +181,7 @@ She stands, throws the bag over her shoulder, and gives the camera a small wave.
 ```
 
 <a id="vlog-lifestyle-04"></a>
-### 122. 早晨保養與咖啡廳日常
+### 165. 早晨保養與咖啡廳日常
 
 作者 [@aiwithaayat](https://x.com/aiwithaayat) · 31 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=vlog-lifestyle-04#vlog-lifestyle-04)** · [原帖](https://x.com/aiwithaayat/status/2100070781174907387)
 
@@ -194,7 +194,7 @@ Created a video of a Korean girl enjoying a calm, realistic morning beauty and c
 ```
 
 <a id="vlog-lifestyle-05"></a>
-### 123. 深夜便利商店泡麵小聚
+### 166. 深夜便利商店泡麵小聚
 
 作者 [@aiwithaayat](https://x.com/aiwithaayat) · 30 秒 · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=vlog-lifestyle-05#vlog-lifestyle-05)** · [原帖](https://x.com/aiwithaayat/status/2109852187186827283)
 
@@ -207,7 +207,7 @@ Created a video 30 seconds, Beautiful Korean girls enjoying a late-night ramen b
 ```
 
 <a id="vlog-lifestyle-06"></a>
-### 124. 阿爾卑斯雪場單板騰空
+### 167. 阿爾卑斯雪場單板騰空
 
 作者 [@ayzalnooor24521](https://x.com/ayzalnooor24521) · 15 秒 · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=vlog-lifestyle-06#vlog-lifestyle-06)** · [原帖](https://x.com/ayzalnooor24521/status/2094243156225315270)
 
@@ -224,7 +224,7 @@ High-energy, professional ski-film aesthetic, smooth camera movement, crisp deta
 ```
 
 <a id="vlog-lifestyle-07"></a>
-### 125. 首爾的秋日一天
+### 168. 首爾的秋日一天
 
 作者 [@Lianaalane](https://x.com/Lianaalane) · 15 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=vlog-lifestyle-07#vlog-lifestyle-07)** · [原帖](https://x.com/Lianaalane/status/2116042775007474169)
 
@@ -253,7 +253,7 @@ Maintain exactly the same face, hairstyle, outfit, and body proportions in every
 ```
 
 <a id="vlog-lifestyle-08"></a>
-### 126. DV 拍的後台試衣 Vlog
+### 169. DV 拍的後台試衣 Vlog
 
 作者 [@doctorwasif](https://x.com/doctorwasif) · 15 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=vlog-lifestyle-08#vlog-lifestyle-08)** · [原帖](https://x.com/doctorwasif/status/2081353850779550056)
 
@@ -266,7 +266,7 @@ DV 16mm handheld camcorder POV, CHASE filming herself, occasionally propped agai
 ```
 
 <a id="vlog-lifestyle-09"></a>
-### 127. 溪邊西瓜與向日葵的夏日
+### 170. 溪邊西瓜與向日葵的夏日
 
 作者 [@Lianaalane](https://x.com/Lianaalane) · 19 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=vlog-lifestyle-09#vlog-lifestyle-09)** · [原帖](https://x.com/Lianaalane/status/2096465196856340515)
 
@@ -279,7 +279,7 @@ A graceful young Korean woman with soft short wavy brown hair, delicate features
 ```
 
 <a id="vlog-lifestyle-10"></a>
-### 128. 下雨天的咖啡與黑膠
+### 171. 下雨天的咖啡與黑膠
 
 作者 [@Lianaalane](https://x.com/Lianaalane) · 10 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=vlog-lifestyle-10#vlog-lifestyle-10)** · [原帖](https://x.com/Lianaalane/status/2096105365419209139)
 
@@ -292,7 +292,7 @@ A beautiful young East Asian woman with long straight black hair, wearing a soft
 ```
 
 <a id="vlog-lifestyle-11"></a>
-### 129. 三個朋友逛日本老街市集
+### 172. 三個朋友逛日本老街市集
 
 作者 [@Lianaalane](https://x.com/Lianaalane) · 15 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=vlog-lifestyle-11#vlog-lifestyle-11)** · [原帖](https://x.com/Lianaalane/status/2093213626664706410)
 
@@ -323,7 +323,7 @@ NEGATIVE PROMPT: No text overlays, no subtitles, no watermark, no distorted face
 ```
 
 <a id="vlog-lifestyle-12"></a>
-### 130. 夕陽下的海邊村落漫步
+### 173. 夕陽下的海邊村落漫步
 
 作者 [@ayzalnooor24521](https://x.com/ayzalnooor24521) · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=vlog-lifestyle-12#vlog-lifestyle-12)** · [原帖](https://x.com/ayzalnooor24521/status/2109121097803374790)
 
@@ -350,7 +350,7 @@ Audio: Natural ocean waves, soft sea breeze, footsteps on the stone path, and su
 ```
 
 <a id="vlog-lifestyle-13"></a>
-### 131. 大學生充實的一天
+### 174. 大學生充實的一天
 
 作者 [@ayzalnooor24521](https://x.com/ayzalnooor24521) · 15 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=vlog-lifestyle-13#vlog-lifestyle-13)** · [原帖](https://x.com/ayzalnooor24521/status/2099369971206013374)
 
@@ -373,7 +373,7 @@ Style: photorealistic Korean lifestyle, cinematic storytelling, premium commerci
 ```
 
 <a id="vlog-lifestyle-14"></a>
-### 132. 起床、鬆餅與海景的慢早晨
+### 175. 起床、鬆餅與海景的慢早晨
 
 作者 [@AiwithElisia](https://x.com/AiwithElisia) · 20 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=vlog-lifestyle-14#vlog-lifestyle-14)** · [原帖](https://x.com/AiwithElisia/status/2088846290130190784)
 
@@ -414,7 +414,7 @@ No text, no subtitles, no watermark, no logo, no distorted hands, no extra finge
 ```
 
 <a id="vlog-lifestyle-15"></a>
-### 133. 首爾悠閒的一天
+### 176. 首爾悠閒的一天
 
 作者 [@Lianaalane](https://x.com/Lianaalane) · 27 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=vlog-lifestyle-15#vlog-lifestyle-15)** · [原帖](https://x.com/Lianaalane/status/2113502626016825590)
 
@@ -427,7 +427,7 @@ Create a 27-second photorealistic cinematic lifestyle film featuring a young Kor
 ```
 
 <a id="vlog-lifestyle-16"></a>
-### 134. 逛韓國服飾市場
+### 177. 逛韓國服飾市場
 
 作者 [@ayzalnooor24521](https://x.com/ayzalnooor24521) · 15 秒 · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=vlog-lifestyle-16#vlog-lifestyle-16)** · [原帖](https://x.com/ayzalnooor24521/status/2095356156487127394)
 
@@ -469,7 +469,7 @@ Important: Keep the same girl's identity and appearance consistent in every shot
 ```
 
 <a id="vlog-lifestyle-17"></a>
-### 135. 鄉村菜攤的一天
+### 178. 鄉村菜攤的一天
 
 作者 [@ayzalnooor24521](https://x.com/ayzalnooor24521) · 33 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=vlog-lifestyle-17#vlog-lifestyle-17)** · [原帖](https://x.com/ayzalnooor24521/status/2103702041365557449)
 
@@ -502,7 +502,7 @@ The overall feeling should be wholesome, peaceful, authentic and intimate — li
 ```
 
 <a id="vlog-lifestyle-18"></a>
-### 136. 雪山小屋的冬日慢生活
+### 179. 雪山小屋的冬日慢生活
 
 作者 [@Lianaalane](https://x.com/Lianaalane) · 16 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=vlog-lifestyle-18#vlog-lifestyle-18)** · [原帖](https://x.com/Lianaalane/status/2103359307874226667)
 
@@ -515,7 +515,7 @@ Create a highly realistic cinematic winter video of a peaceful woman staying in 
 ```
 
 <a id="vlog-lifestyle-19"></a>
-### 137. 連續對白的健身房 Vlog
+### 180. 連續對白的健身房 Vlog
 
 作者 [@noorlewisx](https://x.com/noorlewisx) · 15 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=vlog-lifestyle-19#vlog-lifestyle-19)** · [原帖](https://x.com/noorlewisx/status/2089573549044568375)
 
@@ -552,7 +552,7 @@ Important: Continuous talking from start to finish, natural lip-sync matching ev
 ```
 
 <a id="vlog-lifestyle-20"></a>
-### 138. 閨蜜的黃金時刻公路旅行
+### 181. 閨蜜的黃金時刻公路旅行
 
 作者 [@aiwithaayat](https://x.com/aiwithaayat) · 32 秒 · 3:2 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=vlog-lifestyle-20#vlog-lifestyle-20)** · [原帖](https://x.com/aiwithaayat/status/2103701422252683461)
 
@@ -565,7 +565,7 @@ Creative 30-second video, cinematic lifestyle road-trip short film with a warm, 
 ```
 
 <a id="vlog-lifestyle-21"></a>
-### 139. 東京從日落到霓虹
+### 182. 東京從日落到霓虹
 
 作者 [@Aiwithmaha](https://x.com/Aiwithmaha) · 26 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=vlog-lifestyle-21#vlog-lifestyle-21)** · [原帖](https://x.com/Aiwithmaha/status/2110597035502272787)
 
@@ -578,7 +578,7 @@ Create a 26-second ultra-realistic cinematic travel video featuring a beautiful 
 ```
 
 <a id="vlog-lifestyle-22"></a>
-### 140. 在鄉村小路上追雞
+### 183. 在鄉村小路上追雞
 
 作者 [@Lianaalane](https://x.com/Lianaalane) · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=vlog-lifestyle-22#vlog-lifestyle-22)** · [原帖](https://x.com/Lianaalane/status/2107326795750281669)
 
@@ -596,7 +596,7 @@ Created on seedance 2.0
 ```
 
 <a id="vlog-lifestyle-23"></a>
-### 141. 復古鄉間的慢日子
+### 184. 復古鄉間的慢日子
 
 作者 [@ayzalnooor24521](https://x.com/ayzalnooor24521) · 25 秒 · 4:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=vlog-lifestyle-23#vlog-lifestyle-23)** · [原帖](https://x.com/ayzalnooor24521/status/2101911177962090931)
 
@@ -618,7 +618,7 @@ Create a beautiful 25-second cinematic montage with realistic details, natural m
 ```
 
 <a id="vlog-lifestyle-24"></a>
-### 142. 麵包店裡的 360° 自拍
+### 185. 麵包店裡的 360° 自拍
 
 作者 [@NACHOS2D_](https://x.com/NACHOS2D_) · 12 秒 · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=vlog-lifestyle-24#vlog-lifestyle-24)** · [原帖](https://x.com/NACHOS2D_/status/2022003177369776414)
 
@@ -633,7 +633,7 @@ different props.
 ```
 
 <a id="vlog-lifestyle-25"></a>
-### 143. 2000 年代 DV 漢江騎車
+### 186. 2000 年代 DV 漢江騎車
 
 作者 [@ZephyraLeigh](https://x.com/ZephyraLeigh) · 15 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=vlog-lifestyle-25#vlog-lifestyle-25)** · [原帖](https://x.com/ZephyraLeigh/status/2081195428922708039)
 
@@ -673,7 +673,7 @@ Goal: A forgotten MiniDV home video from 2004 capturing a peaceful afternoon bic
 ```
 
 <a id="vlog-lifestyle-26"></a>
-### 144. 遊樂場裡的夢幻一天
+### 187. 遊樂場裡的夢幻一天
 
 作者 [@Lianaalane](https://x.com/Lianaalane) · 20 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=vlog-lifestyle-26#vlog-lifestyle-26)** · [原帖](https://x.com/Lianaalane/status/2101889590621536594)
 
@@ -694,7 +694,7 @@ Keep the Korean girl’s identity and appearance consistent throughout the entir
 ```
 
 <a id="vlog-lifestyle-27"></a>
-### 145. 復古日式第一人稱 Vlog
+### 188. 復古日式第一人稱 Vlog
 
 作者 [@SimplyAnnisa](https://x.com/SimplyAnnisa) · 15 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=vlog-lifestyle-27#vlog-lifestyle-27)** · [原帖](https://x.com/SimplyAnnisa/status/2081342566524486102)
 
@@ -739,7 +739,7 @@ Cozy, wholesome, funny, spontaneous, highly realistic, authentic camcorder diary
 ```
 
 <a id="vlog-lifestyle-28"></a>
-### 146. 16mm 有氧健身 Vlog
+### 189. 16mm 有氧健身 Vlog
 
 作者 [@saniaspeaks_](https://x.com/saniaspeaks_) · 15 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=vlog-lifestyle-28#vlog-lifestyle-28)** · [原帖](https://x.com/saniaspeaks_/status/2080999754859991152)
 
@@ -752,7 +752,7 @@ DV 16mm handheld tape camcorder POV by CHASE, who occasionally props the camera 
 ```
 
 <a id="vlog-lifestyle-29"></a>
-### 147. 飛行傘旅行 Vlog
+### 190. 飛行傘旅行 Vlog
 
 作者 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 15 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=vlog-lifestyle-29#vlog-lifestyle-29)** · [原帖](https://x.com/Goodmanprotocol/status/2081028788771815678)
 
@@ -765,7 +765,7 @@ Ultra-realistic live-action cinematic travel vlog, absolutely NO CGI, NO animati
 ```
 
 <a id="vlog-lifestyle-30"></a>
-### 148. 雨天河邊的紀錄片鏡頭
+### 191. 雨天河邊的紀錄片鏡頭
 
 作者 [@iamrealsnow](https://x.com/iamrealsnow) · 15 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=vlog-lifestyle-30#vlog-lifestyle-30)** · [原帖](https://x.com/iamrealsnow/status/2080938085081403765)
 
@@ -809,7 +809,7 @@ Goal: A forgotten MiniDV home video from the mid-2000s capturing an ordinary aft
 ```
 
 <a id="vlog-lifestyle-31"></a>
-### 149. 水豚泡溫泉的療癒 ASMR
+### 192. 水豚泡溫泉的療癒 ASMR
 
 作者 [@sebatheepan](https://x.com/sebatheepan) · 15 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=vlog-lifestyle-31#vlog-lifestyle-31)** · [原帖](https://x.com/sebatheepan/status/2080942778293313949)
 
@@ -822,7 +822,7 @@ CAMERA / LOOK: Propped Mini DV camera on a wooden deck ledge, surrounded by risi
 ```
 
 <a id="vlog-lifestyle-32"></a>
-### 150. 黏土哈蘭德扛大蔥種地並比 YA 自拍
+### 193. 黏土哈蘭德扛大蔥種地並比 YA 自拍
 
 作者 [@noorwithwifi](https://x.com/noorwithwifi) · 15 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=vlog-lifestyle-32#vlog-lifestyle-32)** · [原帖](https://x.com/noorwithwifi/status/2079818537137475762)
 
@@ -835,7 +835,7 @@ Create a 3D claymation-style animation of a cute caricature of Erling Haaland we
 ```
 
 <a id="vlog-lifestyle-33"></a>
-### 151. 真人與鏡中手繪分身互換共舞
+### 194. 真人與鏡中手繪分身互換共舞
 
 作者 [@johnAGI168](https://x.com/johnAGI168) · 12 秒 · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=vlog-lifestyle-33#vlog-lifestyle-33)** · [原帖](https://x.com/johnAGI168/status/2080168687072379128)
 
@@ -881,7 +881,7 @@ Create a 3D claymation-style animation of a cute caricature of Erling Haaland we
 ```
 
 <a id="vlog-lifestyle-34"></a>
-### 152. 弘大街頭刺青與鬆餅快剪手持 Vlog
+### 195. 弘大街頭刺青與鬆餅快剪手持 Vlog
 
 作者 [@Ziha_ai](https://x.com/Ziha_ai) · 15 秒 · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=vlog-lifestyle-34#vlog-lifestyle-34)** · [原帖](https://x.com/Ziha_ai/status/2079066277650600170)
 
@@ -922,7 +922,7 @@ M-01. Hongdae Busking Street & Tattoo Shop Tour
 ```
 
 <a id="vlog-lifestyle-35"></a>
-### 153. 魚眼一鏡到底的動漫少女 DJ 現場
+### 196. 魚眼一鏡到底的動漫少女 DJ 現場
 
 作者 [@Yuupapa_free](https://x.com/Yuupapa_free) · 10 秒 · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=vlog-lifestyle-35#vlog-lifestyle-35)** · [原帖](https://x.com/Yuupapa_free/status/2080550617043587535)
 

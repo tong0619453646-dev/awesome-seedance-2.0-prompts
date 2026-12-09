@@ -3,7 +3,7 @@
 <a href="https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-seedance-2.0-prompts"><img src="assets/banner.jpg" alt="Awesome Seedance 2.0 提示詞" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-215_cases-111111)](README_zh-TW.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-277_cases-111111)](README_zh-TW.md#menu)
 [![Try Seedance 2.0 on APIKO](https://img.shields.io/badge/Try_Seedance_2.0-on_APIKO-4F46E5)](https://apiko.app/zh-tw/models/seedance-2.0?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.0-prompts&utm_content=model_try)
 [![Seedance 2.0 API docs](https://img.shields.io/badge/Seedance_2.0-API_docs-111111)](https://apiko.app/zh-tw/docs/api-manual/video-series/seedance/seedance-2.0?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.0-prompts&utm_content=docs)
 
@@ -20,7 +20,7 @@
 <a id="introduction"></a>
 ## 🌟 簡介
 
-**Seedance 2.0 提示詞：215 個可複製的影片提示詞，每個都附上生成的片段，涵蓋動漫、黏土動畫、動作、美妝廣告、Vlog 和 DIY 縮時。**
+**Seedance 2.0 提示詞：277 個可複製的影片提示詞，每個都附上生成的片段，涵蓋動漫、黏土動畫、動作、美妝廣告、Vlog 和 DIY 縮時。**
 
 每個提示詞都附上它生成的影片：直接複製，或在模型頁開啟，長度和畫面比例已照範例設好。 所有成品影片都能在 GitHub 頁面上直接播放。
 
@@ -83,14 +83,14 @@ done
 ## 📑 目錄
 
 - [⭐ 精選](#featured) (6)
-- [🎬 電影感](prompts/cinematic_zh-TW.md) (21) — 靠一個鏡頭創意撐起的單場景：像人一樣的動物、微距、超現實瞬間。
-- [🥊 動作](prompts/action_zh-TW.md) (26) — 打鬥、追逐和特技，從武俠對決到機車逃亡。
-- [🎭 劇情與愛情](prompts/drama_zh-TW.md) (8) — 關於人的小場景：告別、心動、疲憊的一天。
-- [🐉 奇幻與科幻](prompts/fantasy-scifi_zh-TW.md) (24) — 巨龍、機甲、怪獸和魔法，場面都很大。
-- [🧸 動畫](prompts/animation_zh-TW.md) (39) — 日式動畫、3D 卡通、黏土、水墨和手繪定格。
+- [🎬 電影感](prompts/cinematic_zh-TW.md) (31) — 靠一個鏡頭創意撐起的單場景：像人一樣的動物、微距、超現實瞬間。
+- [🥊 動作](prompts/action_zh-TW.md) (49) — 打鬥、追逐和特技，從武俠對決到機車逃亡。
+- [🎭 劇情與愛情](prompts/drama_zh-TW.md) (10) — 關於人的小場景：告別、心動、疲憊的一天。
+- [🐉 奇幻與科幻](prompts/fantasy-scifi_zh-TW.md) (27) — 巨龍、機甲、怪獸和魔法，場面都很大。
+- [🧸 動畫](prompts/animation_zh-TW.md) (44) — 日式動畫、3D 卡通、黏土、水墨和手繪定格。
 - [🤳 Vlog 與生活](prompts/vlog-lifestyle_zh-TW.md) (35) — 手機和 DV 質感的素材、旅行漫步和日常慢鏡頭。
-- [👟 產品、美妝與時尚](prompts/product_zh-TW.md) (39) — 保養、珠寶、食品和服裝廣告，很多是 UGC 風格。
-- [⏳ DIY 與縮時](prompts/craft-timelapse_zh-TW.md) (23) — 環氧地坪、翻修、手作和烹飪，從開始拍到完成。
+- [👟 產品、美妝與時尚](prompts/product_zh-TW.md) (55) — 保養、珠寶、食品和服裝廣告，很多是 UGC 風格。
+- [⏳ DIY 與縮時](prompts/craft-timelapse_zh-TW.md) (26) — 環氧地坪、翻修、手作和烹飪，從開始拍到完成。
 - [❓ 常見問題](#faq)
 - [🔗 相關連結](#related)
 
@@ -111,7 +111,7 @@ A highly realistic cinematic shot filmed from inside a moving car looking out th
 ```
 
 <a id="fantasy-scifi-04"></a>
-### 59. 女武士與白龍擊碎熔岩星球
+### 94. 女武士與白龍擊碎熔岩星球
 
 作者 [@Zyrellix](https://x.com/Zyrellix) · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=fantasy-scifi-04#fantasy-scifi-04)** · [原帖](https://x.com/Zyrellix/status/2092121112746287527)
 
@@ -124,7 +124,7 @@ A cinematic dark fantasy epic video in 8K resolution. Extreme macro close-up of 
 ```
 
 <a id="animation-19"></a>
-### 98. 黏土版奧德修斯遇獨眼巨人
+### 136. 黏土版奧德修斯遇獨眼巨人
 
 作者 [@miilesus](https://x.com/miilesus) · 15 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-19#animation-19)** · [原帖](https://x.com/miilesus/status/2080744222571848176)
 
@@ -137,7 +137,7 @@ Create a 3D claymation style animation of a cute caricature of Odysseus, wearing
 ```
 
 <a id="craft-timelapse-11"></a>
-### 203. 舊輪胎改成無限鏡茶几
+### 262. 舊輪胎改成無限鏡茶几
 
 作者 [@Ruslanchain](https://x.com/Ruslanchain) · 24 秒 · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=craft-timelapse-11#craft-timelapse-11)** · [原帖](https://x.com/Ruslanchain/status/2118023608815571361)
 
@@ -150,7 +150,7 @@ Vertical DIY video, photorealistic style. A man in a black baseball cap, gray t-
 ```
 
 <a id="action-02"></a>
-### 23. 珠寶店裡的武打戲
+### 33. 珠寶店裡的武打戲
 
 作者 [@mimu_ai1](https://x.com/mimu_ai1) · 10 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-02#action-02)** · [原帖](https://x.com/mimu_ai1/status/2091215411341930633)
 
@@ -190,14 +190,14 @@ The traveler lands on solid ground. They turn. The entire bridge is gone. Only t
 Sound: Wood creak, plank snap, rope fray, running footsteps, landing thud, silence.
 ```
 
-- **[🎬 查看「電影感」全部 21 則](prompts/cinematic_zh-TW.md)**
-- **[🥊 查看「動作」全部 26 則](prompts/action_zh-TW.md)**
-- **[🎭 查看「劇情與愛情」全部 8 則](prompts/drama_zh-TW.md)**
-- **[🐉 查看「奇幻與科幻」全部 24 則](prompts/fantasy-scifi_zh-TW.md)**
-- **[🧸 查看「動畫」全部 39 則](prompts/animation_zh-TW.md)**
+- **[🎬 查看「電影感」全部 31 則](prompts/cinematic_zh-TW.md)**
+- **[🥊 查看「動作」全部 49 則](prompts/action_zh-TW.md)**
+- **[🎭 查看「劇情與愛情」全部 10 則](prompts/drama_zh-TW.md)**
+- **[🐉 查看「奇幻與科幻」全部 27 則](prompts/fantasy-scifi_zh-TW.md)**
+- **[🧸 查看「動畫」全部 44 則](prompts/animation_zh-TW.md)**
 - **[🤳 查看「Vlog 與生活」全部 35 則](prompts/vlog-lifestyle_zh-TW.md)**
-- **[👟 查看「產品、美妝與時尚」全部 39 則](prompts/product_zh-TW.md)**
-- **[⏳ 查看「DIY 與縮時」全部 23 則](prompts/craft-timelapse_zh-TW.md)**
+- **[👟 查看「產品、美妝與時尚」全部 55 則](prompts/product_zh-TW.md)**
+- **[⏳ 查看「DIY 與縮時」全部 26 則](prompts/craft-timelapse_zh-TW.md)**
 
 <a id="faq"></a>
 ## ❓ 常見問題

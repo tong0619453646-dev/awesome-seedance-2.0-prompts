@@ -3,7 +3,7 @@
 <a href="https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-seedance-2.0-prompts"><img src="../assets/banner.jpg" alt="Awesome Seedance 2.0 프롬프트" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-215_cases-111111)](../README_ko.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-277_cases-111111)](../README_ko.md#menu)
 [![Try Seedance 2.0 on APIKO](https://img.shields.io/badge/Try_Seedance_2.0-on_APIKO-4F46E5)](https://apiko.app/ko/models/seedance-2.0?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.0-prompts&utm_content=model_try)
 [![Seedance 2.0 API docs](https://img.shields.io/badge/Seedance_2.0-API_docs-111111)](https://apiko.app/docs/api-manual/video-series/seedance/seedance-2.0?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.0-prompts&utm_content=docs)
 
@@ -17,7 +17,7 @@
 
 # 👟 제품·뷰티·패션 · Awesome Seedance 2.0 프롬프트
 
-[← README로 돌아가기](../README_ko.md) · 이 페이지에 39개가 있습니다. 프롬프트는 번역하지 않은 원문입니다.
+[← README로 돌아가기](../README_ko.md) · 이 페이지에 55개가 있습니다. 프롬프트는 번역하지 않은 원문입니다.
 
 > 스킨케어, 주얼리, 음식, 패션 광고. 상당수가 UGC 스타일입니다.
 
@@ -60,9 +60,25 @@
 - [물 위를 걷는 무협 사저의 숨겨진 돌기둥 반전 코미디](#product-37)
 - [야간 공부부터 루프탑 모임까지 이어지는 매운 스낵 광고](#product-38)
 - [아침부터 심야까지 이어지는 미니멀 무선 이어폰 광고](#product-39)
+- [스크립트·제품 레퍼런스 기반 자연광 향수 광고](#product-40)
+- [미니어처 모던 브리지 정밀 DIY 타임랩스](#product-41)
+- [진주 망사 헤어피스의 따스한 9:16 원테이크 단편](#product-42)
+- [미니멀 화이트 화장대의 광채 피부 스킨케어 광고](#product-43)
+- [미니어처 2층 럭셔리 맨션 DIY 건축 타임랩스](#product-44)
+- [화이트 하이넥 모델과 골드 디테일 향수 광고](#product-45)
+- [붉은 파우더와 꽃잎이 피어나는 버건디 마스크 튜브 광고](#product-46)
+- [블랙 골드 리브드 향수병 물보라·스모크 매크로 광고](#product-47)
+- [수천 개 병뚜껑 모자이크 에폭시 바닥 시공기](#product-49)
+- [청록·브론즈 조약돌 에폭시 테라조 바닥 시공](#product-50)
+- [원목 슬라이스 모자이크 에폭시 바닥 타임랩스](#product-51)
+- [블루·퍼플 아크릴 보석 바닥 도포 패스트 타임랩스](#product-52)
+- [생일 서프라이즈를 모반으로 오해한 사부의 선협 코미디](#product-53)
+- [휴일 몰래 검술 연습하다 들킨 사제지간 선협 코미디](#product-54)
+- [수명 30년을 바친 경지 돌파와 수련 포기의 선협 드라마](#product-55)
+- [사매를 기억하기 위해 승천을 베어버리는 선협 반전극](#product-56)
 
 <a id="product-01"></a>
-### 154. 보석 전갈이 하이힐로 변신
+### 197. 보석 전갈이 하이힐로 변신
 
 작성자 [@juliaevee](https://x.com/juliaevee) · 15초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-01#product-01)** · [원본 게시물](https://x.com/juliaevee/status/2092783528887083290)
 
@@ -75,7 +91,7 @@ A close-up vertical shot in 4K resolution depicting a magical transformation. A 
 ```
 
 <a id="product-02"></a>
-### 155. 머그샷 콘셉트 패션 화보
+### 198. 머그샷 콘셉트 패션 화보
 
 작성자 [@Caden_Flux](https://x.com/Caden_Flux) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-02#product-02)** · [원본 게시물](https://x.com/Caden_Flux/status/2103788406392213575)
 
@@ -175,7 +191,7 @@ Overall feeling: playful troublemaker + luxury fashion campaign + cinematic mugs
 ```
 
 <a id="product-03"></a>
-### 156. 고무 오리와 함께하는 스킨케어 브이로그
+### 199. 고무 오리와 함께하는 스킨케어 브이로그
 
 작성자 [@IsabellaHan_](https://x.com/IsabellaHan_) · 15초 · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-03#product-03)** · [원본 게시물](https://x.com/IsabellaHan_/status/2081055849556877749)
 
@@ -210,7 +226,7 @@ Cinematic vertical 9:16 beauty vlog style, 4k resolution, ultra-realistic textur
 ```
 
 <a id="product-04"></a>
-### 157. 파리 거리의 빨간 드레스 변신
+### 200. 파리 거리의 빨간 드레스 변신
 
 작성자 [@ayzalnooor24521](https://x.com/ayzalnooor24521) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-04#product-04)** · [원본 게시물](https://x.com/ayzalnooor24521/status/2100456445900710158)
 
@@ -223,7 +239,7 @@ Created a cinematic fashion transformation video featuring a beautiful young wom
 ```
 
 <a id="product-05"></a>
-### 158. 햇살 속 스킨케어 루틴
+### 201. 햇살 속 스킨케어 루틴
 
 작성자 [@Aiwithmaha](https://x.com/Aiwithmaha) · 15초 · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-05#product-05)** · [원본 게시물](https://x.com/Aiwithmaha/status/2101138386132386252)
 
@@ -236,7 +252,7 @@ Create a 15-second photorealistic skincare video featuring a young Korean woman 
 ```
 
 <a id="product-06"></a>
-### 159. 픽셀 필드를 지나는 연속 환복
+### 202. 픽셀 필드를 지나는 연속 환복
 
 작성자 [@Just_sharon7](https://x.com/Just_sharon7) · 9초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-06#product-06)** · [원본 게시물](https://x.com/Just_sharon7/status/2093171913698988151)
 
@@ -845,7 +861,7 @@ THE PERSON NEVER CHANGES.
 ```
 
 <a id="product-07"></a>
-### 160. 카툰 고양이가 나오는 UGC 스테이크 광고
+### 203. 카툰 고양이가 나오는 UGC 스테이크 광고
 
 작성자 [@RuzainaMeer](https://x.com/RuzainaMeer) · 12초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-07#product-07)** · [원본 게시물](https://x.com/RuzainaMeer/status/2079141591449739775)
 
@@ -858,7 +874,7 @@ A highly realistic 12-second vertical UGC-style commercial filmed on a smartphon
 ```
 
 <a id="product-08"></a>
-### 161. 럭셔리 피부과 페이셜 관리
+### 204. 럭셔리 피부과 페이셜 관리
 
 작성자 [@Lianaalane](https://x.com/Lianaalane) · 28초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-08#product-08)** · [원본 게시물](https://x.com/Lianaalane/status/2109148182873845918)
 
@@ -883,7 +899,7 @@ Maintain consistent facial identity, hairstyle, body proportions, and clothing t
 ```
 
 <a id="product-09"></a>
-### 162. 아침 햇살 속 블루 젬스톤 목걸이
+### 205. 아침 햇살 속 블루 젬스톤 목걸이
 
 작성자 [@ayzalnooor24521](https://x.com/ayzalnooor24521) · 30초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-09#product-09)** · [원본 게시물](https://x.com/ayzalnooor24521/status/2097194787564658942)
 
@@ -905,7 +921,7 @@ Soft cinematic lighting, warm golden tones, luxury commercial aesthetic, smooth 
 ```
 
 <a id="product-10"></a>
-### 163. 에어프라이어로 치킨과 감자튀김 한 번에
+### 206. 에어프라이어로 치킨과 감자튀김 한 번에
 
 작성자 [@Lianaalane](https://x.com/Lianaalane) · 15초 · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-10#product-10)** · [원본 게시물](https://x.com/Lianaalane/status/2091392675912221176)
 
@@ -950,7 +966,7 @@ Important: Keep the air fryer design consistent with the reference. Do not chang
 ```
 
 <a id="product-11"></a>
-### 164. 어두운 반사면 위 세럼 광고
+### 207. 어두운 반사면 위 세럼 광고
 
 작성자 [@Zyrellix](https://x.com/Zyrellix) · 15초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-11#product-11)** · [원본 게시물](https://x.com/Zyrellix/status/2091393149805756450)
 
@@ -965,7 +981,7 @@ Shot at 60fps slow motion, smooth cinematic camera pans, dramatic rim lighting, 
 ```
 
 <a id="product-12"></a>
-### 165. 물과 흰 꽃에 둘러싸인 크림
+### 208. 물과 흰 꽃에 둘러싸인 크림
 
 작성자 [@Aiwithmaha](https://x.com/Aiwithmaha) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-12#product-12)** · [원본 게시물](https://x.com/Aiwithmaha/status/2101887507059351894)
 
@@ -978,7 +994,7 @@ Create a 15-second ultra-realistic luxury skincare commercial featuring an elega
 ```
 
 <a id="product-13"></a>
-### 166. 핑크 립글로스 언박싱과 발색
+### 209. 핑크 립글로스 언박싱과 발색
 
 작성자 [@Aiwithmaha](https://x.com/Aiwithmaha) · 10초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-13#product-13)** · [원본 게시물](https://x.com/Aiwithmaha/status/2102952087823044888)
 
@@ -991,7 +1007,7 @@ Create a realistic 10-second vertical beauty product video showing hands opening
 ```
 
 <a id="product-14"></a>
-### 167. 아침 근력 운동 헬스장 광고
+### 210. 아침 근력 운동 헬스장 광고
 
 작성자 [@Lianaalane](https://x.com/Lianaalane) · 16초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-14#product-14)** · [원본 게시물](https://x.com/Lianaalane/status/2093553083104350554)
 
@@ -1004,7 +1020,7 @@ Create a 15-second ultra-realistic  morning gym advertisement featuring the same
 ```
 
 <a id="product-15"></a>
-### 168. 8초 향신료 광고
+### 211. 8초 향신료 광고
 
 작성자 [@olivajaneAI](https://x.com/olivajaneAI) · 8초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-15#product-15)** · [원본 게시물](https://x.com/olivajaneAI/status/2113142343675297826)
 
@@ -1046,7 +1062,7 @@ No people. No kitchen. No utensils. Only premium ingredients, luxury food-commer
 ```
 
 <a id="product-16"></a>
-### 169. 무선 이어폰 리뷰 영상
+### 212. 무선 이어폰 리뷰 영상
 
 작성자 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-16#product-16)** · [원본 게시물](https://x.com/Goodmanprotocol/status/2078490755958780363)
 
@@ -1059,7 +1075,7 @@ A young creator walks into a bright living room holding a pair of sleek wireless
 ```
 
 <a id="product-17"></a>
-### 170. 자수 드레스 UGC 패션 광고
+### 213. 자수 드레스 UGC 패션 광고
 
 작성자 [@Diplomeme](https://x.com/Diplomeme) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-17#product-17)** · [원본 게시물](https://x.com/Diplomeme/status/2079455816772649210)
 
@@ -1101,7 +1117,7 @@ The video should have realistic smartphone camera quality, natural handheld move
 ```
 
 <a id="product-18"></a>
-### 171. 골든아워 도시를 달리는 럭셔리카
+### 214. 골든아워 도시를 달리는 럭셔리카
 
 작성자 [@AIwithMinal](https://x.com/AIwithMinal) · 17초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-18#product-18)** · [원본 게시물](https://x.com/AIwithMinal/status/2114590512208638086)
 
@@ -1114,7 +1130,7 @@ Create a cinematic luxury car video featuring a sleek, premium vehicle cruising 
 ```
 
 <a id="product-19"></a>
-### 172. 미래형 스니커즈 분해 뷰
+### 215. 미래형 스니커즈 분해 뷰
 
 작성자 [@ZarnishNael](https://x.com/ZarnishNael) · 10초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-19#product-19)** · [원본 게시물](https://x.com/ZarnishNael/status/2118559810035593407)
 
@@ -1130,7 +1146,7 @@ Next, show hands assembling the sneaker layer by layer with precise mechanical m
 ```
 
 <a id="product-20"></a>
-### 173. 페이퍼컷 스타일 향수 쇼케이스
+### 216. 페이퍼컷 스타일 향수 쇼케이스
 
 작성자 [@thesocialalpha_](https://x.com/thesocialalpha_) · 6초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-20#product-20)** · [원본 게시물](https://x.com/thesocialalpha_/status/2073075642996777159)
 
@@ -1154,7 +1170,7 @@ Constraints: no new text, no misspellings, no duplicated labels, no warped produ
 ```
 
 <a id="product-21"></a>
-### 174. 럭셔리 살롱 메이크오버
+### 217. 럭셔리 살롱 메이크오버
 
 작성자 [@KrevixAi](https://x.com/KrevixAi) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-21#product-21)** · [원본 게시물](https://x.com/KrevixAi/status/2080960631180570913)
 
@@ -1167,7 +1183,7 @@ Ultra-realistic cinematic beauty transformation, 15s, luxury salon commercial, h
 ```
 
 <a id="product-22"></a>
-### 175. 비 내리는 영국 시골 마을을 담은 셀카 여행 브이로그
+### 218. 비 내리는 영국 시골 마을을 담은 셀카 여행 브이로그
 
 작성자 [@Lianaalane](https://x.com/Lianaalane) · 30초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-22#product-22)** · [원본 게시물](https://x.com/Lianaalane/status/2125089432965632262)
 
@@ -1204,7 +1220,7 @@ Maintain exactly the same woman's face, hairstyle, clothing, and backpack throug
 ```
 
 <a id="product-23"></a>
-### 176. 아이폰 핸드헬드로 찍은 절벽 위 바다 전망 빌라 투어
+### 219. 아이폰 핸드헬드로 찍은 절벽 위 바다 전망 빌라 투어
 
 작성자 [@techhalla](https://x.com/techhalla) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-23#product-23)** · [원본 게시물](https://x.com/techhalla/status/2077516915195736088)
 
@@ -1239,7 +1255,7 @@ Real iPhone 16 Pro footage look, natural bright daylight, authentic mobile camer
 ```
 
 <a id="product-24"></a>
-### 177. 크레페를 가져다주고 아들의 의자를 빼앗는 엄마
+### 220. 크레페를 가져다주고 아들의 의자를 빼앗는 엄마
 
 작성자 [@Just_sharon7](https://x.com/Just_sharon7) · 20초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-24#product-24)** · [원본 게시물](https://x.com/Just_sharon7/status/2091529113425297759)
 
@@ -1272,7 +1288,7 @@ Warm, wholesome mother-son atmosphere, natural movements, soft kitchen lighting,
 ```
 
 <a id="product-25"></a>
-### 178. 햇살 가득한 욕실 배경의 브라이트닝 클렌저 광고
+### 221. 햇살 가득한 욕실 배경의 브라이트닝 클렌저 광고
 
 작성자 [@Itswsm105f](https://x.com/Itswsm105f) · 15초 · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-25#product-25)** · [원본 게시물](https://x.com/Itswsm105f/status/2077666970707890376)
 
@@ -1311,7 +1327,7 @@ Luxury skincare commercial, beauty ad, cinematic lighting, realistic skin textur
 ```
 
 <a id="product-26"></a>
-### 179. 교실에서 바닷가 철길 산책로까지 이어지는 여고생 일상
+### 222. 교실에서 바닷가 철길 산책로까지 이어지는 여고생 일상
 
 작성자 [@ayzalnooor24521](https://x.com/ayzalnooor24521) · 31초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-26#product-26)** · [원본 게시물](https://x.com/ayzalnooor24521/status/2096440173072674962)
 
@@ -1324,7 +1340,7 @@ A korean girl, approximately 30-second cinematic video of a young East Asian sch
 ```
 
 <a id="product-27"></a>
-### 180. 네온 무대 위 강렬한 비트의 K-pop 댄스 퍼포먼스
+### 223. 네온 무대 위 강렬한 비트의 K-pop 댄스 퍼포먼스
 
 작성자 [@CaliraVal](https://x.com/CaliraVal) · 15초 · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-27#product-27)** · [원본 게시물](https://x.com/CaliraVal/status/2095734903883342292)
 
@@ -1341,7 +1357,7 @@ Smooth cinematic camera movement, realistic human motion, detailed skin and fabr
 ```
 
 <a id="product-28"></a>
-### 181. 지중해 해안 절벽과 올리브 숲 배경의 명품 향수 광고
+### 224. 지중해 해안 절벽과 올리브 숲 배경의 명품 향수 광고
 
 작성자 [@Zyrellix](https://x.com/Zyrellix) · 15초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-28#product-28)** · [원본 게시물](https://x.com/Zyrellix/status/2091760321866186908)
 
@@ -1354,7 +1370,7 @@ A cinematic 3D product commercial for a luxury fragrance set against a sun-drenc
 ```
 
 <a id="product-29"></a>
-### 182. 데일리 애정템 5가지를 빠르게 소개하는 UGC 영상
+### 225. 데일리 애정템 5가지를 빠르게 소개하는 UGC 영상
 
 작성자 [@sophiaparkerr_](https://x.com/sophiaparkerr_) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-29#product-29)** · [원본 게시물](https://x.com/sophiaparkerr_/status/2088966649659764899)
 
@@ -1397,7 +1413,7 @@ STYLE: Natural influencer delivery, conversational tone, subtle facial expressio
 ```
 
 <a id="product-30"></a>
-### 183. 블러시 핑크 스튜디오의 글로시 립스틱 UGC 광고
+### 226. 블러시 핑크 스튜디오의 글로시 립스틱 UGC 광고
 
 작성자 [@AIwithSynthia](https://x.com/AIwithSynthia) · 13초 · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-30#product-30)** · [원본 게시물](https://x.com/AIwithSynthia/status/2077621815598592445)
 
@@ -1434,7 +1450,7 @@ Negative Prompt: No text, no subtitles, no logos, no watermarks, no kissing, no 
 ```
 
 <a id="product-31"></a>
-### 184. 버건디 스튜디오의 4색 블러셔 팔레트 뷰티 광고
+### 227. 버건디 스튜디오의 4색 블러셔 팔레트 뷰티 광고
 
 작성자 [@sophiaparkerr_](https://x.com/sophiaparkerr_) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-31#product-31)** · [원본 게시물](https://x.com/sophiaparkerr_/status/2095862309285421150)
 
@@ -1481,7 +1497,7 @@ FINAL FEEL: Playful, glamorous, feminine, expensive, editorial, instantly eye-ca
 ```
 
 <a id="product-32"></a>
-### 185. 버스 와이프 전환과 가로등 플래시가 이어지는 야간 질주
+### 228. 버스 와이프 전환과 가로등 플래시가 이어지는 야간 질주
 
 작성자 [@bmx_ai13](https://x.com/bmx_ai13) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-32#product-32)** · [원본 게시물](https://x.com/bmx_ai13/status/2081091640857702427)
 
@@ -1494,7 +1510,7 @@ Open on an extreme close up of his face reflected in a rain covered bus stop gla
 ```
 
 <a id="product-33"></a>
-### 186. 노을 지는 홈오피스에서 즐기는 초코 웨하스 휴식 광고
+### 229. 노을 지는 홈오피스에서 즐기는 초코 웨하스 휴식 광고
 
 작성자 [@abs_crea8or](https://x.com/abs_crea8or) · 5초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-33#product-33)** · [원본 게시물](https://x.com/abs_crea8or/status/2080969538032611779)
 
@@ -1507,7 +1523,7 @@ premium UGC-style bitbyte ad showing a young professional taking a relaxing brea
 ```
 
 <a id="product-34"></a>
-### 187. 레트로 VHS 감성의 실내 헬스장 러닝머신 브이로그
+### 230. 레트로 VHS 감성의 실내 헬스장 러닝머신 브이로그
 
 작성자 [@sereinworld](https://x.com/sereinworld) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-34#product-34)** · [원본 게시물](https://x.com/sereinworld/status/2081218658618188267)
 
@@ -1557,7 +1573,7 @@ POV 第一人称视角，由 CHASE 自己拍摄。她偶尔手持拍摄，偶尔
 ```
 
 <a id="product-35"></a>
-### 188. 그래피티 지하 터널을 질주하는 애니 R34 스포츠카
+### 231. 그래피티 지하 터널을 질주하는 애니 R34 스포츠카
 
 작성자 [@TechieBySA](https://x.com/TechieBySA) · 14초 · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-35#product-35)** · [원본 게시물](https://x.com/TechieBySA/status/2081354591925305667)
 
@@ -1584,7 +1600,7 @@ Cinematic cel-shaded 3D anime, semi-realistic CGI, hand-painted textures, Unreal
 ```
 
 <a id="product-36"></a>
-### 189. 실사 볶음 요리에 소금을 붓는 2D 스티커 카피바라
+### 232. 실사 볶음 요리에 소금을 붓는 2D 스티커 카피바라
 
 작성자 [@Soranlan](https://x.com/Soranlan) · 10초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-36#product-36)** · [원본 게시물](https://x.com/Soranlan/status/2081386564525953050)
 
@@ -1597,7 +1613,7 @@ Cinematic cel-shaded 3D anime, semi-realistic CGI, hand-painted textures, Unreal
 ```
 
 <a id="product-37"></a>
-### 190. 물 위를 걷는 무협 사저의 숨겨진 돌기둥 반전 코미디
+### 233. 물 위를 걷는 무협 사저의 숨겨진 돌기둥 반전 코미디
 
 작성자 [@Soranlan](https://x.com/Soranlan) · 10초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-37#product-37)** · [원본 게시물](https://x.com/Soranlan/status/2081379282442420321)
 
@@ -1610,7 +1626,7 @@ Cinematic cel-shaded 3D anime, semi-realistic CGI, hand-painted textures, Unreal
 ```
 
 <a id="product-38"></a>
-### 191. 야간 공부부터 루프탑 모임까지 이어지는 매운 스낵 광고
+### 234. 야간 공부부터 루프탑 모임까지 이어지는 매운 스낵 광고
 
 작성자 [@kentdhani](https://x.com/kentdhani) · 15초 · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-38#product-38)** · [원본 게시물](https://x.com/kentdhani/status/2080945278392406294)
 
@@ -1645,7 +1661,7 @@ End with a cinematic macro shot of the glossy latiao arranged on a black plate, 
 ```
 
 <a id="product-39"></a>
-### 192. 아침부터 심야까지 이어지는 미니멀 무선 이어폰 광고
+### 235. 아침부터 심야까지 이어지는 미니멀 무선 이어폰 광고
 
 작성자 [@hiapi_ai](https://x.com/hiapi_ai) · 15초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-39#product-39)** · [원본 게시물](https://x.com/hiapi_ai/status/2081294040415482322)
 
@@ -1668,6 +1684,3000 @@ End with a cinematic macro shot of the glossy latiao arranged on a black plate, 
 12–15 秒：深夜工作桌，只留小台灯。她放回另一只耳机，合上充电盒；镜头后拉，闭合耳机盒置于素描本前景，窗外夜色虚化。
 
 声音：车辆、脚步、地铁回响、纸张、裁纸器、雨滴、公交低鸣、盒盖轻响。不要背景音乐、旁白、字幕、Logo、水印、可读文字；避免耳机变形或重复、人物或服装漂移、多余手指、手部畸形、突兀转场。
+```
+
+<a id="product-40"></a>
+### 236. 스크립트·제품 레퍼런스 기반 자연광 향수 광고
+
+작성자 [@BFAVicky](https://x.com/BFAVicky) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-40#product-40)** · [원본 게시물](https://x.com/BFAVicky/status/2020267913316561195)
+
+스크립트와 향수 병 레퍼런스 이미지를 바탕으로 자연스러운 광원 통합과 정확한 비율, 경쾌한 템포에 영어 여성 내레이션을 입힌 제품 광고입니다.
+
+<a href="https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-40#product-40"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/product-40.webp" width="560" alt="스크립트·제품 레퍼런스 기반 자연광 향수 광고 – Seedance 2.0"></a>
+
+> 📎 이 예시는 참조 이미지나 영상을 직접 올려야 합니다.
+
+**프롬프트:**
+
+```text
+根据@图片1的脚本生成@图片2香水产品的广告内容，旁白的声音参考自然的女声用英文读，香水的比例要注意一些，要用自然的光线融入进背景里，不要太重的贴图和抠图感，节奏可以更明快一些。
+#seedance 2.0
+```
+
+<a id="product-41"></a>
+### 237. 미니어처 모던 브리지 정밀 DIY 타임랩스
+
+작성자 [@OliviaRose10un](https://x.com/OliviaRose10un) · 53초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-41#product-41)** · [원본 게시물](https://x.com/OliviaRose10un/status/2125822470519472466)
+
+정교한 엔지니어링과 만족감 넘치는 DIY 조립 과정으로 현대적인 미니어처 다리가 한 단계씩 완성되는 시네마틱 타임랩스입니다.
+
+<a href="https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-41#product-41"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/product-41.webp" width="320" alt="미니어처 모던 브리지 정밀 DIY 타임랩스 – Seedance 2.0"></a>
+
+**프롬프트:**
+
+```text
+Watch a stunning miniature modern bridge come to life through realistic DIY construction, precision engineering, satisfying timelapse, and breathtaking cinematic details.
+```
+
+<a id="product-42"></a>
+### 238. 진주 망사 헤어피스의 따스한 9:16 원테이크 단편
+
+작성자 [@tongqinai](https://x.com/tongqinai) · 10초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-42#product-42)** · [원본 게시물](https://x.com/tongqinai/status/2126284904606666792)
+
+단발머리와 진주 헤어피스, 블루 캐미솔 레퍼런스를 유지한 채 따뜻한 실내조명과 잔잔한 피아노 선율 속에 담아낸 15초 원테이크 예술 단편입니다.
+
+<a href="https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-42#product-42"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/product-42.webp" width="320" alt="진주 망사 헤어피스의 따스한 9:16 원테이크 단편 – Seedance 2.0"></a>
+
+> 📎 이 예시는 참조 이미지나 영상을 직접 올려야 합니다.
+
+**프롬프트:**
+
+```text
+@Image 1 as the first frame and character reference. Strictly retain the short black bob with straight bangs, pearl mesh headpiece, blue camisole, red lip makeup, freckles and indoor setting.
+15-second artistic cinematic short film, one continuous take.
+
+0–3s: Close-up on her face. Her fingers gently touch her cheek. The pearl headpiece glows softly under warm light. She looks calmly into the camera. The camera creeps forward very slowly, and the background blurs into soft bokeh.
+3–7s: The camera orbits slowly along her facial contour, showing the woven structure of the pearl mesh headpiece and the dangling pearl tassels on both sides. Fine hair strands drift slightly in the soft breeze, and light and shadow flow across her face.
+7–11s: The camera pulls back to a medium close-up. She tilts her head slightly, revealing the thin blue camisole strap and the jade bangle on her wrist. The gold ring on her finger glints in the light, her arm lines look soft.
+11–15s: The camera slowly pushes back in to a facial close-up. Her eyelashes flutter, the corner of her mouth lifts slightly. The frame fades out and freezes wrapped in warm halation.
+
+Camera movement: slow push-in + orbit + pull back + push back in. No cuts throughout.
+Style: cinematic quality, shallow depth of field, film grain, warm indoor lighting, dreamy atmosphere, 24fps.
+Audio: gentle solo piano, ambient sounds of page turning and distant murmurs, no voiceover. The final note fades away.
+Note: adult female subject, maintain an elegant artistic tone, no explicit or sexualized content.
+Aspect ratio: 9:16, 15s, 720p
+```
+
+<a id="product-43"></a>
+### 239. 미니멀 화이트 화장대의 광채 피부 스킨케어 광고
+
+작성자 [@AIwithRubii](https://x.com/AIwithRubii) · 15초 · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-43#product-43)** · [원본 게시물](https://x.com/AIwithRubii/status/2125814942603563083)
+
+단아한 번 헤어와 맑은 광채 피부를 지닌 동아시아 여성이 화이트 화장대 앞에서 피부를 살피고 제품을 바르는 초실사 럭셔리 스킨케어 광고입니다.
+
+<a href="https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-43#product-43"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/product-43.webp" width="320" alt="미니멀 화이트 화장대의 광채 피부 스킨케어 광고 – Seedance 2.0"></a>
+
+**프롬프트:**
+
+```text
+Create an ultra-realistic luxury skincare commercial featuring a beautiful young East Asian woman with natural glowing skin and elegant dark hair styled in a soft bun.
+
+Scene 1: Close-up beauty shot highlighting her clear, dewy skin and delicate facial features.
+
+Scene 2: She sits at a minimalist white vanity in a bright, elegant room, gently examining her skin.
+
+Scene 3: Close-up of her applying a few drops of transparent facial serum onto her palm.
+
+Scene 4: Detailed macro shots of her hands gently massaging skincare products into her skin.
+
+Scene 5: She closes her eyes and softly massages her cheeks, showcasing fresh, radiant, hydrated skin.
+
+Scene 6: A beautiful white silk dress, flowing curtains, and soft natural sunlight create an elegant luxury beauty atmosphere.
+
+Scene 7: She smiles gently while holding a transparent skincare serum bottle toward the camera.
+
+Final scene: A premium glass serum bottle displayed on a marble surface with delicate flowers and soft reflections.
+
+Style: Luxury skincare advertisement, photorealistic, cinematic beauty lighting, clean white aesthetic, soft daylight, natural skin texture, 4K commercial quality, smooth camera movements, elegant transitions, premium cosmetic brand campaign.
+
+Aspect Ratio: 9:16 vertical.
+```
+
+<a id="product-44"></a>
+### 240. 미니어처 2층 럭셔리 맨션 DIY 건축 타임랩스
+
+작성자 [@OliviaRose10un](https://x.com/OliviaRose10un) · 65초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-44#product-44)** · [원본 게시물](https://x.com/OliviaRose10un/status/2124834716192747660)
+
+정교한 수작업 크래프트와 건축 디테일로 아담한 2층 럭셔리 저택이 현실감 있게 완성되어 가는 만족감 높은 DIY 타임랩스 영상입니다.
+
+<a href="https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-44#product-44"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/product-44.webp" width="320" alt="미니어처 2층 럭셔리 맨션 DIY 건축 타임랩스 – Seedance 2.0"></a>
+
+**프롬프트:**
+
+```text
+Watch a stunning miniature two-story luxury mansion come to life through realistic DIY construction, satisfying building timelapses, creative craftsmanship, and cinematic architectural details.
+```
+
+<a id="product-45"></a>
+### 241. 화이트 하이넥 모델과 골드 디테일 향수 광고
+
+작성자 [@AIwithRubii](https://x.com/AIwithRubii) · 20초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-45#product-45)** · [원본 게시물](https://x.com/AIwithRubii/status/2125469696275497437)
+
+매끈한 하이 포니테일과 화이트 의상의 모델이 금빛 장식이 더해진 투명 유리 향수병을 들고 얼굴과 손 클로즈업으로 전환되는 럭셔리 광고입니다.
+
+<a href="https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-45#product-45"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/product-45.webp" width="560" alt="화이트 하이넥 모델과 골드 디테일 향수 광고 – Seedance 2.0"></a>
+
+**프롬프트:**
+
+```text
+Create an ultra-realistic luxury perfume commercial featuring an elegant young woman with sleek dark brown hair tied in a high ponytail, wearing a sophisticated white sleeveless high-neck outfit. She gracefully holds a luxurious transparent glass perfume bottle with golden details and a cream-colored cap.
+
+Scene transitions include close-up shots of her face, delicate hands holding the perfume, a gentle perfume spray, elegant product shots on a beige stone pedestal, and the bottle resting in her palm.
+
+Background: Minimalist warm beige studio with soft natural sunlight, subtle shadows, and a premium editorial atmosphere.
+
+Camera: Cinematic macro shots, slow-motion movements, smooth transitions, shallow depth of field, professional luxury beauty advertising, photorealistic 4K quality. Maintain consistent product design and model appearance throughout.
+```
+
+<a id="product-46"></a>
+### 242. 붉은 파우더와 꽃잎이 피어나는 버건디 마스크 튜브 광고
+
+작성자 [@AIwithRubii](https://x.com/AIwithRubii) · 5초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-46#product-46)** · [원본 게시물](https://x.com/AIwithRubii/status/2124737214777282802)
+
+중앙에 세워진 버건디 스킨케어 튜브 주위로 붉은 파우더와 꽃잎이 역동적으로 폭발했다가 만개한 꽃 장식으로 변모하는 럭셔리 광고입니다.
+
+<a href="https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-46#product-46"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/product-46.webp" width="320" alt="붉은 파우더와 꽃잎이 피어나는 버건디 마스크 튜브 광고 – Seedance 2.0"></a>
+
+**프롬프트:**
+
+```text
+Create a luxurious cinematic skincare product advertisement featuring a deep burgundy Paula’s Choice Hydrating Treatment Mask tube standing upright in the center. Surround the product with rich crimson and burgundy flower petals. Begin with a dramatic explosion of fine red powder and floating petals swirling around the product. Gradually transform the powder into an elegant arrangement of blooming red and dark pink flowers. Add realistic floral movements, delicate falling petals, and subtle camera zoom-in. Rich red monochromatic color palette, dramatic studio lighting, premium beauty commercial aesthetic, ultra-realistic textures, sophisticated composition, 4K cinematic quality. Keep the product packaging, logo, and text sharp, readable, and unchanged.
+```
+
+<a id="product-47"></a>
+### 243. 블랙 골드 리브드 향수병 물보라·스모크 매크로 광고
+
+작성자 [@AIwithRubii](https://x.com/AIwithRubii) · 10초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-47#product-47)** · [원본 게시물](https://x.com/AIwithRubii/status/2123825895358279903)
+
+투명한 물보라와 감도는 연기 속에서 골드 디테일이 더해진 블랙 리브드 유리 향수병의 텍스처와 물방울을 초근접 매크로로 담아낸 럭셔리 광고입니다.
+
+<a href="https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-47#product-47"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/product-47.webp" width="320" alt="블랙 골드 리브드 향수병 물보라·스모크 매크로 광고 – Seedance 2.0"></a>
+
+**프롬프트:**
+
+```text
+Create a cinematic luxury perfume commercial featuring a sophisticated black ribbed glass perfume bottle with elegant gold detailing. Begin with a dramatic splash of crystal-clear water surrounding the bottle, followed by swirling atmospheric smoke. Show an extreme macro close-up highlighting the bottle's glossy ribbed texture, gold accents, and delicate water droplets. Transition into a warm luxury interior with soft golden lighting, then create a spectacular golden liquid splash rising around the bottle in slow motion. Finish with the perfume bottle standing elegantly against a warm champagne-gold background. Ultra-realistic product photography, premium fragrance advertisement, dramatic lighting, fluid motion, 4K cinematic quality, refined luxury aesthetic. Keep the bottle design consistent throughout.
+```
+
+<a id="product-49"></a>
+### 244. 수천 개 병뚜껑 모자이크 에폭시 바닥 시공기
+
+작성자 [@Rajrana12476547](https://x.com/Rajrana12476547) · 24초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-49#product-49)** · [원본 게시물](https://x.com/Rajrana12476547/status/2119092317059481917)
+
+알록달록한 금속 병뚜껑 산더미를 갈퀴로 고르게 펴고 크리미한 흰색 셀프 레벨링 에폭시를 부어 매끈하게 마감하는 세로형 힐링 리노베이션 영상입니다.
+
+<a href="https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-49#product-49"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/product-49.webp" width="320" alt="수천 개 병뚜껑 모자이크 에폭시 바닥 시공기 – Seedance 2.0"></a>
+
+**프롬프트:**
+
+```text
+Vertical satisfying renovation video in a bright empty room with white walls and a sunlit window. A man in denim overalls rakes an enormous pile of thousands of colorful metal bottle caps, spreading them into a perfectly even layer covering the entire floor, with close-up shots revealing a dense mosaic of red, blue, yellow and green caps. A woman in red overalls tilts a large bucket, pouring thick creamy white self-leveling epoxy that flows smoothly across the caps and settles, leaving only the colorful tops peeking through like polka dots. A worker in a yellow hi-vis vest glides a rotary floor buffer with a vacuum hose over the cured surface, polishing it to a mirror gloss. Two men in black assemble a light wooden bed frame on the new floor, set a mattress on it, spread a crisp white duvet and arrange white pillows, then step away. Final beauty shot of the finished minimalist bedroom, glossy white floor scattered with vivid bottle cap dots, soft natural daylight, smooth camera movement, realistic textures and details, satisfying ASMR makeover timelapse style.
+```
+
+<a id="product-50"></a>
+### 245. 청록·브론즈 조약돌 에폭시 테라조 바닥 시공
+
+작성자 [@Rajrana12476547](https://x.com/Rajrana12476547) · 24초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-50#product-50)** · [원본 게시물](https://x.com/Rajrana12476547/status/2117619279042363438)
+
+청록·보라·청동빛이 감도는 매끈한 조약돌을 바닥에 고르게 깔고 우윳빛 에폭시 레진을 부어 경화시킨 뒤 반짝이게 연마하는 리노베이션 영상입니다.
+
+<a href="https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-50#product-50"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/product-50.webp" width="320" alt="청록·브론즈 조약돌 에폭시 테라조 바닥 시공 – Seedance 2.0"></a>
+
+**프롬프트:**
+
+```text
+A man in blue overalls uses a long rake to spread a large pile of smooth colorful pebbles evenly across the concrete floor of an empty sunlit room with white walls and a large window, the stones shimmering in teal, purple and bronze tones. Next, a woman in red overalls pours thick white epoxy resin from a large bucket, the milky liquid flowing and self-leveling over the pebbles until it covers the entire floor. Then a worker in a blue uniform and yellow high-visibility vest polishes the cured surface with a floor buffing machine, revealing a glossy clear finish with colorful pebbles suspended beneath like terrazzo. Finally, two men in black t-shirts carry in a low wooden bed frame, set a white mattress on it and dress the bed with crisp white bedding and pillows. The video ends with a wide shot of the finished minimalist bedroom, sunlight streaming through the window onto the mirror-like pebble epoxy floor. Smooth timelapse pacing, realistic lighting, satisfying renovation process, vertical video format.
+```
+
+<a id="product-51"></a>
+### 246. 원목 슬라이스 모자이크 에폭시 바닥 타임랩스
+
+작성자 [@Ruslanchain](https://x.com/Ruslanchain) · 24초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-51#product-51)** · [원본 게시물](https://x.com/Ruslanchain/status/2117620262606614546)
+
+파란 마스킹 테이프를 두른 방 바닥에 둥근 통나무 슬라이스를 빈틈없이 맞춰 깔고 반투명 에폭시 레진을 부어 마감하는 세로 고정 와이드 타임랩스입니다.
+
+<a href="https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-51#product-51"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/product-51.webp" width="320" alt="원목 슬라이스 모자이크 에폭시 바닥 타임랩스 – Seedance 2.0"></a>
+
+**프롬프트:**
+
+```text
+Vertical timelapse-style renovation video, fixed wide shot of a bright empty room with white walls, a large window on the right and blue painter's tape along the skirting boards. A workman in orange overalls dumps a heap of round log-slice discs onto the bare floor and rakes them out flat, arranging the wooden rounds face-up into an even mosaic pattern. Several more workers in orange overalls kneel down fitting the slices tightly together, then pour milky-clear epoxy resin from buckets and spread it with squeegees until every gap fills like liquid glass. One worker wearing ear defenders runs a floor buffing machine across the curing surface while another smooths the edges near the walls; fast-motion cuts show the wet resin self-leveling and turning glossy, locking the amber wood rings into a seamless polished floor. Smooth transition to the finished bedroom: the same room now styled with a light oak bed dressed in white linen, a bedside table with a small lamp and a framed print above the headboard, sunlight streaming through the window, the wood-slice epoxy floor gleaming with mirror-like reflections. Realistic documentary style, warm natural light, satisfying before-and-after transformation.
+```
+
+<a id="product-52"></a>
+### 247. 블루·퍼플 아크릴 보석 바닥 도포 패스트 타임랩스
+
+작성자 [@Rajrana12476547](https://x.com/Rajrana12476547) · 30초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-52#product-52)** · [원본 게시물](https://x.com/Rajrana12476547/status/2117570244390629582)
+
+화이트 벽면과 창밖 녹음이 비치는 빈방에서 파란 멜빵바지 작업자가 반짝이는 파랑·보라 아크릴 다이아몬드 보석 더미를 빠르게 펴 바르는 9:16 영상입니다.
+
+<a href="https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-52#product-52"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/product-52.webp" width="320" alt="블루·퍼플 아크릴 보석 바닥 도포 패스트 타임랩스 – Seedance 2.0"></a>
+
+**프롬프트:**
+
+```text
+Vertical 9:16 video, fast-motion timelapse style in a bright empty room with white walls, bare concrete floor and a large window with greenery outside. A man in blue overalls and a white t-shirt uses a wide rake to spread a huge pyramid-shaped pile of glossy blue and purple acrylic diamond gems across the floor, moving in fast motion with slight motion blur, then kneels to rake the gems into an even layer covering the whole floor. A woman in red overalls pours white self-leveling cement from a large bucket over the gems in smooth streams while the man spreads and arranges the gems by hand; a white bucket, spray bottle and notched trowel sit nearby, blue painter's tape lines the baseboards. She then squeegees the white compound evenly over the gems. Next, a man in a yellow high-visibility vest and ear defenders operates a heavy floor grinding machine, polishing in passes while the woman vacuums dust with a shop vacuum; the surface transforms into polished white terrazzo with blue and purple gems embedded and gleaming, and a second worker joins with a smaller polisher. Finally the workers vanish in a blur as the room furnishes itself: a low wooden platform bed with white and navy bedding, floating nightstands, warm lamps and a gray rug appear over the glowing gem terrazzo floor, ending on a serene sunlit luxury bedroom reveal. Camera holds a wide static angle throughout, realistic daylight, crisp details, satisfying renovation timelapse aesthetic.
+```
+
+<a id="product-53"></a>
+### 248. 생일 서프라이즈를 모반으로 오해한 사부의 선협 코미디
+
+작성자 [@Soranlan](https://x.com/Soranlan) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-53#product-53)** · [원본 게시물](https://x.com/Soranlan/status/2119271742443327736)
+
+생일 선물을 몰래 준비하던 두 여제자의 속삭임을 모반으로 오해해 들이닥친 사부가 진실을 알고는 모른 척 다시 해달라고 조르는 15초 선협 코미디입니다.
+
+<a href="https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-53#product-53"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/product-53.webp" width="560" alt="생일 서프라이즈를 모반으로 오해한 사부의 선협 코미디 – Seedance 2.0"></a>
+
+> 📎 이 예시는 참조 이미지나 영상을 직접 올려야 합니다.
+
+**프롬프트:**
+
+```text
+《误会寿礼》｜Seedance 2.0 Mini 中文完整提示词
+一、项目总设定
+生成一部 15秒、16:9横屏、适配 Seedance 2.0 Mini 的 电影级真人仙侠反转喜剧短片。
+
+整体风格要求：
+纯中国古风仙侠世界
+真实成年东亚演员
+古典服饰
+电影级自然光线
+真实皮肤纹理
+细腻胶片质感
+克制而富有表现力的人物表演
+喜剧语言吸收：
+经典默片中清晰的空间调度
+英式情景喜剧中克制的反应
+中国喜剧中由人物误解产生的自然幽默
+不模仿任何具体作品的镜头与台词，只借鉴其有效的喜剧机制，并转化为本片三个角色自己的故事。
+二、核心剧情
+本轮核心剧情如下：
+
+两个女剑仙偷偷准备给师父过寿。
+师父听见她们神神秘秘地说“动手”，误以为她们在密谋什么事。
+于是他提前现身质问，结果意外撞破了原本给自己的生日惊喜。
+为了不辜负两个徒弟的心意，他居然主动要求“重来一遍”，还故意装作第一次看到礼物。
+真正的喜剧反转
+平日最庄严、最有师父威严的人，
+居然为了配合徒弟的惊喜，主动演了一场 极其拙劣的戏。
+这也是本片的温暖落点：
+师父想维护的，不是自己的面子，而是两个徒弟认真为他准备惊喜的心意。
+三个人都认真对待自己当前的目标，
+不通过故意犯蠢制造笑点。
+三、人物锁定
+
+角色A｜剑仙师姐｜@图片1
+
+始终为此前确认的 同一个成年东亚女性角色。
+
+严格继承参考图中的：
+面部身份
+脸型
+五官比例
+皮肤质感
+
+身材
+发型
+服装与随身物件保持一致：
+同一套白色刺绣真丝仙侠服饰
+银色腰封
+白玉发簪
+黑色长发半挽
+同一柄银色长剑
+人物气质：
+端庄清雅
+平时习惯维持大师姐的威严
+本次生日惊喜的主要策划者
+表演要求：
+前半段认真而克制地组织惊喜
+发现师父突然出现时，原本从容的神情要出现极短暂破绽
+结尾在师父拙劣表演时，忍不住露出笑意
+角色B｜小师妹｜@图片2
+始终为此前确认的 同一个成年东亚女性角色。
+严格继承参考图中的：
+面部身份
+身材
+肤色
+发型
+
+服饰
+服装与随身物件保持一致：
+同一套青绿色古风衣裙
+深色腰带
+黑色编辫长发
+同一柄深色钢剑
+人物性格：
+灵动
+机敏
+情绪比师姐更外露
+人物职责：
+负责保管送给师父的生日礼物
+表演要求：
+前半段小心翼翼护住礼物
+中段主动揭开礼物，完成误会揭晓
+结尾对师父拙劣表演作出最直接、最自然的评价
+角色C｜师父
+一名年长东亚男性。
+花白头发整齐束起，穿着质感真实、颜色沉稳的古风长袍。
+角色设定：
+身份为两人的授业师父
+平时威严而有分寸
+实际上十分珍惜两个徒弟
+表演要求：
+前半段必须真正具有仙门长者的气度
+
+中段在意识到自己撞破惊喜后，露出意外、感动与轻微尴尬交织的反应
+结尾的喜剧效果来自他主动打破自己的威严，故意重新演一遍
+不需要夸张扮丑
+“假装惊喜”的表演要明显是 角色自己故意演得假，而不是整部片的表演风格变浮夸
+四、当前地点与空间连续性
+本轮实际上传的所有背景与地点参考图，是这部短片的 真实物理世界，而不仅仅是美术灵感。
+环境建立原则
+先根据参考图本身提取 3至6个最具辨识度的环境锚点，例如：
+实际存在的建筑关系
+地形
+通道
+平台
+植被
+水体
+标志性材质
+天气
+光照方向
+具体必须以本轮参考图真正呈现的内容为准。
+重要限制
+不能擅自继承上一轮的山门、宫殿、竹林或其他地点
+必须在本轮参考图所确定的空间内完成剧情
+选择一处真实可供三个人停留、交谈和走动的区域
+初始人物位置
+师姐与小师妹站在一处，距离较近
+师父最初位于她们身后数步之外
+师父沿着已经建立的道路自然接近
+摄影机改变机位时，三人的相对位置与行进方向必须连续
+五、核心道具
+核心道具只有一份生日礼物：
+礼物设定
+一个小型竹制托盘
+托盘表面覆盖一块红色布料
+红布下藏着 唯一一个 手工制作的寿桃形面点
+面点呈自然浅色
+顶端有少量淡红色晕染
+寿桃具有真实面食纹理
+大小合理，适合双手托举
+连续性要求
+这个道具在三个镜头中必须始终是 同一件：
+不允许复制
+不允许突然消失
+不允许改变形状
+不允许凭空出现在其他位置
+道具归属
+全片前中段始终由小师妹保管
+最后由师父双手接过
+红布在中段被揭开后，不再自动盖回
+六、环境自然动态
+本轮参考地点中实际存在的：
+风
+水体
+树木
+草地
+山雾
+云层
+倒影
+远景人物
+都可以保持符合物理规律的自然运动。
+人物的衣料与头发应随着身体运动与实际风力自然变化。
+叙事规则
+所有背景动态保持 叙事中立：
+生日惊喜由人物主动准备
+误会由师父听见对白形成
+反转由人物主动行动完成
+
+环境不得替剧情制造意外。
+七、分段叙事与镜头设计
+0–5秒｜剧情建立：一句“动手”制造误会
+镜头功能
+全景建立空间
+制造观众与师父之间的信息差
+画面要求
+以自然电影日光下的宽银幕全景开场。
+摄影机保持稳定，先让观众看清本轮参考地点的真实空间层次。
+同一个白衣剑仙师姐与同一个青衣小师妹站在画面主要位置。
+两人距离很近。
+小师妹双手小心托着一个盖有红布的竹盘，保持在腰部高度。
+师姐略微靠近她，压低声音说：
+师姐：
+“师父来了，动手。”
+小师妹极其认真地点一下头。
+她小心护住手里的竹盘，仿佛即将执行一个非常重要的计划。
+师父出场
+画面后方，同一个年长师父正沿着已经存在的道路自然走来。
+他恰好听见师姐说出的那句话。
+
+脚步忽然停住。
+原本从容的目光出现一点疑惑。
+师父先看向师姐。
+再看向小师妹。
+最后看向小师妹怀里那个神秘的红布托盘。
+
+摄影机不要急着切换。
+完整保留一个短暂的视觉停顿。
+
+叙事效果
+
+此时观众知道：
+两名女子确实在秘密筹划事情
+
+但还不知道具体是什么
+而师父则开始怀疑：
+她们是不是背着自己做了什么
+5–10秒｜误会揭晓：原来是寿礼
+镜头功能
+
+三人中景
+
+用一次明确的道具揭示完成认知反转
+画面要求
+切至清晰的三人中景。
+同一个师父从此前建立的道路走入两名女子面前。
+他没有发怒，也没有大声呵斥。
+只是保持真正师门长者的威严，沉声问：
+
+师父：
+“你们想干什么？”
+师姐和小师妹立即转头。
+小师妹略微受到惊吓。
+师姐原本端庄的表情也出现极短暂的不自然。
+两个人迅速互相看了一眼。
+随后，她们没有拔剑，也没有做任何危险动作。
+小师妹直接伸手，将托盘上唯一一块红色盖布自然揭开。
+同一个寿桃形生日面点清楚地出现在画面中。
+两名女剑仙同时露出笑容，一起说道：
+师姐、小师妹：
+“师父，生辰快乐！”
+师父的反应
+镜头保持三人关系清楚。
+师父原本严肃的表情瞬间停住。
+他低头看向寿桃。
+又抬眼看向两个笑着望向自己的徒弟。
+他终于意识到：
+两个徒弟是在偷偷给自己准备生日惊喜
+而自己刚才的质问，把惊喜提前撞破了
+师父眼神中出现一种 意外、感动与轻微尴尬交织 的反应。
+
+给这个理解过程留下一个清楚的停顿。
+背景依然自然鲜活，但完全不参与反转。
+
+10–15秒｜反转与回收：师父自己要求重来
+镜头功能
+
+人物近景
+主动重演
+真情绪与假表演的反差完成喜剧收束
+
+画面要求
+
+切至师父近景。
+
+师父突然想到一个办法。
+他轻轻抬起一只手，认真说道：
+
+师父：
+“等等，重来。”
+
+师姐和小师妹愣住。
+
+同一个师父主动转身，
+沿着刚才来时的同一条道路向后退回两步。
+稍微整理一下自己的衣袖。
+然后重新转过身体。
+这一次，他故意摆出一副 完全不知道发生了什么 的神情。
+他睁大眼睛，抬起一只手放在胸前。
+用明显刻意、却又努力想表现得自然的惊喜语气说道：
+师父：
+“哎呀！给我的？”
+这种表演必须与前半段庄严的仙门长者形成清楚反差。
+
+双女主反应
+摄影机迅速切到师姐和小师妹的双人近景。
+
+师姐努力维持自己的端庄，
+但嘴角已经开始出现轻微笑意。
+小师妹先看看师父，
+再缓慢转头看看师姐，
+最后小声说道：
+小师妹：
+“师父，太假了。”
+完整保留一个很短的尴尬停顿。
+
+师姐终于轻轻笑出来。
+
+最终情绪落点
+最后切回师父特写。
+师父脸上刚才故意制造的夸张惊喜神情，慢慢放松下来。
+取而代之的是一个真正自然、发自内心的笑容。
+他没有继续辩解。
+只是伸出双手，郑重而轻柔地接过两个徒弟准备的同一份生日礼物。
+两个徒弟也真正笑了。
+结束画面
+最后一个画面，让师父 真实的笑容 与刚才 假装惊讶的表情 形成鲜明对比。
+在这个真实而温暖的笑容上 精准切黑。
+
+八、表演要求
+三个人的表演必须有明确层次：
+
+师姐
+前半段认真筹划惊喜
+
+看到师父出现后短暂失去从容
+
+结尾在师父刻意表演时终于忍不住笑
+小师妹
+前半段认真保管礼物
+
+中段负责揭示真相
+
+结尾对师父拙劣表演作出最直接的评价
+师父
+前半段真正严肃
+
+中段突然意识到自己撞破惊喜
+结尾主动尝试补救
+
+重要原则
+最后的夸张表演必须明显是：
+“角色自己故意演得夸张”
+
+不能让整部作品都变成夸张表演风格。
+九、摄影要求
+
+摄影机保持 古典电影式稳定空间关系。
+景别功能
+全景：负责建立三个人的位置与空间关系
+
+中景：负责揭示生日礼物
+近景：负责表现师父从威严、尴尬、刻意惊讶到真正高兴的情绪变化
+
+摄影限制
+
+不使用无意义环绕
+不使用甩镜
+不使用高速推拉
+
+镜头切换必须由清楚的视线关系与人物动作驱动
+十、声音与对白
+
+所有对白采用 自然普通话。
+实际台词严格固定为：
+
+0–5秒
+师姐低声：
+“师父来了，动手。”
+5–10秒
+
+师父：
+“你们想干什么？”
+师姐、小师妹同时：
+“师父，生辰快乐！”
+10–15秒
+师父：
+“等等，重来。”
+师父再次出现时：
+“哎呀！给我的？”
+小师妹轻声：
+“师父，太假了。”
+声音要求
+不增加临时对白
+每一句台词都应有明确说话者
+口型、呼吸、语气和声音身份保持一致
+音效设计
+开头保留自然环境底噪与衣料轻响
+中段红布揭开的瞬间，加入轻微真实布料摩擦声
+师父转身重新走位时，保留自然脚步声
+最后假装惊讶前，可以出现短暂声音留白
+禁止项
+不要使用罐头笑声
+
+不使用夸张音效强迫观众理解笑点
+
+整体声音必须自然、清楚，并符合三人之间真实距离关系
+十一、人物、道具及世界连续性
+全片只出现：
+两名核心女剑仙
+一名年长师父
+人物身份全程不变。
+连续性要求
+主角
+师姐、小师妹的脸、发型、身材、服装、随身长剑及气质保持各自独立一致
+师父
+三个时间段中保持相同外貌与服装
+首次从身后接近
+随后退回原路重新表演
+整个过程必须符合真实地理空间关系
+道具
+唯一一份竹盘寿桃礼物始终由小师妹保管
+最后由师父双手接过
+红布被揭开后不再自动盖回
+世界
+人物不能瞬移
+道具不能复制
+
+建筑与地形不能突然变化
+自然光、天气与主光方向保持连续
+十二、执行约束
+严格生成完整 15秒
+16:9横屏
+
+模型：Seedance 2.0 Mini
+三个主要叙事镜头段落必须清楚：
+
+0–5秒：秘密筹划，建立误判
+5–10秒：师父质问，生日礼物揭晓
+10–15秒：师父主动重演，假惊喜与真感动形成最终反转
+叙事要求
+剧情必须在15秒内形成完整因果
+开头用一句话建立悬念
+中段用一个可见道具完成认知变化
+结尾通过师父的主动行为产生真正的喜剧反差
+总限制
+严格锁定人物、地点、道具和动作连续性
+背景持续鲜活，但不主动编剧
+不增加反派
+不增加无关路人
+不增加额外对白
+不增加第二条无关剧情
+不使用仙术特效
+不加入现代元素
+不生成任何字幕、标题、水印或解释性文字
+十三、Negative Prompt
+blurry, bad quality, low quality, low resolution, noisy, jpeg artifacts, watermark, text, error; deformed, mutated, bad anatomy, poorly drawn hands, bad composition, out of frame, disfigured; inconsistent character, changing clothes, face morphing, background shift, glitching cuts, disappearing props
+```
+
+<a id="product-54"></a>
+### 249. 휴일 몰래 검술 연습하다 들킨 사제지간 선협 코미디
+
+작성자 [@Soranlan](https://x.com/Soranlan) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-54#product-54)** · [원본 게시물](https://x.com/Soranlan/status/2117171375064719437)
+
+사부가 휴식을 선언한 날 몰래 검을 닦고 수련하던 사저와 사매가 서로를 적발한 것도 모자라 사부에게 딱 걸려 100초식 추가 훈련을 받는 15초 코미디입니다.
+
+<a href="https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-54#product-54"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/product-54.webp" width="560" alt="휴일 몰래 검술 연습하다 들킨 사제지간 선협 코미디 – Seedance 2.0"></a>
+
+> 📎 이 예시는 참조 이미지나 영상을 직접 올려야 합니다.
+
+**프롬프트:**
+
+```text
+Seedance 2.0 Mini｜《今日放假》
+
+模型：Seedance 2.0 Mini
+时长：严格 15 秒
+画幅：16:9 横屏
+类型：纯古风中国仙侠 / 反转喜剧 / 师门日常 / 双人关系戏
+结构：三个连续、清晰、具有不同喜剧功能的电影镜头
+一、整体风格与创作方向
+电影级写实质感，纯古风中国仙侠美学。
+融合以下喜剧语言：
+经典默片的精准肢体喜剧
+
+英式一本正经冷幽默
+
+港式喜剧的快速反应节奏
+
+人物行为产生的三段式反转
+
+摄影与画面质感
+
+采用：
+Arri Alexa 电影机质感
+真实皮肤纹理
+细腻胶片颗粒
+
+自然体积光
+
+真实真丝衣料运动
+
+真实头发物理运动
+喜剧导演原则
+通过：
+人物行为
+动作同步
+眼神交流
+
+短暂沉默
+
+反应速度
+
+真实空间调度
+自然产生笑点。
+人物不能被表现成笨蛋。
+两位女主都是真正剑术高强、动作漂亮、性格鲜明的年轻女剑仙。
+她们面对对方时具有强烈竞争心，但彼此关系亲近。
+二、核心剧情与喜剧机制
+
+故事核心
+
+师门宣布放假，师姐和小师妹却背着彼此偷偷练剑，谁都不肯承认自己在努力。
+
+结果：
+
+两个人同时被师父抓个正着。
+
+假期直接变成加练。
+
+喜剧冲突
+
+笑点来自一个熟悉的人性矛盾：
+
+明明大家约好休息，却又担心别人趁自己休息偷偷进步。
+
+两个人都想悄悄努力。
+
+结果互相撞见。
+
+最后谁也没讨到好处。
+
+三层反转结构
+
+第一层：放假
+
+师父明确宣布所有人休息，禁止练剑。
+
+第二层：互相抓包
+
+师姐和小师妹都偷偷回来练剑，结果撞个正着。
+
+第三层：加练惩罚
+
+两个人以为只是被对方发现，最后却被师父同时抓住。
+
+偷偷练了两招，换来加练一百招。
+
+叙事限制
+
+整个故事只围绕这一件事展开。
+
+不增加其他独立剧情。
+
+三、人物身份与核心资产锁定
+
+角色 A｜@图片1｜剑仙师姐
+
+身份与外貌
+
+同一个剑仙师姐：
+
+25–30 岁成年东亚女性
+
+五官严格继承人物参考图
+
+脸型严格继承人物参考图
+
+肤色严格继承人物参考图
+
+身材严格继承人物参考图
+
+黑色长发半挽
+
+白玉簪固定
+
+固定服装
+白色刺绣真丝仙侠服装
+银色腰封
+专属武器
+唯一一柄银色长剑。
+性格与表演
+端庄清雅
+
+表情克制
+
+平时习惯维持师姐的威严
+面对小师妹时具有竞争心
+
+喜剧表现重点
+
+平时维持威严的师姐，被小师妹发现自己偷偷练剑时，出现短暂而真实的尴尬。
+
+角色 B｜@图片2｜小师妹
+
+身份与外貌
+同一个小师妹：
+20–25 岁成年东亚女性
+面部身份严格继承人物参考图
+
+身体比例严格继承人物参考图
+
+发型严格继承人物参考图
+
+黑色编辫长发
+
+固定服装
+
+青绿色古风衣裙
+
+深色腰带
+
+专属武器
+唯一一柄深色钢剑。
+性格与表演
+灵动
+有胜负欲
+
+不愿承认自己比师姐努力得少
+
+喜剧表现重点
+原本以为自己可以偷偷练剑，发现师姐也在之后，立即产生既惊讶又不甘心的自然反应。
+
+新增配角｜年长师父
+
+全片只有同一个年长师父。
+
+人物要求
+
+外貌全程连续
+服装全程连续
+人物位置具有真实空间逻辑
+
+性格
+
+严肃
+
+一本正经
+
+有一点看透一切的幽默感
+
+表演重点
+
+师父不需要夸张表情。
+
+他的冷静与两位女主的慌张形成喜剧反差。
+四、背景与环境 DNA
+本轮新上传的所有背景、地点参考图，共同定义一个真实存在的仙侠世界。
+
+环境规划
+
+正式构图前，先理解参考图共同呈现的：
+地形结构
+建筑关系
+
+空间尺度
+
+材质
+
+植被
+
+水体
+
+云雾
+
+天气
+
+主光方向
+
+倒影
+
+空气纵深
+在符合实际地理关系的前提下，规划一个适合两个人练剑的开放空间。
+地点连续性
+三个镜头始终发生在同一个真实空间体系中。
+必须保持：
+地形关系一致
+建筑位置一致
+道路位置一致
+主光方向一致
+主要环境地标连续
+关键原则
+
+背景本身不能变成剧情机关。
+
+五、活背景与叙事中立
+
+自然环境运动
+
+自然风持续轻轻推动：
+
+衣袖
+树叶
+其他符合参考图的自然物体
+如果存在水体：
+水体持续自然流动
+
+如果存在云雾：
+
+云雾按照真实地形缓慢变化
+
+同时保持：
+
+远处植被自然运动
+
+反光连续
+
+空气层次连续
+
+环境原则
+整个环境必须：
+鲜活
+
+具有真实生命力
+
+符合物理规律
+
+同时：
+
+完全不影响人物的选择与喜剧反转。
+
+六、15 秒完整分镜结构
+
+0–5s｜第一镜头：全景｜师父宣布放假
+镜头功能
+建立规则，让观众清楚知道今天本该休息。
+
+摄影机
+
+采用宽银幕全景。
+
+略微低机位。
+充分展示本轮参考场景真实的空间纵深。
+初始人物站位
+
+师父
+
+同一个年长师父站在画面中央。
+
+师姐与小师妹
+
+同一个白衣剑仙师姐与同一个青衣小师妹并排站在师父面前。
+
+两个人：
+
+都把长剑收在剑鞘中
+
+站姿规矩
+
+神情认真
+
+师父宣布放假
+
+师父一本正经地宣布：
+
+【师父】“今日放假，谁也不许练剑！”
+
+双人第一反应
+
+两个人听见放假。
+
+眼神同时出现细微的高兴。
+
+但立即恢复恭敬。
+
+同步对白与动作
+
+两人同时抱拳：
+
+【师姐、小师妹】“是！”
+
+人物离场
+随后：
+师姐向一个方向离开
+
+小师妹向相反方向离开
+
+两人步伐从容
+
+师父也沿着画面已经建立好的道路缓慢走开。
+
+摄影机要求
+
+摄影机保持稳定。
+
+第一镜头的叙事目标
+
+必须让观众清楚知道：
+
+今天本来应该是所有人休息的日子。
+
+5–10s｜第二镜头：中景｜两个偷偷努力的人撞个正着
+
+镜头功能
+
+通过双人独立行动与同步尴尬，完成第一次喜剧反转。
+
+空间连续性
+
+切至同一个练剑空间的中景。
+
+以下内容与上一镜头严格连续：
+
+地形
+
+建筑
+光线
+空间关系
+
+第一段动作：师姐偷偷返回
+
+同一个白衣剑仙师姐悄悄返回练剑区域。
+
+她首先非常自然地观察一下周围。
+
+确认师父已经不在附近。
+
+接着拔出同一柄银色长剑。
+
+师姐剑术动作
+
+她快速完成一记极其漂亮的：
+
+转身斜斩。
+
+动作要求：
+
+身法流畅
+
+落脚稳定
+
+真丝衣袖自然甩出优雅弧线
+
+第二段动作：小师妹也偷偷返回
+
+然而，几乎同一时间。
+同一个青衣小师妹也从画面另一侧悄悄返回。
+她同样以为这里已经没有别人。
+于是拔出同一柄深色钢剑。
+
+小师妹剑术动作
+
+完成一记：
+
+干净利落的斜斩。
+
+双人剑术原则
+
+两个人的动作都很漂亮。
+
+剑锋：
+
+没有碰撞
+
+没有指向对方
+
+第一次喜剧反转：互相发现
+
+直到两人转身结束。
+
+她们突然发现：
+对方竟然也在这里。
+两个高手同时僵住。
+
+喜剧停顿
+
+保持一个：
+
+完整
+
+清楚
+
+略带尴尬
+
+的停顿。
+
+第一轮对白
+
+小师妹先开口：
+
+【小师妹】“师姐，你也偷练？”
+
+师姐立即反问：
+
+【师姐】“你不也是？”
+
+双人无声反应
+
+两个人的剑仍然保持在安全位置。
+她们先低头看看对方手里的剑。
+
+再抬眼对视。
+
+喜剧信息
+
+两个原本偷偷努力的人，突然谁也无法继续装作自己只是路过。
+
+摄影机原则
+
+摄影机保持完整的双人构图。
+
+让两个人完全同步的尴尬，自然形成笑点。
+
+10–15s｜第三镜头：近景｜放假直接变加练
+
+镜头功能
+
+通过师父重新出现、加练命令与双人同步反应，完成最终喜剧反转。
+摄影机
+摄影机从双人中景缓慢推进。
+
+师父返回的空间逻辑
+
+同一个师父原本已经沿着之前建立的道路离开。
+
+但听见两个人的练剑声后：
+
+停步
+
+转身
+
+沿同一条道路走回来
+
+师姐和小师妹完全没发现。
+
+师父突然开口
+
+直到师父在她们身后平静说道：
+
+【师父】“这么爱练？加练一百招。”
+
+双人第二次同步僵住
+
+两个人听见声音。
+
+瞬间同时僵住。
+
+随后，以几乎完全同步的动作：
+
+迅速把各自长剑重新收入剑鞘
+
+同时转身
+
+面对师父
+
+极其诚恳地抱拳
+
+同步求饶对白
+
+【师姐、小师妹】“师父，我们错了！”
+
+师父的冷幽默收束
+
+师父面不改色。
+
+【师父】“晚了。”
+
+最终极近特写
+
+两个刚才还想偷偷超过对方的女剑仙，非常缓慢地看向彼此。
+
+她们同时意识到：
+
+偷偷练了两招，换来加练一百招。
+
+最终表情
+两个人脸上出现一模一样的无奈表情。
+她们甚至不需要再说一句话。
+
+结尾
+
+在两个人无声对视的瞬间，精准切黑。
+
+七、三镜头与节奏控制
+
+固定时间结构
+
+时间景别叙事任务喜剧机制0–5s宽银幕全景建立师门放假规则一本正经的规则与隐藏期待5–10s双人中景两个人偷偷练剑，互相抓包行为镜像与同步尴尬10–15s近景推进至极近特写师父出现，宣布加练权威介入与最终反转
+
+剪辑原则
+
+全片保持三个连续镜头的主要结构。
+
+三个镜头分别完成：
+
+建立规则
+
+打破规则
+
+违规付出代价
+喜剧节奏
+第一段：平静、规矩
+第二段：突然加速、剑术漂亮、意外僵住
+
+第三段：师父冷静出现、两人迅速认错、最后无声对视
+
+停顿必须服务喜剧，不为了凑时长而刻意拖延。
+
+八、剑术动作与身体物理
+
+师姐剑术
+
+使用唯一一柄银色长剑。
+
+动作：
+
+拔剑 → 转身斜斩 → 稳定落脚 → 发现小师妹 → 停住 → 最终收剑入鞘
+
+小师妹剑术
+
+使用唯一一柄深色钢剑。
+
+动作：
+
+拔剑 → 干净斜斩 → 稳定落脚 → 发现师姐 → 停住 → 最终收剑入鞘
+
+双人剑术要求
+
+动作真实
+
+剑路清楚
+
+身法优雅
+
+物理合理
+
+衣料运动自然
+
+人物具有真正的剑术能力
+
+严格禁止
+夸张特效
+两人真正交锋
+兵器意外相撞
+无意义的兵器花活
+九、人物表演与喜剧张力
+师姐
+第一镜
+维持端庄、恭敬的师姐形象。
+听见放假时，只有细微的高兴。
+第二镜
+认真观察周围后偷偷练剑。
+剑术漂亮。
+发现小师妹时，威严出现短暂裂缝。
+但仍然下意识保持从容。
+第三镜
+听见师父声音后立即收剑认错。
+最后与小师妹对视，出现克制而明显的无奈。
+小师妹
+第一镜
+听见放假时，高兴但不失礼。
+
+第二镜
+
+偷偷回来练剑。
+
+动作同样漂亮。
+
+发现师姐时，先惊讶，再忍不住开口。
+第三镜
+听见加练命令后迅速认错。
+
+最后与师姐形成同步无奈的表情。
+
+师父
+第一镜
+严肃宣布放假。
+
+第二镜
+
+按照已经建立的道路离开。
+
+第三镜
+
+听见练剑声后自然返回。
+
+平静宣布加练。
+
+面对两人的求饶，面不改色地说：
+
+“晚了。”
+
+表演原则
+
+师父的幽默来自：
+
+他越严肃，两个人越尴尬。
+
+十、完整对白与口型同步
+
+0–5s
+
+【师父】“今日放假，谁也不许练剑！”
+【师姐、小师妹同时】“是！”
+5–10s
+【小师妹】“师姐，你也偷练？”
+【师姐】“你不也是？”
+10–15s
+
+【师父】“这么爱练？加练一百招。”
+
+【师姐、小师妹同时】“师父，我们错了！”
+【师父】“晚了。”
+对白执行要求
+全部对白使用自然普通话
+
+指定人物准确发声
+
+口型与音频同步
+
+两人齐声对白必须真正同步
+
+不增加临时解释性台词
+
+喜剧停顿
+
+必须保留：
+
+互相发现后的短暂僵住
+
+师父突然出现时的同步反应
+
+最后两个人的无声对视
+
+核心原则
+
+以人物动作、目光和喜剧停顿完成主要叙事。
+
+十一、人物、武器与场景连续性
+
+双主角
+
+必须严格保持：
+
+同一面部身份
+
+同一脸型与五官
+
+同一发型
+
+同一服装
+
+同一身材比例
+
+武器
+
+师姐
+
+唯一一柄银色长剑。
+
+小师妹
+
+唯一一柄深色钢剑。
+
+武器状态
+
+第一镜：
+
+两把剑都在剑鞘中。
+
+第二镜：
+
+两人分别拔剑练习。
+
+第三镜：
+
+两人同时将各自长剑重新收入剑鞘。
+
+师父
+
+保持：
+
+同一人物身份
+
+同一外貌
+
+同一服装
+
+连续的真实运动路线
+
+空间
+
+三个镜头必须保留：
+
+同一个环境身份
+
+同一地理关系
+
+同一建筑体系
+
+同一光线逻辑
+
+同一练剑区域
+
+严格限制
+
+人物不能凭空：
+
+出现
+
+换位
+
+瞬移
+
+十二、声音设计
+
+环境声
+
+保持符合参考环境的真实空间声音：
+
+自然风
+树叶轻响
+水流声（如参考场景存在）
+远处环境声
+真丝衣料摩擦声
+
+剑术声音
+
+两人拔剑与斜斩时：
+
+真实拔剑摩擦声
+短促清晰的剑锋破风声
+衣袖随转身抽动的声音
+
+真实落脚声
+
+喜剧声音节奏
+
+第一镜
+
+以自然环境声和人物对白为主。
+
+第二镜
+
+两人漂亮的剑术动作带来短促的破风声。
+
+互相发现后，保留足够清楚的自然停顿。
+第三镜
+师父平静开口。
+两人迅速收剑时出现自然的剑鞘摩擦声。
+最后一句：
+
+“晚了。”
+
+之后，以两个人无声对视完成收尾。
+十三、Seedance 2.0 Mini 最终执行要求
+
+基础规格
+严格完整 15 秒
+
+16:9 横屏
+
+三个明确叙事镜头
+
+核心执行重点
+
+双主角人物身份一致
+
+师父身份与运动路线连续
+
+三镜头地理空间连续
+
+剑术动作真实、优雅
+
+两人尴尬反应自然同步
+
+师父冷幽默表演克制
+
+全部普通话对白与口型准确
+环境自然鲜活且叙事中立
+严格禁止
+人物突然换脸
+
+人物突然换装
+
+人物发型变化
+
+长剑复制或归属混乱
+师父突然瞬移到身后
+背景地点突然改变
+无关仙术特效
+真正的双人兵器交锋
+
+不必要的慢动作
+
+夸张滑稽表演
+
+无意义的快速运镜
+现代元素
+字幕
+
+标题
+
+水印
+
+十四、最终验收标准
+
+必须完整呈现以下七个关键事件：
+
+师父明确宣布放假，禁止练剑。
+师姐和小师妹恭敬应答，并向相反方向离开。
+师姐偷偷返回练剑，完成漂亮的剑术动作。
+小师妹也偷偷返回，完成独立剑术动作。
+两个人互相发现，发生短暂尴尬并互相质问。
+
+师父沿原路返回，宣布加练一百招。
+
+两人同步认错，却被告知已经晚了，最后无奈对视切黑。
+
+最终喜剧落点
+两个最怕被对方偷偷超过的人，最后一起被罚加练。
+真正的笑点来自：
+她们的剑术都很厉害，心思却被师父看得一清二楚。
+
+十五、Negative Prompt
+
+blurry, bad quality, low quality, low resolution, noisy, jpeg artifacts, watermark, text, error; deformed, mutated, bad anatomy, poorly drawn hands, bad composition, out of frame, disfigured; inconsistent character, changing clothes, face morphing, background shift, glitching cuts, disappearing props
+```
+
+<a id="product-55"></a>
+### 250. 수명 30년을 바친 경지 돌파와 수련 포기의 선협 드라마
+
+작성자 [@Soranlan](https://x.com/Soranlan) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-55#product-55)** · [원본 게시물](https://x.com/Soranlan/status/2117152909758730271)
+
+하룻밤 새 세 경지를 돌파한 막내 사매가 그 대가가 수명 30년임을 깨닫고 스스로 공력을 포기하자 늘 쫓기만 하던 사저가 먼저 다가오는 15초 심리극입니다.
+
+<a href="https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-55#product-55"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/product-55.webp" width="560" alt="수명 30년을 바친 경지 돌파와 수련 포기의 선협 드라마 – Seedance 2.0"></a>
+
+> 📎 이 예시는 참조 이미지나 영상을 직접 올려야 합니다.
+
+**프롬프트:**
+
+```text
+Seedance 2.0 Mini｜《三十年阳寿》
+
+模型：Seedance 2.0 Mini
+时长：严格 15 秒
+画幅：16:9 横屏
+类型：纯古风中国仙侠 / 心理悬念 / 情感反转 / 人物关系戏
+结构：三个连续完整镜头
+一、Prompt｜整体风格与创作方向
+电影级真人写实质感，纯古风中国仙侠美学。
+整体参考：
+成熟电影的心理悬念结构
+
+武侠人物关系
+
+真实情绪表演
+
+克制的视听调度
+
+画面采用：
+
+自然体积光
+真实皮肤微细节
+高品质丝绸与金属材质
+具有空间纵深的电影摄影
+
+二、核心剧情与情感反转
+
+故事主线
+小师妹一夜连破三境，本以为终于能够追上师姐，却发现自己用三十年阳寿换来了这场飞速成长。
+她最终主动放弃修为。
+而一直被她当成追赶目标的师姐，第一次主动向她走来。
+
+真正的情绪冲突
+
+真正的情绪冲突发生在人物内部。
+
+小师妹
+
+渴望变强
+
+害怕永远追不上师姐
+
+对突然获得的强大修为感到兴奋
+
+发现代价后必须独立作出决定
+
+借命道人
+
+借命道人利用的，正是小师妹的焦虑。
+
+师姐
+师姐最终：
+没有替小师妹付出代价
+没有用长篇大道理劝她
+
+没有替她作决定
+
+她只是用一个具体动作告诉小师妹：
+
+她们之间的距离，从来不需要小师妹独自拼命缩短。
+
+三、人物与资产锁定
+
+角色 A｜@图片1｜剑仙师姐
+同一个剑仙师姐：
+25–30 岁成年东亚女性
+
+白皙柔和的椭圆脸
+
+明亮自然的深色杏眼
+
+真实细腻的皮肤
+
+黑色长发半挽
+
+白玉发簪
+
+身材高挑纤细
+
+固定服装
+白色刺绣真丝汉服
+半透明分层宽袖
+银色腰封
+玉佩
+白色布靴
+专属武器
+
+唯一一柄银色长剑。
+
+人物气质
+从容
+清醒
+内敛
+情绪通过以下方式传达：
+
+目光
+
+呼吸
+
+极微小的动作
+
+角色 B｜@图片2｜小师妹
+同一个小师妹：
+20–25 岁成年东亚女性
+
+圆润灵动的面部轮廓
+
+黑色编辫
+真实自然的年轻女性面貌
+固定服装
+
+青绿色亚麻汉服
+
+深色腰带
+
+木簪
+
+黑色布鞋
+专属武器
+唯一一柄深色钢剑。
+人物状态
+
+开始时，因为突然获得强大修为而兴奋。
+
+发现代价后明显震惊。
+随后独立作出决定。
+新增配角
+年长借命道人
+
+神情平静
+
+带有危险感
+
+利用小师妹渴望变强的心理
+
+远景宗门弟子
+
+两名远处宗门弟子作为安静的背景见证者。
+
+配角限制
+
+配角不抢夺双女主的视觉主体地位。
+
+四、核心道具｜青铜借命天平
+
+道具构成
+
+一座造型古朴的青铜借命天平。
+天平上方悬浮：
+三枚大小、材质完全一致的金色境珠。
+
+境珠设定
+
+三枚境珠对应借来的三重修为。
+
+借命关系通过以下元素表达：
+
+青铜天平
+
+三枚境珠
+
+人物身上的灵力变化
+
+视觉要求
+
+不依赖可阅读的生成文字。
+
+五、环境 DNA 与空间规划
+
+本轮新上传的全部背景与地点参考图，共同决定实际存在的物理世界。
+
+环境继承
+
+综合参考图中的：
+
+真实地形
+
+主要建筑空间关系
+尺度
+材质
+
+植被
+
+水体
+
+天气
+
+云雾
+
+光线方向
+
+色彩
+
+倒影
+
+空气纵深
+在符合原场景物理关系的位置，自然布置借命天平。
+场景硬性要求
+不要把参考背景重置成陌生的通用仙侠场景。
+活背景原则
+以下元素始终自然变化：
+风
+云雾
+水面
+远处植被
+衣料
+环境声音
+
+环境保持：
+
+鲜活
+
+完整
+
+具有真实空间生命力
+
+叙事中立
+
+环境不能：
+
+主动制造冲突
+决定人物命运
+六、15 秒完整分镜
+0–5s｜第一镜头：远景推进中景｜一夜破境，代价曝光
+镜头语言
+摄影机从略低的三分之四角度缓慢向前推进。
+
+前景道具
+
+前景是一座古老的青铜天平。
+三枚金色境珠悬浮在秤盘上方，发出柔和但不夸张的金色灵光。
+人物站位
+
+小师妹
+
+站在天平旁，眼睛里还保留着一夜连破三境的惊喜。
+
+师姐
+站在侧后方。
+
+借命道人
+
+站在天平附近，抬起眼睛。
+
+第一层反转：代价曝光
+
+借命道人语气平静得令人不安。
+
+【道人】“一夜三境，三十年阳寿。”
+
+小师妹反应
+
+小师妹的笑容瞬间消失。
+
+她没有立刻后退，而是下意识看向那三枚金色境珠。
+
+【小师妹】“你没说要拿命还！”
+
+师姐反应
+
+镜头利用一次轻微的焦点转移，让师姐骤然看向青铜天平。
+
+第一镜头结束点
+
+第一镜结束在小师妹的震惊中。
+
+导演重点
+
+开场立即揭示巨大代价
+
+不增加无意义的法术展示
+
+三枚境珠和一句话，就让观众明白所谓天才突破究竟意味着什么。
+
+5–10s｜第二镜头：中近景｜主动退境
+
+镜头语言
+
+保持同一条人物运动轴线。
+
+摄影机切到青铜天平侧面。
+
+画面同时容纳：
+
+师姐
+
+小师妹
+
+借命道人
+
+三人的上半身。
+
+师姐确认退境的可能
+
+师姐没有指责小师妹。
+她只是看着借命道人，直接问：
+
+【师姐】“能退吗？”
+
+道人轻轻点头。
+
+【道人】“退境，便还寿。”
+
+小师妹主动决定
+
+小师妹看了一眼自己已经拥有的三枚境珠。
+
+此时不安排师姐帮她做决定。
+
+小师妹自己伸出手，将三枚境珠从悬浮位置取下，依次放回天平的秤盘。
+
+【小师妹】“退。”
+修为归还的物理与视觉过程
+三枚境珠表面的金色光芒向内收束。
+
+小师妹身上原本强盛的修为灵光随之回流。
+
+她主动失去刚刚获得的三重境界。
+
+借命关系解除
+
+借出的修为全部归还
+
+三十年阳寿债务随之解除
+
+人物连续性
+
+人物没有突然：
+
+衰老
+
+变形
+
+换装
+
+导演重点
+
+这段戏的力量来自一个主动选择。
+
+小师妹没有：
+
+在师姐命令下退境
+
+等到别人替她承担代价
+
+她自己拿起境珠，也自己把境珠放回去。
+
+镜头以：
+
+真实的手部动作
+
+清楚的灵力回流
+
+表现这一过程。
+
+10–15s｜第三镜头：近景推进人物特写｜真正的距离
+开场状态
+
+三枚境珠已经重新安静地躺在青铜秤盘里。
+
+借命道人看着修为退回原境的小师妹。
+
+道人最后一次试图动摇她
+【道人】“那你怎么追上她？”
+小师妹的真实恐惧
+
+小师妹看向白衣师姐。
+
+她握着剑鞘的手指微微收紧。
+
+【小师妹】“我……”
+
+声音停住。
+
+她确实害怕。
+她曾经以为：
+
+只有追上师姐的修为，才有资格一直站在对方身边。
+
+真正的情感反转：师姐主动走近
+
+就在这时，师姐没有继续站在原处。
+她主动朝小师妹走近。
+
+【师姐】“
+？”
+
+摄影机运动
+
+摄影机轻微跟随师姐移动。
+
+她最终停在小师妹身边，与小师妹站在同一条水平线上。
+
+【师姐】“我就在这儿。”
+
+小师妹最终反应
+
+小师妹缓缓抬头。
+
+情绪变化依次发生：
+
+意外
+
+释然
+
+很轻、自然的笑容
+
+表演限制
+
+没有：
+
+拥抱
+
+落泪
+
+夸张宣言
+
+结尾状态
+
+青铜天平恢复平静。
+
+借命道人没有再开口。
+
+最后画面停留在：
+
+两个人并肩站立的状态。
+
+七、最终情绪落点
+
+小师妹失去了借来的三重境界。
+
+她真正想追上的人，却主动来到她身边。
+
+结果必须真实保留
+
+故事结束后：
+
+修为没有突然恢复
+
+借命道人没有送出隐藏奖励
+
+三十年阳寿债务已经解除
+
+两个人的关系通过真实行动发生变化
+一切选择的代价和结果都真实保留。
+八、Seedance 2.0 Mini 执行约束
+
+视频规格
+
+严格 15 秒
+
+16:9 横屏
+三个连续完整镜头
+镜头结构
+
+时间景别叙事功能0–5s远景推进中景一夜破境，代价曝光5–10s中近景小师妹主动退境10–15s近景推进人物特写师姐主动走近，关系反转
+
+剪辑限制
+
+不增加第四镜头
+
+不额外插入闪回
+
+不额外插入蒙太奇
+
+九、对白与口型同步
+
+原生普通话对白。
+
+人物口型、呼吸与发声精准同步。
+
+严格使用原文指定对白，不增加旁白或临时台词。
+
+0–5s
+
+【道人】“一夜三境，三十年阳寿。”
+
+【小师妹】“你没说要拿命还！”
+
+5–10s
+【师姐】“能退吗？”
+【道人】“退境，便还寿。”
+【小师妹】“退。”
+
+10–15s
+
+【道人】“那你怎么追上她？”
+
+【小师妹】“我……”
+
+【师姐】“谁说非得你追？”
+
+【师姐】“我就在这儿。”
+对白节奏要求
+对白之间保留真实但简短的反应时间
+
+避免拖慢后两镜的动作
+人物口型与指定说话人严格对应
+不增加画外解释性旁白
+十、道具与动作物理连续性
+三枚境珠
+三枚境珠始终是同样的三枚。
+保持：
+数量一致
+大小一致
+材质一致
+金色光芒变化具有连续性
+境珠运动链
+必须按照以下因果顺序发生：
+三枚境珠悬浮 → 小师妹取珠 → 依次放回秤盘 → 灵力回收 → 修为退回 → 阳寿债务解除
+手部动作
+所有取珠、放珠、灵力回收动作保持明确因果顺序。
+
+人物空间关系
+
+人物不突然位移
+不改变相对站位
+师姐最后主动走向小师妹
+
+小师妹不再次追向师姐
+
+十一、视觉连续性
+
+严格保持 @图片1、@图片2 的：
+
+脸
+
+发型
+
+年龄感
+
+服装
+
+身材
+
+长剑
+
+人物气质
+
+核心场景道具
+
+以下资产全程一致：
+
+青铜借命天平
+
+三枚金色境珠
+
+场景空间关系
+
+古风要求
+
+保持真实古风质感。
+
+不出现：
+
+现代器物
+现代文字
+现代服装
+十二、人物微表演要求
+
+小师妹的完整情绪链
+
+必须经历：
+
+惊喜 → 震惊 → 犹豫 → 决断 → 害怕 → 释然
+
+第一镜头
+
+惊喜突然被巨大代价击碎。
+
+第二镜头
+在真实犹豫之后，主动退回修为。
+第三镜头
+即使已经作出选择，仍然害怕自己永远追不上师姐。
+
+最终因为师姐主动走近而释然。
+
+师姐的表演
+
+师姐的情绪始终克制。
+
+最后通过：
+
+主动走近小师妹
+
+完成关系表达。
+
+严格避免
+夸张眼泪
+慢动作
+大幅度表情
+
+用夸张表现代替人物真实心理
+
+十三、声音设计
+
+对白
+
+原生普通话
+口型精准同步
+呼吸与发声自然
+环境与道具音效
+以以下声音为主：
+环境空间声
+青铜天平的轻微金属共鸣
+
+境珠归位的细响
+
+灵力回流声
+
+人物脚步
+丝绸摩擦声
+配乐
+
+背景音乐保持低调。
+
+不能淹没对白。
+
+十四、最终生成原则
+
+让观众：
+在前三秒看懂代价
+在第十秒看懂人物选择
+
+在最后三秒意识到这段关系真正的反转
+
+所有设计服从 15 秒实际可表演的时长。
+
+不因为提示词详细而额外增加画面事件。
+
+十五、Negative Prompt
+
+blurry, bad quality, low quality, low resolution, noisy, jpeg artifacts, watermark, text, error; deformed, mutated, bad anatomy, poorly drawn hands, bad composition, out of frame, disfigured; inconsistent character, changing clothes, face morphing, background shift, glitching cuts, disappearing props
+```
+
+<a id="product-56"></a>
+### 251. 사매를 기억하기 위해 승천을 베어버리는 선협 반전극
+
+작성자 [@Soranlan](https://x.com/Soranlan) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-56#product-56)** · [원본 게시물](https://x.com/Soranlan/status/2117159952251040147)
+
+신선 승천의 대가로 속세의 기억을 잃고 소중한 사매를 잊어버린 사저가 찰나의 자각 끝에 스스로 승천의 길을 끊어버리는 15초 선협 감정극입니다.
+
+<a href="https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-56#product-56"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/product-56.webp" width="560" alt="사매를 기억하기 위해 승천을 베어버리는 선협 반전극 – Seedance 2.0"></a>
+
+> 📎 이 예시는 참조 이미지나 영상을 직접 올려야 합니다.
+
+**프롬프트:**
+
+```text
+Seedance 2.0 Mini｜《再认识一次》
+
+模型：Seedance 2.0 Mini
+时长：严格 15 秒
+画幅：16:9 横屏
+类型：纯古风中国仙侠 / 情感反转 / 心理悬念 / 人物关系戏
+结构：三个连续、清晰、具有不同叙事功能的电影镜头
+一、整体风格与创作方向
+电影级超写实国风仙侠短片。
+以以下元素构建一场带有奇诡色彩的情感反转：
+恢宏但真实的仙侠世界
+
+克制的人物表演
+
+强烈的关系反差
+
+精确的镜头语言
+
+摄影与画面质感
+
+采用：
+Arri Alexa 电影机质感
+真实人物皮肤
+细腻的丝绸材质
+
+自然体积光
+
+空气透视
+
+真实空间纵深
+二、核心剧情与情感反转
+故事核心
+一个人终于获得长生，却在登仙的瞬间，忘记了自己最不想忘记的人。
+剑仙师姐即将飞升。
+天庭使者带来飞升仙诏。
+
+代价是：
+
+斩断所有凡尘记忆。
+
+当仙诏生效，师姐真的忘记了小师妹。
+
+然而，她最终主动斩断飞升契约。
+
+真正的反转
+
+师姐没有恢复记忆。
+
+她只是重新选择了眼前这个人。
+
+最终情绪落点
+
+“没有。再认识一次。”
+
+这句台词不提前出现，只在最后一次近景中自然落下。
+
+叙事原则
+
+整段以人物关系推动故事。
+
+不依靠：
+
+大规模仙术
+
+长篇解释
+
+背景突变
+
+三、人物身份与核心资产锁定
+
+角色 A｜@图片1｜剑仙师姐
+
+人物身份
+
+同一个成年东亚女性，25–30 岁。
+严格继承参考图中的人物身份和面部特征。
+固定外貌
+
+白皙自然的椭圆脸
+
+深色杏眼
+
+黑色长发半挽
+
+白玉簪固定
+
+高挑纤细的身材
+
+固定服装
+
+白色刺绣真丝汉服
+
+半透明分层宽袖
+银色腰封
+玉佩
+白色布靴
+专属武器
+
+唯一一柄银色长剑。
+
+资产连续性
+以下内容必须全程一致：
+人脸
+发型
+身形
+
+服装
+
+银剑
+
+玉佩
+
+角色 B｜@图片2｜小师妹
+
+人物身份
+同一个成年东亚女性，20–25 岁。
+严格继承参考图中的人物身份和面部特征。
+固定外貌
+圆润明媚的脸
+黑色编辫长发
+
+身形娇小
+
+固定服装
+
+青绿色亚麻汉服
+
+深色腰带
+
+木簪
+
+黑色布鞋
+
+专属武器
+唯一一柄深色钢剑。
+本段动作限制
+
+小师妹不需要在本片拔剑。
+
+四、新增配角
+天庭使者
+一名神态庄重的成年古风使者。
+服装
+
+低调华贵的浅金色礼服。
+
+核心道具
+
+手中持有一卷金色丝绸仙诏。
+
+表演要求
+
+他的威严来自：
+
+稳定的姿态
+
+冷静的声音
+
+不需要夸张的仙气特效。
+
+年长师父
+
+位于后方，目睹两名弟子的选择。
+
+宗门弟子
+
+两名宗门弟子位于更远处，作为环境中的自然见证者。
+
+配角共同限制
+
+三类配角都不能抢占主角表演空间。
+
+五、背景与环境 DNA
+本轮上传的所有背景和地点参考图，共同定义实际存在的物理世界。
+
+环境规划
+
+根据参考图建立统一空间逻辑。
+
+必须保留：
+
+地形身份
+
+建筑布局
+
+材质年代
+
+植被
+
+水体
+
+天气
+
+云层
+
+主光方向
+
+反射关系
+
+整体色彩
+
+空气纵深
+
+摄影机与空间变化
+
+允许重新寻找合适的：
+机位
+景深
+人物站位
+不必让每个镜头同时展示全部地标。
+但重要建筑、自然地形和光线方向必须在空间上连续。
+活背景原则
+背景持续自然鲜活。
+自然动态
+风推动树叶
+云雾自然流动
+
+发丝随风运动
+
+衣袖自然摆动
+
+水体与倒影保持真实运动
+远景人物可以有自然活动
+环境叙事中立
+
+背景只承担真实世界的存在感。
+
+不承担推动剧情的功能。
+
+唯一超自然剧情因素
+
+本片唯一直接影响剧情的超自然因素，是天庭仙诏。
+
+六、15 秒完整三镜头结构
+
+0–5s｜第一镜：飞升的代价
+
+景别
+全景
+运镜
+摄影机沿仪式空间缓慢向前推进。
+开场状态
+开场直接进入飞升仪式。
+
+剑仙师姐与小师妹并肩站立。
+
+天庭使者位于两人前方，手中展开一卷古旧而华贵的金色丝绸仙诏。
+
+远处可以看见师父和几名弟子。
+
+第一个剧情节点：宣告代价
+
+使者庄严宣告：
+
+【使者】“接诏，便忘前尘。”
+
+师姐的反应
+
+师姐听见之后，没有表现出恐惧。
+
+她侧头看向小师妹。
+
+目光温柔，带着两人长期相处才有的熟悉感。
+
+【师姐】“阿宁，等我。”
+
+第二个剧情节点：主动接诏
+
+随后，师姐主动伸出右手，接受仙诏。
+
+仙诏边缘缓缓浮现一条极细的金色光丝。
+
+光丝自然延伸，附着在师姐手腕上。
+
+这一刻，仙诏开始生效。
+
+第三个剧情节点：记忆消失
+
+不要表现得像被雷击中，或者被法术强行控制。
+
+师姐只是出现极其短暂的神情空白。
+
+她看着小师妹的眼神，突然失去了熟悉的温度。
+
+镜头结束
+
+镜头切向小师妹察觉异常的眼睛。
+
+第一镜导演重点
+
+通过同一个人物的眼神变化，表现从熟悉到陌生的突然断裂。
+
+不需要夸张仙术特效。
+
+5–10s｜第二镜：她真的忘了
+
+景别
+
+中近景
+
+运镜
+
+轻微横向跟移，让人物表情和金色光丝保持清晰。
+
+连续性要求
+
+始终保持：
+
+同一个空间
+
+同一卷仙诏
+
+同一条金色光丝
+
+同一个剑仙师姐
+
+第一个剧情节点：彻底陌生
+
+师姐缓慢转头看向小师妹。
+
+她的表情没有恶意，也没有入魔般的凶狠。
+
+只是完全陌生。
+
+仿佛眼前站着一个从来不认识的路人。
+
+师姐轻声问：
+
+【师姐】“姑娘，你是谁？”
+
+小师妹的真实反应
+
+小师妹瞬间怔住。
+
+她原本想说话。
+
+但嘴唇微微张开之后，却什么都没有说出来。
+
+这种突然的陌生感，要比直接哭泣更有冲击力。
+
+第二个剧情节点：使者催促
+
+使者在旁边平静说道：
+
+【使者】“凡缘已断，请登仙途。”
+第三个剧情节点：习惯性的接触
+小师妹看向师姐。
+她本能地伸手，轻轻托住师姐仍有细微颤抖的握剑手腕。
+
+这是两人长期相处形成的自然习惯。
+
+师姐的身体反应
+
+师姐明明已经不认识她，却没有排斥这次接触。
+
+她下意识地放松手腕，任由小师妹扶住。
+
+短暂停顿。
+
+第四个剧情节点：发现仙契
+
+师姐的目光从小师妹的手，慢慢移向自己手腕上仍然连接仙诏的金色光丝。
+
+她意识到：
+
+眼前这个陌生人，似乎曾经与自己有着极深的关系。
+
+她作出了一个选择。
+
+镜头结束
+
+镜头切入她握剑的手。
+
+第二镜导演重点
+
+通过以下三个动作完成心理变化：
+
+师姐看小师妹时完全陌生。
+
+小师妹托住她的手腕，师姐却本能地放松。
+
+师姐发现连接仙诏的金色光丝。
+
+不安排记忆闪回。
+
+不让师姐突然恢复熟悉的目光。
+
+10–15s｜第三镜：再认识一次
+
+景别
+
+人物近景，最终收束到双手特写。
+
+第一个剧情节点：主动斩断仙契
+
+师姐缓慢地从小师妹手中抽回手腕。
+
+她没有走向天庭使者。
+
+而是用自己的右手拔出银色长剑。
+
+使者原本以为她准备完成飞升。
+
+但下一瞬间，师姐将银剑锋刃转向连接自己手腕的金色光丝。
+
+关键动作
+
+一次干净、精准的斩击。
+
+光丝瞬间断开。
+
+金色细光自然消散。
+
+仙诏原本散发的微弱辉光，也随之熄灭。
+
+视听处理
+
+不要：
+
+大爆炸
+
+雷霆万钧
+
+夸张的仙术冲击
+只需要：
+一个清楚的切断动作，以及随之而来的安静。
+
+第二个剧情节点：小师妹以为记忆恢复
+
+小师妹看着师姐。
+
+眼里重新出现一点希望。
+
+她轻声问：
+
+【小师妹】“你想起来了？”
+
+停顿
+
+完整留出一个自然的停顿。
+
+第三个剧情节点：真正的反转
+
+师姐看着她。
+
+没有奇迹般突然恢复全部记忆。
+
+她只是平静地回答：
+
+【师姐】“没有。”
+
+小师妹的目光微微暗下去。
+
+就在她以为一切已经结束时，师姐缓缓放低自己的长剑。
+
+向她伸出空着的左手。
+
+声音很轻：
+
+【师姐】“再认识一次。”
+
+第四个剧情节点：重新握手
+
+小师妹怔住。
+
+随后，她终于缓慢地把自己的手放进师姐掌心。
+
+表演限制
+
+没有：
+扑过去拥抱
+夸张哭泣
+
+只有两只手自然握在一起。
+
+背景人物状态
+
+后方浅景深中，天庭使者仍然站在原地。
+
+年长师父缓缓垂下目光。
+
+最终画面
+
+镜头停留在：
+
+两只自然握在一起的手。
+
+断开的金色光丝，正在身后的空气中慢慢消散。
+
+最终情绪落点
+
+师姐已经失去了过去的记忆。
+
+但她亲手选择了新的开始。
+
+七、Seedance 2.0 Mini 统一执行要求
+
+视频规格
+
+严格 15 秒
+
+16:9 横屏
+
+三个明确镜头
+
+三段叙事结构
+
+时间景别核心事件0–5s全景飞升仪式，仙诏生效，记忆开始消失5–10s中近景师姐彻底忘记小师妹，情感关系发生断裂10–15s近景至双手特写师姐主动斩断仙契，在没有恢复记忆的情况下重新选择她
+
+八、完整对白与口型同步
+
+对白规则
+
+原生同步普通话
+
+精准匹配人物口型
+
+严格保持指定人物说话
+
+不增加临时解释性台词
+
+不增加画外旁白
+
+0–5s
+
+【使者】“接诏，便忘前尘。”
+
+【师姐】“阿宁，等我。”
+5–10s
+
+【师姐】“姑娘，你是谁？”
+
+【使者】“凡缘已断，请登仙途。”
+
+10–15s
+
+【小师妹】“你想起来了？”
+
+【师姐】“没有。再认识一次。”
+
+最后一句的表演节奏
+
+“没有。再认识一次。”
+
+中间允许一次自然停顿。
+
+必须让：
+
+“没有”表达记忆确实没有恢复
+
+停顿保留小师妹的失落反应
+
+“再认识一次”完成真正的情感反转
+
+时间限制
+
+最后一句不能人为拉长对白，占用其余动作时间。
+
+九、四层连续性硬约束
+
+1. 人物连续性
+
+两名主角以下内容必须全程一致：
+面部身份
+发型
+
+服装
+身形
+武器
+特别要求
+师姐失忆前后必须保持同一张脸。
+只通过目光和神情的微小变化，区别记忆状态。
+2. 道具连续性
+必须始终是：
+同一卷金色丝绸仙诏
+同一条金色光丝
+同一柄银剑
+仙契状态变化
+仙诏生效 → 光丝连接手腕 → 师姐拔剑 → 光丝被切断 → 光丝自然消散
+光丝被切断之后，不能再次出现完整连接状态。
+3. 动作连续性
+师姐必须按照以下因果顺序完成动作：
+
+主动接诏
+
+失去记忆
+
+观察小师妹与光丝
+
+拔剑
+切断光丝
+向小师妹伸手
+所有动作具有明确前后因果。
+4. 情绪连续性
+
+人物情绪依次经历：
+
+熟悉与期待 → 突然陌生 → 难以接受 → 重新选择 → 克制的释然
+
+不允许人物情绪无因跳变。
+
+十、仙契视觉与超自然效果
+
+金色光丝
+
+金色光丝必须：
+
+细腻
+
+真实
+
+不遮挡人物面部
+
+与同一卷仙诏保持连续连接
+
+与师姐手腕保持正确空间关系
+
+切断效果
+
+剑锋切断光丝之后：
+
+光丝断开
+金色细光自然消散
+仙诏原有辉光随之熄灭
+
+视觉限制
+
+不添加：
+
+大规模光爆
+
+雷电
+
+夸张法术冲击
+
+无关仙术特效
+
+十一、人物微表演
+师姐
+失忆前
+目光温柔
+对小师妹自然熟悉
+
+神情从容
+
+失忆后
+
+没有恶意
+
+没有魔化
+
+目光真正陌生
+
+不排斥小师妹的自然接触
+
+最终决定
+主动斩断仙契
+不恢复记忆
+
+平静地重新选择眼前的小师妹
+
+小师妹
+
+第一镜
+
+对师姐飞升抱有期待。
+
+第二镜
+
+从困惑转为难以接受。
+
+嘴唇微微张开，却说不出话。
+第三镜
+因仙契断裂重新产生希望
+听到“没有”之后短暂失落
+听到“再认识一次”之后重新理解师姐的选择
+最终主动把手放进师姐掌心
+
+表演原则
+
+通过微表情、眼神、呼吸与手部动作表达。
+
+不通过夸张哭泣或拥抱制造情绪高潮。
+
+十二、摄影与环境连续性
+
+摄影
+
+三个镜头保持明确功能：
+
+第一镜
+
+建立飞升仪式与记忆断裂。
+
+第二镜
+
+通过中近景观察人物情绪及金色光丝。
+
+第三镜
+通过近景与双手特写完成主动选择。
+环境
+环境持续自然鲜活。
+包括：
+
+自然风
+
+树叶
+
+云雾
+发丝
+衣袖
+
+水体
+
+倒影
+
+远景人物活动
+环境不主动影响剧情。
+十三、声音设计
+对白
+
+普通话原生同步。
+
+要求：
+
+中文口型准确
+
+人物声音清楚
+
+真实呼吸感
+对白自然
+背景音乐
+
+配乐以极轻的仙侠氛围为底色。
+
+在：
+“姑娘，你是谁？”
+之后明显降低。
+仙契断裂
+
+仙契断裂的一瞬间，只保留：
+
+一声轻微而清晰的金属破空声
+光丝断裂声
+最后一句
+
+“再认识一次。”
+
+必须：
+
+清楚
+
+干净
+
+有真实呼吸感
+
+十四、严格禁止
+
+不增加拥抱
+
+不增加哭喊
+
+不增加旁白
+不增加闪回
+不增加现代元素
+不增加额外人物
+
+不生成字幕
+
+不进行大规模仙术展示
+
+不让环境主动推动剧情
+
+不改变人物面部身份
+
+不改变人物服装和武器
+
+不让断开的光丝重新连接
+
+不让师姐突然恢复记忆
+
+十五、最终生成原则
+
+必须让观众清楚看到：
+
+师姐主动接受飞升仙诏。
+
+仙诏真的夺走了她对小师妹的记忆。
+
+小师妹的习惯性接触，让师姐察觉两人曾有深刻关系。
+
+师姐主动斩断仙契。
+
+斩断仙契没有恢复已经失去的记忆。
+
+师姐依然主动选择重新认识小师妹。
+
+两个人最终自然握手。
+
+最终情绪要求
+即使记忆消失，两个人依然可以重新建立关系。
+所有剧情、动作、对白和情绪转折，严格服从 Seedance 2.0 Mini 的 15 秒完整时长。
+十六、Negative Prompt
+blurry, bad quality, low quality, low resolution, noisy, jpeg artifacts, watermark, text, error; deformed, mutated, bad anatomy, poorly drawn hands, bad composition, out of frame, disfigured; inconsistent character, changing clothes, face morphing, background shift, glitching cuts, disappearing props
 ```
 
 [← README로 돌아가기](../README_ko.md)

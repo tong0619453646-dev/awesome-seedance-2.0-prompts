@@ -3,7 +3,7 @@
 <a href="https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-seedance-2.0-prompts"><img src="../assets/banner.jpg" alt="Awesome Seedance 2.0 プロンプト集" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-215_cases-111111)](../README_ja.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-277_cases-111111)](../README_ja.md#menu)
 [![Try Seedance 2.0 on APIKO](https://img.shields.io/badge/Try_Seedance_2.0-on_APIKO-4F46E5)](https://apiko.app/ja/models/seedance-2.0?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.0-prompts&utm_content=model_try)
 [![Seedance 2.0 API docs](https://img.shields.io/badge/Seedance_2.0-API_docs-111111)](https://apiko.app/ja/docs/api-manual/video-series/seedance/seedance-2.0?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.0-prompts&utm_content=docs)
 
@@ -17,7 +17,7 @@
 
 # 🧸 アニメーション · Awesome Seedance 2.0 プロンプト集
 
-[← README に戻る](../README_ja.md) · このページには 39 件掲載しています。プロンプトは翻訳せず原文のままです。
+[← README に戻る](../README_ja.md) · このページには 44 件掲載しています。プロンプトは翻訳せず原文のままです。
 
 > アニメ、3D カートゥーン、クレイアニメ、水墨画、手描きのストップモーション。
 
@@ -60,9 +60,14 @@
 - [空中バトルと下部16分割カメラワーク解説](#animation-37)
 - [ポテトチップスがロゴ形に積まれて弾けるコマ撮り](#animation-38)
 - [砂漠の前哨基地で緑のプラズマ剣が舞うバトル](#animation-39)
+- [月夜の霧森で放つ実写VFX・水の呼吸](#animation-40)
+- [荒廃した戦場に立つ白ウサギのサムライ戦士](#animation-41)
+- [薄暮の闇森で松明を掲げ狼の群れから少女を守る3Dアニメ](#animation-42)
+- [雨の木造古村を歩む編み笠サムライ（縦型9:16 3D）](#animation-43)
+- [陽光の部屋でレゴを組み立てる少年の3Dタイムラプスアニメ](#animation-44)
 
 <a id="animation-01"></a>
-### 80. メカを操縦してタコと戦うカワウソ
+### 118. メカを操縦してタコと戦うカワウソ
 
 作成者 [@emollick](https://x.com/emollick) · 15 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-01#animation-01)** · [元の投稿](https://x.com/emollick/status/2021412306291392535)
 
@@ -75,7 +80,7 @@ An anime where an otter goes into a large mech, with lots of quick shots of mech
 ```
 
 <a id="animation-02"></a>
-### 81. 1つのプロンプトで10種類のアニメ表現
+### 119. 1つのプロンプトで10種類のアニメ表現
 
 作成者 [@Framer_X](https://x.com/Framer_X) · 10 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-02#animation-02)** · [元の投稿](https://x.com/Framer_X/status/2028144981631029408)
 
@@ -92,7 +97,7 @@ Seedance 2.0 nails style consistency.
 ```
 
 <a id="animation-03"></a>
-### 82. 果物をめぐって争うビーバーとゴリラ
+### 120. 果物をめぐって争うビーバーとゴリラ
 
 作成者 [@Zarnab_with_Ai](https://x.com/Zarnab_with_Ai) · 53 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-03#animation-03)** · [元の投稿](https://x.com/Zarnab_with_Ai/status/2105256819623129130)
 
@@ -141,7 +146,7 @@ Use cinematic establishing shots, extreme close-ups, medium shots, tracking shot
 ```
 
 <a id="animation-04"></a>
-### 83. カールしたお団子ヘアがほどける
+### 121. カールしたお団子ヘアがほどける
 
 作成者 [@soulful__ai](https://x.com/soulful__ai) · 15 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-04#animation-04)** · [元の投稿](https://x.com/soulful__ai/status/2100050884835332169)
 
@@ -201,7 +206,7 @@ No text, subtitles, logos, watermark, extra characters, or changes to her appear
 ```
 
 <a id="animation-05"></a>
-### 84. 2D アニメで描く2人の子どもと凧
+### 122. 2D アニメで描く2人の子どもと凧
 
 作成者 [@Lianaalane](https://x.com/Lianaalane) · 16 秒 · 2:3 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-05#animation-05)** · [元の投稿](https://x.com/Lianaalane/status/2089563357074559014)
 
@@ -214,7 +219,7 @@ Create a cute cinematic 14-second 2D anime-style video featuring two completely 
 ```
 
 <a id="animation-06"></a>
-### 85. モーショングラフィックスのキャラクター登場
+### 123. モーショングラフィックスのキャラクター登場
 
 作成者 [@ChillaiKalan__](https://x.com/ChillaiKalan__) · 30 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-06#animation-06)** · [元の投稿](https://x.com/ChillaiKalan__/status/2095005119134020059)
 
@@ -263,7 +268,7 @@ Premium AAA quality, anime-inspired cinematic rendering, stylish and explosive, 
 ```
 
 <a id="animation-07"></a>
-### 86. 目隠しのヒロインがネオン街へ跳ぶ
+### 124. 目隠しのヒロインがネオン街へ跳ぶ
 
 作成者 [@laviniavelle](https://x.com/laviniavelle) · 18 秒 · 9:16 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-07#animation-07)** · [元の投稿](https://x.com/laviniavelle/status/2092793943599755621)
 
@@ -276,7 +281,7 @@ A cinematic 3D anime action sequence featuring a blindfolded woman with long pas
 ```
 
 <a id="animation-08"></a>
-### 87. 少女と白い狼が魔法の地を旅する
+### 125. 少女と白い狼が魔法の地を旅する
 
 作成者 [@ayzalnooor24521](https://x.com/ayzalnooor24521) · 30 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-08#animation-08)** · [元の投稿](https://x.com/ayzalnooor24521/status/2100036712873488488)
 
@@ -289,7 +294,7 @@ Created a 30-second cinematic 3D animated video in a premium fantasy-adventure s
 ```
 
 <a id="animation-09"></a>
-### 88. 銀髪のライダーがネオンのハイウェイを逃走
+### 126. 銀髪のライダーがネオンのハイウェイを逃走
 
 作成者 [@Zyrellix](https://x.com/Zyrellix) · 30 秒 · 9:16 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-09#animation-09)** · [元の投稿](https://x.com/Zyrellix/status/2093340253755232681)
 
@@ -302,7 +307,7 @@ High-octane 3D animated cinematic action scene. A young female protagonist with 
 ```
 
 <a id="animation-10"></a>
-### 89. 手描きの癒やし料理：焼き鳥
+### 127. 手描きの癒やし料理：焼き鳥
 
 作成者 [@AiwithLariab](https://x.com/AiwithLariab) · 11 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-10#animation-10)** · [元の投稿](https://x.com/AiwithLariab/status/2088848553863233935)
 
@@ -315,7 +320,7 @@ A cozy Studio Ghibli-inspired cinematic cooking animation showing a delicious gr
 ```
 
 <a id="animation-11"></a>
-### 90. 潮だまりでぎこちなく踊る石像
+### 128. 潮だまりでぎこちなく踊る石像
 
 作成者 [@arsalannazir07](https://x.com/arsalannazir07) · 21 秒 · 9:16 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-11#animation-11)** · [元の投稿](https://x.com/arsalannazir07/status/2096791786807275583)
 
@@ -344,7 +349,7 @@ Negative prompt: cartoon, plastic-looking stones, exaggerated facial features, s
 ```
 
 <a id="animation-12"></a>
-### 91. 蝶を追いかける2人のカートゥーンキャラクター
+### 129. 蝶を追いかける2人のカートゥーンキャラクター
 
 作成者 [@ayzalnooor24521](https://x.com/ayzalnooor24521) · 15 秒 · 3:2 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-12#animation-12)** · [元の投稿](https://x.com/ayzalnooor24521/status/2089559741718548578)
 
@@ -359,7 +364,7 @@ Create a cute cinematic 14-second 3D cartoon using the two reference characters,
 ```
 
 <a id="animation-13"></a>
-### 92. 雨の街での魔法少女バトル
+### 130. 雨の街での魔法少女バトル
 
 作成者 [@haruuraeadss](https://x.com/haruuraeadss) · 8 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-13#animation-13)** · [元の投稿](https://x.com/haruuraeadss/status/2080976327231107259)
 
@@ -397,7 +402,7 @@ https://github.com/user-attachments/assets/781372e6-14b1-4faf-b0ef-5e9e8b3585f2
 ```
 
 <a id="animation-14"></a>
-### 93. ふわふわの白猫のやさしいアニメの朝
+### 131. ふわふわの白猫のやさしいアニメの朝
 
 作成者 [@ayzalnooor24521](https://x.com/ayzalnooor24521) · 25 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-14#animation-14)** · [元の投稿](https://x.com/ayzalnooor24521/status/2096085776735912274)
 
@@ -410,7 +415,7 @@ Created a video in soft anime style of a fluffy white cat with big sparkling tea
 ```
 
 <a id="animation-15"></a>
-### 94. 手描きアニメで作る麻婆豆腐
+### 132. 手描きアニメで作る麻婆豆腐
 
 作成者 [@ozuozuai99](https://x.com/ozuozuai99) · 15 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-15#animation-15)** · [元の投稿](https://x.com/ozuozuai99/status/2078854293818622124)
 
@@ -447,7 +452,7 @@ https://github.com/user-attachments/assets/93b16300-bd28-43e5-8faf-94b4ec558f7f
 ```
 
 <a id="animation-16"></a>
-### 95. カップケーキを焼く 3D カートゥーンの少女
+### 133. カップケーキを焼く 3D カートゥーンの少女
 
 作成者 [@HaniaAi12](https://x.com/HaniaAi12) · 10 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-16#animation-16)** · [元の投稿](https://x.com/HaniaAi12/status/2076979039747920309)
 
@@ -484,7 +489,7 @@ Important: Treat the uploaded storyboard only as a reference. Never animate the 
 ```
 
 <a id="animation-17"></a>
-### 96. 手描きストップモーション：吹雪のキャンプ
+### 134. 手描きストップモーション：吹雪のキャンプ
 
 作成者 [@piotrbinkowski](https://x.com/piotrbinkowski) · 15 秒 · 21:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-17#animation-17)** · [元の投稿](https://x.com/piotrbinkowski/status/2078515110855753844)
 
@@ -499,7 +504,7 @@ Style: STOP-MOTION ANIMATION — stepped, frame-by-frame motion brought to a HAN
 ```
 
 <a id="animation-18"></a>
-### 97. 屋上でのアニメ剣戟
+### 135. 屋上でのアニメ剣戟
 
 作成者 [@haruuraeadss](https://x.com/haruuraeadss) · 8 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-18#animation-18)** · [元の投稿](https://x.com/haruuraeadss/status/2080539077603172597)
 
@@ -566,7 +571,7 @@ Aの攻撃色とBの防御色が別々に立ち上がり、中心の狭い白熱
 ```
 
 <a id="animation-19"></a>
-### 98. クレイアニメのオデュッセウスとキュクロプス
+### 136. クレイアニメのオデュッセウスとキュクロプス
 
 作成者 [@miilesus](https://x.com/miilesus) · 15 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-19#animation-19)** · [元の投稿](https://x.com/miilesus/status/2080744222571848176)
 
@@ -579,7 +584,7 @@ Create a 3D claymation style animation of a cute caricature of Odysseus, wearing
 ```
 
 <a id="animation-20"></a>
-### 99. 2D と 3D のスタイルを行き来してグリッチする顔
+### 137. 2D と 3D のスタイルを行き来してグリッチする顔
 
 作成者 [@Ushizaru_LAB](https://x.com/Ushizaru_LAB) · 10 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-20#animation-20)** · [元の投稿](https://x.com/Ushizaru_LAB/status/2081258810405175362)
 
@@ -592,7 +597,7 @@ https://github.com/user-attachments/assets/7d5b926e-f77b-4c43-a69b-22e364f2710d
 ```
 
 <a id="animation-21"></a>
-### 100. 押し花のしおり作り、アニメ ASMR
+### 138. 押し花のしおり作り、アニメ ASMR
 
 作成者 [@noorwithwifi](https://x.com/noorwithwifi) · 15 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-21#animation-21)** · [元の投稿](https://x.com/noorwithwifi/status/2076415711375970372)
 
@@ -605,7 +610,7 @@ ASMR anime scene of hands creating a pressed-flower bookmark on a warm wooden de
 ```
 
 <a id="animation-22"></a>
-### 101. クレイアニメの猫が世界に色を塗る
+### 139. クレイアニメの猫が世界に色を塗る
 
 作成者 [@noorwithwifi](https://x.com/noorwithwifi) · 15 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-22#animation-22)** · [元の投稿](https://x.com/noorwithwifi/status/2078535850745626926)
 
@@ -618,7 +623,7 @@ Create a whimsical, cinematic claymation-style animation of a playful black-and-
 ```
 
 <a id="animation-23"></a>
-### 102. インクの輪郭線で描く 2D の海賊の決闘
+### 140. インクの輪郭線で描く 2D の海賊の決闘
 
 作成者 [@itsshara_ai](https://x.com/itsshara_ai) · 15 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-23#animation-23)** · [元の投稿](https://x.com/itsshara_ai/status/2079565454436426187)
 
@@ -659,7 +664,7 @@ Overall: premium stylized 2D/cel-shaded animated quality throughout, bold consis
 ```
 
 <a id="animation-24"></a>
-### 103. 雪の神社に浪人と折り鶴
+### 141. 雪の神社に浪人と折り鶴
 
 作成者 [@yourPlugAI](https://x.com/yourPlugAI) · 15 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-24#animation-24)** · [元の投稿](https://x.com/yourPlugAI/status/2092269036167934445)
 
@@ -695,7 +700,7 @@ Fast camera tracking, dynamic angle cuts, close-up blade clangs, wide dramatic e
 ```
 
 <a id="animation-25"></a>
-### 104. 手描きストップモーション：尾根に立つ狼
+### 142. 手描きストップモーション：尾根に立つ狼
 
 作成者 [@ai_animer](https://x.com/ai_animer) · 15 秒 · 21:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-25#animation-25)** · [元の投稿](https://x.com/ai_animer/status/2078023536992735573)
 
@@ -737,7 +742,7 @@ Constraints: stop-motion stepped cadence on twos at 12fps with painterly boil, f
 ```
 
 <a id="animation-26"></a>
-### 105. バスタブを航海するクレイの海賊アヒル
+### 143. バスタブを航海するクレイの海賊アヒル
 
 作成者 [@CharaspowerAI](https://x.com/CharaspowerAI) · 15 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-26#animation-26)** · [元の投稿](https://x.com/CharaspowerAI/status/2078072313686184334)
 
@@ -753,7 +758,7 @@ Bathroom fantasy world with bubbles, towels as cliffs and warm light reflecting 
 ```
 
 <a id="animation-27"></a>
-### 106. 3D カートゥーンのドタバタな朝
+### 144. 3D カートゥーンのドタバタな朝
 
 作成者 [@noorwithwifi](https://x.com/noorwithwifi) · 15 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-27#animation-27)** · [元の投稿](https://x.com/noorwithwifi/status/2080354151750668360)
 
@@ -766,7 +771,7 @@ Create a humorous animated short showing a chaotic morning where a man oversleep
 ```
 
 <a id="animation-28"></a>
-### 107. アニメの絵コンテから作るアスパラの豚肉巻き
+### 145. アニメの絵コンテから作るアスパラの豚肉巻き
 
 作成者 [@tanabe_fragm](https://x.com/tanabe_fragm) · 15 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-28#animation-28)** · [元の投稿](https://x.com/tanabe_fragm/status/2076508810190225846)
 
@@ -850,7 +855,7 @@ NO UI ELEMENTS. NO SPEECH BUBBLES.
 ```
 
 <a id="animation-29"></a>
-### 108. トランプの山の上でストップモーション
+### 146. トランプの山の上でストップモーション
 
 作成者 [@bmx_ai13](https://x.com/bmx_ai13) · 8 秒 · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-29#animation-29)** · [元の投稿](https://x.com/bmx_ai13/status/2077208527840391188)
 
@@ -879,7 +884,7 @@ Avoid: moving camera, zooming, human hands, floating cards, cards flying away, m
 ```
 
 <a id="animation-30"></a>
-### 109. 水墨画の中を跳ぶ虎
+### 147. 水墨画の中を跳ぶ虎
 
 作成者 [@AllaAisling](https://x.com/AllaAisling) · 15 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-30#animation-30)** · [元の投稿](https://x.com/AllaAisling/status/2118872216741749097)
 
@@ -899,7 +904,7 @@ Mountain wind, creaking rope bridge, rustling bamboo, a brush sweeping across pa
 ```
 
 <a id="animation-31"></a>
-### 110. 昭和の茶の間、おばあちゃんが「お風呂よ」と呼ぶ
+### 148. 昭和の茶の間、おばあちゃんが「お風呂よ」と呼ぶ
 
 作成者 [@SanShiroH_X](https://x.com/SanShiroH_X) · 6 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-31#animation-31)** · [元の投稿](https://x.com/SanShiroH_X/status/2081189582553657528)
 
@@ -912,7 +917,7 @@ https://github.com/user-attachments/assets/d8087cb6-26da-4a66-8f87-da1ee4baf4d0
 ```
 
 <a id="animation-32"></a>
-### 111. 絵コンテのポスターから作るダイナーのミルクシェイク
+### 149. 絵コンテのポスターから作るダイナーのミルクシェイク
 
 作成者 [@gptproto](https://x.com/gptproto) · 15 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-32#animation-32)** · [元の投稿](https://x.com/gptproto/status/2071501518679998922)
 
@@ -925,7 +930,7 @@ Create a crisp, clean infographic storyboard poster for THE MILKSHAKE MAKER. Wid
 ```
 
 <a id="animation-33"></a>
-### 112. 12コマの画像から京都旅行 Vlog をアニメ化
+### 150. 12コマの画像から京都旅行 Vlog をアニメ化
 
 作成者 [@MrDasCreates](https://x.com/MrDasCreates) · 15 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-33#animation-33)** · [元の投稿](https://x.com/MrDasCreates/status/2080908954079760476)
 
@@ -940,7 +945,7 @@ https://github.com/user-attachments/assets/81e87b95-53c2-4b0c-ba89-167339009639
 ```
 
 <a id="animation-34"></a>
-### 113. 手描きの森のピクニック、思わぬ展開
+### 151. 手描きの森のピクニック、思わぬ展開
 
 作成者 [@samaote](https://x.com/samaote) · 15 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-34#animation-34)** · [元の投稿](https://x.com/samaote/status/2080638821557731785)
 
@@ -953,7 +958,7 @@ Classic 1990s Disney-style hand-drawn animation, colorful forest, expressive ani
 ```
 
 <a id="animation-35"></a>
-### 114. 夕暮れの屋上テラスに集うドレス姿の4人
+### 152. 夕暮れの屋上テラスに集うドレス姿の4人
 
 作成者 [@lanshu](https://x.com/lanshu) · 15 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-35#animation-35)** · [元の投稿](https://x.com/lanshu/status/2081365529101815987)
 
@@ -977,7 +982,7 @@ Classic 1990s Disney-style hand-drawn animation, colorful forest, expressive ani
 ```
 
 <a id="animation-36"></a>
-### 115. 森の清流で魚を採って煮込む野営料理アニメ
+### 153. 森の清流で魚を採って煮込む野営料理アニメ
 
 作成者 [@0xluffy_eth](https://x.com/0xluffy_eth) · 11 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-36#animation-36)** · [元の投稿](https://x.com/0xluffy_eth/status/2079374857159270882)
 
@@ -998,7 +1003,7 @@ Classic 1990s Disney-style hand-drawn animation, colorful forest, expressive ani
 ```
 
 <a id="animation-37"></a>
-### 116. 空中バトルと下部16分割カメラワーク解説
+### 154. 空中バトルと下部16分割カメラワーク解説
 
 作成者 [@noorwithwifi](https://x.com/noorwithwifi) · 15 秒 · 9:16 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-37#animation-37)** · [元の投稿](https://x.com/noorwithwifi/status/2079150941648150607)
 
@@ -1011,7 +1016,7 @@ Create an epic cinematic 3D animation/VFX camera showcase featuring a golden Gar
 ```
 
 <a id="animation-38"></a>
-### 117. ポテトチップスがロゴ形に積まれて弾けるコマ撮り
+### 155. ポテトチップスがロゴ形に積まれて弾けるコマ撮り
 
 作成者 [@abs_crea8or](https://x.com/abs_crea8or) · 10 秒 · 9:16 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-38#animation-38)** · [元の投稿](https://x.com/abs_crea8or/status/2074744763505324502)
 
@@ -1024,7 +1029,7 @@ Stop-Motion Chip Stacking — Chips stack themselves into the logo shape or bran
 ```
 
 <a id="animation-39"></a>
-### 118. 砂漠の前哨基地で緑のプラズマ剣が舞うバトル
+### 156. 砂漠の前哨基地で緑のプラズマ剣が舞うバトル
 
 作成者 [@itsPixieVerse](https://x.com/itsPixieVerse) · 15 秒 · 4:5 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-39#animation-39)** · [元の投稿](https://x.com/itsPixieVerse/status/2081161446671651074)
 
@@ -1069,6 +1074,121 @@ strikes and spinning green light trails carving through the dust. Resolve
 climactic frame: Kael in a grounded low stance, sword sheathed, cowl blowing in
 the wind, completely unbothered amidst fallen adversaries. High-velocity
 whip-pans between beats; kinetic precision.
+```
+
+<a id="animation-40"></a>
+### 157. 月夜の霧森で放つ実写VFX・水の呼吸
+
+作成者 [@johnAGI168](https://x.com/johnAGI168) · 15 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-40#animation-40)** · [元の投稿](https://x.com/johnAGI168/status/2021786934536740871)
+
+月光が差す霧の森で市松羽織の少年剣士が構えると、刀身に超高精細な発光水流が龍のように巻き付き水滴を散らす15秒の実写ファンタジーVFXです。
+
+<a href="https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-40#animation-40"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/animation-40.webp" width="560" alt="月夜の霧森で放つ実写VFX・水の呼吸 – Seedance 2.0"></a>
+
+**プロンプト:**
+
+```text
+【风格】好莱坞真人特效大片(Hollywood Live-Action Blockbuster)，IMAX电影画质，8K超清，真实摄影(Photorealistic)，暗黑奇幻(Dark Fantasy)，虚幻引擎5写实渲染，无动漫感。
+【时长】15秒
+【场景】月光下真实的迷雾森林，地面是湿润的泥土和真实的落叶。
+
+[00:00-00:05] 镜头1：真人演绎·水之呼吸(Realistic Water FX)。
+【特写】一名亚洲少年剑客(真实演员脸部毛孔可见)，身穿绿黑格纹的粗布羽织(布料纹理清晰)。
+动作：他在月光下双手握刀，压低重心。
+特效：随着他呼吸，刀刃上并未出现卡通水流，而是凝聚出**高度写实的、透明且发光的加压高压水流(Hyper-realistic Fluid Simulation)**。水流像一条活龙一样缠绕着真实的刀身，水滴飞溅在镜头上，折射出月光。
+
+[00:05-00:10] 镜头2：雷霆一闪·极致速度(Lightning Plasma)。
+【中景/高速摄影】对面是一名染着金发的青年剑客(真实发丝飘动)，身穿黄色三角纹理的织物外套。
+动作：他做出居合斩的起手式，脚下的泥土因为用力过猛而炸裂。
+特效：空气中爆发出**真实的刺眼蓝白色电流(Real Plasma Arcs)**，而不是黄色卡通闪电。电流击穿了周围的真实树木，留下烧焦的痕迹。
+
+[00:10-00:15] 镜头3：宿命对决·物理碰撞(Physics Clash)。
+【慢动作/大爆炸】两人在画面中心极速对撞。
+动作：实体水流巨剑与雷电光刃狠狠撞击在一起。
+特效：没有漫画线条，只有**真实的物理粒子爆炸**。大量的水蒸气、泥浆、被震断的树枝和耀眼的电火花在空中四散飞溅。冲击波将两人脚下的积水震起一圈圈真实的涟漪。画面极具重量感和破坏力。
+```
+
+<a id="animation-41"></a>
+### 158. 荒廃した戦場に立つ白ウサギのサムライ戦士
+
+作成者 [@draavenai](https://x.com/draavenai) · 30 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-41#animation-41)** · [元の投稿](https://x.com/draavenai/status/2126313066413642091)
+
+嵐雲と煙が立ち込め砕けた盾が散乱する戦場で、濃紺の甲冑と日本刀を携えた小さな白ウサギの侍が凛として立ち向かうダークファンタジー映像です。
+
+<a href="https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-41#animation-41"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/animation-41.webp" width="560" alt="荒廃した戦場に立つ白ウサギのサムライ戦士 – Seedance 2.0"></a>
+
+**プロンプト:**
+
+```text
+A cinematic dark fantasy scene featuring a small anthropomorphic white rabbit warrior standing alone in the middle of a devastated battlefield. The rabbit wears traditional samurai-inspired armor, a dark blue warrior outfit, and carries a katana sword. Broken shields, abandoned weapons, burning debris, and thick smoke cover the battlefield. Dark mountains stretch across the horizon beneath a dramatic stormy sky. The tiny warrior stands fearlessly, holding his sword with determination despite the enormous battlefield surrounding him. The camera slowly moves closer, revealing his detailed armor, expressive eyes, and the sword reflecting the firelight. Cinematic wide shots, dramatic atmosphere, realistic smoke and fire, detailed 3D character animation, dark fantasy movie aesthetic, ultra-realistic CGI, 4K quality.
+```
+
+<a id="animation-42"></a>
+### 159. 薄暮の闇森で松明を掲げ狼の群れから少女を守る3Dアニメ
+
+作成者 [@CodesWithAli](https://x.com/CodesWithAli) · 30 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-42#animation-42)** · [元の投稿](https://x.com/CodesWithAli/status/2124166885826871631)
+
+不気味な夕闇の森で、中世の勇敢な女性が小さな金髪の少女を抱きかかえ、燃え盛る松明で牙をむく灰色の狼の群れを牽制する3D冒険アニメです。
+
+<a href="https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-42#animation-42"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/animation-42.webp" width="560" alt="薄暮の闇森で松明を掲げ狼の群れから少女を守る3Dアニメ – Seedance 2.0"></a>
+
+**プロンプト:**
+
+```text
+Create a cinematic 3D animated fantasy adventure scene in a dark, mysterious forest at dusk. A brave young medieval woman holding a burning torch is protecting a small blonde girl from a pack of aggressive grey wolves. The wolves slowly surround them, growling, showing their sharp teeth and preparing to attack. The woman holds the child close with one arm and raises the flaming torch with the other hand to scare away the wolves.
+
+Show dramatic action sequences with wolves running, jumping and approaching from different directions. The woman courageously steps backward while protecting the frightened child. Add realistic torch flames, glowing embers, smoke, wind moving their clothes and hair, and dense pine trees in the background.
+
+Use cinematic camera movements, dramatic close-ups, wide-angle forest shots, low-angle wolf shots and smooth transitions. Highly detailed 3D animated characters, realistic facial expressions, professional fantasy movie animation, atmospheric blue lighting, dramatic shadows, ultra-detailed environment, 4K quality, 16:9 widescreen.
+
+Maintain consistent character appearances throughout the video. Make the action suspenseful, emotional and engaging. End with a mysterious cliffhanger showing the wolves surrounding the woman and child.
+```
+
+<a id="animation-43"></a>
+### 160. 雨の木造古村を歩む編み笠サムライ（縦型9:16 3D）
+
+作成者 [@CodesWithAli](https://x.com/CodesWithAli) · 20 秒 · 9:16 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-43#animation-43)** · [元の投稿](https://x.com/CodesWithAli/status/2123125816213299296)
+
+雨の夕暮れの古い木造集落から狭い廊下を進む黒装束と編み笠の侍を、鋭い眼差しのクローズアップまで描く20秒の縦型9:16超精細3D映像です。
+
+<a href="https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-43#animation-43"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/animation-43.webp" width="320" alt="雨の木造古村を歩む編み笠サムライ（縦型9:16 3D） – Seedance 2.0"></a>
+
+**プロンプト:**
+
+```text
+Create a cinematic, ultra-realistic 3D Japanese Samurai warrior video, 20 seconds long, vertical 9:16 format.
+
+Scene 1: A mysterious samurai wearing a traditional black outfit and a wide straw hat stands silently in an ancient Japanese wooden village during a rainy evening.
+
+Scene 2: Slowly move the camera closer as the samurai walks through a narrow wooden corridor. Cinematic close-up of his intense eyes, showing courage and determination.
+
+Scene 3: Suddenly, he hears an enemy approaching. He quickly turns around, grabs his katana sword and takes a powerful fighting stance.
+
+Scene 4: Show an epic slow-motion sword draw with dramatic camera movement, flying rain droplets, and realistic cloth physics.
+
+Scene 5: End with the samurai standing confidently, holding his sword, with dramatic cinematic lighting.
+
+Style: Hyper-realistic 3D animation, Japanese historical atmosphere, dark moody lighting, detailed textures, dramatic storytelling, professional movie cinematography, smooth transitions, 4K quality.
+```
+
+<a id="animation-44"></a>
+### 161. 陽光の部屋でレゴを組み立てる少年の3Dタイムラプスアニメ
+
+作成者 [@siveill](https://x.com/siveill) · 14 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-44#animation-44)** · [元の投稿](https://x.com/siveill/status/2021635240985604526)
+
+明るい3Dアニメ調で、日当たりの良い机で真剣にレゴを組み立てる少年の手元アップとタイムラプス演出、満足げな笑顔までを描く15秒映像です。
+
+<a href="https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-44#animation-44"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/animation-44.webp" width="560" alt="陽光の部屋でレゴを組み立てる少年の3Dタイムラプスアニメ – Seedance 2.0"></a>
+
+**プロンプト:**
+
+```text
+男孩子在房间里认真组装乐高积木，画面采用3D动画风格，色彩鲜艳，线条流畅，充满童趣和活力，加入延时摄影效果展示组装过程。
+0-3秒：房间全景，阳光透过窗户洒在桌面上，男孩子坐在桌前专注地组装乐高积木，表情认真，镜头缓慢推近
+3-6秒：延时摄影效果展示男孩子快速拼接乐高积木的动作，积木块在他手中逐渐成型，镜头切换到不同角度
+6-9秒：手部特写，展示男孩子熟练地拼接乐高积木的细节，手指灵活地操作积木块，镜头跟随手部动作移动
+9-12秒：延时摄影效果继续展示组装过程，积木作品逐渐变得完整，男孩子的表情从专注到满意
+12-15秒：男孩子抬起头，露出满意的笑容，镜头拉远展示他已经完成的乐高作品。
 ```
 
 [← README に戻る](../README_ja.md)

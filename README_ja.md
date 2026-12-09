@@ -3,7 +3,7 @@
 <a href="https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-seedance-2.0-prompts"><img src="assets/banner.jpg" alt="Awesome Seedance 2.0 プロンプト集" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-215_cases-111111)](README_ja.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-277_cases-111111)](README_ja.md#menu)
 [![Try Seedance 2.0 on APIKO](https://img.shields.io/badge/Try_Seedance_2.0-on_APIKO-4F46E5)](https://apiko.app/ja/models/seedance-2.0?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.0-prompts&utm_content=model_try)
 [![Seedance 2.0 API docs](https://img.shields.io/badge/Seedance_2.0-API_docs-111111)](https://apiko.app/ja/docs/api-manual/video-series/seedance/seedance-2.0?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.0-prompts&utm_content=docs)
 
@@ -20,7 +20,7 @@
 <a id="introduction"></a>
 ## 🌟 はじめに
 
-**Seedance 2.0 のプロンプト集。アニメやクレイアニメから、アクション、美容広告、Vlog、DIY のタイムラプスまで、生成された動画付きでコピーできる動画プロンプトを215件掲載しています。**
+**Seedance 2.0 のプロンプト集。アニメやクレイアニメから、アクション、美容広告、Vlog、DIY のタイムラプスまで、生成された動画付きでコピーできる動画プロンプトを277件掲載しています。**
 
 各プロンプトを、実際に生成されたクリップと一緒に掲載しています。コピーするか、長さとアスペクト比を設定済みの状態でモデルページを開いてください。 すべての生成動画は GitHub ページ上でそのまま再生できます。
 
@@ -83,14 +83,14 @@ done
 ## 📑 目次
 
 - [⭐ おすすめ](#featured) (6)
-- [🎬 シネマティック](prompts/cinematic_ja.md) (21) — 人間のようにふるまう動物、マクロショット、シュールな瞬間など、カメラの発想が際立つワンシーンの映像。
-- [🥊 アクション](prompts/action_ja.md) (26) — 武侠の決闘からバイクの逃走まで、格闘、チェイス、スタント。
-- [🎭 ドラマ・恋愛](prompts/drama_ja.md) (8) — 別れ、最初のまなざし、仕事の長い一日など、人を描く短いシーン。
-- [🐉 ファンタジー・SF](prompts/fantasy-scifi_ja.md) (24) — ドラゴン、メカ、怪物、魔法をスケール大きく描いた映像。
-- [🧸 アニメーション](prompts/animation_ja.md) (39) — アニメ、3D カートゥーン、クレイアニメ、水墨画、手描きのストップモーション。
+- [🎬 シネマティック](prompts/cinematic_ja.md) (31) — 人間のようにふるまう動物、マクロショット、シュールな瞬間など、カメラの発想が際立つワンシーンの映像。
+- [🥊 アクション](prompts/action_ja.md) (49) — 武侠の決闘からバイクの逃走まで、格闘、チェイス、スタント。
+- [🎭 ドラマ・恋愛](prompts/drama_ja.md) (10) — 別れ、最初のまなざし、仕事の長い一日など、人を描く短いシーン。
+- [🐉 ファンタジー・SF](prompts/fantasy-scifi_ja.md) (27) — ドラゴン、メカ、怪物、魔法をスケール大きく描いた映像。
+- [🧸 アニメーション](prompts/animation_ja.md) (44) — アニメ、3D カートゥーン、クレイアニメ、水墨画、手描きのストップモーション。
 - [🤳 Vlog・ライフスタイル](prompts/vlog-lifestyle_ja.md) (35) — スマホや MiniDV の映像、旅先の散歩、ゆったりした日常の瞬間。
-- [👟 商品・美容・ファッション](prompts/product_ja.md) (39) — スキンケア、ジュエリー、食品、ファッションの CM。UGC 風のものも多くあります。
-- [⏳ DIY・タイムラプス](prompts/craft-timelapse_ja.md) (23) — エポキシ床、リノベーション、手作りの品、料理を最初から最後まで見せる映像。
+- [👟 商品・美容・ファッション](prompts/product_ja.md) (55) — スキンケア、ジュエリー、食品、ファッションの CM。UGC 風のものも多くあります。
+- [⏳ DIY・タイムラプス](prompts/craft-timelapse_ja.md) (26) — エポキシ床、リノベーション、手作りの品、料理を最初から最後まで見せる映像。
 - [❓ よくある質問](#faq)
 - [🔗 関連リンク](#related)
 
@@ -111,7 +111,7 @@ A highly realistic cinematic shot filmed from inside a moving car looking out th
 ```
 
 <a id="fantasy-scifi-04"></a>
-### 59. 戦士と白竜が溶岩の球を砕く
+### 94. 戦士と白竜が溶岩の球を砕く
 
 作成者 [@Zyrellix](https://x.com/Zyrellix) · 30 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=fantasy-scifi-04#fantasy-scifi-04)** · [元の投稿](https://x.com/Zyrellix/status/2092121112746287527)
 
@@ -124,7 +124,7 @@ A cinematic dark fantasy epic video in 8K resolution. Extreme macro close-up of 
 ```
 
 <a id="animation-19"></a>
-### 98. クレイアニメのオデュッセウスとキュクロプス
+### 136. クレイアニメのオデュッセウスとキュクロプス
 
 作成者 [@miilesus](https://x.com/miilesus) · 15 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-19#animation-19)** · [元の投稿](https://x.com/miilesus/status/2080744222571848176)
 
@@ -137,7 +137,7 @@ Create a 3D claymation style animation of a cute caricature of Odysseus, wearing
 ```
 
 <a id="craft-timelapse-11"></a>
-### 203. 古タイヤがインフィニティミラーのテーブルに
+### 262. 古タイヤがインフィニティミラーのテーブルに
 
 作成者 [@Ruslanchain](https://x.com/Ruslanchain) · 24 秒 · 9:16 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=craft-timelapse-11#craft-timelapse-11)** · [元の投稿](https://x.com/Ruslanchain/status/2118023608815571361)
 
@@ -150,7 +150,7 @@ Vertical DIY video, photorealistic style. A man in a black baseball cap, gray t-
 ```
 
 <a id="action-02"></a>
-### 23. ジュエリーブティックでの格闘
+### 33. ジュエリーブティックでの格闘
 
 作成者 [@mimu_ai1](https://x.com/mimu_ai1) · 10 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-02#action-02)** · [元の投稿](https://x.com/mimu_ai1/status/2091215411341930633)
 
@@ -190,14 +190,14 @@ The traveler lands on solid ground. They turn. The entire bridge is gone. Only t
 Sound: Wood creak, plank snap, rope fray, running footsteps, landing thud, silence.
 ```
 
-- **[🎬 「シネマティック」の全 21 件を見る](prompts/cinematic_ja.md)**
-- **[🥊 「アクション」の全 26 件を見る](prompts/action_ja.md)**
-- **[🎭 「ドラマ・恋愛」の全 8 件を見る](prompts/drama_ja.md)**
-- **[🐉 「ファンタジー・SF」の全 24 件を見る](prompts/fantasy-scifi_ja.md)**
-- **[🧸 「アニメーション」の全 39 件を見る](prompts/animation_ja.md)**
+- **[🎬 「シネマティック」の全 31 件を見る](prompts/cinematic_ja.md)**
+- **[🥊 「アクション」の全 49 件を見る](prompts/action_ja.md)**
+- **[🎭 「ドラマ・恋愛」の全 10 件を見る](prompts/drama_ja.md)**
+- **[🐉 「ファンタジー・SF」の全 27 件を見る](prompts/fantasy-scifi_ja.md)**
+- **[🧸 「アニメーション」の全 44 件を見る](prompts/animation_ja.md)**
 - **[🤳 「Vlog・ライフスタイル」の全 35 件を見る](prompts/vlog-lifestyle_ja.md)**
-- **[👟 「商品・美容・ファッション」の全 39 件を見る](prompts/product_ja.md)**
-- **[⏳ 「DIY・タイムラプス」の全 23 件を見る](prompts/craft-timelapse_ja.md)**
+- **[👟 「商品・美容・ファッション」の全 55 件を見る](prompts/product_ja.md)**
+- **[⏳ 「DIY・タイムラプス」の全 26 件を見る](prompts/craft-timelapse_ja.md)**
 
 <a id="faq"></a>
 ## ❓ よくある質問

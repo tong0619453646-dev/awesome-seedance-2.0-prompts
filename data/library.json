@@ -16,7 +16,7 @@
    "product",
    "craft-timelapse"
   ],
-  "updatedAt": "2026-11-29",
+  "updatedAt": "2026-12-09",
   "cover": "/imgs/prompts/seedance-2-0-prompts.jpg"
  },
  "featured": [
@@ -14421,6 +14421,4470 @@
       "アニメ",
       "長回し",
       "音楽"
+     ]
+    }
+   }
+  },
+  {
+   "id": "drama-09",
+   "category": "drama",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "drama-09.mp4"
+    ],
+    "poster": "drama-09.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 15,
+   "ratio": "16:9",
+   "author": {
+    "name": "johnAGI168",
+    "url": "https://x.com/johnAGI168"
+   },
+   "sourceUrl": "https://x.com/johnAGI168/status/2020687040853975223",
+   "needsReference": false,
+   "preview": "【风格】国产热门短剧风（Mini-Drama Style），极致快剪节奏，高颜值滤镜，情绪爆发，雨夜唯美虐心。 【时长】15秒 【角色】深情霸总男主（黑风衣，湿发，眼眶通红）VS 倔强破碎感女主（白裙，满脸泪痕）。 [00:00-00:05] 镜头1：冲突快切组合（Rapid Cuts）。 暴雨街头。女主决绝转身要走（背影）。男主冲上来一把拉住她的手腕（特写）。女主猛然回头，眼神是爱恨交织的痛苦。 【对白口型指导】女主哭喊：“放手！我们结束了！” [00:05-00:10] 镜头2：真相爆发（Intense Close-ups）。 男主死不放手",
+   "complete": false,
+   "prompt": "【风格】国产热门短剧风（Mini-Drama Style），极致快剪节奏，高颜值滤镜，情绪爆发，雨夜唯美虐心。 【时长】15秒 【角色】深情霸总男主（黑风衣，湿发，眼眶通红）VS 倔强破碎感女主（白裙，满脸泪痕）。 [00:00-00:05] 镜头1：冲突快切组合（Rapid Cuts）。 暴雨街头。女主决绝转身要走（背影）。男主冲上来一把拉住她的手腕（特写）。女主猛然回头，眼神是爱恨交织的痛苦。 【对白口型指导】女主哭喊：“放手！我们结束了！” [00:05-00:10] 镜头2：真相爆发（Intense Close-ups）。 男主死不放手，雨水在两人脸上横流。男主急切地从怀里掏出一枚戒指（或一份报告），举到她眼前，手指颤抖。 【对白口型指导】男主嘶吼：“你看清楚！我从来没有骗过你！” [00:10-00:15] 镜头3：情感决堤（Climax）。 女主看清手中之物的瞬间，瞳孔地震（极近特写），捂住嘴巴，防线崩溃。下一秒，男主猛地将她拉入怀中死死抱住，仿佛要揉进骨子里。镜头快速旋转环绕拍摄相拥的两人。 【对白口型指导】女主埋头痛哭（无声/呜咽）。",
+   "text": {
+    "en": {
+     "title": "Rainy Street Breakup & Ring Reveal Mini-Drama",
+     "summary": "A 15-second rapid-cut Chinese mini-drama where a trench-coated CEO chases his tearful white-dressed love into pouring rain and pulls out a ring to trigger an emotional embrace.",
+     "tags": [
+      "Mini-Drama",
+      "Rainy Night",
+      "Rapid Cuts"
+     ]
+    },
+    "zh": {
+     "title": "暴雨街头霸总追妻与递戒反转短剧",
+     "summary": "15 秒国产热门短剧快剪，黑风衣男主在暴雨街头拽住泪流满面的白裙女主，掏出戒指上演高虐转甜的旋转拥抱定格。",
+     "tags": [
+      "国产短剧",
+      "雨夜虐恋",
+      "快剪反转"
+     ]
+    },
+    "zh-TW": {
+     "title": "暴雨街頭霸總追妻與遞戒反轉短劇",
+     "summary": "15 秒熱門短劇快剪，黑風衣男主角在暴雨街頭拽住淚流滿面的白裙女主角，掏出戒指上演高虐轉甜的旋轉擁抱定格。",
+     "tags": [
+      "愛情短劇",
+      "雨夜虐戀",
+      "快剪反轉"
+     ]
+    },
+    "ko": {
+     "title": "빗속 거리 이별과 반지 고백 미니 드라마",
+     "summary": "폭우 속 거리에서 떠나려는 흰 드레스 여주를 붙잡은 남주가 반지를 꺼내 들며 감정이 폭발하는 15초 숏폼 로맨스 드라마입니다.",
+     "tags": [
+      "숏폼 드라마",
+      "빗속 로맨스",
+      "빠른 컷"
+     ]
+    },
+    "ja": {
+     "title": "土砂降りの街角で引き止める指輪の逆転ショート劇",
+     "summary": "豪雨の街で背を向ける白ドレスのヒロインを黒コートの彼が引き止め、震える手で指輪を示して抱き合う15秒の高速カット劇です。",
+     "tags": [
+      "ショートドラマ",
+      "雨夜の恋",
+      "高速カット"
+     ]
+    }
+   }
+  },
+  {
+   "id": "action-27",
+   "category": "action",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "action-27.mp4"
+    ],
+    "poster": "action-27.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 15,
+   "ratio": "16:9",
+   "author": {
+    "name": "johnAGI168",
+    "url": "https://x.com/johnAGI168"
+   },
+   "sourceUrl": "https://x.com/johnAGI168/status/2020788951678607813",
+   "needsReference": false,
+   "preview": "【风格】伪纪录片（Vlog Style），超写实主义，固定机位实拍感，自然光，带有一点点悬疑喜剧色彩。 【时长】15秒 【主角】一个普通的年轻人美女，在自家卫生间洗漱台前。 [00:00-00:06] 镜头1：日常铺垫（Normalcy）。 场景：普通的卫生间大镜子前。 动作：主角正在对着镜子刷牙，满嘴泡沫。她一边刷牙一边对着镜子做各种搞怪的鬼脸（挤眉弄眼）。 关键细节：此时镜子里的倒影完全正常，动作同步。 [00:06-00:11] 镜头2：BUG出现（The Glitch）。 动作：主角刷完牙，低头吐掉泡沫，然后转身准备离开卫生间。",
+   "complete": false,
+   "prompt": "【风格】伪纪录片（Vlog Style），超写实主义，固定机位实拍感，自然光，带有一点点悬疑喜剧色彩。 【时长】15秒 【主角】一个普通的年轻人美女，在自家卫生间洗漱台前。 [00:00-00:06] 镜头1：日常铺垫（Normalcy）。 场景：普通的卫生间大镜子前。 动作：主角正在对着镜子刷牙，满嘴泡沫。她一边刷牙一边对着镜子做各种搞怪的鬼脸（挤眉弄眼）。 关键细节：此时镜子里的倒影完全正常，动作同步。 [00:06-00:11] 镜头2：BUG出现（The Glitch）。 动作：主角刷完牙，低头吐掉泡沫，然后转身准备离开卫生间。 高能时刻（核心爆点）：就在主角真身已经转身离开镜子画面范围的时候，镜子里的那个“倒影”竟然**没有动**！那个“倒影”依然保持着刷牙的姿势，甚至还坏笑着冲着镜头挑了一下眉毛，停留了整整2秒钟，才突然惊慌失措地“快进”追上本体的动作消失。 导演备注：要做出极其真实的“网络延迟”感，倒影有独立意识的感觉。 [00:11-00:15] 镜头3：喜剧回马枪（The Punchline）。 动作：已经走到门口的主角似乎感觉到了不对劲，猛地回头看向镜子。 结果：镜子此时已经完全恢复正常，空空荡荡，只照出对面的墙壁。主角一脸懵逼地挠头，对着镜头露出怀疑人生的表情。画面在主角的懵逼脸中定格（喜剧效果）。",
+   "text": {
+    "en": {
+     "title": "Bathroom Mirror Reflection Glitch Comedy",
+     "summary": "A 15-second fixed-camera mockumentary vlog where a woman brushing her teeth leaves the bathroom while her mirror reflection stays behind, smirks, and fast-forwards to catch up.",
+     "tags": [
+      "Mirror Glitch",
+      "Mockumentary",
+      "Suspense Comedy"
+     ]
+    },
+    "zh": {
+     "title": "浴室镜中倒影延迟坏笑伪纪录片",
+     "summary": "15 秒固定机位伪纪录片悬疑喜剧，女主刷完牙转身离开，镜中倒影却滞留原地挑眉坏笑两秒，随后惊慌快进追上本体。",
+     "tags": [
+      "镜像诡异",
+      "伪纪录片",
+      "悬疑喜剧"
+     ]
+    },
+    "zh-TW": {
+     "title": "浴室鏡中倒影延遲壞笑偽紀錄片",
+     "summary": "15 秒固定機位偽紀錄片懸疑喜劇，女主角刷完牙轉身離開，鏡中倒影卻滯留原地挑眉壞笑兩秒，隨後驚慌快轉追上本體。",
+     "tags": [
+      "鏡像詭異",
+      "偽紀錄片",
+      "懸疑喜劇"
+     ]
+    },
+    "ko": {
+     "title": "양치 후 거울 속 잔상이 따라오지 않는 호러 코미디",
+     "summary": "거울 앞에서 양치하던 여성이 화면 밖으로 나갔는데도 거울 속 모습만 2초간 남아 씩 웃다 허겁지겁 쫓아가는 15초 페이크 다큐입니다.",
+     "tags": [
+      "거울 글리치",
+      "페이크 다큐",
+      "서스펜스 코미디"
+     ]
+    },
+    "ja": {
+     "title": "歯磨き後の鏡像がフリーズしてニヤつくホラーコメディ",
+     "summary": "歯磨きを終えて立ち去った後も鏡の中の自分だけが2秒居残り、ニヤリと眉を上げてから慌てて早送りで追いかける15秒のモキュメンタリーです。",
+     "tags": [
+      "鏡のバグ",
+      "モキュメンタリー",
+      "サスペンスコメディ"
+     ]
+    }
+   }
+  },
+  {
+   "id": "cinematic-22",
+   "category": "cinematic",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "cinematic-22.mp4"
+    ],
+    "poster": "cinematic-22.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 10,
+   "ratio": "16:9",
+   "author": {
+    "name": "johnAGI168",
+    "url": "https://x.com/johnAGI168"
+   },
+   "sourceUrl": "https://x.com/johnAGI168/status/2020027994429911370",
+   "needsReference": false,
+   "preview": "10 秒中国春晚风格舞台表演：《甄嬛 & 华妃脱口秀》 0–2 秒： 中景双人镜头（Two-shot）。 舞台整体为“客厅小品”布景，但外围被宏大的春晚红金色 LED 主屏环绕。 甄嬛（左）与华妃（右）并排坐在现代脱口秀沙发上。 关键历史准确性要求：二人均身着华丽、区分明确的清代满族宫廷旗装（旗装），立领设计，刺绣繁复考究；发式为真实还原的“大拉翅”或“点子头”，配流苏装饰。 华妃神态随意，手持一根腌黄瓜（酸黄瓜）啃着，手指上戴着修长的金质护甲（指套）。 2–4 秒： 镜头切换为越肩镜头（OTS），视角对准华妃。 华妃夸张地翻白眼（经典“白眼”表情）。",
+   "complete": false,
+   "prompt": "10 秒中国春晚风格舞台表演：《甄嬛 & 华妃脱口秀》\n\n0–2 秒：\n中景双人镜头（Two-shot）。\n舞台整体为“客厅小品”布景，但外围被宏大的春晚红金色 LED 主屏环绕。\n甄嬛（左）与华妃（右）并排坐在现代脱口秀沙发上。\n 关键历史准确性要求：二人均身着华丽、区分明确的清代满族宫廷旗装（旗装），立领设计，刺绣繁复考究；发式为真实还原的“大拉翅”或“点子头”，配流苏装饰。\n华妃神态随意，手持一根腌黄瓜（酸黄瓜）啃着，手指上戴着修长的金质护甲（指套）。\n2–4 秒：\n镜头切换为越肩镜头（OTS），视角对准华妃。\n华妃夸张地翻白眼（经典“白眼”表情）。\n她一边拿着腌黄瓜，一边用戴着长护甲的手指指点、比划，语气傲慢地开口（口型同步）：\n“本宫今年的 KPI 又是斗赢这群小妖精，皇上那老头子懂什么审美？”\n4–6 秒：\n快速切换至甄嬛的越肩镜头（OTS）。\n 反差细节：甄嬛一只耳朵上佩戴着现代白色蓝牙耳机（与古代珠翠形成强烈对比），手中滑动着一台纤薄的平板电脑。\n她神情冷静、职业化地回应（口型同步）：\n“姐姐别气，这叫职场内卷。我都想辞职去带货‘舒痕胶’了。”\n6–8 秒：\n特写镜头落在两人之间的茶几上。\n一个印有“一丈红”字样的现代塑料珍珠奶茶杯，与一只传统瓷瓶并排摆放。\n镜头迅速甩回两人。\n8–10 秒：\n舞台全景。\n观众笑声效果（通过灯光变化 / 鼓掌灯呈现）。\n华妃摆出最终定格造型：翘腿、抬下巴、再次翻白眼。\n甄嬛则像新闻主播一样，对着镜头露出职业微笑。\n金色彩带从空中飘落。\n节庆红色氛围推至最高潮。\n风格与氛围：\n\n**画面：**高饱和度春晚红与鎏金色调\n**服装：**博物馆级清代宫廷服饰（丝绸、精细刺绣、厚重头饰）\n**核心反差：**清宫礼制的庄重感 × 现代职场人 / 脱口秀嘉宾的松弛吐槽姿态\n**镜头语言：**节奏利落，喜剧点明确，情景喜剧式剪辑\n**画幅比例：**16:9",
+   "text": {
+    "en": {
+     "title": "Palace Queens Talk Show on Spring Gala Stage",
+     "summary": "A 10-second comedy stage sketch placing Qing-dynasty concubines Zhen Huan and Hua Fei on a sofa amid red-gold Gala LEDs, munching pickles and checking an AirPod and tablet.",
+     "tags": [
+      "Stage Comedy",
+      "Time-Travel Mashup",
+      "Lip-Sync"
+     ]
+    },
+    "zh": {
+     "title": "春晚红金舞台上的《甄嬛 & 华妃脱口秀》",
+     "summary": "10 秒古今反差春晚小品镜头，华妃啃着酸黄瓜翻白眼聊宫斗 KPI，一旁甄嬛戴着蓝牙耳机划平板，越肩切换口型同步。",
+     "tags": [
+      "古今反差",
+      "脱口秀",
+      "口型同步"
+     ]
+    },
+    "zh-TW": {
+     "title": "春晚紅金舞台上的《甄嬛 & 華妃脫口秀》",
+     "summary": "10 秒古今反差舞台小品鏡頭，華妃啃著酸黃瓜翻白眼聊宮鬥 KPI，一旁甄嬛戴著藍牙耳機滑平板，越肩切換對嘴同步。",
+     "tags": [
+      "古今反差",
+      "脫口秀",
+      "對嘴同步"
+     ]
+    },
+    "ko": {
+     "title": "청나라 후궁들의 현대 토크쇼 무대 코미디",
+     "summary": "화려한 LED 무대 위 소파에 나란히 앉아 피클을 씹고 블루투스 이어폰과 태블릿을 넘기며 만담을 나누는 10초 퓨전 사극 코미디입니다.",
+     "tags": [
+      "퓨전 코미디",
+      "무대 토크쇼",
+      "립싱크"
+     ]
+    },
+    "ja": {
+     "title": "紅金ステージで繰り広げる清朝妃たちのトークショー",
+     "summary": "きらびやかなLED舞台のソファで、華妃がピクルスを頬張り甄嬛がワイヤレスイヤホンとタブレットを操作する10秒の古今ギャップ漫才です。",
+     "tags": [
+      "古今ギャップ",
+      "トークショー",
+      "リップシンク"
+     ]
+    }
+   }
+  },
+  {
+   "id": "action-28",
+   "category": "action",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "action-28.mp4"
+    ],
+    "poster": "action-28.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 15,
+   "ratio": "16:9",
+   "author": {
+    "name": "johnAGI168",
+    "url": "https://x.com/johnAGI168"
+   },
+   "sourceUrl": "https://x.com/johnAGI168/status/2020727853281628276",
+   "needsReference": false,
+   "preview": "【风格】超现实主义（Surrealism），巨物恐惧症（Megalophobia），史诗级视觉奇观，好莱坞特效质感，光影渲染极其真实。 【时长】15秒 【场景】晴朗的城市上空，或者一片开阔的麦田。 [00:00-00:05] 镜头1：平静的假象（The Calm）。 画面是一片万里无云的绝美蓝天，阳光明媚，鸟儿飞过。镜头慢慢向上仰拍，给人一种岁月静好的感觉。 关键细节：突然，天空中出现了一道巨大的、银色的金属光泽——是一条贯穿天际的**“拉链”**。 [00:05-00:10] 镜头2：拉链拉开（The Unzipping）。",
+   "complete": false,
+   "prompt": "【风格】超现实主义（Surrealism），巨物恐惧症（Megalophobia），史诗级视觉奇观，好莱坞特效质感，光影渲染极其真实。\n【时长】15秒\n【场景】晴朗的城市上空，或者一片开阔的麦田。\n\n[00:00-00:05] 镜头1：平静的假象（The Calm）。\n画面是一片万里无云的绝美蓝天，阳光明媚，鸟儿飞过。镜头慢慢向上仰拍，给人一种岁月静好的感觉。\n关键细节：突然，天空中出现了一道巨大的、银色的金属光泽——是一条贯穿天际的**“拉链”**。\n\n[00:05-00:10] 镜头2：拉链拉开（The Unzipping）。\n一只**巨大的、半透明的上帝之手**，捏住了拉链头，伴随着巨大的轰鸣声（音效感），缓缓拉开了蓝天。\n动作：随着拉链拉开，“蓝天”像布料一样褶皱、垂落。\n视觉奇观：拉链后面露出的**不是宇宙**，而是一个**充满了霓虹灯、飞行汽车和巨大机械结构的赛博朋克未来世界**（或者一个巨大的机械眼球正在注视着我们）。\n\n[00:10-00:15] 镜头3：两个世界的对视（The Revelation）。\n蓝天只剩下一角挂在天上。原来我们生活的世界只是一个被罩住的“生态箱”。\n结尾：镜头快速拉远，发现我们的整个世界（城市/麦田）其实只是巨人桌子上的一个**玻璃微缩景观球**。巨人正凑近脸在观察我们。",
+   "text": {
+    "en": {
+     "title": "Giant Hand Unzips Blue Sky to Cyberpunk World",
+     "summary": "A 15-second surreal megalophobia spectacle where a colossal translucent hand unzips a cloudless sky like fabric to unveil a neon cyberpunk metropolis behind it.",
+     "tags": [
+      "Surrealism",
+      "Megalophobia",
+      "Sci-Fi VFX"
+     ]
+    },
+    "zh": {
+     "title": "巨手拉开蓝天拉链显露赛博朋克世界",
+     "summary": "15 秒超现实巨物奇观大片，万里晴空突然裂开银色金属拉链，半透明巨手伴随轰鸣拉开天幕，露出现代霓虹与飞行汽车交织的赛博未来。",
+     "tags": [
+      "超现实奇观",
+      "巨物恐惧",
+      "赛博朋克"
+     ]
+    },
+    "zh-TW": {
+     "title": "巨手拉開藍天拉鍊顯露賽博龐克世界",
+     "summary": "15 秒超現實巨物奇觀大片，萬里晴空突然裂開銀色金屬拉鍊，半透明巨手伴隨轟鳴拉開天幕，露出霓虹與飛行汽車交織的賽博未來。",
+     "tags": [
+      "超現實奇觀",
+      "巨物恐懼",
+      "賽博龐克"
+     ]
+    },
+    "ko": {
+     "title": "거대한 손이 푸른 하늘 지퍼를 여는 사이버펑크 기현상",
+     "summary": "맑은 하늘에 나타난 거대한 은색 지퍼를 반투명한 손이 열어젖히자 네온과 비행 차량이 가득한 사이버펑크 세계가 드러나는 15초 초현실 VFX입니다.",
+     "tags": [
+      "초현실주의",
+      "거대 공포",
+      "사이버펑크"
+     ]
+    },
+    "ja": {
+     "title": "巨大な手が青空のジッパーを開くと広がる電脳都市",
+     "summary": "快晴の空を走る銀色の巨大ジッパーを半透明の手が引き開けると、布のように垂れた空の奥にネオン輝くサイバーパンク世界が現れる15秒の超現実VFXです。",
+     "tags": [
+      "シュルレアリスム",
+      "巨大物",
+      "サイバーパンク"
+     ]
+    }
+   }
+  },
+  {
+   "id": "animation-40",
+   "category": "animation",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "animation-40.mp4"
+    ],
+    "poster": "animation-40.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 15,
+   "ratio": "16:9",
+   "author": {
+    "name": "johnAGI168",
+    "url": "https://x.com/johnAGI168"
+   },
+   "sourceUrl": "https://x.com/johnAGI168/status/2021786934536740871",
+   "needsReference": false,
+   "preview": "【风格】好莱坞真人特效大片(Hollywood Live-Action Blockbuster)，IMAX电影画质，8K超清，真实摄影(Photorealistic)，暗黑奇幻(Dark Fantasy)，虚幻引擎5写实渲染，无动漫感。 【时长】15秒 【场景】月光下真实的迷雾森林，地面是湿润的泥土和真实的落叶。 [00:00-00:05] 镜头1：真人演绎·水之呼吸(Realistic Water FX)。 【特写】一名亚洲少年剑客(真实演员脸部毛孔可见)，身穿绿黑格纹的粗布羽织(布料纹理清晰)。 动作：他在月光下双手握刀，压低重心。",
+   "complete": false,
+   "prompt": "【风格】好莱坞真人特效大片(Hollywood Live-Action Blockbuster)，IMAX电影画质，8K超清，真实摄影(Photorealistic)，暗黑奇幻(Dark Fantasy)，虚幻引擎5写实渲染，无动漫感。\n【时长】15秒\n【场景】月光下真实的迷雾森林，地面是湿润的泥土和真实的落叶。\n\n[00:00-00:05] 镜头1：真人演绎·水之呼吸(Realistic Water FX)。\n【特写】一名亚洲少年剑客(真实演员脸部毛孔可见)，身穿绿黑格纹的粗布羽织(布料纹理清晰)。\n动作：他在月光下双手握刀，压低重心。\n特效：随着他呼吸，刀刃上并未出现卡通水流，而是凝聚出**高度写实的、透明且发光的加压高压水流(Hyper-realistic Fluid Simulation)**。水流像一条活龙一样缠绕着真实的刀身，水滴飞溅在镜头上，折射出月光。\n\n[00:05-00:10] 镜头2：雷霆一闪·极致速度(Lightning Plasma)。\n【中景/高速摄影】对面是一名染着金发的青年剑客(真实发丝飘动)，身穿黄色三角纹理的织物外套。\n动作：他做出居合斩的起手式，脚下的泥土因为用力过猛而炸裂。\n特效：空气中爆发出**真实的刺眼蓝白色电流(Real Plasma Arcs)**，而不是黄色卡通闪电。电流击穿了周围的真实树木，留下烧焦的痕迹。\n\n[00:10-00:15] 镜头3：宿命对决·物理碰撞(Physics Clash)。\n【慢动作/大爆炸】两人在画面中心极速对撞。\n动作：实体水流巨剑与雷电光刃狠狠撞击在一起。\n特效：没有漫画线条，只有**真实的物理粒子爆炸**。大量的水蒸气、泥浆、被震断的树枝和耀眼的电火花在空中四散飞溅。冲击波将两人脚下的积水震起一圈圈真实的涟漪。画面极具重量感和破坏力。",
+   "text": {
+    "en": {
+     "title": "Live-Action Moonlit Forest Water Breathing FX",
+     "summary": "A 15-second IMAX-grade dark fantasy sequence in a misty moonlit forest where a checkered-haori swordsman conjures hyper-realistic pressurized water dragons around his blade.",
+     "tags": [
+      "Live-Action VFX",
+      "Water Fluid FX",
+      "Dark Fantasy"
+     ]
+    },
+    "zh": {
+     "title": "月夜迷雾森林真人版“水之呼吸”流体特效",
+     "summary": "15 秒 IMAX 写实漫改大片质感，绿黑格羽织少年剑客在月光迷雾森林中低重心握刀，刀身缠绕高度写实的透明高压发光水流龙卷。",
+     "tags": [
+      "真人漫改",
+      "流体特效",
+      "月夜森林"
+     ]
+    },
+    "zh-TW": {
+     "title": "月夜迷霧森林真人版「水之呼吸」流體特效",
+     "summary": "15 秒 IMAX 寫實漫改大片質感，綠黑格羽織少年劍客在月光迷霧森林中低重心握刀，刀身纏繞高度寫實的透明高壓發光水流龍捲。",
+     "tags": [
+      "真人漫改",
+      "流體特效",
+      "月夜森林"
+     ]
+    },
+    "ko": {
+     "title": "달빛 안개 숲의 실사판 물의 호흡 유체 VFX",
+     "summary": "달빛 아래 안개 낀 숲에서 격자무늬 하오리를 입은 소년 검사가 칼날 주위로 초고압 발광 물줄기 용을 휘감는 15초 실사 판타지 VFX입니다.",
+     "tags": [
+      "실사 VFX",
+      "유체 시뮬레이션",
+      "다크 판타지"
+     ]
+    },
+    "ja": {
+     "title": "月夜の霧森で放つ実写VFX・水の呼吸",
+     "summary": "月光が差す霧の森で市松羽織の少年剣士が構えると、刀身に超高精細な発光水流が龍のように巻き付き水滴を散らす15秒の実写ファンタジーVFXです。",
+     "tags": [
+      "実写VFX",
+      "流体表現",
+      "ダークファンタジー"
+     ]
+    }
+   }
+  },
+  {
+   "id": "action-29",
+   "category": "action",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "action-29.mp4"
+    ],
+    "poster": "action-29.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 15,
+   "ratio": "16:9",
+   "author": {
+    "name": "johnAGI168",
+    "url": "https://x.com/johnAGI168"
+   },
+   "sourceUrl": "https://x.com/johnAGI168/status/2021610292979876208",
+   "needsReference": false,
+   "preview": "真人漫改·呼吸法决战（15秒·超燃特效版） 【核心看点】：水之呼吸（蓝色水龙） VS 雷之呼吸（金色闪电），真人极速对决。 【风格】：好莱坞真人漫改电影质感，暗黑武士风，4K超清，极速快剪，粒子光效炸裂，无血腥。 【时长】：15秒 【场景】：月光下的迷雾森林，地面泥泞，落叶纷飞。 [00:00-00:05] 镜头1：水调歌头·起式（蓄力感） 画面：一名身穿绿黑格子羽织（外套）的少年武士，在月光下压低重心，双手握刀。 动作：他深吸一口气，周围的空气瞬间凝固。随着他拔刀出鞘，一条巨大的、由高压水流凝聚而成的蓝色水龙凭空出现，环绕着他的身体和刀刃高速旋转",
+   "complete": false,
+   "prompt": "真人漫改·呼吸法决战（15秒·超燃特效版）\n【核心看点】：水之呼吸（蓝色水龙） VS 雷之呼吸（金色闪电），真人极速对决。\n\n【风格】：好莱坞真人漫改电影质感，暗黑武士风，4K超清，极速快剪，粒子光效炸裂，无血腥。\n【时长】：15秒\n【场景】：月光下的迷雾森林，地面泥泞，落叶纷飞。\n\n[00:00-00:05] 镜头1：水调歌头·起式（蓄力感）\n画面：一名身穿绿黑格子羽织（外套）的少年武士，在月光下压低重心，双手握刀。\n动作：他深吸一口气，周围的空气瞬间凝固。随着他拔刀出鞘，一条巨大的、由高压水流凝聚而成的蓝色水龙凭空出现，环绕着他的身体和刀刃高速旋转，发出流水的轰鸣声。\n特效细节：水流具有真实的水花飞溅感，照亮了黑暗的森林。\n\n[00:05-00:10] 镜头2：雷霆一闪·突进（极速感）\n画面：对面的对手，一名披着黄色三角纹羽织的金发剑客，身体压得极低，做出了居合斩（拔刀术）的姿势。\n动作：地面突然炸裂，他整个人瞬间化作一道刺眼的金色雷电残影，以肉眼无法捕捉的速度在树林间呈“之”字形极速折射突进。\n特效细节：经过的地方，空气中残留着金色的电弧和被烧焦的落叶。\n\n[00:10-00:15] 镜头3：水雷交轰·绝响（大招对撞）\n画面：极速对冲。少年武士挥舞着巨大的蓝色水龙迎面斩下，金发剑客化身雷电迎面撞上。\n动作：两把刀在画面中心猛烈碰撞。\n特效奇观：蓝色的水龙与金色的雷电瞬间炸开，形成一个巨大的水雷能量风暴向四周扩散。周围的大树被能量波拦腰震断，泥水和光芒遮蔽了镜头。画面在极致炫目的蓝黄白光中结束。\n\n#Seedance2  2.0",
+   "text": {
+    "en": {
+     "title": "Water Dragon vs Golden Lightning Sword Duel",
+     "summary": "A 15-second live-action anime duel in a muddy moonlit forest pitting a surging blue water dragon swordsman against a golden-lightning iaido fighter in rapid cuts.",
+     "tags": [
+      "Anime Live-Action",
+      "Sword Duel",
+      "Elemental VFX"
+     ]
+    },
+    "zh": {
+     "title": "月下森林水龙与金色闪电双剑客极速对决",
+     "summary": "15 秒暗黑武士风漫改特效快剪，绿黑羽织剑客唤出咆哮蓝水龙，迎战黄色三角纹金发剑客的极速金色雷电居合斩。",
+     "tags": [
+      "漫改对决",
+      "粒子特效",
+      "极速快剪"
+     ]
+    },
+    "zh-TW": {
+     "title": "月下森林水龍與金色閃電雙劍客極速對決",
+     "summary": "15 秒暗黑武士風漫改特效快剪，綠黑羽織劍客喚出咆哮藍水龍，迎戰黃色三角紋金髮劍客的極速金色雷電居合斬。",
+     "tags": [
+      "漫改對決",
+      "粒子特效",
+      "極速快剪"
+     ]
+    },
+    "ko": {
+     "title": "푸른 물의 용 vs 황금 번개 검사의 실사 대결",
+     "summary": "달빛 어린 안개 숲에서 파란 물줄기 용을 두른 검사와 노란 하오리의 번개 발도술 검사가 초고속 컷으로 격돌하는 15초 실사 액션입니다.",
+     "tags": [
+      "실사 액션",
+      "원소 VFX",
+      "고속 편집"
+     ]
+    },
+    "ja": {
+     "title": "青い水龍と黄金の雷撃が激突する実写剣戟バトル",
+     "summary": "月夜の森で青い水流の龍を纏う剣士と、黄金の稲妻を走る居合の使い手が高速カットで激突する15秒の実写アニメ風アクションです。",
+     "tags": [
+      "実写剣戟",
+      "属性エフェクト",
+      "高速カット"
+     ]
+    }
+   }
+  },
+  {
+   "id": "action-30",
+   "category": "action",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "action-30.mp4"
+    ],
+    "poster": "action-30.webp",
+    "width": 720,
+    "height": 1280
+   },
+   "seconds": 15,
+   "ratio": "9:16",
+   "author": {
+    "name": "johnAGI168",
+    "url": "https://x.com/johnAGI168"
+   },
+   "sourceUrl": "https://x.com/johnAGI168/status/2020688711172620665",
+   "needsReference": false,
+   "preview": "【风格】国产神豪爽剧（Viral CEO Drama），竖屏构图（Portrait Mode），高饱和度滤镜，极致的面部特写，情绪大开大合。 【时长】15秒 【角色】被羞辱的新郎（穿着廉价西装，眼神隐忍不发）VS 刻薄丈母娘（满身珠宝，一脸嫌弃）。 [00:00-00:05] 镜头1：极致羞辱（Humiliation）。 豪华婚礼现场。丈母娘当着众人的面，将一纸“退婚书”狠狠摔在男主胸口，周围宾客哄堂大笑。 【动作】丈母娘手指戳着男主的额头。 【对白口型指导】“没车没房还想娶我女儿？拿着这一百块滚出去！” [00:05-00:10]",
+   "complete": false,
+   "prompt": "【风格】国产神豪爽剧（Viral CEO Drama），竖屏构图（Portrait Mode），高饱和度滤镜，极致的面部特写，情绪大开大合。 【时长】15秒 【角色】被羞辱的新郎（穿着廉价西装，眼神隐忍不发）VS 刻薄丈母娘（满身珠宝，一脸嫌弃）。 [00:00-00:05] 镜头1：极致羞辱（Humiliation）。 豪华婚礼现场。丈母娘当着众人的面，将一纸“退婚书”狠狠摔在男主胸口，周围宾客哄堂大笑。 【动作】丈母娘手指戳着男主的额头。 【对白口型指导】“没车没房还想娶我女儿？拿着这一百块滚出去！” [00:05-00:10] 镜头2：风云突变（The Turn）。 男主突然冷笑一声，撕碎退婚书。此时，巨大的螺旋桨声（音效感）盖过全场，狂风吹乱了丈母娘的发型。 【动作】男主整理了一下衣领，气场瞬间变得霸气侧漏。 【对白口型指导】“这婚，可是你们要退的。” [00:10-00:15] 镜头3：神豪降临（The Reveal）。 大门被撞开，两排黑衣保镖冲进来，单膝跪地铺上红地毯。一位老管家颤抖着捧着一件黄袍（或至尊黑卡）跑到男主面前深深鞠躬。丈母娘吓得瘫坐在地上，瞳孔地震。 【对白口型指导】老管家喊：“恭迎龙王（少爷）归位！家族资产已解冻！",
+   "text": {
+    "en": {
+     "title": "Helicopter Arrival Twist at Luxury Wedding",
+     "summary": "A 15-second vertical viral CEO drama where a humiliated groom tears up an annulment letter right as roaring helicopter blades drown out his sneering mother-in-law.",
+     "tags": [
+      "Vertical Drama",
+      "Plot Twist",
+      "Luxury Wedding"
+     ]
+    },
+    "zh": {
+     "title": "婚礼退婚书撕碎瞬间直升机轰鸣反转",
+     "summary": "15 秒竖屏爽剧风格，廉价西装新郎在豪门婚礼现场遭刻薄丈母娘甩退婚书羞辱，下一秒撕毁文书迎来直升机螺旋桨狂风霸气反转。",
+     "tags": [
+      "竖屏爽剧",
+      "打脸反转",
+      "面部特写"
+     ]
+    },
+    "zh-TW": {
+     "title": "婚禮退婚書撕碎瞬間直升機轟鳴反轉",
+     "summary": "15 秒直式爽劇風格，廉價西裝新郎在豪門婚禮現場遭刻薄岳母甩退婚書羞辱，下一秒撕毀文書迎來直升機螺旋槳狂風霸氣反轉。",
+     "tags": [
+      "直式爽劇",
+      "逆襲反轉",
+      "臉部特寫"
+     ]
+    },
+    "ko": {
+     "title": "결혼식 파혼 선언 직후 헬기가 등장하는 사이다 반전극",
+     "summary": "호화 결혼식장에서 모욕당하던 신랑이 파혼서를 찢는 순간, 거대한 헬기 프로펠러 소리와 강풍이 장모의 기세를 꺾어버리는 15초 세로 드라마입니다.",
+     "tags": [
+      "세로 드라마",
+      "사이다 반전",
+      "감정 클로즈업"
+     ]
+    },
+    "ja": {
+     "title": "豪邸結婚式の破談書を破る瞬間にヘリが轟く逆転劇",
+     "summary": "結婚式で義母に婚約破棄状を叩きつけられた新郎が紙を破り捨てると、轟音と強風を巻き起こしてヘリが迫る15秒の縦型逆転ドラマです。",
+     "tags": [
+      "縦型ドラマ",
+      "痛快逆転",
+      "顔アップ"
+     ]
+    }
+   }
+  },
+  {
+   "id": "action-31",
+   "category": "action",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "action-31.mp4"
+    ],
+    "poster": "action-31.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 15,
+   "ratio": "16:9",
+   "author": {
+    "name": "johnAGI168",
+    "url": "https://x.com/johnAGI168"
+   },
+   "sourceUrl": "https://x.com/johnAGI168/status/2020717903134204344",
+   "needsReference": false,
+   "preview": "【风格】伪纪录片（Mockumentary），手机Vlog视角，超写实CG与实景合成，8K画质，毛发物理模拟完美。 【时长】15秒 【场景】重庆洪崖洞或繁华的立交桥路口（具有魔幻8D城市感）。 [00:00-00:05] 镜头1：视觉奇观（The Reveal）。 画面是熙熙攘攘的城市街道。镜头抬起，赫然发现一只**体型如哥斯拉般巨大的橘猫**（Orange Tabby Cat），正卡在两栋摩天大楼中间。 动作：巨猫因为太胖，被卡住了，一脸委屈地挥动着巨大的爪子，试图把自己拔出来。 细节：猫毛在阳光下清晰可见，巨大的肉垫压在玻璃幕墙上，把玻璃挤压得变形",
+   "complete": false,
+   "prompt": "【风格】伪纪录片（Mockumentary），手机Vlog视角，超写实CG与实景合成，8K画质，毛发物理模拟完美。 【时长】15秒 【场景】重庆洪崖洞或繁华的立交桥路口（具有魔幻8D城市感）。 [00:00-00:05] 镜头1：视觉奇观（The Reveal）。 画面是熙熙攘攘的城市街道。镜头抬起，赫然发现一只**体型如哥斯拉般巨大的橘猫**（Orange Tabby Cat），正卡在两栋摩天大楼中间。 动作：巨猫因为太胖，被卡住了，一脸委屈地挥动着巨大的爪子，试图把自己拔出来。 细节：猫毛在阳光下清晰可见，巨大的肉垫压在玻璃幕墙上，把玻璃挤压得变形。 [00:05-00:10] 镜头2：荒诞互动（The Interaction）。 镜头切换到地面视角。街道上的车流如织，红绿灯闪烁。巨猫低头，巨大的猫脸凑近地面，好奇地嗅着一辆正在等待红灯的公交车。 动作：公交车司机淡定地伸出手，摸了摸巨猫的鼻子。巨猫打了个喷嚏，瞬间吹飞了路边的落叶和行人的帽子（风力特效）。 [00:10-00:15] 镜头3：结尾神梗（The Punchline）。 巨猫终于挤过了大楼，一屁股坐在了跨江大桥上，导致桥面微微下沉（物理反馈）。 字幕/旁白感：它懒洋洋地躺下开始舔毛，挡住了整个晚高峰的去路。镜头最后定格在它无辜的大眼睛上。",
+   "text": {
+    "en": {
+     "title": "Godzilla-Sized Orange Cat Stuck Between Skyscrapers",
+     "summary": "A 15-second 8K Chongqing phone-vlog mockumentary featuring a kaiju-sized chubby orange tabby cat wedged between two glass towers and calmly petted by a bus driver.",
+     "tags": [
+      "Giant Cat",
+      "Chongqing Vlog",
+      "Photoreal CG"
+     ]
+    },
+    "zh": {
+     "title": "重庆摩天楼间卡住的哥斯拉级大橘猫",
+     "summary": "15 秒 8K 手机街头 Vlog 伪纪录片，魔幻 8D 重庆街头两栋玻璃大楼间卡着一只委屈挥爪的巨型橘猫，低头轻嗅公交车被淡定司机摸头。",
+     "tags": [
+      "巨型萌猫",
+      "手机Vlog",
+      "写实合成"
+     ]
+    },
+    "zh-TW": {
+     "title": "重慶摩天樓間卡住的哥吉拉級大橘貓",
+     "summary": "15 秒 8K 手機街頭 Vlog 偽紀錄片，魔幻 8D 重慶街頭兩棟玻璃大樓間卡著一隻委屈揮爪的巨型橘貓，低頭輕嗅公車被淡定司機摸頭。",
+     "tags": [
+      "巨型萌貓",
+      "手機Vlog",
+      "寫實合成"
+     ]
+    },
+    "ko": {
+     "title": "충칭 고층 빌딩 사이에 낀 괴수급 치즈 태비 고양이",
+     "summary": "마천루 사이에 뚱뚱한 몸이 끼어 억울한 표정을 짓는 고질라 크기의 거대 치즈 고양이가 지상으로 고개를 숙여 버스 기사의 손길을 받는 8K 브이로그입니다.",
+     "tags": [
+      "거대 고양이",
+      "폰 브이로그",
+      "실사 합성"
+     ]
+    },
+    "ja": {
+     "title": "重慶の高層ビルに挟まったゴジラ級茶トラ猫Vlog",
+     "summary": "魔幻都市・重慶のビル群に太りすぎて挟まった怪獣サイズの茶トラ猫が、地上へ顔を寄せてバス運転手に撫でられる15秒の8Kモキュメンタリーです。",
+     "tags": [
+      "巨大猫",
+      "スマホVlog",
+      "実写CG合成"
+     ]
+    }
+   }
+  },
+  {
+   "id": "cinematic-23",
+   "category": "cinematic",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "cinematic-23.mp4"
+    ],
+    "poster": "cinematic-23.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 15,
+   "ratio": "16:9",
+   "author": {
+    "name": "songguoxiansen",
+    "url": "https://x.com/songguoxiansen"
+   },
+   "sourceUrl": "https://x.com/songguoxiansen/status/2021918709573652649",
+   "needsReference": false,
+   "preview": "她转身就要走，男子猛然起身一把拽住她手腕，镜头跟拍两人拉扯，女孩被迫回头，两人距离极近呼吸可闻，女孩眼中闪过一丝留\n但很快被倔强取代；9-12秒：男子盯着女孩的眼睛声音低沉",
+   "complete": true,
+   "prompt": "她转身就要走，男子猛然起身一把拽住她手腕，镜头跟拍两人拉扯，女孩被迫回头，两人距离极近呼吸可闻，女孩眼中闪过一丝留\n但很快被倔强取代；9-12秒：男子盯着女孩的眼睛声音低沉",
+   "text": {
+    "en": {
+     "title": "CEO Office Wrist-Grab Breakup Confrontation",
+     "summary": "A 15-second cool-toned modern office breakup scene tracking a tense wrist-grab and close-proximity standoff before the tearful heroine bolts to the elevator.",
+     "tags": [
+      "Office Romance",
+      "Close Tracking",
+      "Emotional Drama"
+     ]
+    },
+    "zh": {
+     "title": "冷色调总裁办公室拉扯与电梯哭泣分手戏",
+     "summary": "15 秒现代都市虐恋短剧，西装男主在冷峻办公室内猛然起身拽住白裙女主手腕，近距对峙后女主狠心甩手冲向电梯掩面泣不成声。",
+     "tags": [
+      "都市虐恋",
+      "近景跟拍",
+      "情绪拉扯"
+     ]
+    },
+    "zh-TW": {
+     "title": "冷色調總裁辦公室拉扯與電梯哭泣分手戲",
+     "summary": "15 秒現代都市虐戀短劇，西裝男主角在冷峻辦公室內猛然起身拽住白裙女主角手腕，近距對峙後女主角狠心甩手衝向電梯掩面泣不成聲。",
+     "tags": [
+      "都市虐戀",
+      "近景跟拍",
+      "情緒拉扯"
+     ]
+    },
+    "ko": {
+     "title": "차가운 톤의 대표실 손목 잡기 이별 대치 씬",
+     "summary": "고급 오피스에서 돌아서려는 여자의 손목을 남자가 거칠게 붙잡아 숨결이 닿을 듯 대치하다 결국 엘리베이터 앞에서 오열로 끝나는 15초 드라마입니다.",
+     "tags": [
+      "오피스 로맨스",
+      "트래킹 샷",
+      "감정 대립"
+     ]
+    },
+    "ja": {
+     "title": "冷徹な社長室での引き止めとエレベーター前の涙",
+     "summary": "背を向ける白いワンピースの女性の手首を男が掴み、息遣いが届く距離での緊迫した対峙の末にエレベーター前で崩れ落ちる15秒の現代恋愛劇です。",
+     "tags": [
+      "オフィス恋愛",
+      "追従ショット",
+      "感情劇"
+     ]
+    }
+   }
+  },
+  {
+   "id": "fantasy-scifi-25",
+   "category": "fantasy-scifi",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "fantasy-scifi-25.mp4"
+    ],
+    "poster": "fantasy-scifi-25.webp",
+    "width": 720,
+    "height": 1280
+   },
+   "seconds": 15,
+   "ratio": "9:16",
+   "author": {
+    "name": "NoshiiAILab",
+    "url": "https://x.com/NoshiiAILab"
+   },
+   "sourceUrl": "https://x.com/NoshiiAILab/status/2119095636331024796",
+   "needsReference": false,
+   "preview": "Seedance 2.0 • Core Theme: Realistic sci-fi choreography, falling into ruins, sacred feathers gathering, white-mecha angel, religious cinematic tone • Character Setup: Uses a reference face/hairstyle, showing a tired expression with slightly bleeding lips and restrained pain. •",
+   "complete": false,
+   "prompt": "Seedance 2.0\n\n• Core Theme:\n Realistic sci-fi choreography, falling into ruins, sacred feathers gathering, white-mecha angel, religious cinematic tone \n\n• Character Setup:\n Uses a reference face/hairstyle, showing a tired expression with slightly bleeding lips and restrained pain.\n\n• Key Prop: \nRight hand holds a glowing \"Sacred Ring Crystal Core\" emitting high-frequency blue-white light.\n\n• Location & Environment:\n Post-apocalyptic city rooftop, cloudy day, ongoing war, meteors streaking across a grey-blue sky with fire and thick smoke.\n\n• Visual Style: \nIMAX-style cinematography (35mm lens, f/4 aperture), film grain, soft focus, and CG organic/alien fusion aesthetics.",
+   "text": {
+    "en": {
+     "title": "White-Mecha Angel & Glowing Crystal Core in Ruins",
+     "summary": "An IMAX 35mm sci-fi sequence set on a war-torn rooftop under streaking meteors as a bruised, reference-locked hero clutches a blue-white crystal core amid gathering sacred feathers.",
+     "tags": [
+      "Sci-Fi Choreography",
+      "IMAX 35mm",
+      "Mecha Angel"
+     ]
+    },
+    "zh": {
+     "title": "废墟天台握持圣环晶核的白翼机甲天使",
+     "summary": "IMAX 35mm 胶片质感科幻动作戏，战火纷飞、流星划过的阴郁废墟天台上，参考角色嘴角渗血紧握蓝白发光圣环晶核，圣洁羽翼在周围汇聚。",
+     "tags": [
+      "科幻动作",
+      "IMAX胶片",
+      "机甲天使"
+     ]
+    },
+    "zh-TW": {
+     "title": "廢墟天台握持聖環晶核的白翼機甲天使",
+     "summary": "IMAX 35mm 底片質感科幻動作戲，戰火紛飛、流星劃過的陰鬱廢墟天台上，參考角色嘴角滲血緊握藍白發光聖環晶核，聖潔羽翼在周圍匯聚。",
+     "tags": [
+      "科幻動作",
+      "IMAX底片",
+      "機甲天使"
+     ]
+    },
+    "ko": {
+     "title": "폐허 옥상에서 빛나는 성환 수정핵을 쥔 메카 천사",
+     "summary": "유성과 포화가 빗발치는 종말의 옥상에서 입술에 피를 머금은 인물이 청백색 수정핵을 쥐고 성스러운 깃털이 모여드는 IMAX 35mm SF 씬입니다.",
+     "tags": [
+      "SF 안무",
+      "IMAX 35mm",
+      "메카 엔젤"
+     ]
+    },
+    "ja": {
+     "title": "廃墟の屋上で聖環クリスタルコアを握る白機甲天使",
+     "summary": "流星が走る戦火の屋上で、口元に血を滲ませた人物が青白く輝くクリスタルコアを掲げ、聖なる羽根が集うIMAX 35mm調の宗教的SF映像です。",
+     "tags": [
+      "SFアクション",
+      "IMAX 35mm",
+      "白機甲天使"
+     ]
+    }
+   }
+  },
+  {
+   "id": "action-32",
+   "category": "action",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "action-32.mp4"
+    ],
+    "poster": "action-32.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 30,
+   "ratio": "16:9",
+   "author": {
+    "name": "AvelyrahnAI",
+    "url": "https://x.com/AvelyrahnAI"
+   },
+   "sourceUrl": "https://x.com/AvelyrahnAI/status/2121113408485617748",
+   "needsReference": false,
+   "preview": "👇 Cinematic 4K action shot, low-angle perspective. A young blonde woman in a school uniform and life jacket rides a high-speed jet ski tearing across the ocean surface. Encircling the area is a massive circle of dozens of great white sharks surrounding an offshore oil rig. The",
+   "complete": false,
+   "prompt": "👇\n\nCinematic 4K action shot, low-angle perspective. A young blonde woman in a school uniform and life jacket rides a high-speed jet ski tearing across the ocean surface. Encircling the area is a massive circle of dozens of great white sharks surrounding an offshore oil rig. The jet ski hits a wave, she falls off into the water, sinking underwater as sharks circle closely. Suddenly, a massive orca whale appears, protecting her as she swims up to an oil platform ladder, looking back in awe and breathless relief. Photorealistic cinematic lighting, dramatic motion blur, high-end VFX blockbuster aesthetic, 9:16 vertical ratio.",
+   "text": {
+    "en": {
+     "title": "Jet-Ski Shark Circle & Dramatic Orca Rescue",
+     "summary": "A 4K low-angle ocean action clip where a young blonde woman falls off a speeding jet ski into a ring of great white sharks near an oil rig before a huge orca surfaces.",
+     "tags": [
+      "Ocean Action",
+      "Sharks & Orca",
+      "4K Low-Angle"
+     ]
+    },
+    "zh": {
+     "title": "海上摩托坠入大白鲨群后的虎鲸救援",
+     "summary": "4K 低角度海上动作大片，金发少女驾驶水上摩托疾驰在海上钻井平台旁，翻浪坠海被数十条大白鲨围困之际，一头巨型虎鲸破浪而出。",
+     "tags": [
+      "海上动作",
+      "鲨群危机",
+      "4K低机位"
+     ]
+    },
+    "zh-TW": {
+     "title": "海上摩托墜入大白鯊群後的虎鯨救援",
+     "summary": "4K 低角度海上動作大片，金髮少女駕駛水上摩托車疾馳在海上鑽油平台旁，翻浪墜海被數十條大白鯊圍困之際，一頭巨型虎鯨破浪而出。",
+     "tags": [
+      "海上動作",
+      "鯊群危機",
+      "4K低機位"
+     ]
+    },
+    "ko": {
+     "title": "백상아리 떼에 둘러싸인 제트스키 사고와 범고래 구출",
+     "summary": "해상 시추선 주변을 질주하던 제트스키가 파도에 휩쓸려 백상아리 떼 속으로 추락한 순간 거대한 범고래가 나타나는 4K 로우앵글 해양 액션입니다.",
+     "tags": [
+      "해양 액션",
+      "상어·범고래",
+      "4K 로우앵글"
+     ]
+    },
+    "ja": {
+     "title": "ホホジロザメの包囲網に落ちた水上バイクとシャチの救出",
+     "summary": "海洋リグを囲むサメの群れの中を水上バイクで疾走していた金髪女性が波で投げ出され、水中へ沈む瞬間に巨大なシャチが現れる4Kアクションです。",
+     "tags": [
+      "海洋アクション",
+      "サメとシャチ",
+      "4Kローアングル"
+     ]
+    }
+   }
+  },
+  {
+   "id": "action-33",
+   "category": "action",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "action-33.mp4"
+    ],
+    "poster": "action-33.webp",
+    "width": 1112,
+    "height": 834
+   },
+   "seconds": 15,
+   "ratio": "4:3",
+   "author": {
+    "name": "msjiaozhu",
+    "url": "https://x.com/msjiaozhu"
+   },
+   "sourceUrl": "https://x.com/msjiaozhu/status/2021777584913363052",
+   "needsReference": true,
+   "preview": "【风格】伪纪录片（Vlog Style），超写实主义，固定机位实拍感，自然光，带有一点点悬疑惊悚色彩。 【时长】15秒 【主角（记得传参考图）】一个性感的年轻人美女，在自家卫生间洗漱台前准备洗漱睡觉。 [00:00-00:06] 镜头1：日常铺垫（Normalcy）。 场景：普通的卫生间大镜子前。 动作：主角正在对着镜子刷牙，满嘴泡沫。她一边刷牙一边对着镜子做各种搞怪的鬼脸（挤眉弄眼）。 关键细节：此时镜子里的倒影完全正常，动作同步。 [00:06-00:11] 镜头2：BUG出现（The Glitch）。 动作：主角刷完牙，低头吐掉泡沫",
+   "complete": false,
+   "prompt": "【风格】伪纪录片（Vlog Style），超写实主义，固定机位实拍感，自然光，带有一点点悬疑惊悚色彩。 \n【时长】15秒 \n【主角（记得传参考图）】一个性感的年轻人美女，在自家卫生间洗漱台前准备洗漱睡觉。 \n[00:00-00:06] 镜头1：日常铺垫（Normalcy）。 场景：普通的卫生间大镜子前。 动作：主角正在对着镜子刷牙，满嘴泡沫。她一边刷牙一边对着镜子做各种搞怪的鬼脸（挤眉弄眼）。 关键细节：此时镜子里的倒影完全正常，动作同步。 \n[00:06-00:11] 镜头2：BUG出现（The Glitch）。 动作：主角刷完牙，低头吐掉泡沫，然后转身准备离开卫生间。 高能时刻（核心爆点）：就在主角真身已经转身离开镜子画面范围的时候，镜子里的那个“倒影”竟然**没有动**！那个“倒影”依然保持着刷牙的姿势，甚至还坏笑着冲着镜头挑了一下眉毛，停留了整整2秒钟，才突然惊慌失措地“闪屏”追上本体的动作消失。 导演备注：要做出极其真实的“网络延迟”感，倒影有独立意识的感觉。 \n[00:11-00:15] 镜头3：惊悚回马枪（The Punchline）。 动作：已经走到门口的主角似乎感觉到了不对劲，猛地回头看向镜子。 结果：镜子此时已经完全恢复正常，空空荡荡，只照出对面的墙壁。主角一脸茫然且后怕，对着房间里环视了一下，露出惊悚的表情。画面在主角的懵逼脸中定格（恐怖片效果）。\n\n原版提示词见原帖👇",
+   "text": {
+    "en": {
+     "title": "Reference-Locked Mirror Reflection Glitch Thriller",
+     "summary": "A 15-second reference-image bathroom vlog thriller where the subject exits frame after brushing her teeth while her mirror reflection lingers, smirks, and glitches to catch up.",
+     "tags": [
+      "Reference Lock",
+      "Mirror Glitch",
+      "Thriller Vlog"
+     ]
+    },
+    "zh": {
+     "title": "带人物参考锁定的浴室镜面延迟惊悚片",
+     "summary": "15 秒支持上传主角参考图的伪纪录片惊悚喜剧，刷牙搞怪后本体已走出画外，镜中倒影却定格滞留两秒并坏笑挑眉，随后闪屏追上消失。",
+     "tags": [
+      "参考图锁定",
+      "镜面延迟",
+      "悬疑惊悚"
+     ]
+    },
+    "zh-TW": {
+     "title": "帶人物參考鎖定的浴室鏡面延遲驚悚片",
+     "summary": "15 秒支援上傳主角參考圖的偽紀錄片驚悚喜劇，刷牙搞怪後本體已走出畫外，鏡中倒影卻定格滯留兩秒並壞笑挑眉，隨後閃屏追上消失。",
+     "tags": [
+      "參考圖鎖定",
+      "鏡面延遲",
+      "懸疑驚悚"
+     ]
+    },
+    "ko": {
+     "title": "캐릭터 레퍼런스 고정 거울 잔상 스릴러 브이로그",
+     "summary": "참고 이미지의 인물이 양치 후 욕실 거울 밖으로 사라지자 거울 속 모습만 남아 윙크하듯 눈썹을 올린 뒤 글리치로 쫓아가는 15초 스릴러입니다.",
+     "tags": [
+      "레퍼런스 고정",
+      "거울 글리치",
+      "스릴러 브이로그"
+     ]
+    },
+    "ja": {
+     "title": "人物参照付き・洗面台の鏡が遅延するホラーVlog",
+     "summary": "参照画像の人物が歯磨きを終えて立ち去った後も、鏡像だけが2秒間居残って不敵に笑い、グリッチを起こして追従する15秒の実写風スリラーです。",
+     "tags": [
+      "キャラ参照",
+      "鏡グリッチ",
+      "スリラーVlog"
+     ]
+    }
+   }
+  },
+  {
+   "id": "fantasy-scifi-26",
+   "category": "fantasy-scifi",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "fantasy-scifi-26.mp4"
+    ],
+    "poster": "fantasy-scifi-26.webp",
+    "width": 1280,
+    "height": 548
+   },
+   "seconds": 15,
+   "ratio": "21:9",
+   "author": {
+    "name": "Dheepanratnam",
+    "url": "https://x.com/Dheepanratnam"
+   },
+   "sourceUrl": "https://x.com/Dheepanratnam/status/2021943401198104904",
+   "needsReference": false,
+   "preview": "a Creature is driving extremely fast through the futuristic city, 4 scene cut changes from dramatic angles",
+   "complete": true,
+   "prompt": "a Creature is driving extremely fast through the futuristic city, 4 scene cut changes from dramatic angles",
+   "text": {
+    "en": {
+     "title": "Creature Speeding Through Futuristic City (4 Cuts)",
+     "summary": "A fast-paced sci-fi chase sequence showing a creature driving at breakneck speed through a futuristic metropolis across four dramatic camera angle cuts.",
+     "tags": [
+      "Futuristic City",
+      "High-Speed Drive",
+      "4-Cut Action"
+     ]
+    },
+    "zh": {
+     "title": "异星生物在未来都市极速飙车 4 镜切换",
+     "summary": "多机位戏剧性视角快剪短片，描绘奇幻生物驾驶载具在未来科幻都市街道间极速狂飙的动感四连切镜头。",
+     "tags": [
+      "未来都市",
+      "极速飙车",
+      "四镜切换"
+     ]
+    },
+    "zh-TW": {
+     "title": "異星生物在未來都市極速飆車 4 鏡切換",
+     "summary": "多機位戲劇性視角快剪短片，描繪奇幻生物駕駛載具在未來科幻都市街道間極速狂飆的動感四連切鏡頭。",
+     "tags": [
+      "未來都市",
+      "極速飆車",
+      "四鏡切換"
+     ]
+    },
+    "ko": {
+     "title": "미래 도시를 폭주하는 크리처 4컷 드라이빙",
+     "summary": "정체불명의 크리처가 미래 도시를 초고속으로 질주하는 모습을 4가지 극적인 카메라 앵글 컷으로 전환하며 담아낸 SF 액션 숏폼입니다.",
+     "tags": [
+      "미래 도시",
+      "초고속 주행",
+      "4컷 전환"
+     ]
+    },
+    "ja": {
+     "title": "未来都市を爆走するクリーチャーの4カット劇的ドライブ",
+     "summary": "未知のクリーチャーが近未来都市を猛スピードで駆け抜ける姿を、4つの劇的なカメラアングル切り替えで捉えたSFカーアクションです。",
+     "tags": [
+      "未来都市",
+      "高速ドライブ",
+      "4カット構成"
+     ]
+    }
+   }
+  },
+  {
+   "id": "product-40",
+   "category": "product",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "product-40.mp4"
+    ],
+    "poster": "product-40.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 15,
+   "ratio": "16:9",
+   "author": {
+    "name": "BFAVicky",
+    "url": "https://x.com/BFAVicky"
+   },
+   "sourceUrl": "https://x.com/BFAVicky/status/2020267913316561195",
+   "needsReference": true,
+   "preview": "根据@图片1的脚本生成@图片2香水产品的广告内容，旁白的声音参考自然的女声用英文读，香水的比例要注意一些，要用自然的光线融入进背景里，不要太重的贴图和抠图感，节奏可以更明快一些。\n#seedance 2.0",
+   "complete": true,
+   "prompt": "根据@图片1的脚本生成@图片2香水产品的广告内容，旁白的声音参考自然的女声用英文读，香水的比例要注意一些，要用自然的光线融入进背景里，不要太重的贴图和抠图感，节奏可以更明快一些。\n#seedance 2.0",
+   "text": {
+    "en": {
+     "title": "Natural-Light Perfume Ad From Script & Bottle Ref",
+     "summary": "Pairs an uploaded script and perfume bottle reference with natural lighting integration, accurate bottle scale, brisk pacing, and a warm English female voiceover.",
+     "tags": [
+      "Perfume Ad",
+      "Script & Ref",
+      "English Voiceover"
+     ]
+    },
+    "zh": {
+     "title": "结合脚本与实拍图参考的英文香水广告",
+     "summary": "根据参考脚本与香水瓶参考图生成，注重瓶身真实比例与自然环境光融合，避免抠图感，节奏明快并配自然英文女声旁白。",
+     "tags": [
+      "香水广告",
+      "双图参考",
+      "英文旁白"
+     ]
+    },
+    "zh-TW": {
+     "title": "結合腳本與實拍圖參考的英文香水廣告",
+     "summary": "根據參考腳本與香水瓶參考圖生成，注重瓶身真實比例與自然環境光融合，避免去背感，節奏明快並配自然英文女聲旁白。",
+     "tags": [
+      "香水廣告",
+      "雙圖參考",
+      "英文旁白"
+     ]
+    },
+    "ko": {
+     "title": "스크립트·제품 레퍼런스 기반 자연광 향수 광고",
+     "summary": "스크립트와 향수 병 레퍼런스 이미지를 바탕으로 자연스러운 광원 통합과 정확한 비율, 경쾌한 템포에 영어 여성 내레이션을 입힌 제품 광고입니다.",
+     "tags": [
+      "향수 광고",
+      "레퍼런스 활용",
+      "영어 내레이션"
+     ]
+    },
+    "ja": {
+     "title": "台本＆ボトル参照で作る自然光と英語ナレの香水CM",
+     "summary": "台本画像と香水ボトル参照をもとに、切り抜き感のない自然光への馴染みと正確なサイズ感、軽快なテンポの英語女性ナレーションで仕上げるCMです。",
+     "tags": [
+      "香水CM",
+      "参照画像活用",
+      "英語ナレーション"
+     ]
+    }
+   }
+  },
+  {
+   "id": "action-34",
+   "category": "action",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "action-34.mp4"
+    ],
+    "poster": "action-34.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 15,
+   "ratio": "16:9",
+   "author": {
+    "name": "songguoxiansen",
+    "url": "https://x.com/songguoxiansen"
+   },
+   "sourceUrl": "https://x.com/songguoxiansen/status/2033175478765289598",
+   "needsReference": false,
+   "preview": "16:9横屏，街头说唱MV风格，霓虹紫蓝冷色调，燃炸酷飒氛围。 0-3秒：中景推进，城市街头夜景霓虹闪烁，一位80岁银发老太太站在涂鸦墙前，满头银白短发利落背头型，方脸轮廓分明，剑眉斜飞入鬓，眼神凌厉如电，眼角皱纹如岁月勋章，嘴角上扬露出自信笑容，身穿黑色皮衣外套内搭白色印花T恤（胸前\"YOLO\"黑色大字）+黑色工装裤+白色高帮球鞋，脖子上挂着金色粗条项链，手腕戴银色手镯，双手举起麦克风，BGM强劲鼓点响起，老太太眼神一凛，嘴唇张开开始Rap。 3-7秒：中景+特写切换，老太太开始说唱，节奏感极强，银发随着点头动作飞扬，她一只手握麦克风",
+   "complete": false,
+   "prompt": "16:9横屏，街头说唱MV风格，霓虹紫蓝冷色调，燃炸酷飒氛围。 0-3秒：中景推进，城市街头夜景霓虹闪烁，一位80岁银发老太太站在涂鸦墙前，满头银白短发利落背头型，方脸轮廓分明，剑眉斜飞入鬓，眼神凌厉如电，眼角皱纹如岁月勋章，嘴角上扬露出自信笑容，身穿黑色皮衣外套内搭白色印花T恤（胸前\"YOLO\"黑色大字）+黑色工装裤+白色高帮球鞋，脖子上挂着金色粗条项链，手腕戴银色手镯，双手举起麦克风，BGM强劲鼓点响起，老太太眼神一凛，嘴唇张开开始Rap。 3-7秒：中景+特写切换，老太太开始说唱，节奏感极强，银发随着点头动作飞扬，她一只手握麦克风，另一只手配合节奏做出手势——食指指向镜头、手掌上下切分节奏、比出嘻哈手势，动作行云流水，眼神犀利直视镜头，皱纹在表情中生动跳跃，嘴唇快速开合吐出歌词： 【Rap歌词】\"八十岁的腿，比你们还能跳！银发飘飘，这是我的骄傲！别说我老，我的Flow比你还妙，你们玩说唱的时候，我还在听disco！\"（语速快、节奏强、态度狠） 镜头快速剪辑：面部特写、手部动作、全身摇摆、侧面剪影，配合BGM卡点。 7-11秒：舞蹈段落，镜头拉远展示全身，老太太开始跳舞——先是经典的嘻哈bounce弹跳，然后是一个利落的街舞freeze定格，接着身体波浪从肩膀传导到脚尖，再接一个快速脚步workout，动作干净利落，银发在霓虹灯下飞舞，皮衣外套随风飘动，她一边跳一边继续Rap： 【Rap歌词】\"腿脚利索，速度不慢，我的歌词，刻在时间！你们玩手机，我玩节拍，八十年人生，写进这verse！\"（节奏加快、语气更强） 镜头低角度仰拍+360度环绕拍摄，捕捉老太太酷飒的舞姿。 11-15秒：高潮收尾，老太太一个帅气的转身，银发在空中甩出弧线，面对镜头用手指比出\"嘘\"的手势， 后嘴唇靠近麦克风，用低沉磁性的声音唱出最后一句： 【现实歌词】\"岁月从不败美人，我只是换了一种青春...\"（慢节奏、深情、收尾余韵） 镜头缓缓推进特写老太太的眼睛，眼角的皱纹都是故事，眼神依然犀利又带着一丝慈祥，BGM在最高潮处戛然而止，画面定格于老太太酷飒又带点温柔的微笑，暗角+霓虹紫光晕染。 音效：BGM强劲鼓点、Rap节奏、衣服摩擦声、脚步声、麦克风回响。 BGM：Trap电子乐+808重型鼓点，节奏从强劲到舒缓收尾。 禁止：任何文字、字幕、LOGO或水印。",
+   "text": {
+    "en": {
+     "title": "80-Year-Old Silver-Haired Grandma Street Rap MV",
+     "summary": "A 16:9 neon purple-blue hip-hop music video featuring a sharp-eyed 80-year-old grandma in a black leather jacket and 'YOLO' tee dropping rapid Chinese rap bars by a graffiti wall.",
+     "tags": [
+      "Street Rap MV",
+      "Neon Lighting",
+      "Lip-Sync"
+     ]
+    },
+    "zh": {
+     "title": "霓虹街头 80 岁银发酷奶奶说唱 MV",
+     "summary": "16:9 霓虹紫蓝冷色调说唱 MV，80 岁利落银发老太太身穿黑皮衣与“YOLO”印花 T 恤配大金链，站在涂鸦墙前精准踩点献唱硬核中文 Rap。",
+     "tags": [
+      "街头说唱",
+      "霓虹MV",
+      "口型踩点"
+     ]
+    },
+    "zh-TW": {
+     "title": "霓虹街頭 80 歲銀髮酷奶奶饒舌 MV",
+     "summary": "16:9 霓虹紫藍冷色調饒舌 MV，80 歲俐落銀髮老太太身穿黑皮衣與「YOLO」印花 T 恤配大金鍊，站在塗鴉牆前精準踩點獻唱硬派中文饒舌。",
+     "tags": [
+      "街頭饒舌",
+      "霓虹MV",
+      "對嘴踩點"
+     ]
+    },
+    "ko": {
+     "title": "네온 거리에서 랩을 쏟아내는 80세 은발 힙합 할머니 MV",
+     "summary": "네온 보라·파랑 조명 아래 가죽 재킷과 'YOLO' 티셔츠, 금목걸이를 걸친 80세 은발 할머니가 그래피티 벽 앞에서 폭풍 랩과 힙합 제스처를 선보이는 MV입니다.",
+     "tags": [
+      "스트리트 랩 MV",
+      "네온 조명",
+      "립싱크"
+     ]
+    },
+    "ja": {
+     "title": "ネオン街でラップを刻む80歳銀髪グランマのストリートMV",
+     "summary": "紫と青のネオンが煌めくグラフィティ壁の前で、黒革ジャンに「YOLO」Tシャツ姿の80歳銀髪おばあちゃんがキレのあるラップを披露する16:9のMVです。",
+     "tags": [
+      "ラップMV",
+      "ネオン街",
+      "リップシンク"
+     ]
+    }
+   }
+  },
+  {
+   "id": "animation-41",
+   "category": "animation",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "animation-41.mp4"
+    ],
+    "poster": "animation-41.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 30,
+   "ratio": "16:9",
+   "author": {
+    "name": "draavenai",
+    "url": "https://x.com/draavenai"
+   },
+   "sourceUrl": "https://x.com/draavenai/status/2126313066413642091",
+   "needsReference": false,
+   "preview": "A cinematic dark fantasy scene featuring a small anthropomorphic white rabbit warrior standing alone in the middle of a devastated battlefield. The rabbit wears traditional samurai-inspired armor, a dark blue warrior outfit, and carries a katana sword. Broken shields, abandoned",
+   "complete": false,
+   "prompt": "A cinematic dark fantasy scene featuring a small anthropomorphic white rabbit warrior standing alone in the middle of a devastated battlefield. The rabbit wears traditional samurai-inspired armor, a dark blue warrior outfit, and carries a katana sword. Broken shields, abandoned weapons, burning debris, and thick smoke cover the battlefield. Dark mountains stretch across the horizon beneath a dramatic stormy sky. The tiny warrior stands fearlessly, holding his sword with determination despite the enormous battlefield surrounding him. The camera slowly moves closer, revealing his detailed armor, expressive eyes, and the sword reflecting the firelight. Cinematic wide shots, dramatic atmosphere, realistic smoke and fire, detailed 3D character animation, dark fantasy movie aesthetic, ultra-realistic CGI, 4K quality.",
+   "text": {
+    "en": {
+     "title": "Tiny Samurai Rabbit Warrior in Ruined Battlefield",
+     "summary": "A dark fantasy scene of a small anthropomorphic white rabbit clad in traditional dark blue samurai armor holding a katana amid smoking wreckage and stormy peaks.",
+     "tags": [
+      "Dark Fantasy",
+      "Samurai Rabbit",
+      "Battlefield"
+     ]
+    },
+    "zh": {
+     "title": "硝烟废墟战场上持武士刀的白兔小武士",
+     "summary": "暗黑奇幻电影场景，身披深蓝传统武士铠甲、手握武士刀的拟人化小白兔无畏矗立于断盾残剑、浓烟翻涌与暴雨阴云压顶的荒凉古战场中央。",
+     "tags": [
+      "暗黑奇幻",
+      "武士白兔",
+      "废墟战场"
+     ]
+    },
+    "zh-TW": {
+     "title": "硝煙廢墟戰場上持武士刀的白兔小武士",
+     "summary": "暗黑奇幻電影場景，身披深藍傳統武士鎧甲、手握武士刀的擬人化小白兔無畏矗立於斷盾殘劍、濃煙翻湧與暴雨陰雲壓頂的荒涼古戰場中央。",
+     "tags": [
+      "暗黑奇幻",
+      "武士白兔",
+      "廢墟戰場"
+     ]
+    },
+    "ko": {
+     "title": "폐허 전장에 홀로 선 사무라이 흰 토끼 전사",
+     "summary": "부서진 방패와 짙은 연기가 깔린 폭풍우 전장 한가운데에 전통 남색 사무라이 갑옷을 입고 카타나를 든 작은 흰 토끼 전사가 선 다크 판타지 씬입니다.",
+     "tags": [
+      "다크 판타지",
+      "사무라이 토끼",
+      "전장"
+     ]
+    },
+    "ja": {
+     "title": "荒廃した戦場に立つ白ウサギのサムライ戦士",
+     "summary": "嵐雲と煙が立ち込め砕けた盾が散乱する戦場で、濃紺の甲冑と日本刀を携えた小さな白ウサギの侍が凛として立ち向かうダークファンタジー映像です。",
+     "tags": [
+      "ダークファンタジー",
+      "ウサギ侍",
+      "戦場"
+     ]
+    }
+   }
+  },
+  {
+   "id": "action-35",
+   "category": "action",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "action-35.mp4"
+    ],
+    "poster": "action-35.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 15,
+   "ratio": "16:9",
+   "author": {
+    "name": "liluocheng13",
+    "url": "https://x.com/liluocheng13"
+   },
+   "sourceUrl": "https://x.com/liluocheng13/status/2119302185263743113",
+   "needsReference": false,
+   "preview": "0–3秒：瞬杀突进 在脏乱、霓虹灯闪烁的黑暗地铁内，手持镰刀的华丽女子原地爆冲，侧后方镜头以极限速度向前推进，径向动态模糊拉满。 女子挥舞电化巨镰，快速横劈骷髅战士。怪物踉跄倒飞，骨屑与金属碎光四溅。每次打击伴随镜头短暂震颤、横向推移与失焦。顶灯高频闪烁，光影切割女子的身影。 3–7秒：极速连击 怪物合围，女子极速侧身闪避，滑铲擦地溅出金色电火星。折返瞬间，双手挥镰施展大范围横斩、竖劈，环绕镜头高频小幅晃动，全程保持强烈动态模糊。 女子砍中怪物躯干，紧接回旋踢踹退近身敌人。镜头从地面向上仰拍，女子衣服和头发随风飘动，气势凌厉，霸气十足。",
+   "complete": false,
+   "prompt": "0–3秒：瞬杀突进\n\n在脏乱、霓虹灯闪烁的黑暗地铁内，手持镰刀的华丽女子原地爆冲，侧后方镜头以极限速度向前推进，径向动态模糊拉满。\n\n女子挥舞电化巨镰，快速横劈骷髅战士。怪物踉跄倒飞，骨屑与金属碎光四溅。每次打击伴随镜头短暂震颤、横向推移与失焦。顶灯高频闪烁，光影切割女子的身影。\n\n3–7秒：极速连击\n\n怪物合围，女子极速侧身闪避，滑铲擦地溅出金色电火星。折返瞬间，双手挥镰施展大范围横斩、竖劈，环绕镜头高频小幅晃动，全程保持强烈动态模糊。\n\n女子砍中怪物躯干，紧接回旋踢踹退近身敌人。镜头从地面向上仰拍，女子衣服和头发随风飘动，气势凌厉，霸气十足。\n\n7–11秒：控场清剿\n\n霓虹灯高频闪烁，女子挥舞巨镰压制群怪。镰刃裹挟狂暴金色电流，倒踢衔接360度旋身斩，一击击飞三名敌人。\n\n怪物撞向立柱，广角镜头高速俯冲，画面边缘拉伸畸变，强烈动态模糊。\n\n重击触发环形能量冲击波，掀动烟尘与碎片。落地冲击引发镜头低频震颤。女子双眼锁定目标，金色光点形成拖影，所有动作无缝衔接。\n\n11–15秒：终极斩杀\n\n女子沉身侧立，右手握镰举至胸前蓄力。全身缠绕狂暴金色电流，能量核心强烈发光。\n\n镜头微俯，锁定女子全身，动态模糊拉满。\n\n女子瞬间发动终极突进，一道狂暴的金色电光残影伴随巨镰贯穿所有怪物，触发猛烈能量爆炸，冲击波掀起大量碎屑与纸屑。\n\n烟尘逐渐散去，女子右手持镰向身侧斜劈，甩出一道金色残光，随后收势伫立，面向镜头。",
+   "text": {
+    "en": {
+     "title": "Electric-Scythe Subway Skeleton Slasher Combo",
+     "summary": "A 15-second high-velocity action sequence in a flickering neon subway where a glamorous scythe-wielding heroine chains radial-blurred slides, 360 slashes, and shockwaves.",
+     "tags": [
+      "Subway Combat",
+      "Electric Scythe",
+      "High-Speed VFX"
+     ]
+    },
+    "zh": {
+     "title": "霓虹地铁内持电化巨镰连斩骷髅战士",
+     "summary": "15 秒高频闪烁霓虹地铁动作爽片，华丽女子挥舞迸发金色电流的巨镰贴地滑铲、360 度旋斩并引爆环形冲击波横扫骷髅怪群，径向动态模糊拉满。",
+     "tags": [
+      "地铁激战",
+      "电化巨镰",
+      "极速动态"
+     ]
+    },
+    "zh-TW": {
+     "title": "霓虹地鐵內持電化巨鐮連斬骷髏戰士",
+     "summary": "15 秒高頻閃爍霓虹地鐵動作爽片，華麗女子揮舞迸發金色電流的巨鐮貼地滑鏟、360 度旋斬並引爆環形衝擊波橫掃骷髏怪群，徑向動態模糊拉滿。",
+     "tags": [
+      "地鐵激戰",
+      "電化巨鐮",
+      "極速動態"
+     ]
+    },
+    "ko": {
+     "title": "네온 지하철 속 전기 대낫의 초고속 콤보 액션",
+     "summary": "깜빡이는 네온 불빛 아래 어두운 지하철에서 전기 대낫을 휘두르는 여전사가 슬라이딩과 360도 회전 베기, 충격파로 해골 병사들을 쓸어버리는 15초 액션입니다.",
+     "tags": [
+      "지하철 액션",
+      "전기 대낫",
+      "초고속 콤보"
+     ]
+    },
+    "ja": {
+     "title": "ネオン点滅の地下鉄で電撃大鎌を振るう無双コンボ",
+     "summary": "薄暗い地下鉄で電撃を纏う大鎌を操るヒロインが、スライディングから360度回転斬り、衝撃波で骸骨戦士を薙ぎ倒す15秒の超高速アクションです。",
+     "tags": [
+      "地下鉄バトル",
+      "電撃大鎌",
+      "ハイスピード"
+     ]
+    }
+   }
+  },
+  {
+   "id": "cinematic-24",
+   "category": "cinematic",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "cinematic-24.mp4"
+    ],
+    "poster": "cinematic-24.webp",
+    "width": 720,
+    "height": 1280
+   },
+   "seconds": 53,
+   "ratio": "9:16",
+   "author": {
+    "name": "OliviaRose10un",
+    "url": "https://x.com/OliviaRose10un"
+   },
+   "sourceUrl": "https://x.com/OliviaRose10un/status/2125973480688721964",
+   "needsReference": false,
+   "preview": "Discover an incredible miniature American luxury barndominium, featuring realistic construction, modern architecture, swimming pool, beautiful landscaping, and a stunning cinematic final reveal.",
+   "complete": true,
+   "prompt": "Discover an incredible miniature American luxury barndominium, featuring realistic construction, modern architecture, swimming pool, beautiful landscaping, and a stunning cinematic final reveal.",
+   "text": {
+    "en": {
+     "title": "Miniature Luxury Barndominium DIY Reveal",
+     "summary": "Follows the realistic miniature construction of an American luxury barndominium complete with modern architecture, pool, landscaping, and a sweeping final reveal.",
+     "tags": [
+      "Miniature DIY",
+      "Architecture",
+      "Cinematic Reveal"
+     ]
+    },
+    "zh": {
+     "title": "微缩美式奢华谷仓豪宅建造与泳池景观定格",
+     "summary": "逼真展示微缩美式现代谷仓豪宅（Barndominium）从主体搭建、精致庭院绿化到泳池注水成型的全流程，以电影感镜头完成最终震撼亮相。",
+     "tags": [
+      "微缩建造",
+      "现代豪宅",
+      "延时质感"
+     ]
+    },
+    "zh-TW": {
+     "title": "微縮美式奢華穀倉豪宅建造與泳池景觀定格",
+     "summary": "逼真展示微縮美式現代穀倉豪宅（Barndominium）從主體搭建、精緻庭院綠化到泳池注水成型的全流程，以電影感鏡頭完成最終震撼亮相。",
+     "tags": [
+      "微縮建造",
+      "現代豪宅",
+      "縮時質感"
+     ]
+    },
+    "ko": {
+     "title": "미니어처 미국식 럭셔리 반도미니엄 건축 타임랩스",
+     "summary": "모던한 미국식 반도미니엄 저택과 수영장, 조경이 정교한 미니어처 수작업으로 완성되어 영화 같은 최종 샷으로 이어지는 건축 리빌 영상입니다.",
+     "tags": [
+      "미니어처 건축",
+      "DIY 타임랩스",
+      "시네마틱 리빌"
+     ]
+    },
+    "ja": {
+     "title": "ミニチュア米国風豪華バーンドミニアムの建築リビール",
+     "summary": "モダンな米国式バーンドミニアムとプール、美しい造園が精巧なミニチュア工作で組み上がり、映画的なフィナーレへと至る建築映像です。",
+     "tags": [
+      "ミニチュアDIY",
+      "建築モデル",
+      "シネマティック"
+     ]
+    }
+   }
+  },
+  {
+   "id": "cinematic-25",
+   "category": "cinematic",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "cinematic-25.mp4"
+    ],
+    "poster": "cinematic-25.webp",
+    "width": 720,
+    "height": 1280
+   },
+   "seconds": 10,
+   "ratio": "9:16",
+   "author": {
+    "name": "AIwithMinal",
+    "url": "https://x.com/AIwithMinal"
+   },
+   "sourceUrl": "https://x.com/AIwithMinal/status/2125814785157853489",
+   "needsReference": false,
+   "preview": "A beautiful female fire performer in a luxury nightclub, spinning flaming batons and creating spectacular circles of fire. Sparks fly through the air as colorful neon lights illuminate the scene. Cinematic slow motion, realistic flames, dynamic camera movements, energetic",
+   "complete": false,
+   "prompt": "A beautiful female fire performer in a luxury nightclub, spinning flaming batons and creating spectacular circles of fire. Sparks fly through the air as colorful neon lights illuminate the scene. Cinematic slow motion, realistic flames, dynamic camera movements, energetic nightclub music, ultra-realistic 4K quality.",
+   "text": {
+    "en": {
+     "title": "Nightclub Female Fire Performer in Slow-Motion Neon",
+     "summary": "A 4K slow-motion club sequence tracking a fire dancer spinning flaming batons into glowing rings amid flying sparks and vibrant neon beams.",
+     "tags": [
+      "Fire Dance",
+      "Slow Motion",
+      "Neon Nightclub"
+     ]
+    },
+    "zh": {
+     "title": "夜店霓虹光束下的慢动作火焰舞者",
+     "summary": "4K 电影级慢动作镜头，身处华丽夜店绚烂霓虹灯束中的女舞者高速旋转燃烧火棍，划出耀眼火环并伴随飞舞火星与动感运镜。",
+     "tags": [
+      "火焰表演",
+      "慢动作",
+      "霓虹夜店"
+     ]
+    },
+    "zh-TW": {
+     "title": "夜店霓虹光束下的慢動作火焰舞者",
+     "summary": "4K 電影級慢動作鏡頭，身處華麗夜店絢爛霓虹燈束中的女舞者高速旋轉燃燒火棍，劃出耀眼火環並伴隨飛舞火星與動感運鏡。",
+     "tags": [
+      "火焰表演",
+      "慢動作",
+      "霓虹夜店"
+     ]
+    },
+    "ko": {
+     "title": "네온 나이트클럽의 슬로우 모션 파이어 퍼포먼스",
+     "summary": "화려한 네온 조명이 비추는 고급 클럽에서 불꽃 봉을 돌리며 불의 원과 불티를 흩날리는 여성 퍼포머를 4K 슬로우 모션으로 담은 영상입니다.",
+     "tags": [
+      "파이어 댄스",
+      "슬로우 모션",
+      "네온 클럽"
+     ]
+    },
+    "ja": {
+     "title": "ネオン輝くナイトクラブのスローモーション・ファイア演舞",
+     "summary": "色鮮やかなネオンが交差する高級クラブで、炎のバトンを回して光の輪と火花を散らす女性パフォーマーを4Kスローモーションで追う映像です。",
+     "tags": [
+      "ファイアダンス",
+      "スローモーション",
+      "ネオンクラブ"
+     ]
+    }
+   }
+  },
+  {
+   "id": "product-41",
+   "category": "product",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "product-41.mp4"
+    ],
+    "poster": "product-41.webp",
+    "width": 720,
+    "height": 1280
+   },
+   "seconds": 53,
+   "ratio": "9:16",
+   "author": {
+    "name": "OliviaRose10un",
+    "url": "https://x.com/OliviaRose10un"
+   },
+   "sourceUrl": "https://x.com/OliviaRose10un/status/2125822470519472466",
+   "needsReference": false,
+   "preview": "Watch a stunning miniature modern bridge come to life through realistic DIY construction, precision engineering, satisfying timelapse, and breathtaking cinematic details.",
+   "complete": true,
+   "prompt": "Watch a stunning miniature modern bridge come to life through realistic DIY construction, precision engineering, satisfying timelapse, and breathtaking cinematic details.",
+   "text": {
+    "en": {
+     "title": "Miniature Modern Bridge DIY Engineering Timelapse",
+     "summary": "A satisfying miniature engineering timelapse capturing the precision assembly of a sleek modern bridge from structural pieces to finished architectural detail.",
+     "tags": [
+      "Miniature Bridge",
+      "DIY Timelapse",
+      "Precision Craft"
+     ]
+    },
+    "zh": {
+     "title": "微缩现代大桥精密搭建手工延时摄影",
+     "summary": "极具解压感的微缩手工延时大片，细密呈现一座现代桥梁从桥墩钢索精密拼装到细节落成的工程质感与电影级光影。",
+     "tags": [
+      "微缩桥梁",
+      "延时摄影",
+      "精密手作"
+     ]
+    },
+    "zh-TW": {
+     "title": "微縮現代大橋精密搭建手工縮時攝影",
+     "summary": "極具舒壓感的微縮手工縮時大片，細密呈現一座現代橋樑從橋墩鋼索精密拼裝到細節落成的工程質感與電影級光影。",
+     "tags": [
+      "微縮橋樑",
+      "縮時攝影",
+      "精密手作"
+     ]
+    },
+    "ko": {
+     "title": "미니어처 모던 브리지 정밀 DIY 타임랩스",
+     "summary": "정교한 엔지니어링과 만족감 넘치는 DIY 조립 과정으로 현대적인 미니어처 다리가 한 단계씩 완성되는 시네마틱 타임랩스입니다.",
+     "tags": [
+      "미니어처 다리",
+      "DIY 타임랩스",
+      "정밀 공예"
+     ]
+    },
+    "ja": {
+     "title": "ミニチュア近代橋梁の精密DIYタイムラプス",
+     "summary": "精巧なエンジニアリングと心地よい手作業の工程をタイムラプスで追い、モダンなミニチュア橋が組み上がる過程を映画的に捉えた映像です。",
+     "tags": [
+      "ミニチュア橋",
+      "DIYタイムラプス",
+      "精密造形"
+     ]
+    }
+   }
+  },
+  {
+   "id": "action-36",
+   "category": "action",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "action-36.mp4"
+    ],
+    "poster": "action-36.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 15,
+   "ratio": "16:9",
+   "author": {
+    "name": "Adam38363368936",
+    "url": "https://x.com/Adam38363368936"
+   },
+   "sourceUrl": "https://x.com/Adam38363368936/status/2123082060323754024",
+   "needsReference": false,
+   "preview": "生成一段15秒、16:9横屏的写实电影级动作短片，直接根据文字生成。 【核心要求】 高密度、快节奏、连续近身格斗，像顶级动作电影里最燃的一段打戏。第一帧就在交手中，没有片头、走路、对峙或摆造型。全片不使用慢动作，所有动作都是实时速度。每个镜头约1.5秒，只完成一个清楚的攻防，并能看到击中后的结果。镜头之间动作紧密衔接，上一个动作的结果就是下一个动作的开始，全片没有停顿。 【人物】 女主：约27岁的成年东亚女性，黑色长发扎成马尾，眼神锋利，身材匀称有力量。穿深棕短皮夹克、黑色针织衫、深色工装裤、黑色高帮靴，没有武器。 对手：一名高大成年男性，短发",
+   "complete": false,
+   "prompt": "生成一段15秒、16:9横屏的写实电影级动作短片，直接根据文字生成。\n\n【核心要求】\n高密度、快节奏、连续近身格斗，像顶级动作电影里最燃的一段打戏。第一帧就在交手中，没有片头、走路、对峙或摆造型。全片不使用慢动作，所有动作都是实时速度。每个镜头约1.5秒，只完成一个清楚的攻防，并能看到击中后的结果。镜头之间动作紧密衔接，上一个动作的结果就是下一个动作的开始，全片没有停顿。\n\n【人物】\n女主：约27岁的成年东亚女性，黑色长发扎成马尾，眼神锋利，身材匀称有力量。穿深棕短皮夹克、黑色针织衫、深色工装裤、黑色高帮靴，没有武器。\n对手：一名高大成年男性，短发，穿旧黑色皮夹克、深灰连帽衫、深色长裤，右手握一根铁链。\n全片只有这两个人，长相、服装和武器始终保持一致。女主全程没有被摔倒在地。\n\n【场景】\n停在站台的老式火车车厢内部，窗外是傍晚昏黄光线，车厢座椅为深绿色皮革，金属扶手有磨损，地面有灰尘和零散纸箱。全片都在同一排座椅附近，座椅、扶手、纸箱和两人的位置前后连贯。\n\n【分镜】\n镜头1（0–1.5秒）：侧面中景。对手挥动铁链横扫，女主低头躲过，铁链抽中座椅靠背。\n镜头2（1.5–3秒）：手持跟拍。对手用铁链末端甩中女主肩侧，女主弯腰后退，重心稳住，没有倒地。\n镜头3（3–4.5秒）：中景。女主闪开对手撞击，用后肘打中对手肋部，对手明显吃痛缩身。\n镜头4（4.5–6秒）：中景。对手抓住女主把她顶向金属扶手，女主侧腰受力，踉跄一下，但双脚始终踩地，没有倒地。\n镜头5（6–7.5秒）：侧面中景。对手再次挥链，女主抓住铁链中段，两人互相角力拉扯。\n镜头6（7.5–9秒）：近景。女主突然松链并踹对手膝盖，对手重心失衡，铁链落到座椅旁，不再被捡起。\n镜头7（9–10.5秒）：中景。对手挥拳，女主格开后连续短拳打中对手腹部，对手接连后退。\n镜头8（10.5–12秒）：中景。对手向前猛扑试图抱摔女主，女主立刻侧胯卸力，前臂压住对手肩颈，顺势控制对手重心，女主双脚始终不离地。\n镜头9（12–13.5秒）：稍宽中景。女主借对手前冲惯性，将对手甩向座椅扶手，对手撞击扶手后重重倒地，不再站起。\n镜头10（13.5–15秒）：女主面部近景，昏黄窗光斜照脸上，脸上有灰和擦伤，胸口起伏，眼神冰冷盯着倒地对手，画面直接结束。\n\n【动作与摄影】\n写实电影质感，老式车厢的昏黄窗光、深绿皮革座椅、磨损金属扶手，暗部保留细节，人物脸部清楚。每一拳、每一脚都要先接触目标，再出现身体受力、后退或失衡，不能打空气，也不能没碰到就提前倒下。女主动作利落凶狠，借力打力，被击打会疼、会踉跄，但全程没有摔倒。撞击瞬间可以有轻微镜头震动，但必须看清谁打中了谁。人物左右位置在相邻镜头之间保持一致，不瞬移，不穿模，不增加多余的手或武器。铁链脱手后留在座椅旁，没有人再捡起它。不使用空翻、飞踢或超能力，不出现血腥特写。镜头集中在动作上，不刻意特写身体部位。\n\n【声音】\n老式车厢空旷回响，远处站台环境声低弱。铁链抽座椅、撞扶手、铁链落地、击打、摔地、纸箱翻倒的声音都和画面准确同步。从第一秒开始就是紧张、快速、鼓点密集的动作配乐；女主被撞扶手时音乐短暂压低，反转后节奏重新爆发，在最后撞扶手倒地时达到最强，结尾留下喘息和金属轻响。\n无对白，无旁白，无字幕，无文字，无水印。",
+   "text": {
+    "en": {
+     "title": "Real-Time Vintage Train Car Fight Against Iron Chain",
+     "summary": "A 15-second 16:9 no-slow-motion fight inside a dusty evening train carriage where an East Asian heroine counters a tall man wielding an iron chain across seamless 1.5s cuts.",
+     "tags": [
+      "Train Car Fight",
+      "Real-Time Action",
+      "Continuous Cuts"
+     ]
+    },
+    "zh": {
+     "title": "老式火车车厢内无慢动作写实铁链格斗",
+     "summary": "15 秒 16:9 高密度实时近身格斗短片，昏黄暮色下的老旧列车车厢内，马尾女主徒手迎战挥舞铁链的高大男子，每 1.5 秒严丝合缝切换攻防结果。",
+     "tags": [
+      "车厢格斗",
+      "无慢动作",
+      "无缝衔接"
+     ]
+    },
+    "zh-TW": {
+     "title": "老式火車車廂內無慢動作寫實鐵鍊格鬥",
+     "summary": "15 秒 16:9 高密度即時近身格鬥短片，昏黃暮色下的老舊列車車廂內，馬尾女主角徒手迎戰揮舞鐵鍊的高大男子，每 1.5 秒嚴絲合縫切換攻防結果。",
+     "tags": [
+      "車廂格鬥",
+      "無慢動作",
+      "無縫銜接"
+     ]
+    },
+    "ko": {
+     "title": "낡은 열차 객실 안 리얼타임 쇠사슬 근접 격투",
+     "summary": "슬로우 모션 없이 1.5초 간격의 매끄러운 컷으로 포니테일 여주인공이 쇠사슬을 휘두르는 거구의 남자를 제압하는 15초 열차 격투 액션입니다.",
+     "tags": [
+      "열차 격투",
+      "리얼타임 액션",
+      "무중단 컷"
+     ]
+    },
+    "ja": {
+     "title": "夕暮れの旧式列車内で繰り広げるリアルタイム鎖バトル",
+     "summary": "スローモーション一切なしの1.5秒刻みで、ポニーテールの女性が鉄鎖を振るう大柄な男を素手で制する15秒の鉄道車内リアル格闘アクションです。",
+     "tags": [
+      "車内格闘",
+      "リアルタイム",
+      "連続カット"
+     ]
+    }
+   }
+  },
+  {
+   "id": "animation-42",
+   "category": "animation",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "animation-42.mp4"
+    ],
+    "poster": "animation-42.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 30,
+   "ratio": "16:9",
+   "author": {
+    "name": "CodesWithAli",
+    "url": "https://x.com/CodesWithAli"
+   },
+   "sourceUrl": "https://x.com/CodesWithAli/status/2124166885826871631",
+   "needsReference": false,
+   "preview": "Create a cinematic 3D animated fantasy adventure scene in a dark, mysterious forest at dusk. A brave young medieval woman holding a burning torch is protecting a small blonde girl from a pack of aggressive grey wolves. The wolves slowly surround them, growling, showing their",
+   "complete": false,
+   "prompt": "Create a cinematic 3D animated fantasy adventure scene in a dark, mysterious forest at dusk. A brave young medieval woman holding a burning torch is protecting a small blonde girl from a pack of aggressive grey wolves. The wolves slowly surround them, growling, showing their sharp teeth and preparing to attack. The woman holds the child close with one arm and raises the flaming torch with the other hand to scare away the wolves.\n\nShow dramatic action sequences with wolves running, jumping and approaching from different directions. The woman courageously steps backward while protecting the frightened child. Add realistic torch flames, glowing embers, smoke, wind moving their clothes and hair, and dense pine trees in the background.\n\nUse cinematic camera movements, dramatic close-ups, wide-angle forest shots, low-angle wolf shots and smooth transitions. Highly detailed 3D animated characters, realistic facial expressions, professional fantasy movie animation, atmospheric blue lighting, dramatic shadows, ultra-detailed environment, 4K quality, 16:9 widescreen.\n\nMaintain consistent character appearances throughout the video. Make the action suspenseful, emotional and engaging. End with a mysterious cliffhanger showing the wolves surrounding the woman and child.",
+   "text": {
+    "en": {
+     "title": "Torch-Bearing Woman Shields Child From Dusk Wolves",
+     "summary": "A 3D animated dark fantasy adventure in a shadowy twilight forest as a brave medieval woman raises a blazing torch to hold back a pack of snarling grey wolves.",
+     "tags": [
+      "3D Animation",
+      "Fantasy Forest",
+      "Torch & Wolves"
+     ]
+    },
+    "zh": {
+     "title": "暮色森林举火把护童对抗狼群 3D 奇幻动画",
+     "summary": "电影级 3D 奇幻冒险动画，阴暗幽深的黄昏森林中，勇敢的中世纪女子单臂护住金发小女孩，高举熊熊燃烧的火把威慑步步逼近的恶狼群。",
+     "tags": [
+      "3D动画",
+      "奇幻森林",
+      "火把护幼"
+     ]
+    },
+    "zh-TW": {
+     "title": "暮色森林舉火把護童對抗狼群 3D 奇幻動畫",
+     "summary": "電影級 3D 奇幻冒險動畫，陰暗幽深的黃昏森林中，勇敢的中世紀女子單臂護住金髮小女孩，高舉熊熊燃燒的火把威懾步步逼近的惡狼群。",
+     "tags": [
+      "3D動畫",
+      "奇幻森林",
+      "火把護幼"
+     ]
+    },
+    "ko": {
+     "title": "어두운 숲에서 횃불로 늑대 떼를 막아서는 3D 판타지",
+     "summary": "땅거미 진 숲속에서 용감한 중세 여성이 금발 어린 소녀를 한 팔로 감싸 안고 불타는 횃불을 들어 사나운 늑대 무리를 저지하는 3D 애니메이션입니다.",
+     "tags": [
+      "3D 애니메이션",
+      "판타지 숲",
+      "모험"
+     ]
+    },
+    "ja": {
+     "title": "薄暮の闇森で松明を掲げ狼の群れから少女を守る3Dアニメ",
+     "summary": "不気味な夕闇の森で、中世の勇敢な女性が小さな金髪の少女を抱きかかえ、燃え盛る松明で牙をむく灰色の狼の群れを牽制する3D冒険アニメです。",
+     "tags": [
+      "3Dアニメ",
+      "闇の森",
+      "冒険ファンタジー"
+     ]
+    }
+   }
+  },
+  {
+   "id": "action-37",
+   "category": "action",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "action-37.mp4"
+    ],
+    "poster": "action-37.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 31,
+   "ratio": "16:9",
+   "author": {
+    "name": "draavenai",
+    "url": "https://x.com/draavenai"
+   },
+   "sourceUrl": "https://x.com/draavenai/status/2125631977210720296",
+   "needsReference": false,
+   "preview": "A dark cinematic medieval fantasy battle in a ruined wasteland under a cloudy grey sky. A lone fearless knight wearing weathered black armor and a fur-lined cloak stands holding a long sword, facing a gigantic lava-powered armored monster. The monster's body is covered in dark",
+   "complete": false,
+   "prompt": "A dark cinematic medieval fantasy battle in a ruined wasteland under a cloudy grey sky. A lone fearless knight wearing weathered black armor and a fur-lined cloak stands holding a long sword, facing a gigantic lava-powered armored monster. The monster's body is covered in dark stone armor with glowing orange magma cracks, fiery eyes, and enormous powerful limbs. Several shadowy warriors surround the knight in the background. The knight slowly raises his sword as the giant monster steps forward, shaking the ground. Dust, smoke, and debris fill the battlefield. Dramatic low-angle camera shots, realistic armor textures, cinematic slow motion, epic scale, dark fantasy atmosphere, volumetric fog, high-detail CGI, photorealistic, 4K movie quality.",
+   "text": {
+    "en": {
+     "title": "Lone Black Knight vs Giant Magma Stone Monster",
+     "summary": "A dark medieval fantasy battle on an overcast ruined wasteland where a weathered black-armored knight faces off against a towering lava-cracked colossus.",
+     "tags": [
+      "Dark Fantasy",
+      "Knight vs Titan",
+      "Wasteland"
+     ]
+    },
+    "zh": {
+     "title": "荒原废墟孤胆黑甲骑士迎战熔岩巨兽",
+     "summary": "阴云灰暗的中世纪暗黑奇幻史诗战斗，披毛领黑甲、手持长剑的孤胆骑士独自直面浑身龟裂流淌炙热橙红岩浆的巨型石甲怪物。",
+     "tags": [
+      "暗黑奇幻",
+      "骑士战巨兽",
+      "废墟史诗"
+     ]
+    },
+    "zh-TW": {
+     "title": "荒原廢墟孤膽黑甲騎士迎戰熔岩巨獸",
+     "summary": "陰雲灰暗的中世紀暗黑奇幻史詩戰鬥，披毛領黑甲、手持長劍的孤膽騎士獨自直面渾身龜裂流淌炙熱橙紅岩漿的巨型石甲怪物。",
+     "tags": [
+      "暗黑奇幻",
+      "騎士戰巨獸",
+      "廢墟史詩"
+     ]
+    },
+    "ko": {
+     "title": "폐허 황야에서 용암 괴수와 맞서는 고독한 흑기사",
+     "summary": "잿빛 구름 아래 낡은 검은 갑옷과 장검을 든 기사가 몸속에 붉은 마그마가 흐르는 거대한 돌 갑옷 괴물과 대치하는 다크 판타지 전투 씬입니다.",
+     "tags": [
+      "다크 판타지",
+      "기사 vs 거수",
+      "폐허 전장"
+     ]
+    },
+    "ja": {
+     "title": "荒廃の荒野で溶岩の巨獣に挑む黒鎧の騎士",
+     "summary": "曇天の廃墟で、傷んだ黒鎧と毛皮マントの孤独な騎士が、ひび割れた岩肌にマグマを宿す巨大な怪物と対峙するダークファンタジー戦闘シーンです。",
+     "tags": [
+      "ダークファンタジー",
+      "騎士対巨獣",
+      "荒野バトル"
+     ]
+    }
+   }
+  },
+  {
+   "id": "product-42",
+   "category": "product",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "product-42.mp4"
+    ],
+    "poster": "product-42.webp",
+    "width": 720,
+    "height": 1280
+   },
+   "seconds": 10,
+   "ratio": "9:16",
+   "author": {
+    "name": "tongqinai",
+    "url": "https://x.com/tongqinai"
+   },
+   "sourceUrl": "https://x.com/tongqinai/status/2126284904606666792",
+   "needsReference": true,
+   "preview": "@Image 1 as the first frame and character reference. Strictly retain the short black bob with straight bangs, pearl mesh headpiece, blue camisole, red lip makeup, freckles and indoor setting. 15-second artistic cinematic short film, one continuous take. 0–3s: Close-up on her",
+   "complete": false,
+   "prompt": "@Image 1 as the first frame and character reference. Strictly retain the short black bob with straight bangs, pearl mesh headpiece, blue camisole, red lip makeup, freckles and indoor setting.\n15-second artistic cinematic short film, one continuous take.\n\n0–3s: Close-up on her face. Her fingers gently touch her cheek. The pearl headpiece glows softly under warm light. She looks calmly into the camera. The camera creeps forward very slowly, and the background blurs into soft bokeh.\n3–7s: The camera orbits slowly along her facial contour, showing the woven structure of the pearl mesh headpiece and the dangling pearl tassels on both sides. Fine hair strands drift slightly in the soft breeze, and light and shadow flow across her face.\n7–11s: The camera pulls back to a medium close-up. She tilts her head slightly, revealing the thin blue camisole strap and the jade bangle on her wrist. The gold ring on her finger glints in the light, her arm lines look soft.\n11–15s: The camera slowly pushes back in to a facial close-up. Her eyelashes flutter, the corner of her mouth lifts slightly. The frame fades out and freezes wrapped in warm halation.\n\nCamera movement: slow push-in + orbit + pull back + push back in. No cuts throughout.\nStyle: cinematic quality, shallow depth of field, film grain, warm indoor lighting, dreamy atmosphere, 24fps.\nAudio: gentle solo piano, ambient sounds of page turning and distant murmurs, no voiceover. The final note fades away.\nNote: adult female subject, maintain an elegant artistic tone, no explicit or sexualized content.\nAspect ratio: 9:16, 15s, 720p",
+   "text": {
+    "en": {
+     "title": "Warm One-Take Pearl-Headpiece Portrait Short Film",
+     "summary": "A 15-second vertical 9:16 continuous artistic take locking a reference bob-haired woman with a pearl mesh headpiece under warm indoor glow and gentle solo piano.",
+     "tags": [
+      "One-Take",
+      "Vertical 9:16",
+      "Reference Lock"
+     ]
+    },
+    "zh": {
+     "title": "珍珠发网少女暖光一镜到底文艺短片",
+     "summary": "15 秒 9:16 首帧与角色参考锁定的一镜到底文艺短片，暖调室内光下黑短发雀斑少女轻抚脸颊、珍珠发网微光闪烁，伴随舒缓钢琴独奏。",
+     "tags": [
+      "一镜到底",
+      "竖屏9:16",
+      "角色锁定"
+     ]
+    },
+    "zh-TW": {
+     "title": "珍珠髮網少女暖光一鏡到底文藝短片",
+     "summary": "15 秒 9:16 首幀與角色參考鎖定的一鏡到底文藝短片，暖調室內光下黑短髮雀斑少女輕撫臉頰、珍珠髮網微光閃爍，伴隨舒緩鋼琴獨奏。",
+     "tags": [
+      "一鏡到底",
+      "直式9:16",
+      "角色鎖定"
+     ]
+    },
+    "ko": {
+     "title": "진주 망사 헤어피스의 따스한 9:16 원테이크 단편",
+     "summary": "단발머리와 진주 헤어피스, 블루 캐미솔 레퍼런스를 유지한 채 따뜻한 실내조명과 잔잔한 피아노 선율 속에 담아낸 15초 원테이크 예술 단편입니다.",
+     "tags": [
+      "원테이크",
+      "세로 9:16",
+      "레퍼런스 고정"
+     ]
+    },
+    "ja": {
+     "title": "真珠ヘッドピースの温かな9:16ワンテイク短編",
+     "summary": "黒ボブと真珠ネット装飾の参照人物を忠実に保ち、暖かな室内光と浅い被写界深度、ピアノの独奏で紡ぐ15秒の縦型ワンテイク短編映画です。",
+     "tags": [
+      "ワンテイク",
+      "縦型9:16",
+      "人物固定"
+     ]
+    }
+   }
+  },
+  {
+   "id": "cinematic-26",
+   "category": "cinematic",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "cinematic-26.mp4"
+    ],
+    "poster": "cinematic-26.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 15,
+   "ratio": "16:9",
+   "author": {
+    "name": "MrDavids1",
+    "url": "https://x.com/MrDavids1"
+   },
+   "sourceUrl": "https://x.com/MrDavids1/status/2021686153913463257",
+   "needsReference": false,
+   "preview": "A colossal armored baboon charges through a burning Maasai village, it picks up and throws a maasai warrior into a burning hut, Maasai warriors are running away in fear amid a storm of fire and debris.",
+   "complete": true,
+   "prompt": "A colossal armored baboon charges through a burning Maasai village, it picks up and throws a maasai warrior into a burning hut, Maasai warriors are running away in fear amid a storm of fire and debris.",
+   "text": {
+    "en": {
+     "title": "Colossal Armored Baboon Attacks Burning Village",
+     "summary": "A chaotic disaster action shot of a towering armored baboon charging through a flaming Maasai village amid flying embers, debris, and fleeing warriors.",
+     "tags": [
+      "Monster Disaster",
+      "Fire & Debris",
+      "Cinematic Action"
+     ]
+    },
+    "zh": {
+     "title": "巨型铠甲狒狒横冲直撞火海村庄",
+     "summary": "极具破坏力的灾难动作场面，披挂重甲的巨型狒狒冲入烈焰熊熊的马赛村庄，狂风暴火与飞溅碎屑中战士四散奔逃。",
+     "tags": [
+      "巨兽灾难",
+      "火海冲击",
+      "动作场面"
+     ]
+    },
+    "zh-TW": {
+     "title": "巨型鎧甲狒狒橫衝直撞火海村莊",
+     "summary": "極具破壞力的災難動作場面，披掛重甲的巨型狒狒衝入烈焰熊熊的馬賽村莊，狂風暴火與飛濺碎屑中戰士四散奔逃。",
+     "tags": [
+      "巨獸災難",
+      "火海衝擊",
+      "動作場面"
+     ]
+    },
+    "ko": {
+     "title": "불타는 마을을 습격하는 거대 갑옷 개코원숭이",
+     "summary": "화염과 파편이 휩싸인 마사이 마을을 거대한 갑옷 차림의 개코원숭이가 짓밟고 돌진하는 압도적 스케일의 재난 액션 씬입니다.",
+     "tags": [
+      "괴수 액션",
+      "화염 재난",
+      "시네마틱"
+     ]
+    },
+    "ja": {
+     "title": "炎上する村を蹂躙する巨大な鎧ヒヒの襲撃",
+     "summary": "炎と破片が舞うマサイの村へ重装甲を纏った超巨大なヒヒが突進し、逃げ惑う戦士たちを襲う迫力のモンスターディザスター映像です。",
+     "tags": [
+      "モンスター",
+      "炎と破壊",
+      "シネマティック"
+     ]
+    }
+   }
+  },
+  {
+   "id": "action-38",
+   "category": "action",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "action-38.mp4"
+    ],
+    "poster": "action-38.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 15,
+   "ratio": "16:9",
+   "author": {
+    "name": "Adam38363368936",
+    "url": "https://x.com/Adam38363368936"
+   },
+   "sourceUrl": "https://x.com/Adam38363368936/status/2121537568961384863",
+   "needsReference": false,
+   "preview": "A girl can take on two muscle guys Seedance 2.0 prompt 生成一段15秒、16:9横屏的写实电影级动作短片，直接根据文字生成。 【核心要求】 高密度、快节奏、连续的近身格斗，像顶级动作电影里最燃的一段打戏，共4轮交手、10个镜头。 第一帧就在交手中，没有片头、走路、对峙或摆造型。 全片不使用慢动作，所有动作都是实时速度。 每个镜头约1到2秒，只完成一个清楚的攻防，并能看到击中后的结果。 镜头之间动作紧密衔接，上一个动作的结果就是下一个动作的开始，没有停顿。 女主以一对二，两个对手轮流进攻",
+   "complete": false,
+   "prompt": "A girl can take on two muscle guys\n\nSeedance 2.0 prompt \n生成一段15秒、16:9横屏的写实电影级动作短片，直接根据文字生成。\n\n【核心要求】\n高密度、快节奏、连续的近身格斗，像顶级动作电影里最燃的一段打戏，共4轮交手、10个镜头。\n第一帧就在交手中，没有片头、走路、对峙或摆造型。\n全片不使用慢动作，所有动作都是实时速度。\n每个镜头约1到2秒，只完成一个清楚的攻防，并能看到击中后的结果。\n镜头之间动作紧密衔接，上一个动作的结果就是下一个动作的开始，没有停顿。\n女主以一对二，两个对手轮流进攻，同一时间只有一人主动出手。前半段女主被压制，后半段越打越猛，最后一击结束战斗。\n\n【人物】\n女主：约26岁的成年东亚女性，五官漂亮，黑色齐肩短发，身材匀称有力。穿白色短款衬衫、黑色高腰工装短裤、黑色运动鞋。她没有武器。\n对手A：一名高大的成年男性，平头，穿黑色短袖T恤和深色牛仔裤，右手握一根木棍。\n对手B：一名精瘦的成年男性，留短卷发，穿红色运动外套和黑色运动裤，空手。\n全片只有这三个人，长相、服装和武器始终保持一致，两个对手的服装颜色清楚区分。\n\n【场景】\n黄昏时分的城市高楼天台。金色夕阳从画面一侧逆光照射，远处是城市天际线。天台上有一台灰色空调外机、一排齐腰高的水泥护栏，地面是灰色地砖。\n全片都在同一个天台，空调外机、护栏和三人的位置前后连贯。所有人远离护栏边缘作战，没有人掉下楼。\n\n【分镜】\n\n第一轮：被压制\n\n镜头1（0–1.5秒）：侧面中景。对手A挥木棍横扫，女主下蹲躲过，木棍砸中空调外机，外壳凹陷，发出巨响。\n\n镜头2（1.5–3秒）：手持跟拍。对手B从侧面冲上来，一拳打中女主肩膀，女主踉跄着后退两步。\n\n第二轮：夺棍\n\n镜头3（3–4.5秒）：中景。对手A再次抡木棍砸下，女主侧身闪开，木棍砸在地砖上。\n\n镜头4（4.5–6秒）：近景。女主踩住木棍，一记手刀砍中对手A的手腕，木棍脱手，女主一脚把它踢到远处的空调外机后面。\n\n第三轮：先打对手B\n\n镜头5（6–7.5秒）：中景。对手B挥拳扑来，女主用前臂格开，一记右拳打中他的腹部，对手B弯腰。\n\n镜头6（7.5–9秒）：中景。女主抓住对手B的肩膀，一记膝撞顶中他的胸口，对手B向后倒地，蜷缩着起不来。\n\n第四轮：对决对手A\n\n镜头7（9–10.5秒）：中景。对手A从背后抓住女主的手臂，女主回身一记肘击打中他的下颌，对手A头部后仰。\n\n镜头8（10.5–12秒）：近景跟拍。对手A挥出重拳，打中女主脸侧，女主短发甩动、踉跄半步，随即稳住并连续两记短拳打中对手A腹部。\n\n镜头9（12–13.5秒）：稍宽中景。女主抓住对手A的衣领，借他弯腰前倾的力道，把他摔倒在地砖上，对手A倒地起不来，旁边的对手B仍躺在地上。\n\n镜头10（13.5–15秒）：女主面部近景，逆光的金色夕阳勾出她的轮廓。她喘着气，发丝被风吹动，眼神锐利地看着倒地的两人。画面直接结束。\n\n【动作与摄影】\n写实电影质感，黄昏金色逆光，人物边缘有轮廓光，脸部依然看得清楚。\n每一拳、每一脚都要先接触目标，再出现身体受力、后退或失衡，不能打空气，也不能没碰到就提前倒下。\n两个对手轮流进攻，不同时缠住女主，被打倒的人倒下后不再起身参战。\n撞击瞬间可以有轻微镜头震动，但必须看清谁打中了谁。\n三个人的位置在相邻镜头之间保持一致，不瞬移，不穿模，不增加多余的手、人物或武器。\n木棍被踢走后一直留在空调外机后面，没有人再捡起它。\n不使用空翻、飞踢或超能力，不出现血腥特写。镜头集中在动作上，不刻意特写身体部位。\n\n【声音】\n天台上的风声和远处城市噪音。木棍砸外机、每一记击打、木棍被踢飞、人倒地的声音都和画面准确同步。\n从第一秒开始就是紧张、快速、鼓点密集的动作配乐，在最后一摔时达到最强，结尾留下风声和喘息。\n无对白，无旁白，无字幕，无文字，无水印。16:9。",
+   "text": {
+    "en": {
+     "title": "Real-Time 1v2 Close-Quarters Brawl (10 Shots)",
+     "summary": "A 15-second 16:9 zero-slow-motion fight sequence of an agile East Asian woman overturning early suppression to defeat two muscular men across 10 tightly chained cuts.",
+     "tags": [
+      "1v2 Fight",
+      "Real-Time Combat",
+      "10-Shot Chain"
+     ]
+    },
+    "zh": {
+     "title": "一女敌二壮汉 10 镜实时高燃近身格斗",
+     "summary": "15 秒 16:9 无慢动作格斗大片，齐肩短发女主迎战两名壮汉的轮番猛攻，历经 4 轮交手从前半段受压制到后半段逆转反杀，10 个镜头一气呵成。",
+     "tags": [
+      "以一敌二",
+      "实时格斗",
+      "十镜连切"
+     ]
+    },
+    "zh-TW": {
+     "title": "一女敵二壯漢 10 鏡即時高燃近身格鬥",
+     "summary": "15 秒 16:9 無慢動作格鬥大片，齊肩短髮女主角迎戰兩名壯漢的輪番猛攻，歷經 4 輪交手從前半段受壓制到後半段逆轉反殺，10 個鏡頭一氣呵成。",
+     "tags": [
+      "以一敵二",
+      "即時格鬥",
+      "十鏡連切"
+     ]
+    },
+    "ko": {
+     "title": "거구 남성 두 명을 제압하는 10컷 리얼타임 1:2 격투",
+     "summary": "슬로우 모션 없이 1~2초 단위의 10개 컷으로 이어지며, 수세에 몰렸던 단발 여주인공이 4라운드 공방 끝에 두 남자를 쓰러뜨리는 15초 액션입니다.",
+     "tags": [
+      "1대2 격투",
+      "리얼타임 액션",
+      "10컷 연결"
+     ]
+    },
+    "ja": {
+     "title": "屈強な男二人を相手に逆転する10カット実時間格闘",
+     "summary": "スローモーションなしの15秒・10カットで、序盤の劣勢から攻勢に転じて大柄な男二人を鮮やかに仕留める東アジア人ヒロインの近接格闘劇です。",
+     "tags": [
+      "1対2バトル",
+      "リアルタイム格闘",
+      "10カット連鎖"
+     ]
+    }
+   }
+  },
+  {
+   "id": "animation-43",
+   "category": "animation",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "animation-43.mp4"
+    ],
+    "poster": "animation-43.webp",
+    "width": 720,
+    "height": 1280
+   },
+   "seconds": 20,
+   "ratio": "9:16",
+   "author": {
+    "name": "CodesWithAli",
+    "url": "https://x.com/CodesWithAli"
+   },
+   "sourceUrl": "https://x.com/CodesWithAli/status/2123125816213299296",
+   "needsReference": false,
+   "preview": "Create a cinematic, ultra-realistic 3D Japanese Samurai warrior video, 20 seconds long, vertical 9:16 format. Scene 1: A mysterious samurai wearing a traditional black outfit and a wide straw hat stands silently in an ancient Japanese wooden village during a rainy evening. Scene",
+   "complete": false,
+   "prompt": "Create a cinematic, ultra-realistic 3D Japanese Samurai warrior video, 20 seconds long, vertical 9:16 format.\n\nScene 1: A mysterious samurai wearing a traditional black outfit and a wide straw hat stands silently in an ancient Japanese wooden village during a rainy evening.\n\nScene 2: Slowly move the camera closer as the samurai walks through a narrow wooden corridor. Cinematic close-up of his intense eyes, showing courage and determination.\n\nScene 3: Suddenly, he hears an enemy approaching. He quickly turns around, grabs his katana sword and takes a powerful fighting stance.\n\nScene 4: Show an epic slow-motion sword draw with dramatic camera movement, flying rain droplets, and realistic cloth physics.\n\nScene 5: End with the samurai standing confidently, holding his sword, with dramatic cinematic lighting.\n\nStyle: Hyper-realistic 3D animation, Japanese historical atmosphere, dark moody lighting, detailed textures, dramatic storytelling, professional movie cinematography, smooth transitions, 4K quality.",
+   "text": {
+    "en": {
+     "title": "Rainy Wooden-Village Straw-Hat Samurai (9:16 3D)",
+     "summary": "A 20-second vertical 9:16 ultra-realistic 3D sequence tracking a mysterious black-clad samurai in a wide straw hat walking along a rain-soaked ancient Japanese wooden corridor.",
+     "tags": [
+      "3D Samurai",
+      "Rainy Village",
+      "Vertical 9:16"
+     ]
+    },
+    "zh": {
+     "title": "雨夜日式古木长廊里的斗笠武士 9:16 3D 短片",
+     "summary": "20 秒 9:16 超写实 3D 武士短片，黑衣宽檐斗笠武士静立于雨夜古朴日本木屋村落，随后缓步穿过狭窄木廊并推进至锐利眼神特写。",
+     "tags": [
+      "3D武士",
+      "雨夜古村",
+      "竖屏9:16"
+     ]
+    },
+    "zh-TW": {
+     "title": "雨夜日式古木長廊裡的斗笠武士 9:16 3D 短片",
+     "summary": "20 秒 9:16 超寫實 3D 武士短片，黑衣寬簷斗笠武士靜立於雨夜古樸日本木屋村落，隨後緩步穿過狹窄木廊並推進至銳利眼神特寫。",
+     "tags": [
+      "3D武士",
+      "雨夜古村",
+      "直式9:16"
+     ]
+    },
+    "ko": {
+     "title": "비 내리는 목조 마을 회랑을 걷는 삿갓 사무라이 (9:16)",
+     "summary": "비 오는 일본 고대 목조 마을에 서 있던 검은 옷과 넓은 삿갓의 사무라이가 좁은 회랑을 걸어가며 강렬한 눈빛 클로즈업으로 이어지는 20초 3D 영상입니다.",
+     "tags": [
+      "3D 사무라이",
+      "빗속 고촌",
+      "세로 9:16"
+     ]
+    },
+    "ja": {
+     "title": "雨の木造古村を歩む編み笠サムライ（縦型9:16 3D）",
+     "summary": "雨の夕暮れの古い木造集落から狭い廊下を進む黒装束と編み笠の侍を、鋭い眼差しのクローズアップまで描く20秒の縦型9:16超精細3D映像です。",
+     "tags": [
+      "3D侍",
+      "雨の古村",
+      "縦型9:16"
+     ]
+    }
+   }
+  },
+  {
+   "id": "action-39",
+   "category": "action",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "action-39.mp4"
+    ],
+    "poster": "action-39.webp",
+    "width": 640,
+    "height": 360
+   },
+   "seconds": 15,
+   "ratio": "16:9",
+   "author": {
+    "name": "draavenai",
+    "url": "https://x.com/draavenai"
+   },
+   "sourceUrl": "https://x.com/draavenai/status/2123036871651704840",
+   "needsReference": false,
+   "preview": "Epic cinematic fantasy scene of two powerful dragon riders battling in the skies above a frozen mountain kingdom. Massive dark dragons with glowing orange eyes fly through storm clouds, their wings cutting through icy winds. Two armored warriors clash in midair, wielding glowing",
+   "complete": false,
+   "prompt": "Epic cinematic fantasy scene of two powerful dragon riders battling in the skies above a frozen mountain kingdom. Massive dark dragons with glowing orange eyes fly through storm clouds, their wings cutting through icy winds. Two armored warriors clash in midair, wielding glowing fiery swords. Lightning flashes across the sky as dragons unleash blazing fire, illuminating the snowy mountains and dark clouds. Dramatic camera movements, realistic dragon scales, detailed medieval armor, cinematic slow motion, volumetric fog, intense atmosphere, ultra-realistic CGI, IMAX quality, dark fantasy movie aesthetic, 4K, seamless action, breathtaking visual effects.",
+   "text": {
+    "en": {
+     "title": "Dragon Riders Aerial Fire-Sword Clash in Storm",
+     "summary": "An epic fantasy sky battle over snowy peaks where two armored riders clash with blazing swords atop glowing-eyed dark dragons amidst lightning and dragonfire.",
+     "tags": [
+      "Dragon Battle",
+      "Aerial Duel",
+      "Storm Fantasy"
+     ]
+    },
+    "zh": {
+     "title": "冰封雪峰雷暴高空双龙骑士烈焰对决",
+     "summary": "史诗奇幻空战大片，两条眼泛橙光的暗黑巨龙穿梭于雷电交加的雪山风暴云海，背上的铠甲战士挥舞炽烈火剑在半空激烈交锋。",
+     "tags": [
+      "龙骑士",
+      "高空交锋",
+      "雷暴奇幻"
+     ]
+    },
+    "zh-TW": {
+     "title": "冰封雪峰雷暴高空雙龍騎士烈焰對決",
+     "summary": "史詩奇幻空戰大片，兩條眼泛橙光的暗黑巨龍穿梭於雷電交加的雪山風暴雲海，背上的鎧甲戰士揮舞熾烈火劍在半空激烈交鋒。",
+     "tags": [
+      "龍騎士",
+      "高空交鋒",
+      "雷暴奇幻"
+     ]
+    },
+    "ko": {
+     "title": "설산 폭풍우 상공에서 격돌하는 두 드래곤 라이더",
+     "summary": "얼어붙은 설산 위 번개 치는 폭풍 구름을 가르며 검은 드래곤을 탄 두 갑옷 전사가 불타는 검을 맞부딪히는 장대한 공중 판타지 전투입니다.",
+     "tags": [
+      "드래곤 배틀",
+      "공중 결투",
+      "폭풍 판타지"
+     ]
+    },
+    "ja": {
+     "title": "氷雪の嵐空で炎剣を交える竜騎士たちの空中決戦",
+     "summary": "凍てつく雪山の上空、稲妻走る嵐雲の中でオレンジ色の瞳を持つ黒竜に乗った二人の鎧戦士が炎の剣で激突する壮大な空戦ファンタジーです。",
+     "tags": [
+      "ドラゴン戦",
+      "空中決闘",
+      "嵐のファンタジー"
+     ]
+    }
+   }
+  },
+  {
+   "id": "action-40",
+   "category": "action",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "action-40.mp4"
+    ],
+    "poster": "action-40.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 15,
+   "ratio": "16:9",
+   "author": {
+    "name": "draavenai",
+    "url": "https://x.com/draavenai"
+   },
+   "sourceUrl": "https://x.com/draavenai/status/2123414771961872677",
+   "needsReference": false,
+   "preview": "A powerful dark fantasy sorcerer wearing majestic black and silver dragon-themed armor stands in a mysterious volcanic battlefield under a stormy sky. He holds a glowing magical orange energy orb in his hand, containing a miniature dragon surrounded by swirling flames. The",
+   "complete": false,
+   "prompt": "A powerful dark fantasy sorcerer wearing majestic black and silver dragon-themed armor stands in a mysterious volcanic battlefield under a stormy sky. He holds a glowing magical orange energy orb in his hand, containing a miniature dragon surrounded by swirling flames. The camera slowly moves closer to reveal intricate armor details and glowing dragon symbols. Suddenly, the magical orb releases an enormous fiery dragon that rises behind him, spreading its massive wings and glowing eyes. Dark armored warriors gather in the foreground as lightning illuminates the battlefield. Epic fantasy atmosphere, cinematic camera movements, realistic fire effects, dramatic lighting, ultra-detailed 3D CGI, 4K movie quality.",
+   "text": {
+    "en": {
+     "title": "Dragon-Armored Sorcerer & Fiery Mini-Dragon Orb",
+     "summary": "A slow push-in on a volcanic battlefield revealing a black-and-silver dragon-armored sorcerer holding a glowing orange orb housing a swirling miniature dragon.",
+     "tags": [
+      "Dark Sorcerer",
+      "Dragon Orb",
+      "Volcanic Battlefield"
+     ]
+    },
+    "zh": {
+     "title": "火山战场上托起迷你火龙晶球的黑银龙甲巫师",
+     "summary": "慢推进暗黑奇幻特写，暴风雨下的火山战场上，身披黑银龙纹重甲的巫师掌心托着封印旋转迷你火龙的发光橙色能量球，能量骤然爆发。",
+     "tags": [
+      "暗黑巫师",
+      "火龙晶球",
+      "火山战场"
+     ]
+    },
+    "zh-TW": {
+     "title": "火山戰場上托起迷你火龍晶球的黑銀龍甲巫師",
+     "summary": "慢推進暗黑奇幻特寫，暴風雨下的火山戰場上，身披黑銀龍紋重甲的巫師掌心托著封印旋轉迷你火龍的發光橙色能量球，能量驟然爆發。",
+     "tags": [
+      "暗黑巫師",
+      "火龍晶球",
+      "火山戰場"
+     ]
+    },
+    "ko": {
+     "title": "화산 전장에서 미니 드래곤 오브를 쥔 흑은갑 마법사",
+     "summary": "폭풍이 몰아치는 화산 전장에서 검은 은빛 용 갑옷을 입은 마법사가 불꽃 속 작은 용이 소용돌이치는 빛나는 주황색 마법 구슬을 쥐고 있는 씬입니다.",
+     "tags": [
+      "어둠의 마법사",
+      "드래곤 오브",
+      "화산 전장"
+     ]
+    },
+    "ja": {
+     "title": "火山戦場で小竜の宝珠を掲げる黒銀竜鎧の魔術師",
+     "summary": "嵐の火山戦場に立つ黒銀の竜鎧を纏った魔術師にゆっくり寄り、手の中で炎とミニドラゴンが渦巻くオレンジの魔力球が解放される瞬間を捉えます。",
+     "tags": [
+      "闇の魔術師",
+      "竜の宝珠",
+      "火山戦場"
+     ]
+    }
+   }
+  },
+  {
+   "id": "product-43",
+   "category": "product",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "product-43.mp4"
+    ],
+    "poster": "product-43.webp",
+    "width": 720,
+    "height": 960
+   },
+   "seconds": 15,
+   "ratio": "3:4",
+   "author": {
+    "name": "AIwithRubii",
+    "url": "https://x.com/AIwithRubii"
+   },
+   "sourceUrl": "https://x.com/AIwithRubii/status/2125814942603563083",
+   "needsReference": false,
+   "preview": "Create an ultra-realistic luxury skincare commercial featuring a beautiful young East Asian woman with natural glowing skin and elegant dark hair styled in a soft bun. Scene 1: Close-up beauty shot highlighting her clear, dewy skin and delicate facial features. Scene 2: She sits",
+   "complete": false,
+   "prompt": "Create an ultra-realistic luxury skincare commercial featuring a beautiful young East Asian woman with natural glowing skin and elegant dark hair styled in a soft bun.\n\nScene 1: Close-up beauty shot highlighting her clear, dewy skin and delicate facial features.\n\nScene 2: She sits at a minimalist white vanity in a bright, elegant room, gently examining her skin.\n\nScene 3: Close-up of her applying a few drops of transparent facial serum onto her palm.\n\nScene 4: Detailed macro shots of her hands gently massaging skincare products into her skin.\n\nScene 5: She closes her eyes and softly massages her cheeks, showcasing fresh, radiant, hydrated skin.\n\nScene 6: A beautiful white silk dress, flowing curtains, and soft natural sunlight create an elegant luxury beauty atmosphere.\n\nScene 7: She smiles gently while holding a transparent skincare serum bottle toward the camera.\n\nFinal scene: A premium glass serum bottle displayed on a marble surface with delicate flowers and soft reflections.\n\nStyle: Luxury skincare advertisement, photorealistic, cinematic beauty lighting, clean white aesthetic, soft daylight, natural skin texture, 4K commercial quality, smooth camera movements, elegant transitions, premium cosmetic brand campaign.\n\nAspect Ratio: 9:16 vertical.",
+   "text": {
+    "en": {
+     "title": "Dewy Skin Morning Vanity Luxury Skincare Commercial",
+     "summary": "An ultra-realistic skincare ad featuring an East Asian woman with a soft bun checking her luminous skin at a minimalist white vanity before applying product in beauty close-ups.",
+     "tags": [
+      "Skincare Ad",
+      "Beauty Close-Up",
+      "Minimalist Vanity"
+     ]
+    },
+    "zh": {
+     "title": "极简白色梳妆台透亮肌肤奢华护肤品广告",
+     "summary": "超写实高端护肤品商业广告，低盘发东亚女性在明亮极简的白色梳妆台前轻触透亮水光肌并涂抹护肤品，多组面部与质感特写无缝衔接。",
+     "tags": [
+      "护肤广告",
+      "美妆特写",
+      "极简居家"
+     ]
+    },
+    "zh-TW": {
+     "title": "極簡白色梳妝台透亮肌膚奢華保養品廣告",
+     "summary": "超寫實高端保養品商業廣告，低盤髮東亞女性在明亮極簡的白色梳妝台前輕觸透亮水光肌並塗抹保養品，多組臉部與質感特寫無縫銜接。",
+     "tags": [
+      "保養廣告",
+      "美妝特寫",
+      "極簡居家"
+     ]
+    },
+    "ko": {
+     "title": "미니멀 화이트 화장대의 광채 피부 스킨케어 광고",
+     "summary": "단아한 번 헤어와 맑은 광채 피부를 지닌 동아시아 여성이 화이트 화장대 앞에서 피부를 살피고 제품을 바르는 초실사 럭셔리 스킨케어 광고입니다.",
+     "tags": [
+      "스킨케어 광고",
+      "뷰티 클로즈업",
+      "미니멀 인테리어"
+     ]
+    },
+    "ja": {
+     "title": "ミニマルな白ドレッサーで潤う肌を描く高級スキンケアCM",
+     "summary": "柔らかなシニヨン姿の東アジア人女性が白いドレッサーでみずみずしい素肌を整え、製品を馴染ませる様子を美しい接写で綴る実写風CMです。",
+     "tags": [
+      "スキンケアCM",
+      "ビューティー接写",
+      "ミニマル空間"
+     ]
+    }
+   }
+  },
+  {
+   "id": "drama-10",
+   "category": "drama",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "drama-10.mp4"
+    ],
+    "poster": "drama-10.webp",
+    "width": 1280,
+    "height": 548
+   },
+   "seconds": 15,
+   "ratio": "21:9",
+   "author": {
+    "name": "draavenai",
+    "url": "https://x.com/draavenai"
+   },
+   "sourceUrl": "https://x.com/draavenai/status/2125228862774669606",
+   "needsReference": false,
+   "preview": "A breathtaking cinematic fantasy scene featuring a gigantic majestic golden eagle flying through a mysterious sky filled with massive dark storm clouds. The eagle has enormous powerful wings, beautifully detailed golden-brown feathers, sharp eyes, and an impressive wingspan. As",
+   "complete": false,
+   "prompt": "A breathtaking cinematic fantasy scene featuring a gigantic majestic golden eagle flying through a mysterious sky filled with massive dark storm clouds. The eagle has enormous powerful wings, beautifully detailed golden-brown feathers, sharp eyes, and an impressive wingspan. As it emerges from the dark clouds, warm golden sunlight illuminates its feathers. The camera follows the eagle from behind as it spreads its wings and glides gracefully above a vast green landscape. Lightning flashes in the distant clouds, creating a dramatic atmosphere. Spectacular aerial shots, realistic feather movements, volumetric clouds, cinematic lighting, smooth camera tracking, photorealistic CGI, epic fantasy atmosphere, 4K movie quality.",
+   "text": {
+    "en": {
+     "title": "Giant Golden Eagle Emerging From Storm Clouds",
+     "summary": "An aerial tracking shot following a colossal golden eagle with detailed plumage as it bursts through dark storm clouds into warm golden sunlight.",
+     "tags": [
+      "Golden Eagle",
+      "Aerial Tracking",
+      "Storm Break"
+     ]
+    },
+    "zh": {
+     "title": "巨型金雕穿破暗黑风暴云层沐浴金光",
+     "summary": "宏大奇幻空中跟拍镜头，羽毛纤毫毕现的巨型金雕振翅冲破翻涌乌云，在暖金色阳光照耀羽翼的瞬间翱翔天际。",
+     "tags": [
+      "巨型金雕",
+      "空中跟拍",
+      "破云金光"
+     ]
+    },
+    "zh-TW": {
+     "title": "巨型金鵰穿破暗黑風暴雲層沐浴金光",
+     "summary": "宏大奇幻空中跟拍鏡頭，羽毛纖毫畢現的巨型金鵰振翅衝破翻湧烏雲，在暖金色陽光照耀羽翼的瞬間翱翔天際。",
+     "tags": [
+      "巨型金鵰",
+      "空中跟拍",
+      "破雲金光"
+     ]
+    },
+    "ko": {
+     "title": "먹구름을 뚫고 황금빛 햇살 속으로 날아오르는 거대 검독수리",
+     "summary": "거대한 날개와 정교한 깃털을 지닌 황금 독수리가 어두운 폭풍 구름을 가르며 따스한 햇살 속으로 솟구치는 장면을 뒤쫓는 항공 트래킹 샷입니다.",
+     "tags": [
+      "황금 독수리",
+      "항공 트래킹",
+      "서사 판타지"
+     ]
+    },
+    "ja": {
+     "title": "暗雲を突き破り黄金の光へ羽ばたく巨大イヌワシ",
+     "summary": "嵐の黒雲を切り裂いて現れ、緻密な黄金褐色の羽毛に暖かな太陽光を浴びて飛翔する巨大なイヌワシを背後から追う壮麗な空撮映像です。",
+     "tags": [
+      "巨大イヌワシ",
+      "空撮追従",
+      "雲間の光"
+     ]
+    }
+   }
+  },
+  {
+   "id": "cinematic-27",
+   "category": "cinematic",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "cinematic-27.mp4"
+    ],
+    "poster": "cinematic-27.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 15,
+   "ratio": "16:9",
+   "author": {
+    "name": "chimiwaw",
+    "url": "https://x.com/chimiwaw"
+   },
+   "sourceUrl": "https://x.com/chimiwaw/status/2022091833632076051",
+   "needsReference": false,
+   "preview": "Sun Wukong stands on the roof of the city, brandishing his golden cudgel, his robe fluttering in the wind. The city lights illuminate the night, creating a cinematic and epic feel. The camera slowly zooms in on the image, 4 seconds.",
+   "complete": true,
+   "prompt": "Sun Wukong stands on the roof of the city, brandishing his golden cudgel, his robe fluttering in the wind. The city lights illuminate the night, creating a cinematic and epic feel. The camera slowly zooms in on the image, 4 seconds.",
+   "text": {
+    "en": {
+     "title": "Sun Wukong on Night City Rooftop With Golden Cudgel",
+     "summary": "A 4-second slow zoom-in on Sun Wukong standing atop a glowing urban skyscraper rooftop, robes fluttering in the night wind as he brandishes his golden cudgel.",
+     "tags": [
+      "Sun Wukong",
+      "Night Rooftop",
+      "Slow Zoom"
+     ]
+    },
+    "zh": {
+     "title": "现代都市夜幕天台挥舞金箍棒的孙悟空",
+     "summary": "4 秒史诗电影感慢推镜头，孙悟空立于璀璨霓虹城市高楼天台之上，战袍随夜风猎猎飞舞，手持金箍棒俯瞰万家灯火。",
+     "tags": [
+      "孙悟空",
+      "都市夜景",
+      "缓慢推镜"
+     ]
+    },
+    "zh-TW": {
+     "title": "現代都市夜幕天台揮舞金箍棒的孫悟空",
+     "summary": "4 秒史詩電影感慢推鏡頭，孫悟空立於璀璨霓虹城市高樓天台之上，戰袍隨夜風獵獵飛舞，手持金箍棒俯瞰萬家燈火。",
+     "tags": [
+      "孫悟空",
+      "都市夜景",
+      "緩慢推鏡"
+     ]
+    },
+    "ko": {
+     "title": "야경 도심 옥상 위 여의봉을 든 손오공",
+     "summary": "화려한 도시 야경이 내려다보이는 건물 옥상에서 밤바람에 도포를 휘날리며 여의봉을 휘두르는 손오공을 천천히 줌인하는 4초 시네마틱 샷입니다.",
+     "tags": [
+      "손오공",
+      "도시 야경",
+      "슬로우 줌인"
+     ]
+    },
+    "ja": {
+     "title": "夜景の高層ビル屋上で如意棒を振るう孫悟空",
+     "summary": "きらめく夜の街並みを見下ろすビルの屋上で、夜風に衣をはためかせながら如意棒を構える孫悟空へゆっくりズームインする4秒の壮大な映像です。",
+     "tags": [
+      "孫悟空",
+      "都市夜景",
+      "スローズーム"
+     ]
+    }
+   }
+  },
+  {
+   "id": "product-44",
+   "category": "product",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "product-44.mp4"
+    ],
+    "poster": "product-44.webp",
+    "width": 720,
+    "height": 1280
+   },
+   "seconds": 65,
+   "ratio": "9:16",
+   "author": {
+    "name": "OliviaRose10un",
+    "url": "https://x.com/OliviaRose10un"
+   },
+   "sourceUrl": "https://x.com/OliviaRose10un/status/2124834716192747660",
+   "needsReference": false,
+   "preview": "Watch a stunning miniature two-story luxury mansion come to life through realistic DIY construction, satisfying building timelapses, creative craftsmanship, and cinematic architectural details.",
+   "complete": true,
+   "prompt": "Watch a stunning miniature two-story luxury mansion come to life through realistic DIY construction, satisfying building timelapses, creative craftsmanship, and cinematic architectural details.",
+   "text": {
+    "en": {
+     "title": "Miniature Two-Story Luxury Mansion DIY Timelapse",
+     "summary": "A satisfying miniature architectural timelapse showing a two-story luxury mansion taking shape through realistic DIY craftsmanship and cinematic detail.",
+     "tags": [
+      "Miniature Mansion",
+      "DIY Timelapse",
+      "Architecture"
+     ]
+    },
+    "zh": {
+     "title": "微缩双层奢华别墅 DIY 搭建延时影像",
+     "summary": "治愈解压的微缩建筑手工延时短片，以高拟真工艺与电影质感光影逐层搭建出一座精致的双层现代奢华别墅。",
+     "tags": [
+      "微缩别墅",
+      "DIY延时",
+      "建筑工艺"
+     ]
+    },
+    "zh-TW": {
+     "title": "微縮雙層奢華別墅 DIY 搭建縮時影像",
+     "summary": "療癒舒壓的微縮建築手工縮時短片，以高擬真工藝與電影質感光影逐層搭建出一座精緻的雙層現代奢華別墅。",
+     "tags": [
+      "微縮別墅",
+      "DIY縮時",
+      "建築工藝"
+     ]
+    },
+    "ko": {
+     "title": "미니어처 2층 럭셔리 맨션 DIY 건축 타임랩스",
+     "summary": "정교한 수작업 크래프트와 건축 디테일로 아담한 2층 럭셔리 저택이 현실감 있게 완성되어 가는 만족감 높은 DIY 타임랩스 영상입니다.",
+     "tags": [
+      "미니어처 저택",
+      "DIY 타임랩스",
+      "건축 디테일"
+     ]
+    },
+    "ja": {
+     "title": "ミニチュア2階建て豪華邸宅のDIY建築タイムラプス",
+     "summary": "精巧なクラフト技術とリアルな建築ディテールで、2階建ての豪華ミニチュア邸宅がみるみる組み上がる心地よいDIYタイムラプス映像です。",
+     "tags": [
+      "ミニチュア邸宅",
+      "DIYタイムラプス",
+      "建築表現"
+     ]
+    }
+   }
+  },
+  {
+   "id": "action-41",
+   "category": "action",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "action-41.mp4"
+    ],
+    "poster": "action-41.webp",
+    "width": 964,
+    "height": 718
+   },
+   "seconds": 22,
+   "ratio": "4:3",
+   "author": {
+    "name": "draavenai",
+    "url": "https://x.com/draavenai"
+   },
+   "sourceUrl": "https://x.com/draavenai/status/2122648114737840216",
+   "needsReference": false,
+   "preview": "Create an ultra-realistic cinematic dark sci-fi battlefield video. A team of futuristic armored soldiers is positioned in a vast muddy wasteland under a dramatic cloudy sky. Massive armored vehicles appear in the distant background. Start with a close-up cinematic shot of the",
+   "complete": false,
+   "prompt": "Create an ultra-realistic cinematic dark sci-fi battlefield video. A team of futuristic armored soldiers is positioned in a vast muddy wasteland under a dramatic cloudy sky. Massive armored vehicles appear in the distant background. Start with a close-up cinematic shot of the soldiers, transition to a wide view of the battlefield, followed by a dramatic circular camera perspective framing a distant armored vehicle. A powerful explosion creates a huge cloud of dust and smoke in the distance. Suddenly, a mysterious dark-armored fantasy warrior emerges through the smoke, creating an intense cinematic standoff. Dramatic camera movements, realistic environmental details, atmospheric lighting, epic action movie aesthetics, highly detailed 3D graphics, 4K quality, realistic CGI, cinematic sound design, vertical 9:16 format.",
+   "text": {
+    "en": {
+     "title": "Dark Sci-Fi Muddy Battlefield Squad & Tanks",
+     "summary": "An ultra-realistic dark sci-fi war sequence moving from a soldier close-up across a muddy wasteland with distant armored vehicles into a dramatic circular camera orbit.",
+     "tags": [
+      "Dark Sci-Fi",
+      "Warzone",
+      "Orbit Camera"
+     ]
+    },
+    "zh": {
+     "title": "阴云泥泞废土上的科幻机甲部队环绕镜头",
+     "summary": "超写实暗黑科幻战场短片，从未来装甲士兵特写切至远方巨型装甲战车林立的泥泞荒原，再衔接极具戏剧张力的环形环绕镜头。",
+     "tags": [
+      "暗黑科幻",
+      "战争废土",
+      "环绕运镜"
+     ]
+    },
+    "zh-TW": {
+     "title": "陰雲泥濘廢土上的科幻機甲部隊環繞鏡頭",
+     "summary": "超寫實暗黑科幻戰場短片，從未來裝甲士兵特寫切至遠方巨型裝甲戰車林立的泥濘荒原，再銜接極具戲劇張力的環形環繞鏡頭。",
+     "tags": [
+      "暗黑科幻",
+      "戰爭廢土",
+      "環繞運鏡"
+     ]
+    },
+    "ko": {
+     "title": "진흙 황야의 미래 기갑 부대 다크 SF 전장",
+     "summary": "먹구름 아래 진흙투성이 전장에서 미래형 갑옷 병사 클로즈업으로부터 거대 기갑 차량이 포진한 전장 전경과 원형 회전 샷으로 이어지는 SF 영상입니다.",
+     "tags": [
+      "다크 SF",
+      "미래 전장",
+      "오빗 카메라"
+     ]
+    },
+    "ja": {
+     "title": "泥濘の荒野を進む近未来装甲部隊のSF戦場",
+     "summary": "曇天の泥濘地帯に展開する未来装甲兵のクローズアップから、遠方の巨大装甲車列を捉えるワイド、劇的な円弧旋回へと繋がるリアルSF戦場映像です。",
+     "tags": [
+      "ダークSF",
+      "戦場",
+      "旋回カメラ"
+     ]
+    }
+   }
+  },
+  {
+   "id": "fantasy-scifi-27",
+   "category": "fantasy-scifi",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "fantasy-scifi-27.mp4"
+    ],
+    "poster": "fantasy-scifi-27.webp",
+    "width": 720,
+    "height": 1280
+   },
+   "seconds": 24,
+   "ratio": "9:16",
+   "author": {
+    "name": "OliviaRose10un",
+    "url": "https://x.com/OliviaRose10un"
+   },
+   "sourceUrl": "https://x.com/OliviaRose10un/status/2125559698011373647",
+   "needsReference": false,
+   "preview": "A beautiful princess explores a magical royal garden, surrounded by glowing butterflies, pink roses, sparkling waterfalls, and a magnificent palace, creating a breathtaking fantasy cinematic experience.",
+   "complete": true,
+   "prompt": "A beautiful princess explores a magical royal garden, surrounded by glowing butterflies, pink roses, sparkling waterfalls, and a magnificent palace, creating a breathtaking fantasy cinematic experience.",
+   "text": {
+    "en": {
+     "title": "Princess Exploring Glowing Butterfly Royal Garden",
+     "summary": "A lush fantasy cinematic scene of a princess wandering through a grand palace garden filled with luminous butterflies, pink roses, and sparkling waterfalls.",
+     "tags": [
+      "Royal Fantasy",
+      "Glowing Butterflies",
+      "Palace Garden"
+     ]
+    },
+    "zh": {
+     "title": "发光蝴蝶与玫瑰瀑布环绕的奇幻皇室花园",
+     "summary": "唯美梦幻的奇幻电影场面，美丽公主漫步于宏伟宫殿旁的魔法御花园，四周飞舞着荧光蝴蝶，盛开粉红玫瑰并倾泻晶莹瀑布。",
+     "tags": [
+      "奇幻花园",
+      "荧光蝴蝶",
+      "童话电影感"
+     ]
+    },
+    "zh-TW": {
+     "title": "發光蝴蝶與玫瑰瀑布環繞的奇幻皇室花園",
+     "summary": "唯美夢幻的奇幻電影場面，美麗公主漫步於宏偉宮殿旁的魔法御花園，四周飛舞著螢光蝴蝶，盛開粉紅玫瑰並傾瀉晶瑩瀑布。",
+     "tags": [
+      "奇幻花園",
+      "螢光蝴蝶",
+      "童話電影感"
+     ]
+    },
+    "ko": {
+     "title": "빛나는 나비와 분홍 장미의 마법 왕실 정원",
+     "summary": "웅장한 궁전 아래 형광빛 나비와 분홍 장미, 반짝이는 폭포가 어우러진 마법의 왕실 정원을 거니는 공주의 환상적인 판타지 시네마틱 씬입니다.",
+     "tags": [
+      "로열 판타지",
+      "빛나는 나비",
+      "궁전 정원"
+     ]
+    },
+    "ja": {
+     "title": "光る蝶と薔薇の滝が彩る魔法の王宮庭園",
+     "summary": "荘厳な宮殿を背景に、光り輝く蝶やピンクの薔薇、きらめく滝に包まれた幻想的な庭園をプリンセスが散策するファンタジー映像です。",
+     "tags": [
+      "王宮ファンタジー",
+      "光る蝶",
+      "魔法の庭園"
+     ]
+    }
+   }
+  },
+  {
+   "id": "product-45",
+   "category": "product",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "product-45.mp4"
+    ],
+    "poster": "product-45.webp",
+    "width": 1080,
+    "height": 608
+   },
+   "seconds": 20,
+   "ratio": "16:9",
+   "author": {
+    "name": "AIwithRubii",
+    "url": "https://x.com/AIwithRubii"
+   },
+   "sourceUrl": "https://x.com/AIwithRubii/status/2125469696275497437",
+   "needsReference": false,
+   "preview": "Create an ultra-realistic luxury perfume commercial featuring an elegant young woman with sleek dark brown hair tied in a high ponytail, wearing a sophisticated white sleeveless high-neck outfit. She gracefully holds a luxurious transparent glass perfume bottle with golden",
+   "complete": false,
+   "prompt": "Create an ultra-realistic luxury perfume commercial featuring an elegant young woman with sleek dark brown hair tied in a high ponytail, wearing a sophisticated white sleeveless high-neck outfit. She gracefully holds a luxurious transparent glass perfume bottle with golden details and a cream-colored cap.\n\nScene transitions include close-up shots of her face, delicate hands holding the perfume, a gentle perfume spray, elegant product shots on a beige stone pedestal, and the bottle resting in her palm.\n\nBackground: Minimalist warm beige studio with soft natural sunlight, subtle shadows, and a premium editorial atmosphere.\n\nCamera: Cinematic macro shots, slow-motion movements, smooth transitions, shallow depth of field, professional luxury beauty advertising, photorealistic 4K quality. Maintain consistent product design and model appearance throughout.",
+   "text": {
+    "en": {
+     "title": "High-Ponytail Luxury Glass Perfume Commercial",
+     "summary": "An ultra-realistic perfume commercial transitioning between beauty close-ups and delicate hands cradling a gold-trimmed transparent bottle held by a poised model in white.",
+     "tags": [
+      "Perfume Ad",
+      "Luxury Editorial",
+      "Close-Up Transitions"
+     ]
+    },
+    "zh": {
+     "title": "高马尾白衣名媛奢华透明香水瓶广告",
+     "summary": "高定质感商业香水广告片，利落高马尾白衣优雅女性轻托金饰透明玻璃香水瓶，在面部微距、纤细手部与瓶身光影特写间流畅转场。",
+     "tags": [
+      "香水广告",
+      "高定优雅",
+      "特写转场"
+     ]
+    },
+    "zh-TW": {
+     "title": "高馬尾白衣名媛奢華透明香水瓶廣告",
+     "summary": "高訂質感商業香水廣告片，俐落高馬尾白衣優雅女性輕托金飾透明玻璃香水瓶，在臉部微距、纖細手部與瓶身光影特寫間流暢轉場。",
+     "tags": [
+      "香水廣告",
+      "高訂優雅",
+      "特寫轉場"
+     ]
+    },
+    "ko": {
+     "title": "화이트 하이넥 모델과 골드 디테일 향수 광고",
+     "summary": "매끈한 하이 포니테일과 화이트 의상의 모델이 금빛 장식이 더해진 투명 유리 향수병을 들고 얼굴과 손 클로즈업으로 전환되는 럭셔리 광고입니다.",
+     "tags": [
+      "향수 광고",
+      "럭셔리 뷰티",
+      "클로즈업 전환"
+     ]
+    },
+    "ja": {
+     "title": "白ハイネックのモデルが掲げる高級ガラス香水CM",
+     "summary": "端正なハイポニーテールと白いノースリーブ姿の女性が金装飾の透明香水ボトルを手にし、顔や指先の美しい接写が連なるラグジュアリー広告です。",
+     "tags": [
+      "香水CM",
+      "ラグジュアリー",
+      "接写トランジション"
+     ]
+    }
+   }
+  },
+  {
+   "id": "product-46",
+   "category": "product",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "product-46.mp4"
+    ],
+    "poster": "product-46.webp",
+    "width": 480,
+    "height": 864
+   },
+   "seconds": 5,
+   "ratio": "9:16",
+   "author": {
+    "name": "AIwithRubii",
+    "url": "https://x.com/AIwithRubii"
+   },
+   "sourceUrl": "https://x.com/AIwithRubii/status/2124737214777282802",
+   "needsReference": false,
+   "preview": "Create a luxurious cinematic skincare product advertisement featuring a deep burgundy Paula’s Choice Hydrating Treatment Mask tube standing upright in the center. Surround the product with rich crimson and burgundy flower petals. Begin with a dramatic explosion of fine red",
+   "complete": false,
+   "prompt": "Create a luxurious cinematic skincare product advertisement featuring a deep burgundy Paula’s Choice Hydrating Treatment Mask tube standing upright in the center. Surround the product with rich crimson and burgundy flower petals. Begin with a dramatic explosion of fine red powder and floating petals swirling around the product. Gradually transform the powder into an elegant arrangement of blooming red and dark pink flowers. Add realistic floral movements, delicate falling petals, and subtle camera zoom-in. Rich red monochromatic color palette, dramatic studio lighting, premium beauty commercial aesthetic, ultra-realistic textures, sophisticated composition, 4K cinematic quality. Keep the product packaging, logo, and text sharp, readable, and unchanged.",
+   "text": {
+    "en": {
+     "title": "Burgundy Mask Tube & Exploding Crimson Petals",
+     "summary": "A luxury skincare commercial opening with an explosion of fine red powder and swirling crimson petals around a burgundy mask tube that settles into blooming flowers.",
+     "tags": [
+      "Skincare Ad",
+      "Petal Explosion",
+      "Product Center"
+     ]
+    },
+    "zh": {
+     "title": "酒红保湿面膜管与漫天绯红花瓣爆破广告",
+     "summary": "奢华护肤品视觉大片，居中直立的深酒红色保湿面膜管周围骤然炸开细腻红粉与飞舞绯红花瓣，随后优雅聚拢绽放成簇拥鲜花。",
+     "tags": [
+      "护肤广告",
+      "花瓣爆破",
+      "产品居中"
+     ]
+    },
+    "zh-TW": {
+     "title": "酒紅保濕面膜管與漫天緋紅花瓣爆破廣告",
+     "summary": "奢華保養品視覺大片，置中直立的深酒紅色保濕面膜管周圍驟然炸開細膩紅粉與飛舞緋紅花瓣，隨後優雅聚攏綻放成簇擁鮮花。",
+     "tags": [
+      "保養廣告",
+      "花瓣爆破",
+      "產品置中"
+     ]
+    },
+    "ko": {
+     "title": "붉은 파우더와 꽃잎이 피어나는 버건디 마스크 튜브 광고",
+     "summary": "중앙에 세워진 버건디 스킨케어 튜브 주위로 붉은 파우더와 꽃잎이 역동적으로 폭발했다가 만개한 꽃 장식으로 변모하는 럭셔리 광고입니다.",
+     "tags": [
+      "스킨케어 광고",
+      "꽃잎 폭발",
+      "제품 연출"
+     ]
+    },
+    "ja": {
+     "title": "紅の粉塵と花びらが舞い咲くバーガンディ保湿マスクCM",
+     "summary": "中央の深紅スキンケアチューブを囲み、微細な赤粉と花びらのドラマチックな爆発から優雅な花の開花へと変化するラグジュアリー製品CMです。",
+     "tags": [
+      "スキンケアCM",
+      "花びら演出",
+      "プロダクト"
+     ]
+    }
+   }
+  },
+  {
+   "id": "action-42",
+   "category": "action",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "action-42.mp4"
+    ],
+    "poster": "action-42.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 15,
+   "ratio": "16:9",
+   "author": {
+    "name": "draavenai",
+    "url": "https://x.com/draavenai"
+   },
+   "sourceUrl": "https://x.com/draavenai/status/2124796323593424900",
+   "needsReference": false,
+   "preview": "A powerful dark fantasy sorcerer wearing magnificent black and silver dragon armor stands in the middle of a burning battlefield. His armor features glowing orange dragon patterns, and he holds a mysterious floating black-and-orange magical energy orb in his hand. Behind him, a",
+   "complete": false,
+   "prompt": "A powerful dark fantasy sorcerer wearing magnificent black and silver dragon armor stands in the middle of a burning battlefield. His armor features glowing orange dragon patterns, and he holds a mysterious floating black-and-orange magical energy orb in his hand. Behind him, a gigantic terrifying shadow demon with multiple arms emerges from dark storm clouds, surrounded by blazing flames. An army of brave warriors prepares to face the enormous monster. The sorcerer raises his hand, releasing powerful dark magical energy as fire and smoke swirl around him. Epic fantasy atmosphere, dramatic lightning, cinematic camera movements, highly detailed armor, realistic fire effects, spectacular supernatural visual effects, ultra-realistic 3D CGI, 4K movie quality.",
+   "text": {
+    "en": {
+     "title": "Dragon Sorcerer & Multi-Armed Shadow Demon Army",
+     "summary": "A burning dark fantasy battlefield where a dragon-armored sorcerer grips a glowing black-orange orb as a colossal multi-armed shadow demon rises behind him from storm clouds.",
+     "tags": [
+      "Dark Fantasy",
+      "Shadow Demon",
+      "Burning Battle"
+     ]
+    },
+    "zh": {
+     "title": "烈焰战场龙甲巫师背后现身的多臂暗影恶魔",
+     "summary": "暗黑魔幻史诗战场，身披发光橙纹黑银龙甲的巫师手持黑橙能量球立于火海，身后乌云中骤然升起多臂巨型暗影恶魔与大军。",
+     "tags": [
+      "暗黑魔幻",
+      "暗影恶魔",
+      "烈焰战场"
+     ]
+    },
+    "zh-TW": {
+     "title": "烈焰戰場龍甲巫師背後現身的多臂暗影惡魔",
+     "summary": "暗黑魔幻史詩戰場，身披發光橙紋黑銀龍甲的巫師手持黑橙能量球立於火海，身後烏雲中驟然升起多臂巨型暗影惡魔與大軍。",
+     "tags": [
+      "暗黑魔幻",
+      "暗影惡魔",
+      "烈焰戰場"
+     ]
+    },
+    "ko": {
+     "title": "다중 팔 그림자 악마가 강림한 화염 전장의 용갑 마법사",
+     "summary": "검은 은빛 용 갑옷을 입고 에너지 구슬을 쥔 마법사 등 뒤로 불타는 폭풍 구름 속에서 여러 팔을 지닌 거대한 그림자 악마가 솟아오르는 판타지입니다.",
+     "tags": [
+      "다크 판타지",
+      "그림자 악마",
+      "화염 전장"
+     ]
+    },
+    "ja": {
+     "title": "炎の戦場で竜鎧魔術師の背後に現れる多腕の影魔神",
+     "summary": "黒橙の宝珠を掲げる竜鎧の魔術師の背後で、燃え上がる嵐雲の中から巨大な多腕の影の悪魔と軍勢が姿を現すダークファンタジー映像です。",
+     "tags": [
+      "ダークファンタジー",
+      "影の悪魔",
+      "炎の戦場"
+     ]
+    }
+   }
+  },
+  {
+   "id": "action-43",
+   "category": "action",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "action-43.mp4"
+    ],
+    "poster": "action-43.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 17,
+   "ratio": "16:9",
+   "author": {
+    "name": "draavenai",
+    "url": "https://x.com/draavenai"
+   },
+   "sourceUrl": "https://x.com/draavenai/status/2123786562139984156",
+   "needsReference": false,
+   "preview": "A breathtaking cinematic fantasy battle between a fearless young warrior and a gigantic terrifying red monster in a destroyed wasteland. The warrior wears a simple dark outfit and wields a massive sword glowing with intense electric blue energy. The enormous monster has multiple",
+   "complete": false,
+   "prompt": "A breathtaking cinematic fantasy battle between a fearless young warrior and a gigantic terrifying red monster in a destroyed wasteland. The warrior wears a simple dark outfit and wields a massive sword glowing with intense electric blue energy. The enormous monster has multiple powerful tentacles, glowing red eyes, and dark armored skin. The warrior charges forward at incredible speed, swinging his energy sword and releasing powerful blue lightning waves. Massive rocks and debris fly through the air as the monster attacks with its giant tentacles. Epic aerial shots, dynamic camera movements, realistic motion, spectacular energy effects, dramatic lighting, ultra-detailed 3D CGI, Hollywood action movie style, 4K cinematic quality.",
+   "text": {
+    "en": {
+     "title": "Electric-Blue Greatsword vs Giant Red Tentacle Monster",
+     "summary": "A high-speed dark fantasy clash across a ruined wasteland as a young warrior charges with a crackling electric-blue sword against a towering armored red tentacle beast.",
+     "tags": [
+      "Monster Battle",
+      "Electric Sword",
+      "High-Speed"
+     ]
+    },
+    "zh": {
+     "title": "电光蓝巨剑战士疾冲斩杀赤眼触手巨兽",
+     "summary": "荒芜废土高速奇幻战斗，身着素黑战衣的年轻战士双手紧握迸发炽烈蓝光的巨剑全速冲锋，正面硬刚浑身黑甲、多条狂舞触手的赤眼巨怪。",
+     "tags": [
+      "巨兽决战",
+      "电光巨剑",
+      "高速冲锋"
+     ]
+    },
+    "zh-TW": {
+     "title": "電光藍巨劍戰士疾衝斬殺赤眼觸手巨獸",
+     "summary": "荒蕪廢土高速奇幻戰鬥，身著素黑戰衣的年輕戰士雙手緊握迸發熾烈藍光的巨劍全速衝鋒，正面硬剛渾身黑甲、多條狂舞觸手的赤眼巨怪。",
+     "tags": [
+      "巨獸決戰",
+      "電光巨劍",
+      "高速衝鋒"
+     ]
+    },
+    "ko": {
+     "title": "전격의 푸른 대검 vs 거대 붉은 촉수 괴물",
+     "summary": "파괴된 황무지에서 강렬한 푸른 전기 에너지가 감도는 대검을 든 젊은 전사가 거대한 붉은 눈의 촉수 괴물을 향해 초고속으로 돌진하는 전투 씬입니다.",
+     "tags": [
+      "괴수 전투",
+      "전기 대검",
+      "초고속 돌진"
+     ]
+    },
+    "ja": {
+     "title": "蒼き電撃の大剣で赤い巨大触手モンスターへ突撃",
+     "summary": "荒廃した廃墟で、激しい蒼い電撃を放つ大剣を携えた若き戦士が、赤い瞳と無数の触手を持つ巨大装甲怪獣へ猛スピードで斬り込む戦闘映像です。",
+     "tags": [
+      "怪獣バトル",
+      "電撃大剣",
+      "高速突撃"
+     ]
+    }
+   }
+  },
+  {
+   "id": "action-44",
+   "category": "action",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "action-44.mp4"
+    ],
+    "poster": "action-44.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 15,
+   "ratio": "16:9",
+   "author": {
+    "name": "Adam38363368936",
+    "url": "https://x.com/Adam38363368936"
+   },
+   "sourceUrl": "https://x.com/Adam38363368936/status/2121952543366648318",
+   "needsReference": false,
+   "preview": "生成一段15秒、16:9横屏的写实电影级动作短片，直接根据文字生成。 【核心要求】 高密度、快节奏、连续的近身格斗，像顶级动作电影里最燃的一段打戏，共4轮交手、10个镜头。 第一帧就在交手中，没有片头、走路、对峙或摆造型。 全片不使用慢动作，所有动作都是实时速度。 每个镜头约1到2秒，只完成一个清楚的攻防，并能看到击中后的结果。 镜头之间动作紧密衔接，上一个动作的结果就是下一个动作的开始，没有停顿。 双方都会出手、也都会挨打；前半段女主被压制，后半段越打越猛，最后一击结束战斗。 【人物】 女主：约26岁的成年东亚女性，五官漂亮，眼神凌厉",
+   "complete": false,
+   "prompt": "生成一段15秒、16:9横屏的写实电影级动作短片，直接根据文字生成。\n\n【核心要求】\n高密度、快节奏、连续的近身格斗，像顶级动作电影里最燃的一段打戏，共4轮交手、10个镜头。\n第一帧就在交手中，没有片头、走路、对峙或摆造型。\n全片不使用慢动作，所有动作都是实时速度。\n每个镜头约1到2秒，只完成一个清楚的攻防，并能看到击中后的结果。\n镜头之间动作紧密衔接，上一个动作的结果就是下一个动作的开始，没有停顿。\n双方都会出手、也都会挨打；前半段女主被压制，后半段越打越猛，最后一击结束战斗。\n\n【人物】\n女主：约26岁的成年东亚女性，五官漂亮，眼神凌厉，黑色长发编成一条紧贴头皮的辫子，身材健美有肌肉线条。穿黑色运动背心、黑色格斗短裤，双手戴黑色露指格斗手套，赤脚。\n对手：一名体型比女主大很多的成年男性，光头，胸前有纹身，穿红色格斗短裤，戴红色露指格斗手套，赤脚。\n全片只有这两个人，长相、服装始终保持一致。\n\n【场景】\n地下格斗场的八角铁丝网笼内。昏暗环境中，顶部一组强光灯打亮笼内，笼外是模糊的观众剪影和烟雾。笼内地面是深灰色垫子。\n全片都在同一个铁笼内，铁丝网和两人的位置前后连贯。\n\n【分镜】\n\n第一轮：被压制\n\n镜头1（0–1.5秒）：侧面中景。对手一记重拳挥来，女主低头躲过，对手顺势一记低扫腿踢中她的大腿外侧，女主身体一晃。\n\n镜头2（1.5–3秒）：手持跟拍。对手冲上来一记直拳打中女主格挡的双臂，把她整个人推撞到铁丝网上，铁丝网剧烈晃动。\n\n第二轮：脱困\n\n镜头3（3–4.5秒）：近景。对手把女主压在铁丝网上，抬拳要砸，女主双手护头挡住一拳，身体被打得一震。\n\n镜头4（4.5–6秒）：近景。女主抓住对方空档，一记膝撞顶中对手腹部，对手弯腰，女主侧身从铁丝网边脱离出来。\n\n第三轮：互殴\n\n镜头5（6–7.5秒）：中景。女主快速打出一记前手刺拳和一记后手直拳，两拳都打中对手脸部，对手头部后仰。\n\n镜头6（7.5–9秒）：中景。对手怒吼着回击，一记摆拳打中女主脸侧，辫子甩动，女主踉跄半步后立刻举起双手重新防守。\n\n第四轮：反杀\n\n镜头7（9–10.5秒）：近景跟拍。对手再次挥出大摆拳，女主低头钻过，一记肘击打中他的下颌，对手脚步踉跄。\n\n镜头8（10.5–12秒）：中景。女主双手抱住对手的后颈，连续两记膝撞顶中他的胸口，对手身体弯下。\n\n镜头9（12–13.5秒）：稍宽中景。女主松开后颈，一记重拳打中对手下颌，对手双膝一软，重重倒在垫子上，起不来。\n\n镜头10（13.5–15秒）：女主面部近景，顶光照着她汗湿的脸。她胸口剧烈起伏，双拳仍然护在身前，眼神凌厉地盯着倒地的对手。画面直接结束。\n\n【动作与摄影】\n写实电影质感，强烈顶光，笼外昏暗，汗水在灯光下发亮。\n每一拳、每一脚都要先接触目标，再出现身体受力、后退或失衡，不能打空气，也不能没碰到就提前倒下。\n动作符合真实综合格斗技术，出拳有发力和收力，脚步踩实垫子。\n撞击瞬间可以有轻微镜头震动，但必须看清谁打中了谁。\n人物左右位置在相邻镜头之间保持一致，不瞬移，不穿模，不增加多余的手或人物。\n不使用空翻、飞踢或超能力，不出现血腥特写。镜头集中在动作上，不刻意特写身体部位。\n\n【声音】\n笼外观众模糊的呐喊声作为底音。撞铁丝网、每一记拳头和膝撞击中、人倒地的声音都和画面准确同步，击打声沉闷有力。\n从第一秒开始就是紧张、快速、鼓点密集的动作配乐，在最后一拳时达到最强，结尾观众欢呼爆发，叠加女主的喘息。\n无对白，无旁白，无字幕，无文字，无水印。，16:9，15s，720p",
+   "text": {
+    "en": {
+     "title": "Real-Time Ring Fight: Braided Fighter vs Heavyweight",
+     "summary": "A 15-second 16:9 zero-slow-motion MMA bout where a lean braided East Asian woman rallies from early pressure to finish a massive tattooed opponent across 10 seamless cuts.",
+     "tags": [
+      "MMA Action",
+      "Real-Time Fight",
+      "10-Shot Chain"
+     ]
+    },
+    "zh": {
+     "title": "贴头辫女格斗手 10 镜实时逆转纹身光头壮汉",
+     "summary": "15 秒 16:9 纯写实高密度格斗短片，黑色露指手套赤足女拳手在 4 轮 10 镜实时攻防中顶住体格悬殊的纹身光头大汉重压，越战越勇一击终结。",
+     "tags": [
+      "综合格斗",
+      "实时攻防",
+      "十镜连切"
+     ]
+    },
+    "zh-TW": {
+     "title": "貼頭辮女格鬥手 10 鏡即時逆轉刺青光頭壯漢",
+     "summary": "15 秒 16:9 純寫實高密度格鬥短片，黑色露指手套赤足女拳手在 4 輪 10 鏡即時攻防中頂住體格懸殊的刺青光頭大漢重壓，越戰越勇一擊終結。",
+     "tags": [
+      "綜合格鬥",
+      "即時攻防",
+      "十鏡連切"
+     ]
+    },
+    "ko": {
+     "title": "체급 차이를 뒤집는 브레이드 헤어 여전사의 10컷 격투",
+     "summary": "슬로우 모션 없는 15초 실전 MMA 스타일로, 땋은 머리의 동아시아 여성 파이터가 거구의 문신 남성을 상대로 4라운드 공방 끝에 역전승을 거두는 씬입니다.",
+     "tags": [
+      "MMA 격투",
+      "리얼타임 액션",
+      "10컷 콤보"
+     ]
+    },
+    "ja": {
+     "title": "編み込み髪の女性格闘家が体格差を覆す10カット実時間戦",
+     "summary": "スローモーションなしの15秒・10カット構成で、序盤に押されながらも大柄なタトゥーの男を怒涛の連打で仕留める女性ファイターの格闘シーンです。",
+     "tags": [
+      "MMA格闘",
+      "リアルタイム戦",
+      "10カット連鎖"
+     ]
+    }
+   }
+  },
+  {
+   "id": "product-47",
+   "category": "product",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "product-47.mp4"
+    ],
+    "poster": "product-47.webp",
+    "width": 720,
+    "height": 1280
+   },
+   "seconds": 10,
+   "ratio": "9:16",
+   "author": {
+    "name": "AIwithRubii",
+    "url": "https://x.com/AIwithRubii"
+   },
+   "sourceUrl": "https://x.com/AIwithRubii/status/2123825895358279903",
+   "needsReference": false,
+   "preview": "Create a cinematic luxury perfume commercial featuring a sophisticated black ribbed glass perfume bottle with elegant gold detailing. Begin with a dramatic splash of crystal-clear water surrounding the bottle, followed by swirling atmospheric smoke. Show an extreme macro",
+   "complete": false,
+   "prompt": "Create a cinematic luxury perfume commercial featuring a sophisticated black ribbed glass perfume bottle with elegant gold detailing. Begin with a dramatic splash of crystal-clear water surrounding the bottle, followed by swirling atmospheric smoke. Show an extreme macro close-up highlighting the bottle's glossy ribbed texture, gold accents, and delicate water droplets. Transition into a warm luxury interior with soft golden lighting, then create a spectacular golden liquid splash rising around the bottle in slow motion. Finish with the perfume bottle standing elegantly against a warm champagne-gold background. Ultra-realistic product photography, premium fragrance advertisement, dramatic lighting, fluid motion, 4K cinematic quality, refined luxury aesthetic. Keep the bottle design consistent throughout.",
+   "text": {
+    "en": {
+     "title": "Black Ribbed Perfume Bottle Water Splash & Smoke",
+     "summary": "A luxury fragrance commercial highlighting a black ribbed gold-accented glass bottle through crystal water splashes, swirling smoke, and macro droplet close-ups.",
+     "tags": [
+      "Perfume Ad",
+      "Water & Smoke",
+      "Macro Texture"
+     ]
+    },
+    "zh": {
+     "title": "黑金棱纹香水瓶水花与烟雾微距广告",
+     "summary": "奢华黑金竖纹玻璃香水瓶商业大片，从清澈水花猛烈撞击与萦绕烟雾开场，切入瓶身棱纹、金色镶边与晶莹水珠的极致微距特写并转入暖光。",
+     "tags": [
+      "香水广告",
+      "水花烟雾",
+      "微距质感"
+     ]
+    },
+    "zh-TW": {
+     "title": "黑金稜紋香水瓶水花與煙霧微距廣告",
+     "summary": "奢華黑金直紋玻璃香水瓶商業大片，從清澈水花猛烈撞擊與縈繞煙霧開場，切入瓶身稜紋、金色鑲邊與晶瑩水珠的極致微距特寫並轉入暖光。",
+     "tags": [
+      "香水廣告",
+      "水花煙霧",
+      "微距質感"
+     ]
+    },
+    "ko": {
+     "title": "블랙 골드 리브드 향수병 물보라·스모크 매크로 광고",
+     "summary": "투명한 물보라와 감도는 연기 속에서 골드 디테일이 더해진 블랙 리브드 유리 향수병의 텍스처와 물방울을 초근접 매크로로 담아낸 럭셔리 광고입니다.",
+     "tags": [
+      "향수 광고",
+      "물보라·연기",
+      "매크로 디테일"
+     ]
+    },
+    "ja": {
+     "title": "黒×金リブガラス香水ボトルの水しぶき＆スモークCM",
+     "summary": "澄んだ水しぶきと立ち込めるスモークに包まれた金装飾の黒リブガラス香水瓶を、水滴が光る超接写マクロから暖かな高級感へと繋ぐ商業映像です。",
+     "tags": [
+      "香水CM",
+      "水とスモーク",
+      "マクロ質感"
+     ]
+    }
+   }
+  },
+  {
+   "id": "action-45",
+   "category": "action",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "action-45.mp4"
+    ],
+    "poster": "action-45.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 15,
+   "ratio": "16:9",
+   "author": {
+    "name": "Adam38363368936",
+    "url": "https://x.com/Adam38363368936"
+   },
+   "sourceUrl": "https://x.com/Adam38363368936/status/2120891700050903324",
+   "needsReference": false,
+   "preview": "生成一段15秒、16:9横屏的写实电影级雨夜动作短片，直接根据文字生成。 【核心要求】 高密度、快节奏、连续的近身格斗，像顶级动作电影里最燃的一段打戏，共4轮交手、10个镜头。 第一帧就在交手中，没有片头、走路、对峙或摆造型。 全片不使用慢动作，所有动作都是实时速度。 每个镜头约1到2秒，只完成一个清楚的攻防，并能看到击中后的结果。 镜头之间动作紧密衔接，上一个动作的结果就是下一个动作的开始，没有停顿。 双方都会出手、也都会挨打；前半段男主被压制，后半段越打越猛，最后一击结束战斗。 【人物】 男主：约30岁的成年东亚男性，短黑发，五官硬朗，身材结实灵活",
+   "complete": false,
+   "prompt": "生成一段15秒、16:9横屏的写实电影级雨夜动作短片，直接根据文字生成。\n\n【核心要求】\n高密度、快节奏、连续的近身格斗，像顶级动作电影里最燃的一段打戏，共4轮交手、10个镜头。\n第一帧就在交手中，没有片头、走路、对峙或摆造型。\n全片不使用慢动作，所有动作都是实时速度。\n每个镜头约1到2秒，只完成一个清楚的攻防，并能看到击中后的结果。\n镜头之间动作紧密衔接，上一个动作的结果就是下一个动作的开始，没有停顿。\n双方都会出手、也都会挨打；前半段男主被压制，后半段越打越猛，最后一击结束战斗。\n\n【人物】\n男主：约30岁的成年东亚男性，短黑发，五官硬朗，身材结实灵活。黑色短夹克、深灰色T恤、深色工装裤、黑色短靴，全身被雨淋湿，右侧眉角有一道轻微擦伤。他没有武器。\n对手：一名比男主更高大的成年男性，深色连帽外套、深色长裤，右手握一根短金属棍。\n全片只有这两个人，长相、服装和武器始终保持一致。\n\n【场景】\n夜晚大雨中的狭窄城市后巷。地面积水反光，巷口有冷白色路灯，墙上有一盏暖黄色壁灯，墙边放着一个金属垃圾桶。\n全片都在同一条小巷里，墙面、垃圾桶和两人的位置前后连贯。\n\n【分镜】\n\n第一轮：被压制\n\n镜头1（0–1.5秒）：侧面中景。对手抡起金属棍横扫，男主猛地低头躲过，棍子砸中金属垃圾桶，桶身凹陷，发出巨响。\n\n镜头2（1.5–3秒）：手持跟拍。男主刚抬头，对手用肩膀狠狠撞向他，男主后背重重撞上墙壁，墙面上的雨水被震落。\n\n第二轮：夺棍\n\n镜头3（3–4.5秒）：侧面中景。对手举棍朝男主头顶砸下，男主向侧面闪开，棍子砸在墙上，碎屑飞溅。\n\n镜头4（4.5–6秒）：近景。男主双手锁住对手持棍的手腕，把对方的手猛砸向墙面，金属棍脱手，落进积水里。\n\n第三轮：徒手互殴\n\n镜头5（6–7.5秒）：侧面中景。对手怒吼着挥出右拳，男主用左前臂格开，立刻一记右拳打中对方腹部，对手弯腰。\n\n镜头6（7.5–9秒）：中景。对手顺势一记左勾拳击中男主脸侧，男主头部一偏，踉跄半步，脚下积水溅起，他马上稳住。\n\n第四轮：反杀\n\n镜头7（9–10.5秒）：近景跟拍。男主压低身体冲进对手怀里，连续打出两记短拳击中对方肋部，对手被打得后退。\n\n镜头8（10.5–12秒）：中景。对手再次挥拳，男主侧身闪过，一记重拳击中对方下颌，对手头部后仰，脚步踉跄。\n\n镜头9（12–13.5秒）：稍宽的中景。男主抓住对手的外套，顺着对方失衡的方向侧身甩出，对手撞翻金属垃圾桶，连人带桶摔进积水，激起大片水花，倒地起不来。\n\n镜头10（13.5–15秒）：男主面部近景。他站在雨中，胸口急促起伏，雨水顺着头发和脸流下，眼神凶狠地盯着倒地的对手。画面直接结束。\n\n【动作与摄影】\n写实电影质感，雨夜冷暖对比光，雨丝清楚可见。\n每一拳、每一棍都要先接触目标，再出现身体受力、后退或失衡，不能打空气，也不能没碰到就提前倒下。\n出拳有发力和收力，脚步踩实地面，撞击时积水溅起，衣服甩出水珠。\n撞击瞬间可以有轻微镜头震动，但必须看清谁打中了谁。\n人物左右位置在相邻镜头之间保持一致，不瞬移，不穿模，不增加多余的手或武器。\n金属棍掉落后一直留在地上，没有人再捡起它。\n不使用空翻、飞踢或超能力，不出现血腥特写。\n\n【声音】\n持续的大雨声。棍子砸桶、后背撞墙、棍子落水、每一记拳头击中、垃圾桶翻倒的声音都和画面准确同步，拳击声短促有力。\n从第一秒开始就是紧张、快速、鼓点密集的动作配乐，在最后一摔时达到最强，结尾留下雨声和喘息。\n无对白，无旁白，无字幕，无文字，无水印。",
+   "text": {
+    "en": {
+     "title": "Pouring-Rain Night Alley Baton Disarm Brawl",
+     "summary": "A 15-second 16:9 real-time rain-drenched alley brawl where a soaked hero disarms a taller hooded attacker's metal baton and slams him into a metal trash can.",
+     "tags": [
+      "Rainy Alley",
+      "Brawl Action",
+      "Real-Time Cuts"
+     ]
+    },
+    "zh": {
+     "title": "暴雨深夜后巷徒手夺棍反杀高大歹徒",
+     "summary": "15 秒 16:9 冷暖霓虹暴雨夜写实巷战，浑身湿透的男主在窄巷中躲过金属棍猛砸，锁腕夺棍后贴身连续重拳并将其狠狠甩翻砸进垃圾桶积水。",
+     "tags": [
+      "雨夜巷战",
+      "夺棍格斗",
+      "实时连切"
+     ]
+    },
+    "zh-TW": {
+     "title": "暴雨深夜後巷徒手奪棍反殺高大歹徒",
+     "summary": "15 秒 16:9 冷暖霓虹暴雨夜寫實巷戰，渾身濕透的男主角在窄巷中躲過金屬棍猛砸，鎖腕奪棍後貼身連續重拳並將其狠狠甩翻砸進垃圾桶積水。",
+     "tags": [
+      "雨夜巷戰",
+      "奪棍格鬥",
+      "即時連切"
+     ]
+    },
+    "ko": {
+     "title": "폭우 속 좁은 뒷골목 맨손 무장해제 난투극",
+     "summary": "빗물이 고인 밤 골목에서 금속 봉을 휘두르는 거구의 적을 상대로 손목을 꺾어 무기를 빼앗고 쓰레기통으로 내던지는 15초 리얼타임 액션입니다.",
+     "tags": [
+      "빗속 뒷골목",
+      "난투 액션",
+      "리얼타임 컷"
+     ]
+    },
+    "ja": {
+     "title": "土砂降りの深夜路地裏で金属棒を奪い返すリアル乱闘",
+     "summary": "雨の狭い裏路地で金属棒を振り回す大柄な敵の攻撃をかわし、腕を極めて武装解除した末にゴミ箱へ叩き込む15秒のリアルタイム格闘劇です。",
+     "tags": [
+      "雨の路地裏",
+      "乱闘アクション",
+      "実時間カット"
+     ]
+    }
+   }
+  },
+  {
+   "id": "action-46",
+   "category": "action",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "action-46.mp4"
+    ],
+    "poster": "action-46.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 15,
+   "ratio": "16:9",
+   "author": {
+    "name": "Adam38363368936",
+    "url": "https://x.com/Adam38363368936"
+   },
+   "sourceUrl": "https://x.com/Adam38363368936/status/2122687390368284951",
+   "needsReference": false,
+   "preview": "生成一段15秒、16:9横屏的写实电影级民国功夫动作短片，直接根据文字生成。 【核心要求】 高密度、快节奏、连续的近身格斗，像顶级功夫电影里最燃的一段打戏，共4轮交手、10个镜头。 第一帧就在交手中，没有片头、走路、对峙或摆造型。 全片不使用慢动作，所有动作都是实时速度。 每个镜头约1到2秒，只完成一个清楚的攻防，并能看到击中后的结果。 镜头之间动作紧密衔接，上一个动作的结果就是下一个动作的开始，没有停顿。 男主以一对二，两个打手轮流进攻，同一时间只有一人主动出手。前半段男主被压制，后半段越打越猛，最后一击结束战斗。 【人物】",
+   "complete": false,
+   "prompt": "生成一段15秒、16:9横屏的写实电影级民国功夫动作短片，直接根据文字生成。\n\n【核心要求】\n高密度、快节奏、连续的近身格斗，像顶级功夫电影里最燃的一段打戏，共4轮交手、10个镜头。\n第一帧就在交手中，没有片头、走路、对峙或摆造型。\n全片不使用慢动作，所有动作都是实时速度。\n每个镜头约1到2秒，只完成一个清楚的攻防，并能看到击中后的结果。\n镜头之间动作紧密衔接，上一个动作的结果就是下一个动作的开始，没有停顿。\n男主以一对二，两个打手轮流进攻，同一时间只有一人主动出手。前半段男主被压制，后半段越打越猛，最后一击结束战斗。\n\n【人物】\n男主：约30岁的成年东亚男性，短发梳向脑后，面容清俊冷静。穿深灰色长衫、黑色布鞋。他没有武器，使用干净利落的中国传统近身拳法。\n打手A：一名高大魁梧的成年男性，光头，穿黑色短打对襟上衣和黑色长裤，右手握一根木棍。\n打手B：一名精瘦的成年男性，留八字胡，穿深蓝色短打上衣和灰色长裤，空手。\n全片只有这三个人，长相、服装和武器始终保持一致，两个打手的服装颜色清楚区分。\n\n【场景】\n民国时期的老茶楼二楼大堂，此刻没有客人。暖黄色的午后阳光从木格窗斜射进来，空气中有细小的灰尘。大堂里有几张方形木桌和长条木凳，桌上摆着茶壶和茶碗。\n全片都在同一个大堂，木桌、长凳和三人的位置前后连贯。\n\n【分镜】\n\n第一轮：被压制\n\n镜头1（0–1.5秒）：侧面中景。打手A挥木棍横扫，男主后仰躲过，木棍扫中桌面，茶壶和茶碗飞落摔碎。\n\n镜头2（1.5–3秒）：手持跟拍。打手B从侧面冲上来，一拳打中男主的肩膀，男主撞上身后的木桌，桌子被撞得滑开。\n\n第二轮：夺棍\n\n镜头3（3–4.5秒）：中景。打手A举木棍向男主头顶砸下，男主侧身闪开，木棍砸在长凳上，长凳被砸断成两截。\n\n镜头4（4.5–6秒）：近景。男主一手扣住打手A持棍的手腕，另一掌劈中他的手肘，木棍脱手落地，男主一脚把木棍踢进桌子底下。\n\n第三轮：先打打手B\n\n镜头5（6–7.5秒）：中景。打手B挥拳扑来，男主用手臂格开，连续两记快速直拳打中他的胸口，打手B后退。\n\n镜头6（7.5–9秒）：中景。男主一记侧踹踢中打手B的腹部，打手B向后撞翻一张木凳，倒在地上起不来。\n\n第四轮：对决打手A\n\n镜头7（9–10.5秒）：中景。打手A从背后扑来，一拳打中男主后背，男主向前踉跄一步，扶住桌沿稳住，长衫下摆甩动。\n\n镜头8（10.5–12秒）：近景跟拍。男主转身格开打手A的第二拳，贴身连续打出三记短促的寸拳，打中他的胸口和腹部，打手A连连后退。\n\n镜头9（12–13.5秒）：稍宽中景。男主抓住打手A的手臂，借他前冲的力道一拧一送，把他摔过一张木桌，打手A连人带桌倒在地上，茶碗碎裂，起不来。\n\n镜头10（13.5–15秒）：男主面部近景，窗外阳光勾出他的侧脸轮廓。他缓缓整理长衫袖口，气息平稳下来，眼神淡定地看着倒地的两人。画面直接结束。\n\n【动作与摄影】\n写实民国电影质感，暖黄色午后侧光，木头、瓷器和布料质感真实，灰尘在光束中飘动。\n每一拳、每一脚都要先接触目标，再出现身体受力、后退或失衡，不能打空气，也不能没碰到就提前倒下。\n男主的拳法短促、精准、干净，借力打力，不是夸张的花架子。\n两个打手轮流进攻，不同时缠住男主，被打倒的人倒下后不再起身参战。\n撞击瞬间可以有轻微镜头震动，但必须看清谁打中了谁。\n三个人的位置在相邻镜头之间保持一致，不瞬移，不穿模，不增加多余的手、人物或武器。\n木棍被踢走后一直留在桌子底下，没有人再捡起它。\n不使用空翻、轻功、飞檐走壁或超能力，不出现血腥特写。\n\n【声音】\n茶楼的安静氛围中，茶碗摔碎、长凳断裂、木棍落地、每一记拳脚击中、桌子翻倒的声音都和画面准确同步，瓷器碎裂声清脆。\n从第一秒开始就是紧张、快速的中国风动作配乐，加入大鼓和琵琶，在最后一摔时达到最强，结尾音乐收住，留下瓷片落地的余音。\n无对白，无旁白，无字幕，无文字，无水印。",
+   "text": {
+    "en": {
+     "title": "Republican-Era Kung Fu 1v2 Long-Gown Fight",
+     "summary": "A 15-second 16:9 real-time traditional Chinese kung fu brawl where a calm long-gown martial artist turns the tables on two armed thugs across 10 rapid close-range shots.",
+     "tags": [
+      "Kung Fu",
+      "1v2 Combat",
+      "Republican Era"
+     ]
+    },
+    "zh": {
+     "title": "民国长衫高手以一敌二传统近身功夫短片",
+     "summary": "15 秒 16:9 写实民国功夫动作片，清俊冷静的长衫男主面对手持木棍的光头壮汉与八字胡打手轮番围攻，以干净利落的传统近身拳法 10 镜反杀。",
+     "tags": [
+      "民国功夫",
+      "以一敌二",
+      "实时打戏"
+     ]
+    },
+    "zh-TW": {
+     "title": "民國長衫高手以一敵二傳統近身功夫短片",
+     "summary": "15 秒 16:9 寫實民國功夫動作片，清俊冷靜的長衫男主角面對手持木棍的光頭壯漢與八字鬍打手輪番圍攻，以乾淨俐落的傳統近身拳法 10 鏡反殺。",
+     "tags": [
+      "民國功夫",
+      "以一敵二",
+      "即時打戲"
+     ]
+    },
+    "ko": {
+     "title": "근대 장삼 무술가의 1대2 전통 쿵푸 근접 격투",
+     "summary": "긴 전통 장삼을 입은 침착한 무술가가 나무 몽둥이를 든 두 명의 건달을 상대로 절도 있는 중국 전통 권법을 펼쳐 제압하는 15초 10컷 액션입니다.",
+     "tags": [
+      "전통 쿵푸",
+      "1대2 격투",
+      "근대 무협"
+     ]
+    },
+    "ja": {
+     "title": "民国長衫の達人が二人組を制する10カット伝統功夫バトル",
+     "summary": "落ち着いた長衫姿の武術家が、木棒を手にした二人の暴漢の猛攻をキレのある伝統中国拳法で迎え撃ち逆転する15秒の実時間カンフー劇です。",
+     "tags": [
+      "伝統カンフー",
+      "1対2バトル",
+      "民国アクション"
+     ]
+    }
+   }
+  },
+  {
+   "id": "action-47",
+   "category": "action",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "action-47.mp4"
+    ],
+    "poster": "action-47.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 15,
+   "ratio": "16:9",
+   "author": {
+    "name": "Michell81147285",
+    "url": "https://x.com/Michell81147285"
+   },
+   "sourceUrl": "https://x.com/Michell81147285/status/2021625396027088907",
+   "needsReference": false,
+   "preview": "【风格】 超写实电影感 CG，真实宠物纪录片质感，温馨治愈风格，毛发物理模拟真实，细节清晰，8K画质，柔和暖色调，夜晚室内氛围 【时长】 15秒 【场景设定】 真实温馨卧室，门关闭状态，夜晚环境，主灯关闭，仅床头台灯发出暖黄色微光，房间整体偏暗。 床上有被子，两只宠物露出头部。 🎞 分镜设计（含景别 + 景深 + 光源逻辑） 0–3秒 【景别】中景（Medium Shot） 【运镜】轻微缓慢推进 【景深】浅景深，背景虚化 【画面】 一只胖橘猫和一只可爱柴犬坐在床上，被子盖到脖子。 两只分别拿着手机看。 手机屏幕光很亮，冷色光照在脸上。",
+   "complete": false,
+   "prompt": "【风格】 超写实电影感 CG，真实宠物纪录片质感，温馨治愈风格，毛发物理模拟真实，细节清晰，8K画质，柔和暖色调，夜晚室内氛围\n【时长】 15秒 【场景设定】 真实温馨卧室，门关闭状态，夜晚环境，主灯关闭，仅床头台灯发出暖黄色微光，房间整体偏暗。 床上有被子，两只宠物露出头部。\n🎞 分镜设计（含景别 + 景深 + 光源逻辑）\n0–3秒 【景别】中景（Medium Shot） 【运镜】轻微缓慢推进 【景深】浅景深，背景虚化\n【画面】 一只胖橘猫和一只可爱柴犬坐在床上，被子盖到脖子。 两只分别拿着手机看。 手机屏幕光很亮，冷色光照在脸上。 床头台灯发出暖光，与手机冷光形成对比。 两只宠物笑嘻嘻地盯着屏幕。\n3–6秒 【景别】特写（Close-up） 【运镜】轻微手持感 【景深】极浅景深 【画面】 橘猫耳朵突然竖起。 表情从开心变得警觉。 手机光在脸上闪动。\n6–8秒 【景别】近景 【动作】 橘猫迅速按灭手机。 冷色手机光消失。 房间只剩暖色台灯光。 橘猫钻进被窝，只露出一小撮毛。\n8–10秒 【景别】中近景 【动作】 橘猫从被窝里悄悄伸出一只小爪子，轻轻戳了戳柴犬。 柴犬愣一下。 迅速关手机。 冷光消失。 钻进被窝，闭眼装睡。\n10–13秒 【景别】门口远景 【运镜】固定镜头 【景深】深景深 【画面】 卧室门缓缓打开一条缝。 一个金毛的头探进来。 光线从走廊微弱溢入。 金毛审视床上的两只。\n13–15秒 【景别】金毛特写 【动作】 金毛满意地点头。 轻轻关门。 画面回到床上，两只宠物紧闭双眼。 柴犬偷偷睁开一只眼睛。 黑场结束。\n💡 关键生成强化词（建议加入） realistic fur simulation subtle breathing movement soft shadow transition warm and cool light contrast cinematic lighting natural micro expression quiet nighttime ambience cozy bedroom atmosphere",
+   "text": {
+    "en": {
+     "title": "Orange Cat & Shiba Caught Scrolling Phones in Bed",
+     "summary": "A 15-second 8K cozy bedtime pet film where an orange tabby and a Shiba Inu laugh at phones under the covers, then pretend to sleep when a golden retriever checks the door.",
+     "tags": [
+      "Cute Pets",
+      "Bedtime Comedy",
+      "8K Photoreal CG"
+     ]
+    },
+    "zh": {
+     "title": "橘猫与柴犬躲被窝偷看手机被金毛查房",
+     "summary": "15 秒 8K 超写实治愈宠物短片，橘猫和柴犬盖着被子借手机冷光笑嘻嘻刷屏，听见走廊声响迅速藏手机装睡，躲过金毛推门查岗后柴犬偷睁一只眼。",
+     "tags": [
+      "萌宠喜剧",
+      "温馨治愈",
+      "8K毛发质感"
+     ]
+    },
+    "zh-TW": {
+     "title": "橘貓與柴犬躲被窩偷看手機被金毛查房",
+     "summary": "15 秒 8K 超寫實療癒寵物短片，橘貓和柴犬蓋著被子借手機冷光笑嘻嘻滑螢幕，聽見走廊聲響迅速藏手機裝睡，躲過黃金獵犬推門查哨後柴犬偷睜一隻眼。",
+     "tags": [
+      "萌寵喜劇",
+      "溫馨療癒",
+      "8K毛髮質感"
+     ]
+    },
+    "ko": {
+     "title": "이불 속 폰 몰래 보다가 골든리트리버에게 들킬 뻔한 고양이와 시바견",
+     "summary": "밤에 침대 이불을 덮고 몰래 스마트폰을 보며 웃던 치즈 고양이와 시바견이 골든리트리버가 문을 열자 재빨리 자는 척하는 15초 8K 펫 코미디입니다.",
+     "tags": [
+      "귀여운 펫",
+      "침실 코미디",
+      "8K 실사 CG"
+     ]
+    },
+    "ja": {
+     "title": "布団でスマホを見る茶トラと柴犬、見回りのゴールデンをごまかす",
+     "summary": "寝室のベッドで布団に潜りスマホを見て笑う茶トラ猫と柴犬が、扉を開けたゴールデンレトリバーに寝たふりをしてやり過ごす15秒の8K癒し動物劇です。",
+     "tags": [
+      "動物コメディ",
+      "癒しペット",
+      "8KリアルCG"
+     ]
+    }
+   }
+  },
+  {
+   "id": "cinematic-28",
+   "category": "cinematic",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "cinematic-28.mp4"
+    ],
+    "poster": "cinematic-28.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 15,
+   "ratio": "16:9",
+   "author": {
+    "name": "Nothingignore1",
+    "url": "https://x.com/Nothingignore1"
+   },
+   "sourceUrl": "https://x.com/Nothingignore1/status/2123000476274954635",
+   "needsReference": false,
+   "preview": "Power Strike \n\nWith his visor blazing to life and a vortex of radiant energy gathering in his outstretched hand, he unleashes a devastating beam that transforms desperation into absolute control.\n\nCreated using Seedance 2.0",
+   "complete": true,
+   "prompt": "Power Strike \n\nWith his visor blazing to life and a vortex of radiant energy gathering in his outstretched hand, he unleashes a devastating beam that transforms desperation into absolute control.\n\nCreated using Seedance 2.0",
+   "text": {
+    "en": {
+     "title": "Glowing Visor & Radiant Vortex Energy Beam Strike",
+     "summary": "A dramatic sci-fi action shot as a hero's visor blazes to life, gathering a spinning vortex of radiant energy in his outstretched hand before unleashing a massive beam.",
+     "tags": [
+      "Sci-Fi VFX",
+      "Energy Beam",
+      "Visor Glow"
+     ]
+    },
+    "zh": {
+     "title": "战甲目镜点亮凝聚能量漩涡轰出毁灭光束",
+     "summary": "高燃科幻特效镜头，战士目镜骤然亮起耀眼光芒，掌心前聚拢旋转的炽烈能量漩涡，瞬间释放震撼光束彻底扭转战局。",
+     "tags": [
+      "科幻特效",
+      "能量光束",
+      "视觉冲击"
+     ]
+    },
+    "zh-TW": {
+     "title": "戰甲護目鏡點亮凝聚能量漩渦轟出毀滅光束",
+     "summary": "高燃科幻特效鏡頭，戰士護目鏡驟然亮起耀眼光芒，掌心前聚攏旋轉的熾烈能量漩渦，瞬間釋放震撼光束徹底扭轉戰局。",
+     "tags": [
+      "科幻特效",
+      "能量光束",
+      "視覺衝擊"
+     ]
+    },
+    "ko": {
+     "title": "바이저 점화와 함께 뿜어지는 회오리 에너지 빔",
+     "summary": "바이저에 강렬한 빛이 들어오고 뻗은 손에 찬란한 에너지 소용돌이가 응축되더니 압도적인 파괴 광선을 발사하는 SF 액션 씬입니다.",
+     "tags": [
+      "SF VFX",
+      "에너지 빔",
+      "시네마틱"
+     ]
+    },
+    "ja": {
+     "title": "バイザー発光から放つ渦巻く光エネルギーの一撃",
+     "summary": "バイザーが眩く点灯すると同時に伸ばした掌へ光エネルギーの渦が集束し、絶望を支配へと覆す破壊光線を解き放つSFアクション映像です。",
+     "tags": [
+      "SFエフェクト",
+      "エネルギー光線",
+      "シネマティック"
+     ]
+    }
+   }
+  },
+  {
+   "id": "animation-44",
+   "category": "animation",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "animation-44.mp4"
+    ],
+    "poster": "animation-44.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 14,
+   "ratio": "16:9",
+   "author": {
+    "name": "siveill",
+    "url": "https://x.com/siveill"
+   },
+   "sourceUrl": "https://x.com/siveill/status/2021635240985604526",
+   "needsReference": false,
+   "preview": "男孩子在房间里认真组装乐高积木，画面采用3D动画风格，色彩鲜艳，线条流畅，充满童趣和活力，加入延时摄影效果展示组装过程。 0-3秒：房间全景，阳光透过窗户洒在桌面上，男孩子坐在桌前专注地组装乐高积木，表情认真，镜头缓慢推近 3-6秒：延时摄影效果展示男孩子快速拼接乐高积木的动作，积木块在他手中逐渐成型，镜头切换到不同角度 6-9秒：手部特写，展示男孩子熟练地拼接乐高积木的细节，手指灵活地操作积木块，镜头跟随手部动作移动 9-12秒：延时摄影效果继续展示组装过程，积木作品逐渐变得完整，男孩子的表情从专注到满意 12-15秒：男孩子抬起头，露出满意的笑容",
+   "complete": false,
+   "prompt": "男孩子在房间里认真组装乐高积木，画面采用3D动画风格，色彩鲜艳，线条流畅，充满童趣和活力，加入延时摄影效果展示组装过程。\n0-3秒：房间全景，阳光透过窗户洒在桌面上，男孩子坐在桌前专注地组装乐高积木，表情认真，镜头缓慢推近\n3-6秒：延时摄影效果展示男孩子快速拼接乐高积木的动作，积木块在他手中逐渐成型，镜头切换到不同角度\n6-9秒：手部特写，展示男孩子熟练地拼接乐高积木的细节，手指灵活地操作积木块，镜头跟随手部动作移动\n9-12秒：延时摄影效果继续展示组装过程，积木作品逐渐变得完整，男孩子的表情从专注到满意\n12-15秒：男孩子抬起头，露出满意的笑容，镜头拉远展示他已经完成的乐高作品。",
+   "text": {
+    "en": {
+     "title": "Boy Building LEGO in Sunlit Room (3D Timelapse)",
+     "summary": "A bright 15-second 3D animated sequence using timelapse cuts and hand close-ups as a young boy diligently assembles colorful LEGO bricks on a sunlit desk.",
+     "tags": [
+      "3D Animation",
+      "LEGO Timelapse",
+      "Warm Childhood"
+     ]
+    },
+    "zh": {
+     "title": "阳光房间男孩拼装乐高积木 3D 延时动画",
+     "summary": "15 秒明亮童趣 3D 动画，阳光洒满的书桌前小男孩专注拼接乐高，穿插多角度快速延时拼搭与灵巧手部特写，最后微笑展示成品。",
+     "tags": [
+      "3D动画",
+      "乐高延时",
+      "童趣日常"
+     ]
+    },
+    "zh-TW": {
+     "title": "陽光房間男孩拼裝樂高積木 3D 縮時動畫",
+     "summary": "15 秒明亮童趣 3D 動畫，陽光灑滿的書桌前小男孩專注拼接樂高，穿插多角度快速縮時拼搭與靈巧手部特寫，最後微笑展示成品。",
+     "tags": [
+      "3D動畫",
+      "樂高縮時",
+      "童趣日常"
+     ]
+    },
+    "ko": {
+     "title": "햇살 드는 방에서 레고 조립하는 소년 3D 타임랩스",
+     "summary": "밝고 경쾌한 3D 애니메이션 스타일로, 책상 앞에 앉은 소년이 유연한 손놀림으로 레고 블록을 빠르게 조립해 완성하고 뿌듯하게 웃는 15초 영상입니다.",
+     "tags": [
+      "3D 애니메이션",
+      "레고 타임랩스",
+      "동심"
+     ]
+    },
+    "ja": {
+     "title": "陽光の部屋でレゴを組み立てる少年の3Dタイムラプスアニメ",
+     "summary": "明るい3Dアニメ調で、日当たりの良い机で真剣にレゴを組み立てる少年の手元アップとタイムラプス演出、満足げな笑顔までを描く15秒映像です。",
+     "tags": [
+      "3Dアニメ",
+      "レゴタイムラプス",
+      "温かな日常"
+     ]
+    }
+   }
+  },
+  {
+   "id": "action-48",
+   "category": "action",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "action-48.mp4"
+    ],
+    "poster": "action-48.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 15,
+   "ratio": "16:9",
+   "author": {
+    "name": "ZDuo_MoreAi",
+    "url": "https://x.com/ZDuo_MoreAi"
+   },
+   "sourceUrl": "https://x.com/ZDuo_MoreAi/status/2121076838600487401",
+   "needsReference": false,
+   "preview": "👇 Cinematic dark fantasy wuxia action scene, low angle dynamic tracking shot. A male warrior in black martial robes and arm guards stands in a tall grass field under an overcast gray sky. He spins dynamically, slashing a glowing fiery sword that leaves arc trails of bright",
+   "complete": false,
+   "prompt": "👇\n\nCinematic dark fantasy wuxia action scene, low angle dynamic tracking shot. A male warrior in black martial robes and arm guards stands in a tall grass field under an overcast gray sky. He spins dynamically, slashing a glowing fiery sword that leaves arc trails of bright orange fire and sparks. A massive swarm of black shadow beasts charges across the field. He triggers a powerful ground shockwave that blasts dirt, smoke, and embers into the air. A circular matrix of glowing red target reticles and energy lasers shoots outward into the monster swarm. The warrior then rests his blazing sword on his shoulder and walks forward in slow motion through floating embers, smoke, and dissolving black ash. Photorealistic VFX, motion blur, 8k resolution, hyper-detailed.",
+   "text": {
+    "en": {
+     "title": "Black-Robed Wuxia Warrior Fire Sword & Shadow Beasts",
+     "summary": "A low-angle dynamic wuxia fantasy shot of a black-robed swordsman spinning arcs of orange flame against charging shadow beasts before triggering a shockwave and red targeting grid.",
+     "tags": [
+      "Dark Wuxia",
+      "Fire Sword",
+      "Shadow Swarm"
+     ]
+    },
+    "zh": {
+     "title": "荒草地黑袍武者旋转火剑震碎暗影兽潮",
+     "summary": "低角度动感暗黑武侠奇幻镜头，黑袍护腕侠客在阴天荒草地中旋身挥出炽烈橙红弧光剑气，震飞冲锋的暗影兽群并亮起发光红色锁定矩阵。",
+     "tags": [
+      "暗黑武侠",
+      "火剑斩击",
+      "低角度追踪"
+     ]
+    },
+    "zh-TW": {
+     "title": "荒草地黑袍武者旋轉火劍震碎暗影獸潮",
+     "summary": "低角度動感暗黑武俠奇幻鏡頭，黑袍護腕俠客在陰天荒草地中旋身揮出熾烈橙紅弧光劍氣，震飛衝鋒的暗影獸群並亮起發光紅色鎖定矩陣。",
+     "tags": [
+      "暗黑武俠",
+      "火劍斬擊",
+      "低角度追蹤"
+     ]
+    },
+    "ko": {
+     "title": "화염 검과 충격파로 그림자 야수 떼를 베는 흑포 무협 액션",
+     "summary": "흐린 갈대밭에서 검은 도포의 무사가 불타는 검을 회전시켜 붉은 불꽃 궤적을 남기고 지면 충격파와 붉은 타겟 매트릭스를 발동하는 로우앵글 무협 씬입니다.",
+     "tags": [
+      "다크 무협",
+      "화염 검격",
+      "로우앵글"
+     ]
+    },
+    "ja": {
+     "title": "草原で炎剣を舞わせ影の獣群を吹き飛ばすダーク武侠",
+     "summary": "曇天の草原で黒衣の武人が燃える剣を旋回させてオレンジの火弧を描き、押し寄せる影の魔獣群を衝撃波と赤い照準グリッドで一掃する動感アクションです。",
+     "tags": [
+      "ダーク武侠",
+      "炎の剣戟",
+      "ローアングル追従"
+     ]
+    }
+   }
+  },
+  {
+   "id": "action-49",
+   "category": "action",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "action-49.mp4"
+    ],
+    "poster": "action-49.webp",
+    "width": 1280,
+    "height": 714
+   },
+   "seconds": 17,
+   "ratio": "16:9",
+   "author": {
+    "name": "Restlessperson1",
+    "url": "https://x.com/Restlessperson1"
+   },
+   "sourceUrl": "https://x.com/Restlessperson1/status/2022059501348856015",
+   "needsReference": false,
+   "preview": "Man in green suit with logo fighting with man in black, in style of spy movies, X man beaten on the floor screaming elooooon! in the end #HiggsfieldAction",
+   "complete": true,
+   "prompt": "Man in green suit with logo fighting with man in black, in style of spy movies, X man beaten on the floor screaming elooooon! in the end #HiggsfieldAction",
+   "text": {
+    "en": {
+     "title": "Spy-Movie Suit Brawl With Dramatic Floor Finish",
+     "summary": "A spy-movie-inspired action skirmish pitting a man in a green logo suit against a man in black, culminating in a dramatic beaten-on-the-floor comedic scream.",
+     "tags": [
+      "Spy Action",
+      "Suit Brawl",
+      "Parody Comedy"
+     ]
+    },
+    "zh": {
+     "title": "谍战电影风绿西装与黑衣男戏剧化打斗",
+     "summary": "充满恶搞幽默感的特工电影风格打斗短片，身着带徽标绿色西装的男子与黑衣对手激烈交锋，最终以倒地惨叫的戏剧性桥段收尾。",
+     "tags": [
+      "谍战动作",
+      "西装格斗",
+      "恶搞喜剧"
+     ]
+    },
+    "zh-TW": {
+     "title": "諜戰電影風綠西裝與黑衣男戲劇化打鬥",
+     "summary": "充滿惡搞幽默感的特務電影風格打鬥短片，身著帶徽標綠色西裝的男子與黑衣對手激烈交鋒，最終以倒地慘叫的戲劇性橋段收尾。",
+     "tags": [
+      "諜戰動作",
+      "西裝格鬥",
+      "惡搞喜劇"
+     ]
+    },
+    "ko": {
+     "title": "스파이 영화 스타일의 그린 슈트 vs 블랙 슈트 난투",
+     "summary": "로고가 박힌 초록 슈트의 남자와 검은 옷의 남자가 첩보 영화처럼 맞붙은 뒤 바닥에 쓰러져 과장된 절규로 마무리되는 유쾌한 액션 패러디입니다.",
+     "tags": [
+      "스파이 액션",
+      "슈트 격투",
+      "패러디 코미디"
+     ]
+    },
+    "ja": {
+     "title": "スパイ映画風の緑スーツ対黒スーツ・コミカル乱闘",
+     "summary": "ロゴ入り緑スーツの男と黒装束の男がスパイ映画さながらに激突し、最後は床に倒れ込んで大袈裟な叫びで締めるパロディ風バトルです。",
+     "tags": [
+      "スパイアクション",
+      "スーツ格闘",
+      "パロディ"
+     ]
+    }
+   }
+  },
+  {
+   "id": "cinematic-29",
+   "category": "cinematic",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "cinematic-29.mp4"
+    ],
+    "poster": "cinematic-29.webp",
+    "width": 720,
+    "height": 1280
+   },
+   "seconds": 10,
+   "ratio": "9:16",
+   "author": {
+    "name": "XiaoZhe1984",
+    "url": "https://x.com/XiaoZhe1984"
+   },
+   "sourceUrl": "https://x.com/XiaoZhe1984/status/2117995741616721964",
+   "needsReference": false,
+   "preview": "The next second, the rabbit suddenly flies upward and enters an extremely fast, frantic, continuous midair spin, with its body rotating at high speed around its own vertical axis, forming a blurred spinning afterimage while still maintaining the grayish-white hairless rabbit",
+   "complete": false,
+   "prompt": "The next second, the rabbit suddenly flies upward and enters an extremely fast, frantic, continuous midair spin, with its body rotating at high speed around its own vertical axis, forming a blurred spinning afterimage while still maintaining the grayish-white hairless rabbit outline. The camera maintains the first-person perspective throughout and follows quickly, always keeping the spinning rabbit locked at the center of the frame; the background room produces a strong sense of rotational motion and slight camera shake, with an absurd, tense, and hypnotically bizarre rhythm. While spinning at high speed, the rabbit continuously sings in a hoarse singing voice:",
+   "text": {
+    "en": {
+     "title": "Absurd Gray-Room Rabbit Spinning Frantically Midair",
+     "summary": "A 10-second vertical absurd animation in a bleak gray room where a hairless pale rabbit calmly says 'Hello, my friend.' before launching into a blurred high-speed midair spin.",
+     "tags": [
+      "Absurd Animation",
+      "First-Person Spin",
+      "Vertical 9:16"
+     ]
+    },
+    "zh": {
+     "title": "阴冷灰房内诡异兔子悬空高速自转",
+     "summary": "10 秒竖屏荒诞实验动画，在低饱和暗灰空房间内，神情僵硬的无毛灰白兔子沙哑说出“Hello, my friend.”后骤然腾空疯狂自转，第一人称镜头紧锁跟随。",
+     "tags": [
+      "荒诞动画",
+      "第一人称旋转",
+      "诡异幽默"
+     ]
+    },
+    "zh-TW": {
+     "title": "陰冷灰房內詭異兔子懸空高速自轉",
+     "summary": "10 秒直式荒誕實驗動畫，在低飽和暗灰空房間內，神情僵硬的無毛灰白兔子沙啞說出「Hello, my friend.」後驟然騰空瘋狂自轉，第一人稱鏡頭緊鎖跟隨。",
+     "tags": [
+      "荒誕動畫",
+      "第一人稱旋轉",
+      "詭異幽默"
+     ]
+    },
+    "ko": {
+     "title": "회색 방에서 공중 고속 회전하는 기묘한 토끼 (9:16)",
+     "summary": "칙칙한 회색 빈방에서 무표정한 털 없는 토끼가 'Hello, my friend.'라고 속삭인 뒤 갑자기 공중으로 떠올라 맹렬히 회전하는 10초 부조리 애니메이션입니다.",
+     "tags": [
+      "부조리 애니",
+      "1인칭 회전",
+      "세로 9:16"
+     ]
+    },
+    "ja": {
+     "title": "灰色の部屋で高速スピンし始める不条理なウサギ（縦型）",
+     "summary": "薄暗い灰色の部屋で無毛の白いウサギが「Hello, my friend.」と囁いた次の瞬間、宙に浮いて凄まじい高速回転を始める10秒の不条理ショートアニメです。",
+     "tags": [
+      "不条理アニメ",
+      "一人称スピン",
+      "縦型9:16"
+     ]
+    }
+   }
+  },
+  {
+   "id": "product-49",
+   "category": "product",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "product-49.mp4"
+    ],
+    "poster": "product-49.webp",
+    "width": 720,
+    "height": 1280
+   },
+   "seconds": 24,
+   "ratio": "9:16",
+   "author": {
+    "name": "Rajrana12476547",
+    "url": "https://x.com/Rajrana12476547"
+   },
+   "sourceUrl": "https://x.com/Rajrana12476547/status/2119092317059481917",
+   "needsReference": false,
+   "preview": "Vertical satisfying renovation video in a bright empty room with white walls and a sunlit window. A man in denim overalls rakes an enormous pile of thousands of colorful metal bottle caps, spreading them into a perfectly even layer covering the entire floor, with close-up shots",
+   "complete": false,
+   "prompt": "Vertical satisfying renovation video in a bright empty room with white walls and a sunlit window. A man in denim overalls rakes an enormous pile of thousands of colorful metal bottle caps, spreading them into a perfectly even layer covering the entire floor, with close-up shots revealing a dense mosaic of red, blue, yellow and green caps. A woman in red overalls tilts a large bucket, pouring thick creamy white self-leveling epoxy that flows smoothly across the caps and settles, leaving only the colorful tops peeking through like polka dots. A worker in a yellow hi-vis vest glides a rotary floor buffer with a vacuum hose over the cured surface, polishing it to a mirror gloss. Two men in black assemble a light wooden bed frame on the new floor, set a mattress on it, spread a crisp white duvet and arrange white pillows, then step away. Final beauty shot of the finished minimalist bedroom, glossy white floor scattered with vivid bottle cap dots, soft natural daylight, smooth camera movement, realistic textures and details, satisfying ASMR makeover timelapse style.",
+   "text": {
+    "en": {
+     "title": "Colorful Metal Bottle-Cap Mosaic Epoxy Floor Renovation",
+     "summary": "A vertical satisfying renovation video where workers rake thousands of colorful bottle caps into a flat floor mosaic and seal them under creamy white self-leveling epoxy.",
+     "tags": [
+      "Epoxy Floor",
+      "Bottle Cap Mosaic",
+      "Satisfying Craft"
+     ]
+    },
+    "zh": {
+     "title": "彩色金属瓶盖铺满地面与乳白环氧树脂封层",
+     "summary": "竖屏解压装修施工短片，工人用长耙将成千上万只红蓝黄绿彩色金属瓶盖均匀铺满明亮空房地面，随后浇筑流平乳白环氧树脂形成酷炫马赛克地板。",
+     "tags": [
+      "环氧地坪",
+      "瓶盖马赛克",
+      "解压装修"
+     ]
+    },
+    "zh-TW": {
+     "title": "彩色金屬瓶蓋鋪滿地面與乳白環氧樹脂封層",
+     "summary": "直式舒壓裝修施工短片，工人用長耙將成千上萬只紅藍黃綠彩色金屬瓶蓋均勻鋪滿明亮空房地面，隨後澆築流平乳白環氧樹脂形成酷炫馬賽克地板。",
+     "tags": [
+      "環氧地坪",
+      "瓶蓋馬賽克",
+      "舒壓裝修"
+     ]
+    },
+    "ko": {
+     "title": "수천 개 병뚜껑 모자이크 에폭시 바닥 시공기",
+     "summary": "알록달록한 금속 병뚜껑 산더미를 갈퀴로 고르게 펴고 크리미한 흰색 셀프 레벨링 에폭시를 부어 매끈하게 마감하는 세로형 힐링 리노베이션 영상입니다.",
+     "tags": [
+      "에폭시 바닥",
+      "병뚜껑 모자이크",
+      "시공 타임랩스"
+     ]
+    },
+    "ja": {
+     "title": "カラフルな王冠モザイクのエポキシ床リノベーション",
+     "summary": "色とりどりの金属製王冠の山をレーキで部屋一面に均し、乳白色のセルフレベリング・エポキシ樹脂を流し込んで仕上げる縦型のリノベーション映像です。",
+     "tags": [
+      "エポキシ床",
+      "王冠モザイク",
+      "DIY満足動画"
+     ]
+    }
+   }
+  },
+  {
+   "id": "product-50",
+   "category": "product",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "product-50.mp4"
+    ],
+    "poster": "product-50.webp",
+    "width": 720,
+    "height": 1280
+   },
+   "seconds": 24,
+   "ratio": "9:16",
+   "author": {
+    "name": "Rajrana12476547",
+    "url": "https://x.com/Rajrana12476547"
+   },
+   "sourceUrl": "https://x.com/Rajrana12476547/status/2117619279042363438",
+   "needsReference": false,
+   "preview": "A man in blue overalls uses a long rake to spread a large pile of smooth colorful pebbles evenly across the concrete floor of an empty sunlit room with white walls and a large window, the stones shimmering in teal, purple and bronze tones. Next, a woman in red overalls pours",
+   "complete": false,
+   "prompt": "A man in blue overalls uses a long rake to spread a large pile of smooth colorful pebbles evenly across the concrete floor of an empty sunlit room with white walls and a large window, the stones shimmering in teal, purple and bronze tones. Next, a woman in red overalls pours thick white epoxy resin from a large bucket, the milky liquid flowing and self-leveling over the pebbles until it covers the entire floor. Then a worker in a blue uniform and yellow high-visibility vest polishes the cured surface with a floor buffing machine, revealing a glossy clear finish with colorful pebbles suspended beneath like terrazzo. Finally, two men in black t-shirts carry in a low wooden bed frame, set a white mattress on it and dress the bed with crisp white bedding and pillows. The video ends with a wide shot of the finished minimalist bedroom, sunlight streaming through the window onto the mirror-like pebble epoxy floor. Smooth timelapse pacing, realistic lighting, satisfying renovation process, vertical video format.",
+   "text": {
+    "en": {
+     "title": "Teal & Bronze Pebble Epoxy Terrazzo Floor",
+     "summary": "A smooth room renovation sequence where workers rake shimmering teal, purple, and bronze pebbles flat, pour milky white epoxy resin, and polish the cured surface.",
+     "tags": [
+      "Epoxy Terrazzo",
+      "Pebble Floor",
+      "Renovation"
+     ]
+    },
+    "zh": {
+     "title": "彩釉鹅卵石铺底浇筑环氧水磨石地板",
+     "summary": "清新阳光空房装修实录，工人先将泛着蓝绿、紫铜光泽的光滑鹅卵石推平铺满水泥地，再倒入乳白环氧树脂流平固化并打磨出高光水磨石地面。",
+     "tags": [
+      "水磨石地坪",
+      "彩色砾石",
+      "装修实录"
+     ]
+    },
+    "zh-TW": {
+     "title": "彩釉鵝卵石鋪底澆築環氧水磨石地板",
+     "summary": "清新陽光空房裝修實錄，工人先將泛著藍綠、紫銅光澤的光滑鵝卵石推平鋪滿水泥地，再倒入乳白環氧樹脂流平固化並打磨出高光水磨石地面。",
+     "tags": [
+      "水磨石地坪",
+      "彩色礫石",
+      "裝修實錄"
+     ]
+    },
+    "ko": {
+     "title": "청록·브론즈 조약돌 에폭시 테라조 바닥 시공",
+     "summary": "청록·보라·청동빛이 감도는 매끈한 조약돌을 바닥에 고르게 깔고 우윳빛 에폭시 레진을 부어 경화시킨 뒤 반짝이게 연마하는 리노베이션 영상입니다.",
+     "tags": [
+      "에폭시 테라조",
+      "조약돌 바닥",
+      "리노베이션"
+     ]
+    },
+    "ja": {
+     "title": "青緑とブロンズ小石のテラゾー風エポキシ床施工",
+     "summary": "青緑や紫・銅色に輝く滑らかな小石を床一面に広げ、乳白色のエポキシ樹脂を流して硬化後に磨き上げる心地よい床リノベーション映像です。",
+     "tags": [
+      "テラゾー風",
+      "小石フロア",
+      "リノベーション"
+     ]
+    }
+   }
+  },
+  {
+   "id": "craft-timelapse-24",
+   "category": "craft-timelapse",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "craft-timelapse-24.mp4"
+    ],
+    "poster": "craft-timelapse-24.webp",
+    "width": 720,
+    "height": 1280
+   },
+   "seconds": 24,
+   "ratio": "9:16",
+   "author": {
+    "name": "Ruslanchain",
+    "url": "https://x.com/Ruslanchain"
+   },
+   "sourceUrl": "https://x.com/Ruslanchain/status/2119023496684618046",
+   "needsReference": false,
+   "preview": "A fixed wide shot of a modern room with black walls, a large window showing greenery, and a concrete floor. A worker in orange overalls rakes a huge mountain of shiny turquoise glass marbles, spreading the pile evenly across the floor. Another worker in red overalls pours milky",
+   "complete": false,
+   "prompt": "A fixed wide shot of a modern room with black walls, a large window showing greenery, and a concrete floor. A worker in orange overalls rakes a huge mountain of shiny turquoise glass marbles, spreading the pile evenly across the floor. Another worker in red overalls pours milky white epoxy resin from a bucket over the marbles while the first worker spreads the liquid with a squeegee, the resin seeping between the beads and covering the floor edge to edge. The scene transitions: workers in yellow safety vests use industrial grinding machines and a vacuum to sand the cured surface, revealing circular spiral patterns of turquoise marble dots emerging from white terrazzo. They polish the floor until it becomes glossy, a smooth reflective surface densely speckled with blue-green glass pebbles. A woman in red kneels wiping the gleaming floor by hand. Finally, the workers carry in a wooden bed frame, and the room is instantly styled into a designer bedroom: a large upholstered bed with white and charcoal bedding, a black nightstand with a brass lamp, a potted olive tree by the window, all reflected in the mirror-glossy turquoise terrazzo floor. Time-lapse style transformation, satisfying ASMR renovation aesthetic, photorealistic, smooth transitions, vertical composition.",
+   "text": {
+    "en": {
+     "title": "Turquoise Glass Marbles Epoxy Floor in Black-Wall Room",
+     "summary": "A fixed wide-angle timelapse in a modern black-walled room as workers rake a mountain of shiny turquoise glass marbles flat and seal them with white epoxy resin.",
+     "tags": [
+      "Glass Marbles",
+      "Epoxy Timelapse",
+      "Fixed Wide"
+     ]
+    },
+    "zh": {
+     "title": "黑墙现代房绿松石玻璃弹珠环氧地板延时",
+     "summary": "固定广角黑墙现代房间装修延时摄影，工人把堆成小山的璀璨绿松石色玻璃弹珠推平铺满地面，再浇筑刮平乳白环氧树脂并完成抛光。",
+     "tags": [
+      "玻璃弹珠",
+      "环氧延时",
+      "固定广角"
+     ]
+    },
+    "zh-TW": {
+     "title": "黑牆現代房綠松石玻璃彈珠環氧地板縮時",
+     "summary": "固定廣角黑牆現代房間裝修縮時攝影，工人把堆成小山的璀璨綠松石色玻璃彈珠推平鋪滿地面，再澆築刮平乳白環氧樹脂並完成拋光。",
+     "tags": [
+      "玻璃彈珠",
+      "環氧縮時",
+      "固定廣角"
+     ]
+    },
+    "ko": {
+     "title": "블랙 월 모던 룸의 청록색 유리구슬 에폭시 바닥",
+     "summary": "검은 벽면과 창밖 녹음이 어우러진 방에서 영롱한 청록빛 유리구슬 산을 고르게 펴고 우윳빛 에폭시를 스퀴지로 도포해 마감하는 고정 와이드 타임랩스입니다.",
+     "tags": [
+      "유리구슬",
+      "에폭시 타임랩스",
+      "고정 와이드"
+     ]
+    },
+    "ja": {
+     "title": "黒壁モダン部屋のターコイズ・ビー玉エポキシ床タイムラプス",
+     "summary": "黒い壁のモダンな部屋で山積みのターコイズ色ガラスビー玉を均等に広げ、乳白エポキシをスキージーで塗り広げて仕上げる固定広角タイムラプスです。",
+     "tags": [
+      "ビー玉フロア",
+      "エポキシ施工",
+      "固定ワイド"
+     ]
+    }
+   }
+  },
+  {
+   "id": "cinematic-30",
+   "category": "cinematic",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "cinematic-30.mp4"
+    ],
+    "poster": "cinematic-30.webp",
+    "width": 720,
+    "height": 1280
+   },
+   "seconds": 24,
+   "ratio": "9:16",
+   "author": {
+    "name": "Rajrana12476547",
+    "url": "https://x.com/Rajrana12476547"
+   },
+   "sourceUrl": "https://x.com/Rajrana12476547/status/2118974614428606537",
+   "needsReference": false,
+   "preview": "In a bright empty room with white walls and a sunlit window, a bearded man in blue overalls rakes a huge pile of red chili peppers on an unfinished wood floor, spreading the peppers outward until they completely cover the floor. A woman in red overalls enters carrying a metal",
+   "complete": false,
+   "prompt": "In a bright empty room with white walls and a sunlit window, a bearded man in blue overalls rakes a huge pile of red chili peppers on an unfinished wood floor, spreading the peppers outward until they completely cover the floor. A woman in red overalls enters carrying a metal bucket and pours fresh white milk over the chilies, the liquid spreading across the room as she rakes it smooth so the peppers float evenly in the white layer. The scene transitions to a worker in a yellow high-visibility vest pushing a floor polishing machine across the now hardening surface, buffing it into a glossy white epoxy floor with red chili peppers visibly embedded beneath the shiny finish. Finally, two workers in navy uniforms carry in a wooden bed frame, set it down, place a white mattress on top, add pillows and a duvet, revealing a finished minimalist bedroom with a stunning translucent floor full of suspended red chilies. Bright natural daylight, smooth camera moves, satisfying ASMR renovation style, hyper realistic details, 4k vertical video.",
+   "text": {
+    "en": {
+     "title": "Surreal Red Chili Peppers & Milk Floor Renovation",
+     "summary": "A bizarrely satisfying floor makeover where a bearded worker rakes a massive mound of red chili peppers across wood planks before pouring fresh white milk over them.",
+     "tags": [
+      "Surreal Craft",
+      "Chili & Milk",
+      "Floor Makeover"
+     ]
+    },
+    "zh": {
+     "title": "红辣椒铺满地板再浇鲜牛奶的奇葩装修秀",
+     "summary": "脑洞大开的解压奇趣装修画面，大胡子工人把堆积如山的红辣椒推平铺满木地板，随后倒入大量雪白鲜牛奶刮平定型，再由打磨工人抛光。",
+     "tags": [
+      "奇趣创意",
+      "辣椒牛奶",
+      "解压施工"
+     ]
+    },
+    "zh-TW": {
+     "title": "紅辣椒鋪滿地板再澆鮮牛奶的奇葩裝修秀",
+     "summary": "腦洞大開的舒壓奇趣裝修畫面，大鬍子工人把堆積如山的紅辣椒推平鋪滿木地板，隨後倒入大量雪白鮮牛奶刮平定型，再由打磨工人拋光。",
+     "tags": [
+      "奇趣創意",
+      "辣椒牛奶",
+      "舒壓施工"
+     ]
+    },
+    "ko": {
+     "title": "붉은 고추와 하얀 우유로 채우는 초현실 바닥 시공",
+     "summary": "나무 바닥에 수북한 붉은 고추를 갈퀴로 고르게 편 뒤 양동이 가득 신선한 흰 우유를 부어 평탄화하고 연마까지 마치는 기발한 초현실 인테리어 영상입니다.",
+     "tags": [
+      "초현실 시공",
+      "고추와 우유",
+      "만족감 영상"
+     ]
+    },
+    "ja": {
+     "title": "赤唐辛子とミルクを敷き詰めるシュールな床リノベ",
+     "summary": "未塗装の床一面に山盛りの赤唐辛子を広げ、上から真っ白な牛乳を注いで滑らかに均してから磨き上げる奇妙でクセになるリノベーション映像です。",
+     "tags": [
+      "シュールDIY",
+      "唐辛子×ミルク",
+      "満足動画"
+     ]
+    }
+   }
+  },
+  {
+   "id": "craft-timelapse-25",
+   "category": "craft-timelapse",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "craft-timelapse-25.mp4"
+    ],
+    "poster": "craft-timelapse-25.webp",
+    "width": 720,
+    "height": 1280
+   },
+   "seconds": 26,
+   "ratio": "9:16",
+   "author": {
+    "name": "Ruslanchain",
+    "url": "https://x.com/Ruslanchain"
+   },
+   "sourceUrl": "https://x.com/Ruslanchain/status/2118804474567205302",
+   "needsReference": false,
+   "preview": "Vertical hyperrealistic timelapse video of a floor renovation in a bright empty room with white walls, white ceiling and a large black-framed window. It opens on a bare concrete floor with a tall pile of terracotta hexagonal tiles in the center. A man in denim overalls and",
+   "complete": false,
+   "prompt": "Vertical hyperrealistic timelapse video of a floor renovation in a bright empty room with white walls, white ceiling and a large black-framed window. It opens on a bare concrete floor with a tall pile of terracotta hexagonal tiles in the center. A man in denim overalls and gloves spreads the pile with a long rake, scattering the hexagon tiles evenly across the room. More workers in overalls join, kneeling to align the terracotta hex tiles into a neat honeycomb pattern, then pouring thick white self-leveling compound from buckets over the tiles and spreading it with trowels and squeegees until the floor is smooth white with hexagons peeking through. The crew grinds and polishes the surface with rotary floor sanders, angle grinders and industrial vacuums, gradually revealing a glossy terrazzo-like floor with terracotta hexagons embedded in white. Workers and machines exit, leaving the gleaming empty room. Fast-motion movers then assemble a light wooden bed frame, dress it with white and rust-orange bedding, add nightstands, a lamp, a vase with branches and framed art. Final wide shot of a cozy minimalist bedroom in warm natural daylight, the polished terracotta hexagon tile floor shining softly. Smooth continuous transitions, consistent soft daylight, photorealistic textures, 4K quality.",
+   "text": {
+    "en": {
+     "title": "Terracotta Hexagon Honeycomb Tile Epoxy Timelapse",
+     "summary": "A vertical hyperrealistic renovation timelapse as workers spread terracotta hexagonal tiles, kneel to align a crisp honeycomb grid, and pour glossy white self-leveling epoxy.",
+     "tags": [
+      "Hexagon Tiles",
+      "Craft Timelapse",
+      "Vertical Video"
+     ]
+    },
+    "zh": {
+     "title": "红陶六角砖蜂窝拼接与白树脂地坪延时",
+     "summary": "竖屏超写实室内翻新延时视频，工人们先用长耙铺散红陶六角瓷砖，随后跪地仔细对齐成蜂窝图案，最后浇注乳白流平树脂密封成光滑地面。",
+     "tags": [
+      "六角陶砖",
+      "装修延时",
+      "竖屏实拍"
+     ]
+    },
+    "zh-TW": {
+     "title": "紅陶六角磚蜂窩拼接與白樹脂地坪縮時",
+     "summary": "直式超寫實室內翻新縮時影片，工人們先用長耙鋪散紅陶六角磁磚，隨後跪地仔細對齊成蜂窩圖案，最後澆注乳白流平樹脂密封成光滑地面。",
+     "tags": [
+      "六角陶磚",
+      "裝修縮時",
+      "直式實拍"
+     ]
+    },
+    "ko": {
+     "title": "테라코타 육각 타일 벌집 시공 에폭시 타임랩스",
+     "summary": "테라코타 육각 타일 더미를 바닥에 펼친 뒤 작업자들이 무릎을 꿇고 정갈한 벌집 패턴으로 맞춰 화이트 셀프 레벨링 에폭시로 마감하는 세로 타임랩스입니다.",
+     "tags": [
+      "육각 타일",
+      "시공 타임랩스",
+      "세로 영상"
+     ]
+    },
+    "ja": {
+     "title": "テラコッタ六角タイルのハニカム舗装エポキシ・タイムラプス",
+     "summary": "テラコッタ色の六角タイルを床に散らし、作業員が整然としたハチの巣状に並べ直して白い樹脂を流し込む縦型ハイパーリアル施工タイムラプスです。",
+     "tags": [
+      "六角タイル",
+      "施工タイムラプス",
+      "縦型動画"
+     ]
+    }
+   }
+  },
+  {
+   "id": "cinematic-31",
+   "category": "cinematic",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "cinematic-31.mp4"
+    ],
+    "poster": "cinematic-31.webp",
+    "width": 720,
+    "height": 1280
+   },
+   "seconds": 20,
+   "ratio": "9:16",
+   "author": {
+    "name": "Rajrana12476547",
+    "url": "https://x.com/Rajrana12476547"
+   },
+   "sourceUrl": "https://x.com/Rajrana12476547/status/2118022390194098208",
+   "needsReference": false,
+   "preview": "A slow, smooth cinematic push-in shot of a bright minimalist bedroom with white walls and a large window on the right letting in soft natural daylight. The centerpiece is a beige upholstered bed with a channel-tufted headboard, dressed in crisp white bedding, two burnt-orange",
+   "complete": false,
+   "prompt": "A slow, smooth cinematic push-in shot of a bright minimalist bedroom with white walls and a large window on the right letting in soft natural daylight. The centerpiece is a beige upholstered bed with a channel-tufted headboard, dressed in crisp white bedding, two burnt-orange accent pillows, and a textured terracotta-orange throw runner across the foot. To the left stands a small wooden nightstand with a glowing ceramic table lamp and a tiny green plant. Above the bed hangs a framed abstract art print in warm beige and orange tones. In the corner near the window, a leafy olive tree in a white pot adds organic texture. The floor is the star: glossy polished terrazzo tiles covered in a dense pattern of orange and green clover-shaped motifs that reflect the light. Gentle camera movement, subtle soft shadows, warm serene atmosphere, photorealistic interior design showcase, 4K quality, no people.",
+   "text": {
+    "en": {
+     "title": "Smooth Push-In to Sunlit Terracotta-Accent Bedroom",
+     "summary": "A gentle cinematic push-in showcasing a bright minimalist bedroom with a beige channel-tufted bed, burnt-orange pillows, ceramic nightstand lamp, and soft window daylight.",
+     "tags": [
+      "Interior Push-In",
+      "Minimalist Bedroom",
+      "Natural Daylight"
+     ]
+    },
+    "zh": {
+     "title": "自然日光极简米白焦糖色卧室推进镜头",
+     "summary": "柔和电影感缓推镜头，展示采光极佳的极简白色卧室：米色竖纹软包大床配焦糖橘抱枕与搭毯，木质床头柜点亮陶瓷台灯并饰以抽象挂画。",
+     "tags": [
+      "室内推进",
+      "极简卧室",
+      "自然日光"
+     ]
+    },
+    "zh-TW": {
+     "title": "自然日光極簡米白焦糖色臥室推進鏡頭",
+     "summary": "柔和電影感緩推鏡頭，展示採光極佳的極簡白色臥室：米色直紋軟包大床配焦糖橘抱枕與搭毯，木質床頭櫃點亮陶瓷檯燈並飾以抽象掛畫。",
+     "tags": [
+      "室內推進",
+      "極簡臥室",
+      "自然日光"
+     ]
+    },
+    "ko": {
+     "title": "따스한 햇살이 드는 테라코타 포인트 미니멀 침실 푸시인",
+     "summary": "오른쪽 큰 창으로 자연광이 들어오는 화이트 미니멀 침실의 베이지 채널 헤드보드 침대와 번트 오렌지 쿠션, 도자기 스탠드를 부드럽게 밀고 들어가는 샷입니다.",
+     "tags": [
+      "인테리어 푸시인",
+      "미니멀 침실",
+      "자연광"
+     ]
+    },
+    "ja": {
+     "title": "陽光差し込むテラコッタ差し色のミニマル寝室プッシュイン",
+     "summary": "柔らかな自然光が入る明るい白壁の寝室で、ベージュのヘッドボードと焦がしオレンジのクッションが映える空間へ滑らかに寄るシネマティックショットです。",
+     "tags": [
+      "インテリア",
+      "ミニマル寝室",
+      "自然光"
+     ]
+    }
+   }
+  },
+  {
+   "id": "product-51",
+   "category": "product",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "product-51.mp4"
+    ],
+    "poster": "product-51.webp",
+    "width": 720,
+    "height": 1280
+   },
+   "seconds": 24,
+   "ratio": "9:16",
+   "author": {
+    "name": "Ruslanchain",
+    "url": "https://x.com/Ruslanchain"
+   },
+   "sourceUrl": "https://x.com/Ruslanchain/status/2117620262606614546",
+   "needsReference": false,
+   "preview": "Vertical timelapse-style renovation video, fixed wide shot of a bright empty room with white walls, a large window on the right and blue painter's tape along the skirting boards. A workman in orange overalls dumps a heap of round log-slice discs onto the bare floor and rakes",
+   "complete": false,
+   "prompt": "Vertical timelapse-style renovation video, fixed wide shot of a bright empty room with white walls, a large window on the right and blue painter's tape along the skirting boards. A workman in orange overalls dumps a heap of round log-slice discs onto the bare floor and rakes them out flat, arranging the wooden rounds face-up into an even mosaic pattern. Several more workers in orange overalls kneel down fitting the slices tightly together, then pour milky-clear epoxy resin from buckets and spread it with squeegees until every gap fills like liquid glass. One worker wearing ear defenders runs a floor buffing machine across the curing surface while another smooths the edges near the walls; fast-motion cuts show the wet resin self-leveling and turning glossy, locking the amber wood rings into a seamless polished floor. Smooth transition to the finished bedroom: the same room now styled with a light oak bed dressed in white linen, a bedside table with a small lamp and a framed print above the headboard, sunlight streaming through the window, the wood-slice epoxy floor gleaming with mirror-like reflections. Realistic documentary style, warm natural light, satisfying before-and-after transformation.",
+   "text": {
+    "en": {
+     "title": "Wood Log-Slice Mosaic Epoxy Floor Timelapse",
+     "summary": "A fixed wide vertical timelapse in a taped-off room where workers arrange round log slices into a tight floor mosaic and seal them under milky-clear epoxy resin.",
+     "tags": [
+      "Wood Mosaic",
+      "Epoxy Floor",
+      "Vertical Timelapse"
+     ]
+    },
+    "zh": {
+     "title": "原木年轮切片拼花与透明环氧地板延时",
+     "summary": "固定广角竖屏装修延时短片，贴好蓝色美纹纸的空房内，工人将成堆圆形原木切片紧密拼成天然木纹拼花地板，再灌注环氧树脂刮平封层。",
+     "tags": [
+      "原木拼花",
+      "环氧地板",
+      "竖屏延时"
+     ]
+    },
+    "zh-TW": {
+     "title": "原木年輪切片拼花與透明環氧地板縮時",
+     "summary": "固定廣角直式裝修縮時短片，貼好藍色遮蔽膠帶的空房內，工人將成堆圓形原木切片緊密拼成天然木紋拼花地板，再灌注環氧樹脂刮平封層。",
+     "tags": [
+      "原木拼花",
+      "環氧地板",
+      "直式縮時"
+     ]
+    },
+    "ko": {
+     "title": "원목 슬라이스 모자이크 에폭시 바닥 타임랩스",
+     "summary": "파란 마스킹 테이프를 두른 방 바닥에 둥근 통나무 슬라이스를 빈틈없이 맞춰 깔고 반투명 에폭시 레진을 부어 마감하는 세로 고정 와이드 타임랩스입니다.",
+     "tags": [
+      "우드 모자이크",
+      "에폭시 바닥",
+      "세로 타임랩스"
+     ]
+    },
+    "ja": {
+     "title": "丸太輪切りモザイクのエポキシ床タイムラプス",
+     "summary": "マスキングテープで養生された白い部屋の床に丸太の輪切りを隙間なく敷き詰め、乳白クリアのエポキシ樹脂を流して仕上げる縦型固定タイムラプスです。",
+     "tags": [
+      "木製モザイク",
+      "エポキシ床",
+      "縦型タイムラプス"
+     ]
+    }
+   }
+  },
+  {
+   "id": "craft-timelapse-26",
+   "category": "craft-timelapse",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "craft-timelapse-26.mp4"
+    ],
+    "poster": "craft-timelapse-26.webp",
+    "width": 720,
+    "height": 1280
+   },
+   "seconds": 27,
+   "ratio": "9:16",
+   "author": {
+    "name": "Ruslanchain",
+    "url": "https://x.com/Ruslanchain"
+   },
+   "sourceUrl": "https://x.com/Ruslanchain/status/2117571161642893460",
+   "needsReference": false,
+   "preview": "Vertical 9:16 photorealistic renovation timelapse. In a bright empty white bedroom with a large sunlit window and blue painter tape along the floor edges, a bearded man in blue overalls rakes a huge mound of polished rose quartz pebbles, spreading them evenly across the entire",
+   "complete": false,
+   "prompt": "Vertical 9:16 photorealistic renovation timelapse. In a bright empty white bedroom with a large sunlit window and blue painter tape along the floor edges, a bearded man in blue overalls rakes a huge mound of polished rose quartz pebbles, spreading them evenly across the entire floor. Two workers in red overalls and black gloves pour milky white epoxy resin from metal buckets over the stones and rake it smooth until every pebble is submerged. Next, a crew in high-visibility yellow vests grind the cured surface with floor polishing machines and vacuum away dust, revealing a glossy white terrazzo floor with round rose quartz stones embedded inside; include a close-up of the polished pink circles gleaming. Workers then assemble a light oak bed frame, place a mattress with blush pink and cream bedding, wooden nightstands, a table lamp, a vase of greenery and framed artwork above the headboard. End with a slow pan across the finished minimalist bedroom, the mirror-glossy pink pebble floor reflecting soft daylight, satisfying smooth transitions, natural window light, no text overlays.",
+   "text": {
+    "en": {
+     "title": "Rose Quartz Pebble Epoxy Floor Makeover (9:16)",
+     "summary": "A 9:16 photorealistic bedroom renovation timelapse showing workers spreading polished rose quartz pebbles, submerging them in milky epoxy, and grinding the surface glossy.",
+     "tags": [
+      "Rose Quartz",
+      "Epoxy Renovation",
+      "Vertical 9:16"
+     ]
+    },
+    "zh": {
+     "title": "抛光粉晶砾石环氧地坪卧室翻新 9:16 延时",
+     "summary": "9:16 写实卧室装修延时短片，蓝背带裤工人将成堆温润抛光粉晶砾石铺满地面，随后倒入乳白环氧树脂淹没石子并由施工队打磨出镜面光泽。",
+     "tags": [
+      "粉晶地坪",
+      "卧室翻新",
+      "竖屏9:16"
+     ]
+    },
+    "zh-TW": {
+     "title": "拋光粉晶礫石環氧地坪臥室翻新 9:16 縮時",
+     "summary": "9:16 寫實臥室裝修縮時短片，藍吊帶褲工人將成堆溫潤拋光粉晶礫石鋪滿地面，隨後倒入乳白環氧樹脂淹沒石子並由施工隊打磨出鏡面光澤。",
+     "tags": [
+      "粉晶地坪",
+      "臥室翻新",
+      "直式9:16"
+     ]
+    },
+    "ko": {
+     "title": "로즈 쿼츠 원석 자갈 에폭시 침실 리노베이션 (9:16)",
+     "summary": "매끈하게 연마된 분홍 장미수정 자갈을 바닥 가득 펴 바른 뒤 우윳빛 에폭시를 부어 잠기게 하고 황색 조끼 작업팀이 연마하는 9:16 실사 타임랩스입니다.",
+     "tags": [
+      "로즈 쿼츠",
+      "에폭시 시공",
+      "세로 9:16"
+     ]
+    },
+    "ja": {
+     "title": "ローズクォーツ小石の寝室エポキシ床施工（縦型9:16）",
+     "summary": "磨かれたピンク色のローズクォーツ小石を寝室一面に広げ、乳白色のエポキシ樹脂に沈めてから床面を磨き上げる9:16フォトリアル施工タイムラプスです。",
+     "tags": [
+      "ローズクォーツ",
+      "エポキシ床",
+      "縦型9:16"
+     ]
+    }
+   }
+  },
+  {
+   "id": "product-52",
+   "category": "product",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "product-52.mp4"
+    ],
+    "poster": "product-52.webp",
+    "width": 720,
+    "height": 1280
+   },
+   "seconds": 30,
+   "ratio": "9:16",
+   "author": {
+    "name": "Rajrana12476547",
+    "url": "https://x.com/Rajrana12476547"
+   },
+   "sourceUrl": "https://x.com/Rajrana12476547/status/2117570244390629582",
+   "needsReference": false,
+   "preview": "Vertical 9:16 video, fast-motion timelapse style in a bright empty room with white walls, bare concrete floor and a large window with greenery outside. A man in blue overalls and a white t-shirt uses a wide rake to spread a huge pyramid-shaped pile of glossy blue and purple",
+   "complete": false,
+   "prompt": "Vertical 9:16 video, fast-motion timelapse style in a bright empty room with white walls, bare concrete floor and a large window with greenery outside. A man in blue overalls and a white t-shirt uses a wide rake to spread a huge pyramid-shaped pile of glossy blue and purple acrylic diamond gems across the floor, moving in fast motion with slight motion blur, then kneels to rake the gems into an even layer covering the whole floor. A woman in red overalls pours white self-leveling cement from a large bucket over the gems in smooth streams while the man spreads and arranges the gems by hand; a white bucket, spray bottle and notched trowel sit nearby, blue painter's tape lines the baseboards. She then squeegees the white compound evenly over the gems. Next, a man in a yellow high-visibility vest and ear defenders operates a heavy floor grinding machine, polishing in passes while the woman vacuums dust with a shop vacuum; the surface transforms into polished white terrazzo with blue and purple gems embedded and gleaming, and a second worker joins with a smaller polisher. Finally the workers vanish in a blur as the room furnishes itself: a low wooden platform bed with white and navy bedding, floating nightstands, warm lamps and a gray rug appear over the glowing gem terrazzo floor, ending on a serene sunlit luxury bedroom reveal. Camera holds a wide static angle throughout, realistic daylight, crisp details, satisfying renovation timelapse aesthetic.",
+   "text": {
+    "en": {
+     "title": "Blue & Purple Acrylic Gem Floor Spread Timelapse",
+     "summary": "A fast-motion 9:16 renovation timelapse in a sunlit concrete room where a worker in blue overalls rakes a giant pyramid of glossy blue-purple acrylic gems across the floor.",
+     "tags": [
+      "Acrylic Gems",
+      "Fast Timelapse",
+      "Vertical 9:16"
+     ]
+    },
+    "zh": {
+     "title": "蓝紫亚克力钻石颗粒满铺地面快放延时",
+     "summary": "9:16 竖屏快放装修延时视频，阳光充足的白墙毛坯房中，蓝背带裤工人用宽耙把金字塔形堆放的闪亮蓝紫亚克力钻石颗粒均匀推铺整片水泥地。",
+     "tags": [
+      "蓝紫水钻",
+      "快放延时",
+      "竖屏9:16"
+     ]
+    },
+    "zh-TW": {
+     "title": "藍紫壓克力鑽石顆粒滿鋪地面快放縮時",
+     "summary": "9:16 直式快放裝修縮時影片，陽光充足的白牆毛胚房中，藍吊帶褲工人用寬耙把金字塔形堆放的閃亮藍紫壓克力鑽石顆粒均勻推鋪整片水泥地。",
+     "tags": [
+      "藍紫水鑽",
+      "快放縮時",
+      "直式9:16"
+     ]
+    },
+    "ko": {
+     "title": "블루·퍼플 아크릴 보석 바닥 도포 패스트 타임랩스",
+     "summary": "화이트 벽면과 창밖 녹음이 비치는 빈방에서 파란 멜빵바지 작업자가 반짝이는 파랑·보라 아크릴 다이아몬드 보석 더미를 빠르게 펴 바르는 9:16 영상입니다.",
+     "tags": [
+      "아크릴 보석",
+      "패스트 타임랩스",
+      "세로 9:16"
+     ]
+    },
+    "ja": {
+     "title": "青紫アクリルダイヤを敷き詰める高速タイムラプス",
+     "summary": "明るい白い空き部屋で、青いオーバーオール姿の作業員が山盛りの艶やかな青・紫アクリル宝石をレーキで素早く床一面に広げる9:16高速タイムラプスです。",
+     "tags": [
+      "アクリル宝石",
+      "高速タイムラプス",
+      "縦型9:16"
+     ]
+    }
+   }
+  },
+  {
+   "id": "product-53",
+   "category": "product",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "product-53.mp4"
+    ],
+    "poster": "product-53.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 15,
+   "ratio": "16:9",
+   "author": {
+    "name": "Soranlan",
+    "url": "https://x.com/Soranlan"
+   },
+   "sourceUrl": "https://x.com/Soranlan/status/2119271742443327736",
+   "needsReference": true,
+   "preview": "《误会寿礼》｜Seedance 2.0 Mini 中文完整提示词 一、项目总设定 生成一部 15秒、16:9横屏、适配 Seedance 2.0 Mini 的 电影级真人仙侠反转喜剧短片。 整体风格要求： 纯中国古风仙侠世界 真实成年东亚演员 古典服饰 电影级自然光线 真实皮肤纹理 细腻胶片质感 克制而富有表现力的人物表演 喜剧语言吸收： 经典默片中清晰的空间调度 英式情景喜剧中克制的反应 中国喜剧中由人物误解产生的自然幽默 不模仿任何具体作品的镜头与台词，只借鉴其有效的喜剧机制，并转化为本片三个角色自己的故事。 二、核心剧情 本轮核心剧情如下",
+   "complete": false,
+   "prompt": "《误会寿礼》｜Seedance 2.0 Mini 中文完整提示词\n一、项目总设定\n生成一部 15秒、16:9横屏、适配 Seedance 2.0 Mini 的 电影级真人仙侠反转喜剧短片。\n\n整体风格要求：\n纯中国古风仙侠世界\n真实成年东亚演员\n古典服饰\n电影级自然光线\n真实皮肤纹理\n细腻胶片质感\n克制而富有表现力的人物表演\n喜剧语言吸收：\n经典默片中清晰的空间调度\n英式情景喜剧中克制的反应\n中国喜剧中由人物误解产生的自然幽默\n不模仿任何具体作品的镜头与台词，只借鉴其有效的喜剧机制，并转化为本片三个角色自己的故事。\n二、核心剧情\n本轮核心剧情如下：\n\n两个女剑仙偷偷准备给师父过寿。\n师父听见她们神神秘秘地说“动手”，误以为她们在密谋什么事。\n于是他提前现身质问，结果意外撞破了原本给自己的生日惊喜。\n为了不辜负两个徒弟的心意，他居然主动要求“重来一遍”，还故意装作第一次看到礼物。\n真正的喜剧反转\n平日最庄严、最有师父威严的人，\n居然为了配合徒弟的惊喜，主动演了一场 极其拙劣的戏。\n这也是本片的温暖落点：\n师父想维护的，不是自己的面子，而是两个徒弟认真为他准备惊喜的心意。\n三个人都认真对待自己当前的目标，\n不通过故意犯蠢制造笑点。\n三、人物锁定\n\n角色A｜剑仙师姐｜@图片1\n\n始终为此前确认的 同一个成年东亚女性角色。\n\n严格继承参考图中的：\n面部身份\n脸型\n五官比例\n皮肤质感\n\n身材\n发型\n服装与随身物件保持一致：\n同一套白色刺绣真丝仙侠服饰\n银色腰封\n白玉发簪\n黑色长发半挽\n同一柄银色长剑\n人物气质：\n端庄清雅\n平时习惯维持大师姐的威严\n本次生日惊喜的主要策划者\n表演要求：\n前半段认真而克制地组织惊喜\n发现师父突然出现时，原本从容的神情要出现极短暂破绽\n结尾在师父拙劣表演时，忍不住露出笑意\n角色B｜小师妹｜@图片2\n始终为此前确认的 同一个成年东亚女性角色。\n严格继承参考图中的：\n面部身份\n身材\n肤色\n发型\n\n服饰\n服装与随身物件保持一致：\n同一套青绿色古风衣裙\n深色腰带\n黑色编辫长发\n同一柄深色钢剑\n人物性格：\n灵动\n机敏\n情绪比师姐更外露\n人物职责：\n负责保管送给师父的生日礼物\n表演要求：\n前半段小心翼翼护住礼物\n中段主动揭开礼物，完成误会揭晓\n结尾对师父拙劣表演作出最直接、最自然的评价\n角色C｜师父\n一名年长东亚男性。\n花白头发整齐束起，穿着质感真实、颜色沉稳的古风长袍。\n角色设定：\n身份为两人的授业师父\n平时威严而有分寸\n实际上十分珍惜两个徒弟\n表演要求：\n前半段必须真正具有仙门长者的气度\n\n中段在意识到自己撞破惊喜后，露出意外、感动与轻微尴尬交织的反应\n结尾的喜剧效果来自他主动打破自己的威严，故意重新演一遍\n不需要夸张扮丑\n“假装惊喜”的表演要明显是 角色自己故意演得假，而不是整部片的表演风格变浮夸\n四、当前地点与空间连续性\n本轮实际上传的所有背景与地点参考图，是这部短片的 真实物理世界，而不仅仅是美术灵感。\n环境建立原则\n先根据参考图本身提取 3至6个最具辨识度的环境锚点，例如：\n实际存在的建筑关系\n地形\n通道\n平台\n植被\n水体\n标志性材质\n天气\n光照方向\n具体必须以本轮参考图真正呈现的内容为准。\n重要限制\n不能擅自继承上一轮的山门、宫殿、竹林或其他地点\n必须在本轮参考图所确定的空间内完成剧情\n选择一处真实可供三个人停留、交谈和走动的区域\n初始人物位置\n师姐与小师妹站在一处，距离较近\n师父最初位于她们身后数步之外\n师父沿着已经建立的道路自然接近\n摄影机改变机位时，三人的相对位置与行进方向必须连续\n五、核心道具\n核心道具只有一份生日礼物：\n礼物设定\n一个小型竹制托盘\n托盘表面覆盖一块红色布料\n红布下藏着 唯一一个 手工制作的寿桃形面点\n面点呈自然浅色\n顶端有少量淡红色晕染\n寿桃具有真实面食纹理\n大小合理，适合双手托举\n连续性要求\n这个道具在三个镜头中必须始终是 同一件：\n不允许复制\n不允许突然消失\n不允许改变形状\n不允许凭空出现在其他位置\n道具归属\n全片前中段始终由小师妹保管\n最后由师父双手接过\n红布在中段被揭开后，不再自动盖回\n六、环境自然动态\n本轮参考地点中实际存在的：\n风\n水体\n树木\n草地\n山雾\n云层\n倒影\n远景人物\n都可以保持符合物理规律的自然运动。\n人物的衣料与头发应随着身体运动与实际风力自然变化。\n叙事规则\n所有背景动态保持 叙事中立：\n生日惊喜由人物主动准备\n误会由师父听见对白形成\n反转由人物主动行动完成\n\n环境不得替剧情制造意外。\n七、分段叙事与镜头设计\n0–5秒｜剧情建立：一句“动手”制造误会\n镜头功能\n全景建立空间\n制造观众与师父之间的信息差\n画面要求\n以自然电影日光下的宽银幕全景开场。\n摄影机保持稳定，先让观众看清本轮参考地点的真实空间层次。\n同一个白衣剑仙师姐与同一个青衣小师妹站在画面主要位置。\n两人距离很近。\n小师妹双手小心托着一个盖有红布的竹盘，保持在腰部高度。\n师姐略微靠近她，压低声音说：\n师姐：\n“师父来了，动手。”\n小师妹极其认真地点一下头。\n她小心护住手里的竹盘，仿佛即将执行一个非常重要的计划。\n师父出场\n画面后方，同一个年长师父正沿着已经存在的道路自然走来。\n他恰好听见师姐说出的那句话。\n\n脚步忽然停住。\n原本从容的目光出现一点疑惑。\n师父先看向师姐。\n再看向小师妹。\n最后看向小师妹怀里那个神秘的红布托盘。\n\n摄影机不要急着切换。\n完整保留一个短暂的视觉停顿。\n\n叙事效果\n\n此时观众知道：\n两名女子确实在秘密筹划事情\n\n但还不知道具体是什么\n而师父则开始怀疑：\n她们是不是背着自己做了什么\n5–10秒｜误会揭晓：原来是寿礼\n镜头功能\n\n三人中景\n\n用一次明确的道具揭示完成认知反转\n画面要求\n切至清晰的三人中景。\n同一个师父从此前建立的道路走入两名女子面前。\n他没有发怒，也没有大声呵斥。\n只是保持真正师门长者的威严，沉声问：\n\n师父：\n“你们想干什么？”\n师姐和小师妹立即转头。\n小师妹略微受到惊吓。\n师姐原本端庄的表情也出现极短暂的不自然。\n两个人迅速互相看了一眼。\n随后，她们没有拔剑，也没有做任何危险动作。\n小师妹直接伸手，将托盘上唯一一块红色盖布自然揭开。\n同一个寿桃形生日面点清楚地出现在画面中。\n两名女剑仙同时露出笑容，一起说道：\n师姐、小师妹：\n“师父，生辰快乐！”\n师父的反应\n镜头保持三人关系清楚。\n师父原本严肃的表情瞬间停住。\n他低头看向寿桃。\n又抬眼看向两个笑着望向自己的徒弟。\n他终于意识到：\n两个徒弟是在偷偷给自己准备生日惊喜\n而自己刚才的质问，把惊喜提前撞破了\n师父眼神中出现一种 意外、感动与轻微尴尬交织 的反应。\n\n给这个理解过程留下一个清楚的停顿。\n背景依然自然鲜活，但完全不参与反转。\n\n10–15秒｜反转与回收：师父自己要求重来\n镜头功能\n\n人物近景\n主动重演\n真情绪与假表演的反差完成喜剧收束\n\n画面要求\n\n切至师父近景。\n\n师父突然想到一个办法。\n他轻轻抬起一只手，认真说道：\n\n师父：\n“等等，重来。”\n\n师姐和小师妹愣住。\n\n同一个师父主动转身，\n沿着刚才来时的同一条道路向后退回两步。\n稍微整理一下自己的衣袖。\n然后重新转过身体。\n这一次，他故意摆出一副 完全不知道发生了什么 的神情。\n他睁大眼睛，抬起一只手放在胸前。\n用明显刻意、却又努力想表现得自然的惊喜语气说道：\n师父：\n“哎呀！给我的？”\n这种表演必须与前半段庄严的仙门长者形成清楚反差。\n\n双女主反应\n摄影机迅速切到师姐和小师妹的双人近景。\n\n师姐努力维持自己的端庄，\n但嘴角已经开始出现轻微笑意。\n小师妹先看看师父，\n再缓慢转头看看师姐，\n最后小声说道：\n小师妹：\n“师父，太假了。”\n完整保留一个很短的尴尬停顿。\n\n师姐终于轻轻笑出来。\n\n最终情绪落点\n最后切回师父特写。\n师父脸上刚才故意制造的夸张惊喜神情，慢慢放松下来。\n取而代之的是一个真正自然、发自内心的笑容。\n他没有继续辩解。\n只是伸出双手，郑重而轻柔地接过两个徒弟准备的同一份生日礼物。\n两个徒弟也真正笑了。\n结束画面\n最后一个画面，让师父 真实的笑容 与刚才 假装惊讶的表情 形成鲜明对比。\n在这个真实而温暖的笑容上 精准切黑。\n\n八、表演要求\n三个人的表演必须有明确层次：\n\n师姐\n前半段认真筹划惊喜\n\n看到师父出现后短暂失去从容\n\n结尾在师父刻意表演时终于忍不住笑\n小师妹\n前半段认真保管礼物\n\n中段负责揭示真相\n\n结尾对师父拙劣表演作出最直接的评价\n师父\n前半段真正严肃\n\n中段突然意识到自己撞破惊喜\n结尾主动尝试补救\n\n重要原则\n最后的夸张表演必须明显是：\n“角色自己故意演得夸张”\n\n不能让整部作品都变成夸张表演风格。\n九、摄影要求\n\n摄影机保持 古典电影式稳定空间关系。\n景别功能\n全景：负责建立三个人的位置与空间关系\n\n中景：负责揭示生日礼物\n近景：负责表现师父从威严、尴尬、刻意惊讶到真正高兴的情绪变化\n\n摄影限制\n\n不使用无意义环绕\n不使用甩镜\n不使用高速推拉\n\n镜头切换必须由清楚的视线关系与人物动作驱动\n十、声音与对白\n\n所有对白采用 自然普通话。\n实际台词严格固定为：\n\n0–5秒\n师姐低声：\n“师父来了，动手。”\n5–10秒\n\n师父：\n“你们想干什么？”\n师姐、小师妹同时：\n“师父，生辰快乐！”\n10–15秒\n师父：\n“等等，重来。”\n师父再次出现时：\n“哎呀！给我的？”\n小师妹轻声：\n“师父，太假了。”\n声音要求\n不增加临时对白\n每一句台词都应有明确说话者\n口型、呼吸、语气和声音身份保持一致\n音效设计\n开头保留自然环境底噪与衣料轻响\n中段红布揭开的瞬间，加入轻微真实布料摩擦声\n师父转身重新走位时，保留自然脚步声\n最后假装惊讶前，可以出现短暂声音留白\n禁止项\n不要使用罐头笑声\n\n不使用夸张音效强迫观众理解笑点\n\n整体声音必须自然、清楚，并符合三人之间真实距离关系\n十一、人物、道具及世界连续性\n全片只出现：\n两名核心女剑仙\n一名年长师父\n人物身份全程不变。\n连续性要求\n主角\n师姐、小师妹的脸、发型、身材、服装、随身长剑及气质保持各自独立一致\n师父\n三个时间段中保持相同外貌与服装\n首次从身后接近\n随后退回原路重新表演\n整个过程必须符合真实地理空间关系\n道具\n唯一一份竹盘寿桃礼物始终由小师妹保管\n最后由师父双手接过\n红布被揭开后不再自动盖回\n世界\n人物不能瞬移\n道具不能复制\n\n建筑与地形不能突然变化\n自然光、天气与主光方向保持连续\n十二、执行约束\n严格生成完整 15秒\n16:9横屏\n\n模型：Seedance 2.0 Mini\n三个主要叙事镜头段落必须清楚：\n\n0–5秒：秘密筹划，建立误判\n5–10秒：师父质问，生日礼物揭晓\n10–15秒：师父主动重演，假惊喜与真感动形成最终反转\n叙事要求\n剧情必须在15秒内形成完整因果\n开头用一句话建立悬念\n中段用一个可见道具完成认知变化\n结尾通过师父的主动行为产生真正的喜剧反差\n总限制\n严格锁定人物、地点、道具和动作连续性\n背景持续鲜活，但不主动编剧\n不增加反派\n不增加无关路人\n不增加额外对白\n不增加第二条无关剧情\n不使用仙术特效\n不加入现代元素\n不生成任何字幕、标题、水印或解释性文字\n十三、Negative Prompt\nblurry, bad quality, low quality, low resolution, noisy, jpeg artifacts, watermark, text, error; deformed, mutated, bad anatomy, poorly drawn hands, bad composition, out of frame, disfigured; inconsistent character, changing clothes, face morphing, background shift, glitching cuts, disappearing props",
+   "text": {
+    "en": {
+     "title": "Xianxia Birthday Gift Misunderstanding Comedy",
+     "summary": "A 15-second 16:9 live-action xianxia comedy where a master mistakes his two swordswomen disciples' secret birthday surprise for a plot and insists they redo the reveal.",
+     "tags": [
+      "Xianxia Comedy",
+      "Mistaken Plot",
+      "16:9 Live-Action"
+     ]
+    },
+    "zh": {
+     "title": "古风仙侠师徒反转喜剧《误会寿礼》",
+     "summary": "15 秒 16:9 真人胶片质感仙侠喜剧，两位女剑仙密谋给师父备寿礼却因一句“动手”被师父误会现身质问，撞破惊喜后师父竟一本正经要求重演一遍。",
+     "tags": [
+      "仙侠喜剧",
+      "误会反转",
+      "电影质感"
+     ]
+    },
+    "zh-TW": {
+     "title": "古風仙俠師徒反轉喜劇《誤會壽禮》",
+     "summary": "15 秒 16:9 真人底片質感仙俠喜劇，兩位女劍仙密謀給師父備壽禮卻因一句「動手」被師父誤會現身質問，撞破驚喜後師父竟一本正經要求重演一遍。",
+     "tags": [
+      "仙俠喜劇",
+      "誤會反轉",
+      "電影質感"
+     ]
+    },
+    "ko": {
+     "title": "생일 서프라이즈를 모반으로 오해한 사부의 선협 코미디",
+     "summary": "생일 선물을 몰래 준비하던 두 여제자의 속삭임을 모반으로 오해해 들이닥친 사부가 진실을 알고는 모른 척 다시 해달라고 조르는 15초 선협 코미디입니다.",
+     "tags": [
+      "선협 코미디",
+      "오해 반전",
+      "16:9 실사"
+     ]
+    },
+    "ja": {
+     "title": "師匠の誕生祝いを謀反と勘違いする仙侠コメディ『誤解の寿礼』",
+     "summary": "師匠への誕生サプライズを企む二人の女剣士を陰謀と誤解して踏み込んだ師匠が、真相を知って真面目に「最初からやり直せ」と頼む15秒の反転喜劇です。",
+     "tags": [
+      "仙侠コメディ",
+      "勘違い反転",
+      "16:9実写"
+     ]
+    }
+   }
+  },
+  {
+   "id": "product-54",
+   "category": "product",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "product-54.mp4"
+    ],
+    "poster": "product-54.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 15,
+   "ratio": "16:9",
+   "author": {
+    "name": "Soranlan",
+    "url": "https://x.com/Soranlan"
+   },
+   "sourceUrl": "https://x.com/Soranlan/status/2117171375064719437",
+   "needsReference": true,
+   "preview": "Seedance 2.0 Mini｜《今日放假》 模型：Seedance 2.0 Mini 时长：严格 15 秒 画幅：16:9 横屏 类型：纯古风中国仙侠 / 反转喜剧 / 师门日常 / 双人关系戏 结构：三个连续、清晰、具有不同喜剧功能的电影镜头 一、整体风格与创作方向 电影级写实质感，纯古风中国仙侠美学。 融合以下喜剧语言： 经典默片的精准肢体喜剧 英式一本正经冷幽默 港式喜剧的快速反应节奏 人物行为产生的三段式反转 摄影与画面质感 采用： Arri Alexa 电影机质感 真实皮肤纹理 细腻胶片颗粒 自然体积光 真实真丝衣料运动",
+   "complete": false,
+   "prompt": "Seedance 2.0 Mini｜《今日放假》\n\n模型：Seedance 2.0 Mini\n时长：严格 15 秒\n画幅：16:9 横屏\n类型：纯古风中国仙侠 / 反转喜剧 / 师门日常 / 双人关系戏\n结构：三个连续、清晰、具有不同喜剧功能的电影镜头\n一、整体风格与创作方向\n电影级写实质感，纯古风中国仙侠美学。\n融合以下喜剧语言：\n经典默片的精准肢体喜剧\n\n英式一本正经冷幽默\n\n港式喜剧的快速反应节奏\n\n人物行为产生的三段式反转\n\n摄影与画面质感\n\n采用：\nArri Alexa 电影机质感\n真实皮肤纹理\n细腻胶片颗粒\n\n自然体积光\n\n真实真丝衣料运动\n\n真实头发物理运动\n喜剧导演原则\n通过：\n人物行为\n动作同步\n眼神交流\n\n短暂沉默\n\n反应速度\n\n真实空间调度\n自然产生笑点。\n人物不能被表现成笨蛋。\n两位女主都是真正剑术高强、动作漂亮、性格鲜明的年轻女剑仙。\n她们面对对方时具有强烈竞争心，但彼此关系亲近。\n二、核心剧情与喜剧机制\n\n故事核心\n\n师门宣布放假，师姐和小师妹却背着彼此偷偷练剑，谁都不肯承认自己在努力。\n\n结果：\n\n两个人同时被师父抓个正着。\n\n假期直接变成加练。\n\n喜剧冲突\n\n笑点来自一个熟悉的人性矛盾：\n\n明明大家约好休息，却又担心别人趁自己休息偷偷进步。\n\n两个人都想悄悄努力。\n\n结果互相撞见。\n\n最后谁也没讨到好处。\n\n三层反转结构\n\n第一层：放假\n\n师父明确宣布所有人休息，禁止练剑。\n\n第二层：互相抓包\n\n师姐和小师妹都偷偷回来练剑，结果撞个正着。\n\n第三层：加练惩罚\n\n两个人以为只是被对方发现，最后却被师父同时抓住。\n\n偷偷练了两招，换来加练一百招。\n\n叙事限制\n\n整个故事只围绕这一件事展开。\n\n不增加其他独立剧情。\n\n三、人物身份与核心资产锁定\n\n角色 A｜@图片1｜剑仙师姐\n\n身份与外貌\n\n同一个剑仙师姐：\n\n25–30 岁成年东亚女性\n\n五官严格继承人物参考图\n\n脸型严格继承人物参考图\n\n肤色严格继承人物参考图\n\n身材严格继承人物参考图\n\n黑色长发半挽\n\n白玉簪固定\n\n固定服装\n白色刺绣真丝仙侠服装\n银色腰封\n专属武器\n唯一一柄银色长剑。\n性格与表演\n端庄清雅\n\n表情克制\n\n平时习惯维持师姐的威严\n面对小师妹时具有竞争心\n\n喜剧表现重点\n\n平时维持威严的师姐，被小师妹发现自己偷偷练剑时，出现短暂而真实的尴尬。\n\n角色 B｜@图片2｜小师妹\n\n身份与外貌\n同一个小师妹：\n20–25 岁成年东亚女性\n面部身份严格继承人物参考图\n\n身体比例严格继承人物参考图\n\n发型严格继承人物参考图\n\n黑色编辫长发\n\n固定服装\n\n青绿色古风衣裙\n\n深色腰带\n\n专属武器\n唯一一柄深色钢剑。\n性格与表演\n灵动\n有胜负欲\n\n不愿承认自己比师姐努力得少\n\n喜剧表现重点\n原本以为自己可以偷偷练剑，发现师姐也在之后，立即产生既惊讶又不甘心的自然反应。\n\n新增配角｜年长师父\n\n全片只有同一个年长师父。\n\n人物要求\n\n外貌全程连续\n服装全程连续\n人物位置具有真实空间逻辑\n\n性格\n\n严肃\n\n一本正经\n\n有一点看透一切的幽默感\n\n表演重点\n\n师父不需要夸张表情。\n\n他的冷静与两位女主的慌张形成喜剧反差。\n四、背景与环境 DNA\n本轮新上传的所有背景、地点参考图，共同定义一个真实存在的仙侠世界。\n\n环境规划\n\n正式构图前，先理解参考图共同呈现的：\n地形结构\n建筑关系\n\n空间尺度\n\n材质\n\n植被\n\n水体\n\n云雾\n\n天气\n\n主光方向\n\n倒影\n\n空气纵深\n在符合实际地理关系的前提下，规划一个适合两个人练剑的开放空间。\n地点连续性\n三个镜头始终发生在同一个真实空间体系中。\n必须保持：\n地形关系一致\n建筑位置一致\n道路位置一致\n主光方向一致\n主要环境地标连续\n关键原则\n\n背景本身不能变成剧情机关。\n\n五、活背景与叙事中立\n\n自然环境运动\n\n自然风持续轻轻推动：\n\n衣袖\n树叶\n其他符合参考图的自然物体\n如果存在水体：\n水体持续自然流动\n\n如果存在云雾：\n\n云雾按照真实地形缓慢变化\n\n同时保持：\n\n远处植被自然运动\n\n反光连续\n\n空气层次连续\n\n环境原则\n整个环境必须：\n鲜活\n\n具有真实生命力\n\n符合物理规律\n\n同时：\n\n完全不影响人物的选择与喜剧反转。\n\n六、15 秒完整分镜结构\n\n0–5s｜第一镜头：全景｜师父宣布放假\n镜头功能\n建立规则，让观众清楚知道今天本该休息。\n\n摄影机\n\n采用宽银幕全景。\n\n略微低机位。\n充分展示本轮参考场景真实的空间纵深。\n初始人物站位\n\n师父\n\n同一个年长师父站在画面中央。\n\n师姐与小师妹\n\n同一个白衣剑仙师姐与同一个青衣小师妹并排站在师父面前。\n\n两个人：\n\n都把长剑收在剑鞘中\n\n站姿规矩\n\n神情认真\n\n师父宣布放假\n\n师父一本正经地宣布：\n\n【师父】“今日放假，谁也不许练剑！”\n\n双人第一反应\n\n两个人听见放假。\n\n眼神同时出现细微的高兴。\n\n但立即恢复恭敬。\n\n同步对白与动作\n\n两人同时抱拳：\n\n【师姐、小师妹】“是！”\n\n人物离场\n随后：\n师姐向一个方向离开\n\n小师妹向相反方向离开\n\n两人步伐从容\n\n师父也沿着画面已经建立好的道路缓慢走开。\n\n摄影机要求\n\n摄影机保持稳定。\n\n第一镜头的叙事目标\n\n必须让观众清楚知道：\n\n今天本来应该是所有人休息的日子。\n\n5–10s｜第二镜头：中景｜两个偷偷努力的人撞个正着\n\n镜头功能\n\n通过双人独立行动与同步尴尬，完成第一次喜剧反转。\n\n空间连续性\n\n切至同一个练剑空间的中景。\n\n以下内容与上一镜头严格连续：\n\n地形\n\n建筑\n光线\n空间关系\n\n第一段动作：师姐偷偷返回\n\n同一个白衣剑仙师姐悄悄返回练剑区域。\n\n她首先非常自然地观察一下周围。\n\n确认师父已经不在附近。\n\n接着拔出同一柄银色长剑。\n\n师姐剑术动作\n\n她快速完成一记极其漂亮的：\n\n转身斜斩。\n\n动作要求：\n\n身法流畅\n\n落脚稳定\n\n真丝衣袖自然甩出优雅弧线\n\n第二段动作：小师妹也偷偷返回\n\n然而，几乎同一时间。\n同一个青衣小师妹也从画面另一侧悄悄返回。\n她同样以为这里已经没有别人。\n于是拔出同一柄深色钢剑。\n\n小师妹剑术动作\n\n完成一记：\n\n干净利落的斜斩。\n\n双人剑术原则\n\n两个人的动作都很漂亮。\n\n剑锋：\n\n没有碰撞\n\n没有指向对方\n\n第一次喜剧反转：互相发现\n\n直到两人转身结束。\n\n她们突然发现：\n对方竟然也在这里。\n两个高手同时僵住。\n\n喜剧停顿\n\n保持一个：\n\n完整\n\n清楚\n\n略带尴尬\n\n的停顿。\n\n第一轮对白\n\n小师妹先开口：\n\n【小师妹】“师姐，你也偷练？”\n\n师姐立即反问：\n\n【师姐】“你不也是？”\n\n双人无声反应\n\n两个人的剑仍然保持在安全位置。\n她们先低头看看对方手里的剑。\n\n再抬眼对视。\n\n喜剧信息\n\n两个原本偷偷努力的人，突然谁也无法继续装作自己只是路过。\n\n摄影机原则\n\n摄影机保持完整的双人构图。\n\n让两个人完全同步的尴尬，自然形成笑点。\n\n10–15s｜第三镜头：近景｜放假直接变加练\n\n镜头功能\n\n通过师父重新出现、加练命令与双人同步反应，完成最终喜剧反转。\n摄影机\n摄影机从双人中景缓慢推进。\n\n师父返回的空间逻辑\n\n同一个师父原本已经沿着之前建立的道路离开。\n\n但听见两个人的练剑声后：\n\n停步\n\n转身\n\n沿同一条道路走回来\n\n师姐和小师妹完全没发现。\n\n师父突然开口\n\n直到师父在她们身后平静说道：\n\n【师父】“这么爱练？加练一百招。”\n\n双人第二次同步僵住\n\n两个人听见声音。\n\n瞬间同时僵住。\n\n随后，以几乎完全同步的动作：\n\n迅速把各自长剑重新收入剑鞘\n\n同时转身\n\n面对师父\n\n极其诚恳地抱拳\n\n同步求饶对白\n\n【师姐、小师妹】“师父，我们错了！”\n\n师父的冷幽默收束\n\n师父面不改色。\n\n【师父】“晚了。”\n\n最终极近特写\n\n两个刚才还想偷偷超过对方的女剑仙，非常缓慢地看向彼此。\n\n她们同时意识到：\n\n偷偷练了两招，换来加练一百招。\n\n最终表情\n两个人脸上出现一模一样的无奈表情。\n她们甚至不需要再说一句话。\n\n结尾\n\n在两个人无声对视的瞬间，精准切黑。\n\n七、三镜头与节奏控制\n\n固定时间结构\n\n时间景别叙事任务喜剧机制0–5s宽银幕全景建立师门放假规则一本正经的规则与隐藏期待5–10s双人中景两个人偷偷练剑，互相抓包行为镜像与同步尴尬10–15s近景推进至极近特写师父出现，宣布加练权威介入与最终反转\n\n剪辑原则\n\n全片保持三个连续镜头的主要结构。\n\n三个镜头分别完成：\n\n建立规则\n\n打破规则\n\n违规付出代价\n喜剧节奏\n第一段：平静、规矩\n第二段：突然加速、剑术漂亮、意外僵住\n\n第三段：师父冷静出现、两人迅速认错、最后无声对视\n\n停顿必须服务喜剧，不为了凑时长而刻意拖延。\n\n八、剑术动作与身体物理\n\n师姐剑术\n\n使用唯一一柄银色长剑。\n\n动作：\n\n拔剑 → 转身斜斩 → 稳定落脚 → 发现小师妹 → 停住 → 最终收剑入鞘\n\n小师妹剑术\n\n使用唯一一柄深色钢剑。\n\n动作：\n\n拔剑 → 干净斜斩 → 稳定落脚 → 发现师姐 → 停住 → 最终收剑入鞘\n\n双人剑术要求\n\n动作真实\n\n剑路清楚\n\n身法优雅\n\n物理合理\n\n衣料运动自然\n\n人物具有真正的剑术能力\n\n严格禁止\n夸张特效\n两人真正交锋\n兵器意外相撞\n无意义的兵器花活\n九、人物表演与喜剧张力\n师姐\n第一镜\n维持端庄、恭敬的师姐形象。\n听见放假时，只有细微的高兴。\n第二镜\n认真观察周围后偷偷练剑。\n剑术漂亮。\n发现小师妹时，威严出现短暂裂缝。\n但仍然下意识保持从容。\n第三镜\n听见师父声音后立即收剑认错。\n最后与小师妹对视，出现克制而明显的无奈。\n小师妹\n第一镜\n听见放假时，高兴但不失礼。\n\n第二镜\n\n偷偷回来练剑。\n\n动作同样漂亮。\n\n发现师姐时，先惊讶，再忍不住开口。\n第三镜\n听见加练命令后迅速认错。\n\n最后与师姐形成同步无奈的表情。\n\n师父\n第一镜\n严肃宣布放假。\n\n第二镜\n\n按照已经建立的道路离开。\n\n第三镜\n\n听见练剑声后自然返回。\n\n平静宣布加练。\n\n面对两人的求饶，面不改色地说：\n\n“晚了。”\n\n表演原则\n\n师父的幽默来自：\n\n他越严肃，两个人越尴尬。\n\n十、完整对白与口型同步\n\n0–5s\n\n【师父】“今日放假，谁也不许练剑！”\n【师姐、小师妹同时】“是！”\n5–10s\n【小师妹】“师姐，你也偷练？”\n【师姐】“你不也是？”\n10–15s\n\n【师父】“这么爱练？加练一百招。”\n\n【师姐、小师妹同时】“师父，我们错了！”\n【师父】“晚了。”\n对白执行要求\n全部对白使用自然普通话\n\n指定人物准确发声\n\n口型与音频同步\n\n两人齐声对白必须真正同步\n\n不增加临时解释性台词\n\n喜剧停顿\n\n必须保留：\n\n互相发现后的短暂僵住\n\n师父突然出现时的同步反应\n\n最后两个人的无声对视\n\n核心原则\n\n以人物动作、目光和喜剧停顿完成主要叙事。\n\n十一、人物、武器与场景连续性\n\n双主角\n\n必须严格保持：\n\n同一面部身份\n\n同一脸型与五官\n\n同一发型\n\n同一服装\n\n同一身材比例\n\n武器\n\n师姐\n\n唯一一柄银色长剑。\n\n小师妹\n\n唯一一柄深色钢剑。\n\n武器状态\n\n第一镜：\n\n两把剑都在剑鞘中。\n\n第二镜：\n\n两人分别拔剑练习。\n\n第三镜：\n\n两人同时将各自长剑重新收入剑鞘。\n\n师父\n\n保持：\n\n同一人物身份\n\n同一外貌\n\n同一服装\n\n连续的真实运动路线\n\n空间\n\n三个镜头必须保留：\n\n同一个环境身份\n\n同一地理关系\n\n同一建筑体系\n\n同一光线逻辑\n\n同一练剑区域\n\n严格限制\n\n人物不能凭空：\n\n出现\n\n换位\n\n瞬移\n\n十二、声音设计\n\n环境声\n\n保持符合参考环境的真实空间声音：\n\n自然风\n树叶轻响\n水流声（如参考场景存在）\n远处环境声\n真丝衣料摩擦声\n\n剑术声音\n\n两人拔剑与斜斩时：\n\n真实拔剑摩擦声\n短促清晰的剑锋破风声\n衣袖随转身抽动的声音\n\n真实落脚声\n\n喜剧声音节奏\n\n第一镜\n\n以自然环境声和人物对白为主。\n\n第二镜\n\n两人漂亮的剑术动作带来短促的破风声。\n\n互相发现后，保留足够清楚的自然停顿。\n第三镜\n师父平静开口。\n两人迅速收剑时出现自然的剑鞘摩擦声。\n最后一句：\n\n“晚了。”\n\n之后，以两个人无声对视完成收尾。\n十三、Seedance 2.0 Mini 最终执行要求\n\n基础规格\n严格完整 15 秒\n\n16:9 横屏\n\n三个明确叙事镜头\n\n核心执行重点\n\n双主角人物身份一致\n\n师父身份与运动路线连续\n\n三镜头地理空间连续\n\n剑术动作真实、优雅\n\n两人尴尬反应自然同步\n\n师父冷幽默表演克制\n\n全部普通话对白与口型准确\n环境自然鲜活且叙事中立\n严格禁止\n人物突然换脸\n\n人物突然换装\n\n人物发型变化\n\n长剑复制或归属混乱\n师父突然瞬移到身后\n背景地点突然改变\n无关仙术特效\n真正的双人兵器交锋\n\n不必要的慢动作\n\n夸张滑稽表演\n\n无意义的快速运镜\n现代元素\n字幕\n\n标题\n\n水印\n\n十四、最终验收标准\n\n必须完整呈现以下七个关键事件：\n\n师父明确宣布放假，禁止练剑。\n师姐和小师妹恭敬应答，并向相反方向离开。\n师姐偷偷返回练剑，完成漂亮的剑术动作。\n小师妹也偷偷返回，完成独立剑术动作。\n两个人互相发现，发生短暂尴尬并互相质问。\n\n师父沿原路返回，宣布加练一百招。\n\n两人同步认错，却被告知已经晚了，最后无奈对视切黑。\n\n最终喜剧落点\n两个最怕被对方偷偷超过的人，最后一起被罚加练。\n真正的笑点来自：\n她们的剑术都很厉害，心思却被师父看得一清二楚。\n\n十五、Negative Prompt\n\nblurry, bad quality, low quality, low resolution, noisy, jpeg artifacts, watermark, text, error; deformed, mutated, bad anatomy, poorly drawn hands, bad composition, out of frame, disfigured; inconsistent character, changing clothes, face morphing, background shift, glitching cuts, disappearing props",
+   "text": {
+    "en": {
+     "title": "Secret Sword Practice on Day Off Comedy",
+     "summary": "A 15-second 16:9 xianxia comedy where competitive senior and junior sisters both sneak out to practice on a declared holiday, catch each other, and earn 100 extra drills from their master.",
+     "tags": [
+      "Xianxia Comedy",
+      "Three-Beat Twist",
+      "Arri Alexa Look"
+     ]
+    },
+    "zh": {
+     "title": "仙侠师门卷王日常反转喜剧《今日放假》",
+     "summary": "15 秒 16:9 Arri Alexa 胶片质感古风喜剧，师父宣布放假禁止练剑，结果师姐与小师妹背地里双双偷练撞个正着，更被淡定师父抓包罚加练一百招。",
+     "tags": [
+      "仙侠喜剧",
+      "师门日常",
+      "三段反转"
+     ]
+    },
+    "zh-TW": {
+     "title": "仙俠師門暗自較勁反轉喜劇《今日放假》",
+     "summary": "15 秒 16:9 Arri Alexa 底片質感古風喜劇，師父宣布放假禁止練劍，結果師姊與小師妹背地裡雙雙偷練撞個正著，更被淡定師父抓包罰加練一百招。",
+     "tags": [
+      "仙俠喜劇",
+      "師門日常",
+      "三段反轉"
+     ]
+    },
+    "ko": {
+     "title": "휴일 몰래 검술 연습하다 들킨 사제지간 선협 코미디",
+     "summary": "사부가 휴식을 선언한 날 몰래 검을 닦고 수련하던 사저와 사매가 서로를 적발한 것도 모자라 사부에게 딱 걸려 100초식 추가 훈련을 받는 15초 코미디입니다.",
+     "tags": [
+      "선협 코미디",
+      "3단 반전",
+      "Arri Alexa 질감"
+     ]
+    },
+    "ja": {
+     "title": "休日に隠れて自主練し見つかる仙侠コメディ『今日は休日』",
+     "summary": "修行休みの日にこっそり剣の稽古に戻った姉弟子と妹弟子が鉢合わせしたうえ、冷静な師匠に見つかり百回の追加稽古を言い渡される15秒のコメディです。",
+     "tags": [
+      "仙侠コメディ",
+      "三段オチ",
+      "Arri Alexa調"
+     ]
+    }
+   }
+  },
+  {
+   "id": "product-55",
+   "category": "product",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "product-55.mp4"
+    ],
+    "poster": "product-55.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 15,
+   "ratio": "16:9",
+   "author": {
+    "name": "Soranlan",
+    "url": "https://x.com/Soranlan"
+   },
+   "sourceUrl": "https://x.com/Soranlan/status/2117152909758730271",
+   "needsReference": true,
+   "preview": "Seedance 2.0 Mini｜《三十年阳寿》 模型：Seedance 2.0 Mini 时长：严格 15 秒 画幅：16:9 横屏 类型：纯古风中国仙侠 / 心理悬念 / 情感反转 / 人物关系戏 结构：三个连续完整镜头 一、Prompt｜整体风格与创作方向 电影级真人写实质感，纯古风中国仙侠美学。 整体参考： 成熟电影的心理悬念结构 武侠人物关系 真实情绪表演 克制的视听调度 画面采用： 自然体积光 真实皮肤微细节 高品质丝绸与金属材质 具有空间纵深的电影摄影 二、核心剧情与情感反转 故事主线 小师妹一夜连破三境，本以为终于能够追上师姐",
+   "complete": false,
+   "prompt": "Seedance 2.0 Mini｜《三十年阳寿》\n\n模型：Seedance 2.0 Mini\n时长：严格 15 秒\n画幅：16:9 横屏\n类型：纯古风中国仙侠 / 心理悬念 / 情感反转 / 人物关系戏\n结构：三个连续完整镜头\n一、Prompt｜整体风格与创作方向\n电影级真人写实质感，纯古风中国仙侠美学。\n整体参考：\n成熟电影的心理悬念结构\n\n武侠人物关系\n\n真实情绪表演\n\n克制的视听调度\n\n画面采用：\n\n自然体积光\n真实皮肤微细节\n高品质丝绸与金属材质\n具有空间纵深的电影摄影\n\n二、核心剧情与情感反转\n\n故事主线\n小师妹一夜连破三境，本以为终于能够追上师姐，却发现自己用三十年阳寿换来了这场飞速成长。\n她最终主动放弃修为。\n而一直被她当成追赶目标的师姐，第一次主动向她走来。\n\n真正的情绪冲突\n\n真正的情绪冲突发生在人物内部。\n\n小师妹\n\n渴望变强\n\n害怕永远追不上师姐\n\n对突然获得的强大修为感到兴奋\n\n发现代价后必须独立作出决定\n\n借命道人\n\n借命道人利用的，正是小师妹的焦虑。\n\n师姐\n师姐最终：\n没有替小师妹付出代价\n没有用长篇大道理劝她\n\n没有替她作决定\n\n她只是用一个具体动作告诉小师妹：\n\n她们之间的距离，从来不需要小师妹独自拼命缩短。\n\n三、人物与资产锁定\n\n角色 A｜@图片1｜剑仙师姐\n同一个剑仙师姐：\n25–30 岁成年东亚女性\n\n白皙柔和的椭圆脸\n\n明亮自然的深色杏眼\n\n真实细腻的皮肤\n\n黑色长发半挽\n\n白玉发簪\n\n身材高挑纤细\n\n固定服装\n白色刺绣真丝汉服\n半透明分层宽袖\n银色腰封\n玉佩\n白色布靴\n专属武器\n\n唯一一柄银色长剑。\n\n人物气质\n从容\n清醒\n内敛\n情绪通过以下方式传达：\n\n目光\n\n呼吸\n\n极微小的动作\n\n角色 B｜@图片2｜小师妹\n同一个小师妹：\n20–25 岁成年东亚女性\n\n圆润灵动的面部轮廓\n\n黑色编辫\n真实自然的年轻女性面貌\n固定服装\n\n青绿色亚麻汉服\n\n深色腰带\n\n木簪\n\n黑色布鞋\n专属武器\n唯一一柄深色钢剑。\n人物状态\n\n开始时，因为突然获得强大修为而兴奋。\n\n发现代价后明显震惊。\n随后独立作出决定。\n新增配角\n年长借命道人\n\n神情平静\n\n带有危险感\n\n利用小师妹渴望变强的心理\n\n远景宗门弟子\n\n两名远处宗门弟子作为安静的背景见证者。\n\n配角限制\n\n配角不抢夺双女主的视觉主体地位。\n\n四、核心道具｜青铜借命天平\n\n道具构成\n\n一座造型古朴的青铜借命天平。\n天平上方悬浮：\n三枚大小、材质完全一致的金色境珠。\n\n境珠设定\n\n三枚境珠对应借来的三重修为。\n\n借命关系通过以下元素表达：\n\n青铜天平\n\n三枚境珠\n\n人物身上的灵力变化\n\n视觉要求\n\n不依赖可阅读的生成文字。\n\n五、环境 DNA 与空间规划\n\n本轮新上传的全部背景与地点参考图，共同决定实际存在的物理世界。\n\n环境继承\n\n综合参考图中的：\n\n真实地形\n\n主要建筑空间关系\n尺度\n材质\n\n植被\n\n水体\n\n天气\n\n云雾\n\n光线方向\n\n色彩\n\n倒影\n\n空气纵深\n在符合原场景物理关系的位置，自然布置借命天平。\n场景硬性要求\n不要把参考背景重置成陌生的通用仙侠场景。\n活背景原则\n以下元素始终自然变化：\n风\n云雾\n水面\n远处植被\n衣料\n环境声音\n\n环境保持：\n\n鲜活\n\n完整\n\n具有真实空间生命力\n\n叙事中立\n\n环境不能：\n\n主动制造冲突\n决定人物命运\n六、15 秒完整分镜\n0–5s｜第一镜头：远景推进中景｜一夜破境，代价曝光\n镜头语言\n摄影机从略低的三分之四角度缓慢向前推进。\n\n前景道具\n\n前景是一座古老的青铜天平。\n三枚金色境珠悬浮在秤盘上方，发出柔和但不夸张的金色灵光。\n人物站位\n\n小师妹\n\n站在天平旁，眼睛里还保留着一夜连破三境的惊喜。\n\n师姐\n站在侧后方。\n\n借命道人\n\n站在天平附近，抬起眼睛。\n\n第一层反转：代价曝光\n\n借命道人语气平静得令人不安。\n\n【道人】“一夜三境，三十年阳寿。”\n\n小师妹反应\n\n小师妹的笑容瞬间消失。\n\n她没有立刻后退，而是下意识看向那三枚金色境珠。\n\n【小师妹】“你没说要拿命还！”\n\n师姐反应\n\n镜头利用一次轻微的焦点转移，让师姐骤然看向青铜天平。\n\n第一镜头结束点\n\n第一镜结束在小师妹的震惊中。\n\n导演重点\n\n开场立即揭示巨大代价\n\n不增加无意义的法术展示\n\n三枚境珠和一句话，就让观众明白所谓天才突破究竟意味着什么。\n\n5–10s｜第二镜头：中近景｜主动退境\n\n镜头语言\n\n保持同一条人物运动轴线。\n\n摄影机切到青铜天平侧面。\n\n画面同时容纳：\n\n师姐\n\n小师妹\n\n借命道人\n\n三人的上半身。\n\n师姐确认退境的可能\n\n师姐没有指责小师妹。\n她只是看着借命道人，直接问：\n\n【师姐】“能退吗？”\n\n道人轻轻点头。\n\n【道人】“退境，便还寿。”\n\n小师妹主动决定\n\n小师妹看了一眼自己已经拥有的三枚境珠。\n\n此时不安排师姐帮她做决定。\n\n小师妹自己伸出手，将三枚境珠从悬浮位置取下，依次放回天平的秤盘。\n\n【小师妹】“退。”\n修为归还的物理与视觉过程\n三枚境珠表面的金色光芒向内收束。\n\n小师妹身上原本强盛的修为灵光随之回流。\n\n她主动失去刚刚获得的三重境界。\n\n借命关系解除\n\n借出的修为全部归还\n\n三十年阳寿债务随之解除\n\n人物连续性\n\n人物没有突然：\n\n衰老\n\n变形\n\n换装\n\n导演重点\n\n这段戏的力量来自一个主动选择。\n\n小师妹没有：\n\n在师姐命令下退境\n\n等到别人替她承担代价\n\n她自己拿起境珠，也自己把境珠放回去。\n\n镜头以：\n\n真实的手部动作\n\n清楚的灵力回流\n\n表现这一过程。\n\n10–15s｜第三镜头：近景推进人物特写｜真正的距离\n开场状态\n\n三枚境珠已经重新安静地躺在青铜秤盘里。\n\n借命道人看着修为退回原境的小师妹。\n\n道人最后一次试图动摇她\n【道人】“那你怎么追上她？”\n小师妹的真实恐惧\n\n小师妹看向白衣师姐。\n\n她握着剑鞘的手指微微收紧。\n\n【小师妹】“我……”\n\n声音停住。\n\n她确实害怕。\n她曾经以为：\n\n只有追上师姐的修为，才有资格一直站在对方身边。\n\n真正的情感反转：师姐主动走近\n\n就在这时，师姐没有继续站在原处。\n她主动朝小师妹走近。\n\n【师姐】“\n？”\n\n摄影机运动\n\n摄影机轻微跟随师姐移动。\n\n她最终停在小师妹身边，与小师妹站在同一条水平线上。\n\n【师姐】“我就在这儿。”\n\n小师妹最终反应\n\n小师妹缓缓抬头。\n\n情绪变化依次发生：\n\n意外\n\n释然\n\n很轻、自然的笑容\n\n表演限制\n\n没有：\n\n拥抱\n\n落泪\n\n夸张宣言\n\n结尾状态\n\n青铜天平恢复平静。\n\n借命道人没有再开口。\n\n最后画面停留在：\n\n两个人并肩站立的状态。\n\n七、最终情绪落点\n\n小师妹失去了借来的三重境界。\n\n她真正想追上的人，却主动来到她身边。\n\n结果必须真实保留\n\n故事结束后：\n\n修为没有突然恢复\n\n借命道人没有送出隐藏奖励\n\n三十年阳寿债务已经解除\n\n两个人的关系通过真实行动发生变化\n一切选择的代价和结果都真实保留。\n八、Seedance 2.0 Mini 执行约束\n\n视频规格\n\n严格 15 秒\n\n16:9 横屏\n三个连续完整镜头\n镜头结构\n\n时间景别叙事功能0–5s远景推进中景一夜破境，代价曝光5–10s中近景小师妹主动退境10–15s近景推进人物特写师姐主动走近，关系反转\n\n剪辑限制\n\n不增加第四镜头\n\n不额外插入闪回\n\n不额外插入蒙太奇\n\n九、对白与口型同步\n\n原生普通话对白。\n\n人物口型、呼吸与发声精准同步。\n\n严格使用原文指定对白，不增加旁白或临时台词。\n\n0–5s\n\n【道人】“一夜三境，三十年阳寿。”\n\n【小师妹】“你没说要拿命还！”\n\n5–10s\n【师姐】“能退吗？”\n【道人】“退境，便还寿。”\n【小师妹】“退。”\n\n10–15s\n\n【道人】“那你怎么追上她？”\n\n【小师妹】“我……”\n\n【师姐】“谁说非得你追？”\n\n【师姐】“我就在这儿。”\n对白节奏要求\n对白之间保留真实但简短的反应时间\n\n避免拖慢后两镜的动作\n人物口型与指定说话人严格对应\n不增加画外解释性旁白\n十、道具与动作物理连续性\n三枚境珠\n三枚境珠始终是同样的三枚。\n保持：\n数量一致\n大小一致\n材质一致\n金色光芒变化具有连续性\n境珠运动链\n必须按照以下因果顺序发生：\n三枚境珠悬浮 → 小师妹取珠 → 依次放回秤盘 → 灵力回收 → 修为退回 → 阳寿债务解除\n手部动作\n所有取珠、放珠、灵力回收动作保持明确因果顺序。\n\n人物空间关系\n\n人物不突然位移\n不改变相对站位\n师姐最后主动走向小师妹\n\n小师妹不再次追向师姐\n\n十一、视觉连续性\n\n严格保持 @图片1、@图片2 的：\n\n脸\n\n发型\n\n年龄感\n\n服装\n\n身材\n\n长剑\n\n人物气质\n\n核心场景道具\n\n以下资产全程一致：\n\n青铜借命天平\n\n三枚金色境珠\n\n场景空间关系\n\n古风要求\n\n保持真实古风质感。\n\n不出现：\n\n现代器物\n现代文字\n现代服装\n十二、人物微表演要求\n\n小师妹的完整情绪链\n\n必须经历：\n\n惊喜 → 震惊 → 犹豫 → 决断 → 害怕 → 释然\n\n第一镜头\n\n惊喜突然被巨大代价击碎。\n\n第二镜头\n在真实犹豫之后，主动退回修为。\n第三镜头\n即使已经作出选择，仍然害怕自己永远追不上师姐。\n\n最终因为师姐主动走近而释然。\n\n师姐的表演\n\n师姐的情绪始终克制。\n\n最后通过：\n\n主动走近小师妹\n\n完成关系表达。\n\n严格避免\n夸张眼泪\n慢动作\n大幅度表情\n\n用夸张表现代替人物真实心理\n\n十三、声音设计\n\n对白\n\n原生普通话\n口型精准同步\n呼吸与发声自然\n环境与道具音效\n以以下声音为主：\n环境空间声\n青铜天平的轻微金属共鸣\n\n境珠归位的细响\n\n灵力回流声\n\n人物脚步\n丝绸摩擦声\n配乐\n\n背景音乐保持低调。\n\n不能淹没对白。\n\n十四、最终生成原则\n\n让观众：\n在前三秒看懂代价\n在第十秒看懂人物选择\n\n在最后三秒意识到这段关系真正的反转\n\n所有设计服从 15 秒实际可表演的时长。\n\n不因为提示词详细而额外增加画面事件。\n\n十五、Negative Prompt\n\nblurry, bad quality, low quality, low resolution, noisy, jpeg artifacts, watermark, text, error; deformed, mutated, bad anatomy, poorly drawn hands, bad composition, out of frame, disfigured; inconsistent character, changing clothes, face morphing, background shift, glitching cuts, disappearing props",
+   "text": {
+    "en": {
+     "title": "30-Year Lifespan Cultivation Sacrifice Drama",
+     "summary": "A 15-second 16:9 xianxia psychological drama where a junior sister discovers her overnight triple breakthrough cost 30 years of lifespan, renounces her power, and earns her senior sister's embrace.",
+     "tags": [
+      "Xianxia Drama",
+      "Emotional Twist",
+      "Three-Shot Arc"
+     ]
+    },
+    "zh": {
+     "title": "仙侠心理悬念情感反转短片《三十年阳寿》",
+     "summary": "15 秒 16:9 电影级写实仙侠短片，小师妹一夜连破三境却惊觉代价是折损三十年阳寿，毅然主动散去修为后，高冷师姐生平第一次主动向她走近。",
+     "tags": [
+      "仙侠剧情",
+      "情感反转",
+      "克制演技"
+     ]
+    },
+    "zh-TW": {
+     "title": "仙俠心理懸念情感反轉短片《三十年陽壽》",
+     "summary": "15 秒 16:9 電影級寫實仙俠短片，小師妹一夜連破三境卻驚覺代價是折損三十年陽壽，毅然主動散去修為後，高冷師姊生平第一次主動向她走近。",
+     "tags": [
+      "仙俠劇情",
+      "情感反轉",
+      "克制演技"
+     ]
+    },
+    "ko": {
+     "title": "수명 30년을 바친 경지 돌파와 수련 포기의 선협 드라마",
+     "summary": "하룻밤 새 세 경지를 돌파한 막내 사매가 그 대가가 수명 30년임을 깨닫고 스스로 공력을 포기하자 늘 쫓기만 하던 사저가 먼저 다가오는 15초 심리극입니다.",
+     "tags": [
+      "선협 드라마",
+      "감정 반전",
+      "심리 서스펜스"
+     ]
+    },
+    "ja": {
+     "title": "寿命三十年と引き換えの修行を手放す仙侠ドラマ『三十年の陽寿』",
+     "summary": "一夜で三境を突破した妹弟子が、代償が三十年の寿命と知って自ら修為を捨てた瞬間、ずっと背中を追っていた姉弟子が初めて歩み寄る15秒の心理劇です。",
+     "tags": [
+      "仙侠ドラマ",
+      "感情の逆転",
+      "3カット構成"
+     ]
+    }
+   }
+  },
+  {
+   "id": "product-56",
+   "category": "product",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "product-56.mp4"
+    ],
+    "poster": "product-56.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 15,
+   "ratio": "16:9",
+   "author": {
+    "name": "Soranlan",
+    "url": "https://x.com/Soranlan"
+   },
+   "sourceUrl": "https://x.com/Soranlan/status/2117159952251040147",
+   "needsReference": true,
+   "preview": "Seedance 2.0 Mini｜《再认识一次》 模型：Seedance 2.0 Mini 时长：严格 15 秒 画幅：16:9 横屏 类型：纯古风中国仙侠 / 情感反转 / 心理悬念 / 人物关系戏 结构：三个连续、清晰、具有不同叙事功能的电影镜头 一、整体风格与创作方向 电影级超写实国风仙侠短片。 以以下元素构建一场带有奇诡色彩的情感反转： 恢宏但真实的仙侠世界 克制的人物表演 强烈的关系反差 精确的镜头语言 摄影与画面质感 采用： Arri Alexa 电影机质感 真实人物皮肤 细腻的丝绸材质 自然体积光 空气透视 真实空间纵深",
+   "complete": false,
+   "prompt": "Seedance 2.0 Mini｜《再认识一次》\n\n模型：Seedance 2.0 Mini\n时长：严格 15 秒\n画幅：16:9 横屏\n类型：纯古风中国仙侠 / 情感反转 / 心理悬念 / 人物关系戏\n结构：三个连续、清晰、具有不同叙事功能的电影镜头\n一、整体风格与创作方向\n电影级超写实国风仙侠短片。\n以以下元素构建一场带有奇诡色彩的情感反转：\n恢宏但真实的仙侠世界\n\n克制的人物表演\n\n强烈的关系反差\n\n精确的镜头语言\n\n摄影与画面质感\n\n采用：\nArri Alexa 电影机质感\n真实人物皮肤\n细腻的丝绸材质\n\n自然体积光\n\n空气透视\n\n真实空间纵深\n二、核心剧情与情感反转\n故事核心\n一个人终于获得长生，却在登仙的瞬间，忘记了自己最不想忘记的人。\n剑仙师姐即将飞升。\n天庭使者带来飞升仙诏。\n\n代价是：\n\n斩断所有凡尘记忆。\n\n当仙诏生效，师姐真的忘记了小师妹。\n\n然而，她最终主动斩断飞升契约。\n\n真正的反转\n\n师姐没有恢复记忆。\n\n她只是重新选择了眼前这个人。\n\n最终情绪落点\n\n“没有。再认识一次。”\n\n这句台词不提前出现，只在最后一次近景中自然落下。\n\n叙事原则\n\n整段以人物关系推动故事。\n\n不依靠：\n\n大规模仙术\n\n长篇解释\n\n背景突变\n\n三、人物身份与核心资产锁定\n\n角色 A｜@图片1｜剑仙师姐\n\n人物身份\n\n同一个成年东亚女性，25–30 岁。\n严格继承参考图中的人物身份和面部特征。\n固定外貌\n\n白皙自然的椭圆脸\n\n深色杏眼\n\n黑色长发半挽\n\n白玉簪固定\n\n高挑纤细的身材\n\n固定服装\n\n白色刺绣真丝汉服\n\n半透明分层宽袖\n银色腰封\n玉佩\n白色布靴\n专属武器\n\n唯一一柄银色长剑。\n\n资产连续性\n以下内容必须全程一致：\n人脸\n发型\n身形\n\n服装\n\n银剑\n\n玉佩\n\n角色 B｜@图片2｜小师妹\n\n人物身份\n同一个成年东亚女性，20–25 岁。\n严格继承参考图中的人物身份和面部特征。\n固定外貌\n圆润明媚的脸\n黑色编辫长发\n\n身形娇小\n\n固定服装\n\n青绿色亚麻汉服\n\n深色腰带\n\n木簪\n\n黑色布鞋\n\n专属武器\n唯一一柄深色钢剑。\n本段动作限制\n\n小师妹不需要在本片拔剑。\n\n四、新增配角\n天庭使者\n一名神态庄重的成年古风使者。\n服装\n\n低调华贵的浅金色礼服。\n\n核心道具\n\n手中持有一卷金色丝绸仙诏。\n\n表演要求\n\n他的威严来自：\n\n稳定的姿态\n\n冷静的声音\n\n不需要夸张的仙气特效。\n\n年长师父\n\n位于后方，目睹两名弟子的选择。\n\n宗门弟子\n\n两名宗门弟子位于更远处，作为环境中的自然见证者。\n\n配角共同限制\n\n三类配角都不能抢占主角表演空间。\n\n五、背景与环境 DNA\n本轮上传的所有背景和地点参考图，共同定义实际存在的物理世界。\n\n环境规划\n\n根据参考图建立统一空间逻辑。\n\n必须保留：\n\n地形身份\n\n建筑布局\n\n材质年代\n\n植被\n\n水体\n\n天气\n\n云层\n\n主光方向\n\n反射关系\n\n整体色彩\n\n空气纵深\n\n摄影机与空间变化\n\n允许重新寻找合适的：\n机位\n景深\n人物站位\n不必让每个镜头同时展示全部地标。\n但重要建筑、自然地形和光线方向必须在空间上连续。\n活背景原则\n背景持续自然鲜活。\n自然动态\n风推动树叶\n云雾自然流动\n\n发丝随风运动\n\n衣袖自然摆动\n\n水体与倒影保持真实运动\n远景人物可以有自然活动\n环境叙事中立\n\n背景只承担真实世界的存在感。\n\n不承担推动剧情的功能。\n\n唯一超自然剧情因素\n\n本片唯一直接影响剧情的超自然因素，是天庭仙诏。\n\n六、15 秒完整三镜头结构\n\n0–5s｜第一镜：飞升的代价\n\n景别\n全景\n运镜\n摄影机沿仪式空间缓慢向前推进。\n开场状态\n开场直接进入飞升仪式。\n\n剑仙师姐与小师妹并肩站立。\n\n天庭使者位于两人前方，手中展开一卷古旧而华贵的金色丝绸仙诏。\n\n远处可以看见师父和几名弟子。\n\n第一个剧情节点：宣告代价\n\n使者庄严宣告：\n\n【使者】“接诏，便忘前尘。”\n\n师姐的反应\n\n师姐听见之后，没有表现出恐惧。\n\n她侧头看向小师妹。\n\n目光温柔，带着两人长期相处才有的熟悉感。\n\n【师姐】“阿宁，等我。”\n\n第二个剧情节点：主动接诏\n\n随后，师姐主动伸出右手，接受仙诏。\n\n仙诏边缘缓缓浮现一条极细的金色光丝。\n\n光丝自然延伸，附着在师姐手腕上。\n\n这一刻，仙诏开始生效。\n\n第三个剧情节点：记忆消失\n\n不要表现得像被雷击中，或者被法术强行控制。\n\n师姐只是出现极其短暂的神情空白。\n\n她看着小师妹的眼神，突然失去了熟悉的温度。\n\n镜头结束\n\n镜头切向小师妹察觉异常的眼睛。\n\n第一镜导演重点\n\n通过同一个人物的眼神变化，表现从熟悉到陌生的突然断裂。\n\n不需要夸张仙术特效。\n\n5–10s｜第二镜：她真的忘了\n\n景别\n\n中近景\n\n运镜\n\n轻微横向跟移，让人物表情和金色光丝保持清晰。\n\n连续性要求\n\n始终保持：\n\n同一个空间\n\n同一卷仙诏\n\n同一条金色光丝\n\n同一个剑仙师姐\n\n第一个剧情节点：彻底陌生\n\n师姐缓慢转头看向小师妹。\n\n她的表情没有恶意，也没有入魔般的凶狠。\n\n只是完全陌生。\n\n仿佛眼前站着一个从来不认识的路人。\n\n师姐轻声问：\n\n【师姐】“姑娘，你是谁？”\n\n小师妹的真实反应\n\n小师妹瞬间怔住。\n\n她原本想说话。\n\n但嘴唇微微张开之后，却什么都没有说出来。\n\n这种突然的陌生感，要比直接哭泣更有冲击力。\n\n第二个剧情节点：使者催促\n\n使者在旁边平静说道：\n\n【使者】“凡缘已断，请登仙途。”\n第三个剧情节点：习惯性的接触\n小师妹看向师姐。\n她本能地伸手，轻轻托住师姐仍有细微颤抖的握剑手腕。\n\n这是两人长期相处形成的自然习惯。\n\n师姐的身体反应\n\n师姐明明已经不认识她，却没有排斥这次接触。\n\n她下意识地放松手腕，任由小师妹扶住。\n\n短暂停顿。\n\n第四个剧情节点：发现仙契\n\n师姐的目光从小师妹的手，慢慢移向自己手腕上仍然连接仙诏的金色光丝。\n\n她意识到：\n\n眼前这个陌生人，似乎曾经与自己有着极深的关系。\n\n她作出了一个选择。\n\n镜头结束\n\n镜头切入她握剑的手。\n\n第二镜导演重点\n\n通过以下三个动作完成心理变化：\n\n师姐看小师妹时完全陌生。\n\n小师妹托住她的手腕，师姐却本能地放松。\n\n师姐发现连接仙诏的金色光丝。\n\n不安排记忆闪回。\n\n不让师姐突然恢复熟悉的目光。\n\n10–15s｜第三镜：再认识一次\n\n景别\n\n人物近景，最终收束到双手特写。\n\n第一个剧情节点：主动斩断仙契\n\n师姐缓慢地从小师妹手中抽回手腕。\n\n她没有走向天庭使者。\n\n而是用自己的右手拔出银色长剑。\n\n使者原本以为她准备完成飞升。\n\n但下一瞬间，师姐将银剑锋刃转向连接自己手腕的金色光丝。\n\n关键动作\n\n一次干净、精准的斩击。\n\n光丝瞬间断开。\n\n金色细光自然消散。\n\n仙诏原本散发的微弱辉光，也随之熄灭。\n\n视听处理\n\n不要：\n\n大爆炸\n\n雷霆万钧\n\n夸张的仙术冲击\n只需要：\n一个清楚的切断动作，以及随之而来的安静。\n\n第二个剧情节点：小师妹以为记忆恢复\n\n小师妹看着师姐。\n\n眼里重新出现一点希望。\n\n她轻声问：\n\n【小师妹】“你想起来了？”\n\n停顿\n\n完整留出一个自然的停顿。\n\n第三个剧情节点：真正的反转\n\n师姐看着她。\n\n没有奇迹般突然恢复全部记忆。\n\n她只是平静地回答：\n\n【师姐】“没有。”\n\n小师妹的目光微微暗下去。\n\n就在她以为一切已经结束时，师姐缓缓放低自己的长剑。\n\n向她伸出空着的左手。\n\n声音很轻：\n\n【师姐】“再认识一次。”\n\n第四个剧情节点：重新握手\n\n小师妹怔住。\n\n随后，她终于缓慢地把自己的手放进师姐掌心。\n\n表演限制\n\n没有：\n扑过去拥抱\n夸张哭泣\n\n只有两只手自然握在一起。\n\n背景人物状态\n\n后方浅景深中，天庭使者仍然站在原地。\n\n年长师父缓缓垂下目光。\n\n最终画面\n\n镜头停留在：\n\n两只自然握在一起的手。\n\n断开的金色光丝，正在身后的空气中慢慢消散。\n\n最终情绪落点\n\n师姐已经失去了过去的记忆。\n\n但她亲手选择了新的开始。\n\n七、Seedance 2.0 Mini 统一执行要求\n\n视频规格\n\n严格 15 秒\n\n16:9 横屏\n\n三个明确镜头\n\n三段叙事结构\n\n时间景别核心事件0–5s全景飞升仪式，仙诏生效，记忆开始消失5–10s中近景师姐彻底忘记小师妹，情感关系发生断裂10–15s近景至双手特写师姐主动斩断仙契，在没有恢复记忆的情况下重新选择她\n\n八、完整对白与口型同步\n\n对白规则\n\n原生同步普通话\n\n精准匹配人物口型\n\n严格保持指定人物说话\n\n不增加临时解释性台词\n\n不增加画外旁白\n\n0–5s\n\n【使者】“接诏，便忘前尘。”\n\n【师姐】“阿宁，等我。”\n5–10s\n\n【师姐】“姑娘，你是谁？”\n\n【使者】“凡缘已断，请登仙途。”\n\n10–15s\n\n【小师妹】“你想起来了？”\n\n【师姐】“没有。再认识一次。”\n\n最后一句的表演节奏\n\n“没有。再认识一次。”\n\n中间允许一次自然停顿。\n\n必须让：\n\n“没有”表达记忆确实没有恢复\n\n停顿保留小师妹的失落反应\n\n“再认识一次”完成真正的情感反转\n\n时间限制\n\n最后一句不能人为拉长对白，占用其余动作时间。\n\n九、四层连续性硬约束\n\n1. 人物连续性\n\n两名主角以下内容必须全程一致：\n面部身份\n发型\n\n服装\n身形\n武器\n特别要求\n师姐失忆前后必须保持同一张脸。\n只通过目光和神情的微小变化，区别记忆状态。\n2. 道具连续性\n必须始终是：\n同一卷金色丝绸仙诏\n同一条金色光丝\n同一柄银剑\n仙契状态变化\n仙诏生效 → 光丝连接手腕 → 师姐拔剑 → 光丝被切断 → 光丝自然消散\n光丝被切断之后，不能再次出现完整连接状态。\n3. 动作连续性\n师姐必须按照以下因果顺序完成动作：\n\n主动接诏\n\n失去记忆\n\n观察小师妹与光丝\n\n拔剑\n切断光丝\n向小师妹伸手\n所有动作具有明确前后因果。\n4. 情绪连续性\n\n人物情绪依次经历：\n\n熟悉与期待 → 突然陌生 → 难以接受 → 重新选择 → 克制的释然\n\n不允许人物情绪无因跳变。\n\n十、仙契视觉与超自然效果\n\n金色光丝\n\n金色光丝必须：\n\n细腻\n\n真实\n\n不遮挡人物面部\n\n与同一卷仙诏保持连续连接\n\n与师姐手腕保持正确空间关系\n\n切断效果\n\n剑锋切断光丝之后：\n\n光丝断开\n金色细光自然消散\n仙诏原有辉光随之熄灭\n\n视觉限制\n\n不添加：\n\n大规模光爆\n\n雷电\n\n夸张法术冲击\n\n无关仙术特效\n\n十一、人物微表演\n师姐\n失忆前\n目光温柔\n对小师妹自然熟悉\n\n神情从容\n\n失忆后\n\n没有恶意\n\n没有魔化\n\n目光真正陌生\n\n不排斥小师妹的自然接触\n\n最终决定\n主动斩断仙契\n不恢复记忆\n\n平静地重新选择眼前的小师妹\n\n小师妹\n\n第一镜\n\n对师姐飞升抱有期待。\n\n第二镜\n\n从困惑转为难以接受。\n\n嘴唇微微张开，却说不出话。\n第三镜\n因仙契断裂重新产生希望\n听到“没有”之后短暂失落\n听到“再认识一次”之后重新理解师姐的选择\n最终主动把手放进师姐掌心\n\n表演原则\n\n通过微表情、眼神、呼吸与手部动作表达。\n\n不通过夸张哭泣或拥抱制造情绪高潮。\n\n十二、摄影与环境连续性\n\n摄影\n\n三个镜头保持明确功能：\n\n第一镜\n\n建立飞升仪式与记忆断裂。\n\n第二镜\n\n通过中近景观察人物情绪及金色光丝。\n\n第三镜\n通过近景与双手特写完成主动选择。\n环境\n环境持续自然鲜活。\n包括：\n\n自然风\n\n树叶\n\n云雾\n发丝\n衣袖\n\n水体\n\n倒影\n\n远景人物活动\n环境不主动影响剧情。\n十三、声音设计\n对白\n\n普通话原生同步。\n\n要求：\n\n中文口型准确\n\n人物声音清楚\n\n真实呼吸感\n对白自然\n背景音乐\n\n配乐以极轻的仙侠氛围为底色。\n\n在：\n“姑娘，你是谁？”\n之后明显降低。\n仙契断裂\n\n仙契断裂的一瞬间，只保留：\n\n一声轻微而清晰的金属破空声\n光丝断裂声\n最后一句\n\n“再认识一次。”\n\n必须：\n\n清楚\n\n干净\n\n有真实呼吸感\n\n十四、严格禁止\n\n不增加拥抱\n\n不增加哭喊\n\n不增加旁白\n不增加闪回\n不增加现代元素\n不增加额外人物\n\n不生成字幕\n\n不进行大规模仙术展示\n\n不让环境主动推动剧情\n\n不改变人物面部身份\n\n不改变人物服装和武器\n\n不让断开的光丝重新连接\n\n不让师姐突然恢复记忆\n\n十五、最终生成原则\n\n必须让观众清楚看到：\n\n师姐主动接受飞升仙诏。\n\n仙诏真的夺走了她对小师妹的记忆。\n\n小师妹的习惯性接触，让师姐察觉两人曾有深刻关系。\n\n师姐主动斩断仙契。\n\n斩断仙契没有恢复已经失去的记忆。\n\n师姐依然主动选择重新认识小师妹。\n\n两个人最终自然握手。\n\n最终情绪要求\n即使记忆消失，两个人依然可以重新建立关系。\n所有剧情、动作、对白和情绪转折，严格服从 Seedance 2.0 Mini 的 15 秒完整时长。\n十六、Negative Prompt\nblurry, bad quality, low quality, low resolution, noisy, jpeg artifacts, watermark, text, error; deformed, mutated, bad anatomy, poorly drawn hands, bad composition, out of frame, disfigured; inconsistent character, changing clothes, face morphing, background shift, glitching cuts, disappearing props",
+   "text": {
+    "en": {
+     "title": "Severing Ascension to Remember a Forgotten Sister",
+     "summary": "A 15-second 16:9 xianxia tragedy-romance where an ascending swordswoman forgets her junior sister upon accepting a celestial decree, then shatters her own immortality to know her again.",
+     "tags": [
+      "Xianxia Drama",
+      "Ascension Twist",
+      "Arri Alexa Look"
+     ]
+    },
+    "zh": {
+     "title": "仙侠情感反转短片《再认识一次》",
+     "summary": "15 秒 16:9 超写实国风仙侠情感反转短片，剑仙师姐接过天庭飞升仙诏后斩断凡尘、彻底遗忘小师妹，却在成仙一瞬主动斩断飞升只为重新记住她。",
+     "tags": [
+      "仙侠反转",
+      "飞升抉择",
+      "电影摄影"
+     ]
+    },
+    "zh-TW": {
+     "title": "仙俠情感反轉短片《再認識一次》",
+     "summary": "15 秒 16:9 超寫實古風仙俠情感反轉短片，劍仙師姊接過天庭飛昇仙詔後斬斷凡塵、徹底遺忘小師妹，卻在成仙一瞬主動斬斷飛昇只為重新記住她。",
+     "tags": [
+      "仙俠反轉",
+      "飛昇抉擇",
+      "電影攝影"
+     ]
+    },
+    "ko": {
+     "title": "사매를 기억하기 위해 승천을 베어버리는 선협 반전극",
+     "summary": "신선 승천의 대가로 속세의 기억을 잃고 소중한 사매를 잊어버린 사저가 찰나의 자각 끝에 스스로 승천의 길을 끊어버리는 15초 선협 감정극입니다.",
+     "tags": [
+      "선협 드라마",
+      "승천 반전",
+      "Arri Alexa 질감"
+     ]
+    },
+    "ja": {
+     "title": "忘れた妹弟子のため昇仙を断ち切る仙侠劇『もう一度出会い直す』",
+     "summary": "天界の勅令で俗世の記憶を消され最愛の妹弟子を忘れてしまった剣仙の姉弟子が、昇仙の瞬間に自ら仙道を断ち切る15秒の超実写仙侠ドラマです。",
+     "tags": [
+      "仙侠ドラマ",
+      "昇仙の選択",
+      "Arri Alexa調"
      ]
     }
    }

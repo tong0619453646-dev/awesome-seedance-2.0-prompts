@@ -3,7 +3,7 @@
 <a href="https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-seedance-2.0-prompts"><img src="../assets/banner.jpg" alt="Awesome Seedance 2.0 프롬프트" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-215_cases-111111)](../README_ko.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-277_cases-111111)](../README_ko.md#menu)
 [![Try Seedance 2.0 on APIKO](https://img.shields.io/badge/Try_Seedance_2.0-on_APIKO-4F46E5)](https://apiko.app/ko/models/seedance-2.0?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.0-prompts&utm_content=model_try)
 [![Seedance 2.0 API docs](https://img.shields.io/badge/Seedance_2.0-API_docs-111111)](https://apiko.app/docs/api-manual/video-series/seedance/seedance-2.0?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.0-prompts&utm_content=docs)
 
@@ -17,7 +17,7 @@
 
 # 🎭 드라마와 로맨스 · Awesome Seedance 2.0 프롬프트
 
-[← README로 돌아가기](../README_ko.md) · 이 페이지에 8개가 있습니다. 프롬프트는 번역하지 않은 원문입니다.
+[← README로 돌아가기](../README_ko.md) · 이 페이지에 10개가 있습니다. 프롬프트는 번역하지 않은 원문입니다.
 
 > 사람 이야기: 이별, 첫눈에 반한 순간, 지친 하루.
 
@@ -29,9 +29,11 @@
 - [한국 직장인의 지친 하루](#drama-06)
 - [바닷가 마을의 첫눈에 반한 순간](#drama-07)
 - [칠판 분필 캐릭터의 꽃 선물에서 가라테 대결 반전](#drama-08)
+- [빗속 거리 이별과 반지 고백 미니 드라마](#drama-09)
+- [먹구름을 뚫고 황금빛 햇살 속으로 날아오르는 거대 검독수리](#drama-10)
 
 <a id="drama-01"></a>
-### 48. DJ인 척하는 세 친구의 밤
+### 81. DJ인 척하는 세 친구의 밤
 
 작성자 [@AIwithJessica](https://x.com/AIwithJessica) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=drama-01#drama-01)** · [원본 게시물](https://x.com/AIwithJessica/status/2088855031864832096)
 
@@ -58,7 +60,7 @@ https://thankyouai.com/i/70WOYR
 ```
 
 <a id="drama-02"></a>
-### 49. 어두운 복도에서 스치는 흑백의 두 여자
+### 82. 어두운 복도에서 스치는 흑백의 두 여자
 
 작성자 [@Aiwithmaha](https://x.com/Aiwithmaha) · 28초 · 21:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=drama-02#drama-02)** · [원본 게시물](https://x.com/Aiwithmaha/status/2112012480860000276)
 
@@ -71,7 +73,7 @@ Create a 28-second ultra-realistic cinematic Korean drama featuring two beautifu
 ```
 
 <a id="drama-03"></a>
-### 50. 빨간 클래식카로 도망치는 신부
+### 83. 빨간 클래식카로 도망치는 신부
 
 작성자 [@Caden_Flux](https://x.com/Caden_Flux) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=drama-03#drama-03)** · [원본 게시물](https://x.com/Caden_Flux/status/2105228156085137501)
 
@@ -105,7 +107,7 @@ Important: No slow motion, no sad mood, no dramatic romance, no dialogue, no tex
 ```
 
 <a id="drama-04"></a>
-### 51. 비 오는 가로등 아래의 이별
+### 84. 비 오는 가로등 아래의 이별
 
 작성자 [@Weeleey6](https://x.com/Weeleey6) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=drama-04#drama-04)** · [원본 게시물](https://x.com/Weeleey6/status/2095902275898126648)
 
@@ -135,7 +137,7 @@ RULES: References are appearance only, do not recreate. Keep both characters con
 ```
 
 <a id="drama-05"></a>
-### 52. 연습실 구석에 홀로 앉은 다친 무용수
+### 85. 연습실 구석에 홀로 앉은 다친 무용수
 
 작성자 [@Lianaalane](https://x.com/Lianaalane) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=drama-05#drama-05)** · [원본 게시물](https://x.com/Lianaalane/status/2109876446089134244)
 
@@ -148,7 +150,7 @@ Create a 30-second, ultra-realistic cinematic video featuring a beautiful young 
 ```
 
 <a id="drama-06"></a>
-### 53. 한국 직장인의 지친 하루
+### 86. 한국 직장인의 지친 하루
 
 작성자 [@Aiwithmaha](https://x.com/Aiwithmaha) · 24초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=drama-06#drama-06)** · [원본 게시물](https://x.com/Aiwithmaha/status/2110206983999726004)
 
@@ -161,7 +163,7 @@ Create a 24-second ultra-realistic cinematic video of a young Korean office woma
 ```
 
 <a id="drama-07"></a>
-### 54. 바닷가 마을의 첫눈에 반한 순간
+### 87. 바닷가 마을의 첫눈에 반한 순간
 
 작성자 [@aiwithaayat](https://x.com/aiwithaayat) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=drama-07#drama-07)** · [원본 게시물](https://x.com/aiwithaayat/status/2102607673501892691)
 
@@ -180,7 +182,7 @@ A beautiful Korean girl with long, straight black hair walks through a peaceful 
 ```
 
 <a id="drama-08"></a>
-### 55. 칠판 분필 캐릭터의 꽃 선물에서 가라테 대결 반전
+### 88. 칠판 분필 캐릭터의 꽃 선물에서 가라테 대결 반전
 
 작성자 [@mrdejie](https://x.com/mrdejie) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=drama-08#drama-08)** · [원본 게시물](https://x.com/mrdejie/status/2079463899305476233)
 
@@ -190,6 +192,36 @@ A beautiful Korean girl with long, straight black hair walks through a peaceful 
 
 ```text
 15-second 2D animated video. Camera is completely steady and static the entire time. On the large green chalkboard in a elementary classroom, two simple white chalk stick figures are drawn facing each other (male on the left, female on the right with a ponytail). Sequence: 0–5 seconds: The male stick figure (left) reaches behind his back and pulls out a white chalk-drawn flower. He gently offers the flower to the female stick figure. Small white chalk hearts appear around them. The female stick figure becomes shy and kilig, covering her face slightly with one hand while little hearts float up. All hearts and effects stay strictly inside the green chalkboard. 5–7 seconds: Sudden pause. Both stick figures freeze for a moment. 7–15 seconds: They suddenly drop into intense karate fighting stances. The two stick figures start a very intense chalk-drawn karate fight — fast punches, high kicks, spins, and dramatic poses. White chalk motion lines, impact stars, and dust effects appear with every hit. All motion lines, stars, dust, and graphic effects remain completely inside the green chalkboard and never go outside the board edges. Everything stays as white chalk drawings on the green board. The classroom background, desks, chairs, and posters remain completely still and unchanged. No camera movement. Clean 2D animation style, simple chalk line art, white chalk only, highly detailed motion, 15 seconds. Negative prompt: 3D, realistic people, moving camera, colored chalk, effects going outside the board, changing background, blurry, low quality
+```
+
+<a id="drama-09"></a>
+### 89. 빗속 거리 이별과 반지 고백 미니 드라마
+
+작성자 [@johnAGI168](https://x.com/johnAGI168) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=drama-09#drama-09)** · [원본 게시물](https://x.com/johnAGI168/status/2020687040853975223)
+
+폭우 속 거리에서 떠나려는 흰 드레스 여주를 붙잡은 남주가 반지를 꺼내 들며 감정이 폭발하는 15초 숏폼 로맨스 드라마입니다.
+
+<a href="https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=drama-09#drama-09"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/drama-09.webp" width="560" alt="빗속 거리 이별과 반지 고백 미니 드라마 – Seedance 2.0"></a>
+
+**프롬프트:**
+
+```text
+【风格】国产热门短剧风（Mini-Drama Style），极致快剪节奏，高颜值滤镜，情绪爆发，雨夜唯美虐心。 【时长】15秒 【角色】深情霸总男主（黑风衣，湿发，眼眶通红）VS 倔强破碎感女主（白裙，满脸泪痕）。 [00:00-00:05] 镜头1：冲突快切组合（Rapid Cuts）。 暴雨街头。女主决绝转身要走（背影）。男主冲上来一把拉住她的手腕（特写）。女主猛然回头，眼神是爱恨交织的痛苦。 【对白口型指导】女主哭喊：“放手！我们结束了！” [00:05-00:10] 镜头2：真相爆发（Intense Close-ups）。 男主死不放手，雨水在两人脸上横流。男主急切地从怀里掏出一枚戒指（或一份报告），举到她眼前，手指颤抖。 【对白口型指导】男主嘶吼：“你看清楚！我从来没有骗过你！” [00:10-00:15] 镜头3：情感决堤（Climax）。 女主看清手中之物的瞬间，瞳孔地震（极近特写），捂住嘴巴，防线崩溃。下一秒，男主猛地将她拉入怀中死死抱住，仿佛要揉进骨子里。镜头快速旋转环绕拍摄相拥的两人。 【对白口型指导】女主埋头痛哭（无声/呜咽）。
+```
+
+<a id="drama-10"></a>
+### 90. 먹구름을 뚫고 황금빛 햇살 속으로 날아오르는 거대 검독수리
+
+작성자 [@draavenai](https://x.com/draavenai) · 15초 · 21:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=drama-10#drama-10)** · [원본 게시물](https://x.com/draavenai/status/2125228862774669606)
+
+거대한 날개와 정교한 깃털을 지닌 황금 독수리가 어두운 폭풍 구름을 가르며 따스한 햇살 속으로 솟구치는 장면을 뒤쫓는 항공 트래킹 샷입니다.
+
+<a href="https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=drama-10#drama-10"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/drama-10.webp" width="560" alt="먹구름을 뚫고 황금빛 햇살 속으로 날아오르는 거대 검독수리 – Seedance 2.0"></a>
+
+**프롬프트:**
+
+```text
+A breathtaking cinematic fantasy scene featuring a gigantic majestic golden eagle flying through a mysterious sky filled with massive dark storm clouds. The eagle has enormous powerful wings, beautifully detailed golden-brown feathers, sharp eyes, and an impressive wingspan. As it emerges from the dark clouds, warm golden sunlight illuminates its feathers. The camera follows the eagle from behind as it spreads its wings and glides gracefully above a vast green landscape. Lightning flashes in the distant clouds, creating a dramatic atmosphere. Spectacular aerial shots, realistic feather movements, volumetric clouds, cinematic lighting, smooth camera tracking, photorealistic CGI, epic fantasy atmosphere, 4K movie quality.
 ```
 
 [← README로 돌아가기](../README_ko.md)

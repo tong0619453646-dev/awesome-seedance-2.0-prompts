@@ -3,7 +3,7 @@
 <a href="https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-seedance-2.0-prompts"><img src="../assets/banner.jpg" alt="Awesome Seedance 2.0 提示詞" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-215_cases-111111)](../README_zh-TW.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-277_cases-111111)](../README_zh-TW.md#menu)
 [![Try Seedance 2.0 on APIKO](https://img.shields.io/badge/Try_Seedance_2.0-on_APIKO-4F46E5)](https://apiko.app/zh-tw/models/seedance-2.0?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.0-prompts&utm_content=model_try)
 [![Seedance 2.0 API docs](https://img.shields.io/badge/Seedance_2.0-API_docs-111111)](https://apiko.app/zh-tw/docs/api-manual/video-series/seedance/seedance-2.0?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.0-prompts&utm_content=docs)
 
@@ -17,7 +17,7 @@
 
 # 🎬 電影感 · Awesome Seedance 2.0 提示詞
 
-[← 回到 README](../README_zh-TW.md) · 本頁共 21 則。提示詞保持原文，未翻譯。
+[← 回到 README](../README_zh-TW.md) · 本頁共 31 則。提示詞保持原文，未翻譯。
 
 > 靠一個鏡頭創意撐起的單場景：像人一樣的動物、微距、超現實瞬間。
 
@@ -42,6 +42,16 @@
 - [高冷貓咪的奢華保養日常](#cinematic-19)
 - [鏡中倒影反噬發牌人的驚悚短片](#cinematic-20)
 - [近未來雨後頂樓的賽璐璐高速劍戟對決](#cinematic-21)
+- [春晚紅金舞台上的《甄嬛 & 華妃脫口秀》](#cinematic-22)
+- [冷色調總裁辦公室拉扯與電梯哭泣分手戲](#cinematic-23)
+- [微縮美式奢華穀倉豪宅建造與泳池景觀定格](#cinematic-24)
+- [夜店霓虹光束下的慢動作火焰舞者](#cinematic-25)
+- [巨型鎧甲狒狒橫衝直撞火海村莊](#cinematic-26)
+- [現代都市夜幕天台揮舞金箍棒的孫悟空](#cinematic-27)
+- [戰甲護目鏡點亮凝聚能量漩渦轟出毀滅光束](#cinematic-28)
+- [陰冷灰房內詭異兔子懸空高速自轉](#cinematic-29)
+- [紅辣椒鋪滿地板再澆鮮牛奶的奇葩裝修秀](#cinematic-30)
+- [自然日光極簡米白焦糖色臥室推進鏡頭](#cinematic-31)
 
 <a id="cinematic-01"></a>
 ### 1. 從車裡拍到兩隻貓騎紅色小機車
@@ -497,6 +507,196 @@ Cinematic texture, film grain, anamorphic lens flare, shallow depth of field. Li
 
 ```text
 高品質アニメ映像。高密度3Dトゥーン／セルルックによる、近未来学園都市型・映画的アクションRPGの高速剣戟。劇場版クラスのキーアニメーション、上質なコンポジット、透明感のある照明、密度の高い背景美術。@1は冷静で圧倒的な格上、@2は速度と手数で挑む挑戦者。攻撃、弾き、反力による反撃、最大衝突を切れ目なくつなぐ。【参照画像と人物固定】@1参照画像と**@2参照画像を、それぞれ別人として読み取る。参照画像は顔、目の形、虹彩色、髪型、髪色、衣装、装飾、体格、シルエット、雰囲気、キャラクターカラー、既存武器意匠の維持だけに使う。参照画像の背景、部屋、家具、文字、分割レイアウト、ポーズ、構図、画角、フレーミングは再現しない。二人は全編でそれぞれ同じ一人、same person、same character identity。表情、視線、口元、姿勢、呼吸、自然な髪と衣装の揺れだけ変化してよい。顔の平均化、特徴混合、髪色交換、衣装交換、武器交換、別人化、クローン化、分身、余計な人物の追加は禁止。参照画像から各人物の主色、補助色、差し色、素材感、装飾モチーフ、世界観を抽出し、以後@1固有色、@2固有色**として使う。色は二人の間で交換しない。背景、小物、発光誘導線、床反射、空気、蒸気、照明、エフェクトは、固定された舞台構造を維持したまま、二人の衣装・装飾・性格・世界観へ調和するよう再設計する。ただし戦闘の流れ、位置関係、接触点、カメラ順序は変更しない。【画風固定】細く繊細な色付き輪郭線。顔、髪、衣装、装備に明快な二段から三段のセルシェーディングと透明感のある中間影。参照画像の固有色を澄んだ高彩度で使い、瞳と髪に多層ハイライト。顔、髪束、刺繍、装飾、金属、宝石、武器装具まで高密度。布、革、金属、宝石、濡れた床、ガラスを異なる反射と粗さで描き分ける。各人物の固有色をキーライトと影色に使い、背景は人物より一段暗く抑える。太い黒輪郭、平坦な単層セル影、簡略TVアニメ、汎用3D美少女顔、成熟化、滑らかなプラスチックCG、半写実、写実、低密度背景、くすんだ色、画風混合にしない。【舞台・雰囲気】雨上がりの近未来学園都市、夕暮れの濡れた屋上演習場。発光誘導線、床の色付き反射、高層校舎、ガラス壁、都市スカイライン、薄い蒸気。二人以外は無人。建築装飾、床紋様、手すり、照明器具、訓練設備、遠景広告の抽象模様は参照人物のモチーフへ合わせるが、文字、ロゴ、UIは出さない。【カメラ】固定横視点ではなく、@2を追う床すれすれの低い三分の四、@1の胸上の斜め前、@1の肩越し、接触点を軸にした約60度の回り込み、最終衝突へ迫る斜め低空カメラを順番に使う。カメラと背景が回り、人物を無意味に回転させない。【武器固定】二人はそれぞれ一本だけの刀を持ち、合計二本。参照画像に武器がある場合は形状、長さ、装飾、配色を維持し、刀剣でない場合はその意匠を継承した一振りの刀として再設計する。全Cutで本数、刀身、鍔、柄、鞘、房飾りの接続を固定する。手は鍔より後ろの柄だけを握る。刀身、鍔、柄を一体の武器として肩、肘、腰、支持脚から動かし、刀身や切っ先だけを回転させない。@1は弾きの瞬間だけ右手で柄を腰近くに保持し、左人差し指を使う。@2は刀を両手で保持する。【動き】Cut 1：直前クリップ末尾の**@1固有色の水平斬撃光がレンズ前を横切る瞬間から開始。光は刀の掃引面に密着した湾曲残光で、独立レーザーではない。光が抜けると、カメラは@2の左後方、床すれすれの低い三分の四位置へ接続する。@2は左足で濡れた床を蹴り、両手の刀で@1の右肩口へ右上から左下の斜め振り下ろしを放つ。水滴、髪、布が加速と逆方向へ遅れてなびく。@2固有色**の刀光がレンズを覆い、次の近距離カットへの遮蔽ワイプになる。Cut 2：@2の刀光が抜けると**@1の胸上を斜め前から映す。@1は一歩も退かず無表情。右手で刀を低く保持し、左人差し指の前へ@1固有色の薄い六角形防御面を一枚だけ形成する。@2の斬撃が防御面中央の単一接触点へ当たり、局所閃光、六角形の波紋、@2固有色の火花が同期する。@1が指と手首を数センチ外側へ弾くと、防御面全体が傾き、@2の軌道が@1の肩外側から約45度上方へ偏向される。@2**の両腕、肩、腰へ逆向きの反力が戻り、支持脚が踏み直す。カメラは逸れた軌道をウィップパンで追う。Cut 3：ウィップパンの終端で**@1の肩越しへ入る。@2は返った反力を使い、左足を軸に腰を一度だけ反転して低い返し斬り。@1は左手を柄へ戻し、刀身中央同士を一点で受け、短いヒットストップの直後に接触面を滑らせて@2の刀を上外側へ弾く。そのまま@1が懐へ踏み込み、左下から右上へ@1固有色の上昇斬りを返す。カメラは接触点を中心に約60度回り込み、欄干と床反射が大きく移動する。@2は斜め後方へ押され、空中で半回転し、右足から着地して短く滑る。@1は止まらず前進する。@2だけが押し戻される**非対称な移動。着地の水しぶきが画面下部を覆う。Cut 4：水しぶきの奥で、@1を左手前に大きく、@2を右奥に置く斜め低空構図。二人を横並びにしない。@2は滑りの終端で右足を踏み直し、停止せず右上から中央へ**@2固有色の振り下ろし。@1も前進を止めず、左下から中央へ@1固有色の上昇斬り。二人の足元と背後から、それぞれの固有色の巨大な炎状オーラが噴き上がり、床の発光亀裂、細い電光、上昇流を伴う。二色は混ざらない。二本の刀が同じ接触点へ入る一瞬だけ形を読ませ、接触後は発光へ隠す。同じ接触点を発生源として、@1の直線軌道と@2の湾曲軌道が巨大なX字を形成する。狭い白熱中心だけを純白にし、その外側に二人の固有色を残す。大面積の高彩度色面を維持し、同じ衝突核から放射状の衝撃波、同心円圧力波、垂直の炎状オーラ、体積光、電光、火花を広げる。床水、蒸気、砂塵、破片、髪、衣装が外側へ吹き飛び、色付きエフェクトが画面の大部分を占める。@1の圧力で@2の防御姿勢が崩壊する。** カメラは接触点へ短く突進し、衝撃波で少し後方へ押し戻され、数度傾く。画面全体を白くしない。【重大NG】固定横の格闘ゲーム視点、左右対称の全身構図、二人を左右端へ離す仕切り直し、同時反転、鏡写しの同時ダッシュ、長い助走、長い刀の押し合い、無意味な連続回転、独立レーザー、第三の光線、二色融合、全画面白飛び、文字、字幕、ロゴ、透かし、UI、音響生成なし。【終端】@1のエネルギーが接触点を**@2側へ押し、@2側の水煙と砂塵が後方へ膨む。@2のシルエットが斜め後方へ崩れ始め、@1**は低い重心のまま前へ力を通し続ける。巨大な二色のX字光が最大まで拡大し、人物と刀身が光へ隠れた接触の瞬間、崩壊開始を捉えたそのフレームで即カットする。アクション継続。
+```
+
+<a id="cinematic-22"></a>
+### 22. 春晚紅金舞台上的《甄嬛 & 華妃脫口秀》
+
+作者 [@johnAGI168](https://x.com/johnAGI168) · 10 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=cinematic-22#cinematic-22)** · [原帖](https://x.com/johnAGI168/status/2020027994429911370)
+
+10 秒古今反差舞台小品鏡頭，華妃啃著酸黃瓜翻白眼聊宮鬥 KPI，一旁甄嬛戴著藍牙耳機滑平板，越肩切換對嘴同步。
+
+<a href="https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=cinematic-22#cinematic-22"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/cinematic-22.webp" width="560" alt="春晚紅金舞台上的《甄嬛 &amp; 華妃脫口秀》 – Seedance 2.0"></a>
+
+**提示詞:**
+
+```text
+10 秒中国春晚风格舞台表演：《甄嬛 & 华妃脱口秀》
+
+0–2 秒：
+中景双人镜头（Two-shot）。
+舞台整体为“客厅小品”布景，但外围被宏大的春晚红金色 LED 主屏环绕。
+甄嬛（左）与华妃（右）并排坐在现代脱口秀沙发上。
+ 关键历史准确性要求：二人均身着华丽、区分明确的清代满族宫廷旗装（旗装），立领设计，刺绣繁复考究；发式为真实还原的“大拉翅”或“点子头”，配流苏装饰。
+华妃神态随意，手持一根腌黄瓜（酸黄瓜）啃着，手指上戴着修长的金质护甲（指套）。
+2–4 秒：
+镜头切换为越肩镜头（OTS），视角对准华妃。
+华妃夸张地翻白眼（经典“白眼”表情）。
+她一边拿着腌黄瓜，一边用戴着长护甲的手指指点、比划，语气傲慢地开口（口型同步）：
+“本宫今年的 KPI 又是斗赢这群小妖精，皇上那老头子懂什么审美？”
+4–6 秒：
+快速切换至甄嬛的越肩镜头（OTS）。
+ 反差细节：甄嬛一只耳朵上佩戴着现代白色蓝牙耳机（与古代珠翠形成强烈对比），手中滑动着一台纤薄的平板电脑。
+她神情冷静、职业化地回应（口型同步）：
+“姐姐别气，这叫职场内卷。我都想辞职去带货‘舒痕胶’了。”
+6–8 秒：
+特写镜头落在两人之间的茶几上。
+一个印有“一丈红”字样的现代塑料珍珠奶茶杯，与一只传统瓷瓶并排摆放。
+镜头迅速甩回两人。
+8–10 秒：
+舞台全景。
+观众笑声效果（通过灯光变化 / 鼓掌灯呈现）。
+华妃摆出最终定格造型：翘腿、抬下巴、再次翻白眼。
+甄嬛则像新闻主播一样，对着镜头露出职业微笑。
+金色彩带从空中飘落。
+节庆红色氛围推至最高潮。
+风格与氛围：
+
+**画面：**高饱和度春晚红与鎏金色调
+**服装：**博物馆级清代宫廷服饰（丝绸、精细刺绣、厚重头饰）
+**核心反差：**清宫礼制的庄重感 × 现代职场人 / 脱口秀嘉宾的松弛吐槽姿态
+**镜头语言：**节奏利落，喜剧点明确，情景喜剧式剪辑
+**画幅比例：**16:9
+```
+
+<a id="cinematic-23"></a>
+### 23. 冷色調總裁辦公室拉扯與電梯哭泣分手戲
+
+作者 [@songguoxiansen](https://x.com/songguoxiansen) · 15 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=cinematic-23#cinematic-23)** · [原帖](https://x.com/songguoxiansen/status/2021918709573652649)
+
+15 秒現代都市虐戀短劇，西裝男主角在冷峻辦公室內猛然起身拽住白裙女主角手腕，近距對峙後女主角狠心甩手衝向電梯掩面泣不成聲。
+
+<a href="https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=cinematic-23#cinematic-23"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/cinematic-23.webp" width="560" alt="冷色調總裁辦公室拉扯與電梯哭泣分手戲 – Seedance 2.0"></a>
+
+**提示詞:**
+
+```text
+她转身就要走，男子猛然起身一把拽住她手腕，镜头跟拍两人拉扯，女孩被迫回头，两人距离极近呼吸可闻，女孩眼中闪过一丝留
+但很快被倔强取代；9-12秒：男子盯着女孩的眼睛声音低沉
+```
+
+<a id="cinematic-24"></a>
+### 24. 微縮美式奢華穀倉豪宅建造與泳池景觀定格
+
+作者 [@OliviaRose10un](https://x.com/OliviaRose10un) · 53 秒 · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=cinematic-24#cinematic-24)** · [原帖](https://x.com/OliviaRose10un/status/2125973480688721964)
+
+逼真展示微縮美式現代穀倉豪宅（Barndominium）從主體搭建、精緻庭院綠化到泳池注水成型的全流程，以電影感鏡頭完成最終震撼亮相。
+
+<a href="https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=cinematic-24#cinematic-24"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/cinematic-24.webp" width="320" alt="微縮美式奢華穀倉豪宅建造與泳池景觀定格 – Seedance 2.0"></a>
+
+**提示詞:**
+
+```text
+Discover an incredible miniature American luxury barndominium, featuring realistic construction, modern architecture, swimming pool, beautiful landscaping, and a stunning cinematic final reveal.
+```
+
+<a id="cinematic-25"></a>
+### 25. 夜店霓虹光束下的慢動作火焰舞者
+
+作者 [@AIwithMinal](https://x.com/AIwithMinal) · 10 秒 · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=cinematic-25#cinematic-25)** · [原帖](https://x.com/AIwithMinal/status/2125814785157853489)
+
+4K 電影級慢動作鏡頭，身處華麗夜店絢爛霓虹燈束中的女舞者高速旋轉燃燒火棍，劃出耀眼火環並伴隨飛舞火星與動感運鏡。
+
+<a href="https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=cinematic-25#cinematic-25"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/cinematic-25.webp" width="320" alt="夜店霓虹光束下的慢動作火焰舞者 – Seedance 2.0"></a>
+
+**提示詞:**
+
+```text
+A beautiful female fire performer in a luxury nightclub, spinning flaming batons and creating spectacular circles of fire. Sparks fly through the air as colorful neon lights illuminate the scene. Cinematic slow motion, realistic flames, dynamic camera movements, energetic nightclub music, ultra-realistic 4K quality.
+```
+
+<a id="cinematic-26"></a>
+### 26. 巨型鎧甲狒狒橫衝直撞火海村莊
+
+作者 [@MrDavids1](https://x.com/MrDavids1) · 15 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=cinematic-26#cinematic-26)** · [原帖](https://x.com/MrDavids1/status/2021686153913463257)
+
+極具破壞力的災難動作場面，披掛重甲的巨型狒狒衝入烈焰熊熊的馬賽村莊，狂風暴火與飛濺碎屑中戰士四散奔逃。
+
+<a href="https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=cinematic-26#cinematic-26"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/cinematic-26.webp" width="560" alt="巨型鎧甲狒狒橫衝直撞火海村莊 – Seedance 2.0"></a>
+
+**提示詞:**
+
+```text
+A colossal armored baboon charges through a burning Maasai village, it picks up and throws a maasai warrior into a burning hut, Maasai warriors are running away in fear amid a storm of fire and debris.
+```
+
+<a id="cinematic-27"></a>
+### 27. 現代都市夜幕天台揮舞金箍棒的孫悟空
+
+作者 [@chimiwaw](https://x.com/chimiwaw) · 15 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=cinematic-27#cinematic-27)** · [原帖](https://x.com/chimiwaw/status/2022091833632076051)
+
+4 秒史詩電影感慢推鏡頭，孫悟空立於璀璨霓虹城市高樓天台之上，戰袍隨夜風獵獵飛舞，手持金箍棒俯瞰萬家燈火。
+
+<a href="https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=cinematic-27#cinematic-27"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/cinematic-27.webp" width="560" alt="現代都市夜幕天台揮舞金箍棒的孫悟空 – Seedance 2.0"></a>
+
+**提示詞:**
+
+```text
+Sun Wukong stands on the roof of the city, brandishing his golden cudgel, his robe fluttering in the wind. The city lights illuminate the night, creating a cinematic and epic feel. The camera slowly zooms in on the image, 4 seconds.
+```
+
+<a id="cinematic-28"></a>
+### 28. 戰甲護目鏡點亮凝聚能量漩渦轟出毀滅光束
+
+作者 [@Nothingignore1](https://x.com/Nothingignore1) · 15 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=cinematic-28#cinematic-28)** · [原帖](https://x.com/Nothingignore1/status/2123000476274954635)
+
+高燃科幻特效鏡頭，戰士護目鏡驟然亮起耀眼光芒，掌心前聚攏旋轉的熾烈能量漩渦，瞬間釋放震撼光束徹底扭轉戰局。
+
+<a href="https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=cinematic-28#cinematic-28"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/cinematic-28.webp" width="560" alt="戰甲護目鏡點亮凝聚能量漩渦轟出毀滅光束 – Seedance 2.0"></a>
+
+**提示詞:**
+
+```text
+Power Strike 
+
+With his visor blazing to life and a vortex of radiant energy gathering in his outstretched hand, he unleashes a devastating beam that transforms desperation into absolute control.
+
+Created using Seedance 2.0
+```
+
+<a id="cinematic-29"></a>
+### 29. 陰冷灰房內詭異兔子懸空高速自轉
+
+作者 [@XiaoZhe1984](https://x.com/XiaoZhe1984) · 10 秒 · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=cinematic-29#cinematic-29)** · [原帖](https://x.com/XiaoZhe1984/status/2117995741616721964)
+
+10 秒直式荒誕實驗動畫，在低飽和暗灰空房間內，神情僵硬的無毛灰白兔子沙啞說出「Hello, my friend.」後驟然騰空瘋狂自轉，第一人稱鏡頭緊鎖跟隨。
+
+<a href="https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=cinematic-29#cinematic-29"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/cinematic-29.webp" width="320" alt="陰冷灰房內詭異兔子懸空高速自轉 – Seedance 2.0"></a>
+
+**提示詞:**
+
+```text
+The next second, the rabbit suddenly flies upward and enters an extremely fast, frantic, continuous midair spin, with its body rotating at high speed around its own vertical axis, forming a blurred spinning afterimage while still maintaining the grayish-white hairless rabbit outline. The camera maintains the first-person perspective throughout and follows quickly, always keeping the spinning rabbit locked at the center of the frame; the background room produces a strong sense of rotational motion and slight camera shake, with an absurd, tense, and hypnotically bizarre rhythm. While spinning at high speed, the rabbit continuously sings in a hoarse singing voice:
+```
+
+<a id="cinematic-30"></a>
+### 30. 紅辣椒鋪滿地板再澆鮮牛奶的奇葩裝修秀
+
+作者 [@Rajrana12476547](https://x.com/Rajrana12476547) · 24 秒 · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=cinematic-30#cinematic-30)** · [原帖](https://x.com/Rajrana12476547/status/2118974614428606537)
+
+腦洞大開的舒壓奇趣裝修畫面，大鬍子工人把堆積如山的紅辣椒推平鋪滿木地板，隨後倒入大量雪白鮮牛奶刮平定型，再由打磨工人拋光。
+
+<a href="https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=cinematic-30#cinematic-30"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/cinematic-30.webp" width="320" alt="紅辣椒鋪滿地板再澆鮮牛奶的奇葩裝修秀 – Seedance 2.0"></a>
+
+**提示詞:**
+
+```text
+In a bright empty room with white walls and a sunlit window, a bearded man in blue overalls rakes a huge pile of red chili peppers on an unfinished wood floor, spreading the peppers outward until they completely cover the floor. A woman in red overalls enters carrying a metal bucket and pours fresh white milk over the chilies, the liquid spreading across the room as she rakes it smooth so the peppers float evenly in the white layer. The scene transitions to a worker in a yellow high-visibility vest pushing a floor polishing machine across the now hardening surface, buffing it into a glossy white epoxy floor with red chili peppers visibly embedded beneath the shiny finish. Finally, two workers in navy uniforms carry in a wooden bed frame, set it down, place a white mattress on top, add pillows and a duvet, revealing a finished minimalist bedroom with a stunning translucent floor full of suspended red chilies. Bright natural daylight, smooth camera moves, satisfying ASMR renovation style, hyper realistic details, 4k vertical video.
+```
+
+<a id="cinematic-31"></a>
+### 31. 自然日光極簡米白焦糖色臥室推進鏡頭
+
+作者 [@Rajrana12476547](https://x.com/Rajrana12476547) · 20 秒 · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=cinematic-31#cinematic-31)** · [原帖](https://x.com/Rajrana12476547/status/2118022390194098208)
+
+柔和電影感緩推鏡頭，展示採光極佳的極簡白色臥室：米色直紋軟包大床配焦糖橘抱枕與搭毯，木質床頭櫃點亮陶瓷檯燈並飾以抽象掛畫。
+
+<a href="https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=cinematic-31#cinematic-31"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/cinematic-31.webp" width="320" alt="自然日光極簡米白焦糖色臥室推進鏡頭 – Seedance 2.0"></a>
+
+**提示詞:**
+
+```text
+A slow, smooth cinematic push-in shot of a bright minimalist bedroom with white walls and a large window on the right letting in soft natural daylight. The centerpiece is a beige upholstered bed with a channel-tufted headboard, dressed in crisp white bedding, two burnt-orange accent pillows, and a textured terracotta-orange throw runner across the foot. To the left stands a small wooden nightstand with a glowing ceramic table lamp and a tiny green plant. Above the bed hangs a framed abstract art print in warm beige and orange tones. In the corner near the window, a leafy olive tree in a white pot adds organic texture. The floor is the star: glossy polished terrazzo tiles covered in a dense pattern of orange and green clover-shaped motifs that reflect the light. Gentle camera movement, subtle soft shadows, warm serene atmosphere, photorealistic interior design showcase, 4K quality, no people.
 ```
 
 [← 回到 README](../README_zh-TW.md)

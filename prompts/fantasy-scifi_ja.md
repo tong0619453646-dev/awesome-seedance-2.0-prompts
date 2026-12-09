@@ -3,7 +3,7 @@
 <a href="https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-seedance-2.0-prompts"><img src="../assets/banner.jpg" alt="Awesome Seedance 2.0 プロンプト集" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-215_cases-111111)](../README_ja.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-277_cases-111111)](../README_ja.md#menu)
 [![Try Seedance 2.0 on APIKO](https://img.shields.io/badge/Try_Seedance_2.0-on_APIKO-4F46E5)](https://apiko.app/ja/models/seedance-2.0?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.0-prompts&utm_content=model_try)
 [![Seedance 2.0 API docs](https://img.shields.io/badge/Seedance_2.0-API_docs-111111)](https://apiko.app/ja/docs/api-manual/video-series/seedance/seedance-2.0?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.0-prompts&utm_content=docs)
 
@@ -17,7 +17,7 @@
 
 # 🐉 ファンタジー・SF · Awesome Seedance 2.0 プロンプト集
 
-[← README に戻る](../README_ja.md) · このページには 24 件掲載しています。プロンプトは翻訳せず原文のままです。
+[← README に戻る](../README_ja.md) · このページには 27 件掲載しています。プロンプトは翻訳せず原文のままです。
 
 > ドラゴン、メカ、怪物、魔法をスケール大きく描いた映像。
 
@@ -45,9 +45,12 @@
 - [蜘蛛の巣の森に君臨する蜘蛛の女王](#fantasy-scifi-22)
 - [峡谷を渡る乗り手と空飛ぶ生き物](#fantasy-scifi-23)
 - [太陽から歯車の島々へ落ちていく](#fantasy-scifi-24)
+- [廃墟の屋上で聖環クリスタルコアを握る白機甲天使](#fantasy-scifi-25)
+- [未来都市を爆走するクリーチャーの4カット劇的ドライブ](#fantasy-scifi-26)
+- [光る蝶と薔薇の滝が彩る魔法の王宮庭園](#fantasy-scifi-27)
 
 <a id="fantasy-scifi-01"></a>
-### 56. 洗濯物の下に隠れる女性と子ドラゴン
+### 91. 洗濯物の下に隠れる女性と子ドラゴン
 
 作成者 [@ayzalnooor24521](https://x.com/ayzalnooor24521) · 25 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=fantasy-scifi-01#fantasy-scifi-01)** · [元の投稿](https://x.com/ayzalnooor24521/status/2108503425277391053)
 
@@ -60,7 +63,7 @@ Create a 25-second cinematic, ultra-realistic fantasy video featuring a beautifu
 ```
 
 <a id="fantasy-scifi-02"></a>
-### 57. 海賊船を襲うクラーケン
+### 92. 海賊船を襲うクラーケン
 
 作成者 [@markgadala](https://x.com/markgadala) · 15 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=fantasy-scifi-02#fantasy-scifi-02)** · [元の投稿](https://x.com/markgadala/status/2021615497670737953)
 
@@ -74,7 +77,7 @@ cinematic movie scene
 ```
 
 <a id="fantasy-scifi-03"></a>
-### 58. 寺院で金色のエネルギーを呼ぶ踊り手
+### 93. 寺院で金色のエネルギーを呼ぶ踊り手
 
 作成者 [@Inshrah_ali_](https://x.com/Inshrah_ali_) · 15 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=fantasy-scifi-03#fantasy-scifi-03)** · [元の投稿](https://x.com/Inshrah_ali_/status/2082761095538790899)
 
@@ -87,7 +90,7 @@ Inside an enormous ancient temple with towering stone pillars, cracked marble fl
 ```
 
 <a id="fantasy-scifi-04"></a>
-### 59. 戦士と白竜が溶岩の球を砕く
+### 94. 戦士と白竜が溶岩の球を砕く
 
 作成者 [@Zyrellix](https://x.com/Zyrellix) · 30 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=fantasy-scifi-04#fantasy-scifi-04)** · [元の投稿](https://x.com/Zyrellix/status/2092121112746287527)
 
@@ -100,7 +103,7 @@ A cinematic dark fantasy epic video in 8K resolution. Extreme macro close-up of 
 ```
 
 <a id="fantasy-scifi-05"></a>
-### 60. 魔術師が嵐を凍らせ森の時間を巻き戻す
+### 95. 魔術師が嵐を凍らせ森の時間を巻き戻す
 
 作成者 [@minuitIA](https://x.com/minuitIA) · 21 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=fantasy-scifi-05#fantasy-scifi-05)** · [元の投稿](https://x.com/minuitIA/status/2092285935056568787)
 
@@ -134,7 +137,7 @@ no music, no subtitle
 ```
 
 <a id="fantasy-scifi-06"></a>
-### 61. 雷雨の浮遊島をまたぐ戦い
+### 96. 雷雨の浮遊島をまたぐ戦い
 
 作成者 [@Dheepanratnam](https://x.com/Dheepanratnam) · 15 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=fantasy-scifi-06#fantasy-scifi-06)** · [元の投稿](https://x.com/Dheepanratnam/status/2021689626092589532)
 
@@ -156,7 +159,7 @@ and clears the sky in a blinding flash. 720p 16:9 15 seconds
 ```
 
 <a id="fantasy-scifi-07"></a>
-### 62. 川でおもちゃのドラゴンが巨大化
+### 97. 川でおもちゃのドラゴンが巨大化
 
 作成者 [@RuzainaMeer](https://x.com/RuzainaMeer) · 15 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=fantasy-scifi-07#fantasy-scifi-07)** · [元の投稿](https://x.com/RuzainaMeer/status/2092195435385630983)
 
@@ -169,7 +172,7 @@ https://github.com/user-attachments/assets/ac56f7e2-e9bd-4114-ae6b-5d110111e5ea
 ```
 
 <a id="fantasy-scifi-08"></a>
-### 63. 落下したピンク髪の少女が金色の瞳で目覚める
+### 98. 落下したピンク髪の少女が金色の瞳で目覚める
 
 作成者 [@Aiwithmaha](https://x.com/Aiwithmaha) · 53 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=fantasy-scifi-08#fantasy-scifi-08)** · [元の投稿](https://x.com/Aiwithmaha/status/2102572922674225517)
 
@@ -182,7 +185,7 @@ Created a dramatic top-down shot of a pink-haired anime-style girl falling throu
 ```
 
 <a id="fantasy-scifi-09"></a>
-### 64. 嵐の空で戦う戦士とドラゴン
+### 99. 嵐の空で戦う戦士とドラゴン
 
 作成者 [@Aiwithmaha](https://x.com/Aiwithmaha) · 15 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=fantasy-scifi-09#fantasy-scifi-09)** · [元の投稿](https://x.com/Aiwithmaha/status/2100417339716141116)
 
@@ -197,7 +200,7 @@ Create a 15-second cinematic fantasy battle video matching the reference: 0–1s
 ```
 
 <a id="fantasy-scifi-10"></a>
-### 65. 夕日の遺跡でぶつかる水と炎の戦士
+### 100. 夕日の遺跡でぶつかる水と炎の戦士
 
 作成者 [@Aiwithmaha](https://x.com/Aiwithmaha) · 15 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=fantasy-scifi-10#fantasy-scifi-10)** · [元の投稿](https://x.com/Aiwithmaha/status/2104754431434887271)
 
@@ -210,7 +213,7 @@ Created a 15-second cinematic fantasy battle scene in a ruined ancient city at s
 ```
 
 <a id="fantasy-scifi-11"></a>
-### 66. 地震の街で飛んでくる瓦礫を食い止める
+### 101. 地震の街で飛んでくる瓦礫を食い止める
 
 作成者 [@AIwithMinal](https://x.com/AIwithMinal) · 20 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=fantasy-scifi-11#fantasy-scifi-11)** · [元の投稿](https://x.com/AIwithMinal/status/2094297733175902349)
 
@@ -223,7 +226,7 @@ Ultra-realistic cinematic disaster scene in a modern city, a brave young woman i
 ```
 
 <a id="fantasy-scifi-12"></a>
-### 67. 宇宙船のコックピットから FPV 飛行
+### 102. 宇宙船のコックピットから FPV 飛行
 
 作成者 [@LudovicCreator](https://x.com/LudovicCreator) · 15 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=fantasy-scifi-12#fantasy-scifi-12)** · [元の投稿](https://x.com/LudovicCreator/status/2080593896451473497)
 
@@ -236,7 +239,7 @@ Immersive first-person spaceship cockpit perspective, no visible pilot, no HUD, 
 ```
 
 <a id="fantasy-scifi-13"></a>
-### 68. 路上の少女がメカに変身して悪魔と戦う
+### 103. 路上の少女がメカに変身して悪魔と戦う
 
 作成者 [@AvelyrahnAI](https://x.com/AvelyrahnAI) · 30 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=fantasy-scifi-13#fantasy-scifi-13)** · [元の投稿](https://x.com/AvelyrahnAI/status/2090083594622435553)
 
@@ -257,7 +260,7 @@ Aesthetics: High-end blockbuster movie style, photorealistic textures, dramatic 
 ```
 
 <a id="fantasy-scifi-14"></a>
-### 69. フェニックスの騎士の変身
+### 104. フェニックスの騎士の変身
 
 作成者 [@LudovicCreator](https://x.com/LudovicCreator) · 15 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=fantasy-scifi-14#fantasy-scifi-14)** · [元の投稿](https://x.com/LudovicCreator/status/2081092171428401560)
 
@@ -272,7 +275,7 @@ Made  in @LumaLabsAI #LumaCPP
 ```
 
 <a id="fantasy-scifi-15"></a>
-### 70. 凍った谷で目覚める氷の巨人
+### 105. 凍った谷で目覚める氷の巨人
 
 作成者 [@abxxai](https://x.com/abxxai) · 15 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=fantasy-scifi-15#fantasy-scifi-15)** · [元の投稿](https://x.com/abxxai/status/2081023473305162165)
 
@@ -355,7 +358,7 @@ One shared valley, one @titan, same @wardens and @warhorn across all five cuts, 
 ```
 
 <a id="fantasy-scifi-16"></a>
-### 71. ビルほどの怪物から逃げる
+### 106. ビルほどの怪物から逃げる
 
 作成者 [@dipperdao](https://x.com/dipperdao) · 15 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=fantasy-scifi-16#fantasy-scifi-16)** · [元の投稿](https://x.com/dipperdao/status/2021689147485040917)
 
@@ -369,7 +372,7 @@ is coming close, using Arcane style.
 ```
 
 <a id="fantasy-scifi-17"></a>
-### 72. 砕けた氷から現れるワルキューレ
+### 107. 砕けた氷から現れるワルキューレ
 
 作成者 [@IqrasaifiAI](https://x.com/IqrasaifiAI) · 15 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=fantasy-scifi-17#fantasy-scifi-17)** · [元の投稿](https://x.com/IqrasaifiAI/status/2113351475015610871)
 
@@ -386,7 +389,7 @@ Timeline:
 ```
 
 <a id="fantasy-scifi-18"></a>
-### 73. 夜のネオン街を飛ぶ魔女
+### 108. 夜のネオン街を飛ぶ魔女
 
 作成者 [@AIwithMinal](https://x.com/AIwithMinal) · 14 秒 · 4:3 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=fantasy-scifi-18#fantasy-scifi-18)** · [元の投稿](https://x.com/AIwithMinal/status/2117120914139619479)
 
@@ -399,7 +402,7 @@ Create an ultra-realistic cinematic fantasy video featuring a mysterious young w
 ```
 
 <a id="fantasy-scifi-19"></a>
-### 74. 漁船のそばに現れる海の怪物
+### 109. 漁船のそばに現れる海の怪物
 
 作成者 [@creativesinner2](https://x.com/creativesinner2) · 15 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=fantasy-scifi-19#fantasy-scifi-19)** · [元の投稿](https://x.com/creativesinner2/status/2021644275201507502)
 
@@ -413,7 +416,7 @@ bites the boat with its' teeth and drags it into the ocean"
 ```
 
 <a id="fantasy-scifi-20"></a>
-### 75. ドラゴンとフェニックスを呼ぶ2人の戦士
+### 110. ドラゴンとフェニックスを呼ぶ2人の戦士
 
 作成者 [@zaviaanroy](https://x.com/zaviaanroy) · 14 秒 · 9:16 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=fantasy-scifi-20#fantasy-scifi-20)** · [元の投稿](https://x.com/zaviaanroy/status/2117760569201848392)
 
@@ -440,7 +443,7 @@ No cartoon style, no blurry faces, no distorted bodies, no extra limbs, no water
 ```
 
 <a id="fantasy-scifi-21"></a>
-### 76. 瞳が光り、空へ飛び立つ女性
+### 111. 瞳が光り、空へ飛び立つ女性
 
 作成者 [@CoffeeVectors](https://x.com/CoffeeVectors) · 15 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=fantasy-scifi-21#fantasy-scifi-21)** · [元の投稿](https://x.com/CoffeeVectors/status/2021463701421699374)
 
@@ -455,7 +458,7 @@ rapidly zooms out as she launches powerfully upward into the air, her body
 ```
 
 <a id="fantasy-scifi-22"></a>
-### 77. 蜘蛛の巣の森に君臨する蜘蛛の女王
+### 112. 蜘蛛の巣の森に君臨する蜘蛛の女王
 
 作成者 [@ScaleCheck](https://x.com/ScaleCheck) · 9 秒 · 9:16 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=fantasy-scifi-22#fantasy-scifi-22)** · [元の投稿](https://x.com/ScaleCheck/status/2119220329570762887)
 
@@ -468,7 +471,7 @@ Cinematic horror, tense and suspenseful. Dark forest at night, thick spider webs
 ```
 
 <a id="fantasy-scifi-23"></a>
-### 78. 峡谷を渡る乗り手と空飛ぶ生き物
+### 113. 峡谷を渡る乗り手と空飛ぶ生き物
 
 作成者 [@MxCaptures](https://x.com/MxCaptures) · 15 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=fantasy-scifi-23#fantasy-scifi-23)** · [元の投稿](https://x.com/MxCaptures/status/2114387454757134521)
 
@@ -481,7 +484,7 @@ Sera Nyx again, and this time her creature flies. A canyon, a swing on a cable o
 ```
 
 <a id="fantasy-scifi-24"></a>
-### 79. 太陽から歯車の島々へ落ちていく
+### 114. 太陽から歯車の島々へ落ちていく
 
 作成者 [@MxCaptures](https://x.com/MxCaptures) · 15 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=fantasy-scifi-24#fantasy-scifi-24)** · [元の投稿](https://x.com/MxCaptures/status/2113525990592848305)
 
@@ -491,6 +494,66 @@ https://github.com/user-attachments/assets/0c51f5de-7b32-4d15-acae-1b1f86a9f11f
 
 ```text
 Falling from the sun toward floating islands of gears, a cyan trail behind her, then one blue eye filling the frame.
+```
+
+<a id="fantasy-scifi-25"></a>
+### 115. 廃墟の屋上で聖環クリスタルコアを握る白機甲天使
+
+作成者 [@NoshiiAILab](https://x.com/NoshiiAILab) · 15 秒 · 9:16 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=fantasy-scifi-25#fantasy-scifi-25)** · [元の投稿](https://x.com/NoshiiAILab/status/2119095636331024796)
+
+流星が走る戦火の屋上で、口元に血を滲ませた人物が青白く輝くクリスタルコアを掲げ、聖なる羽根が集うIMAX 35mm調の宗教的SF映像です。
+
+<a href="https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=fantasy-scifi-25#fantasy-scifi-25"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/fantasy-scifi-25.webp" width="320" alt="廃墟の屋上で聖環クリスタルコアを握る白機甲天使 – Seedance 2.0"></a>
+
+**プロンプト:**
+
+```text
+Seedance 2.0
+
+• Core Theme:
+ Realistic sci-fi choreography, falling into ruins, sacred feathers gathering, white-mecha angel, religious cinematic tone 
+
+• Character Setup:
+ Uses a reference face/hairstyle, showing a tired expression with slightly bleeding lips and restrained pain.
+
+• Key Prop: 
+Right hand holds a glowing "Sacred Ring Crystal Core" emitting high-frequency blue-white light.
+
+• Location & Environment:
+ Post-apocalyptic city rooftop, cloudy day, ongoing war, meteors streaking across a grey-blue sky with fire and thick smoke.
+
+• Visual Style: 
+IMAX-style cinematography (35mm lens, f/4 aperture), film grain, soft focus, and CG organic/alien fusion aesthetics.
+```
+
+<a id="fantasy-scifi-26"></a>
+### 116. 未来都市を爆走するクリーチャーの4カット劇的ドライブ
+
+作成者 [@Dheepanratnam](https://x.com/Dheepanratnam) · 15 秒 · 21:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=fantasy-scifi-26#fantasy-scifi-26)** · [元の投稿](https://x.com/Dheepanratnam/status/2021943401198104904)
+
+未知のクリーチャーが近未来都市を猛スピードで駆け抜ける姿を、4つの劇的なカメラアングル切り替えで捉えたSFカーアクションです。
+
+<a href="https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=fantasy-scifi-26#fantasy-scifi-26"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/fantasy-scifi-26.webp" width="560" alt="未来都市を爆走するクリーチャーの4カット劇的ドライブ – Seedance 2.0"></a>
+
+**プロンプト:**
+
+```text
+a Creature is driving extremely fast through the futuristic city, 4 scene cut changes from dramatic angles
+```
+
+<a id="fantasy-scifi-27"></a>
+### 117. 光る蝶と薔薇の滝が彩る魔法の王宮庭園
+
+作成者 [@OliviaRose10un](https://x.com/OliviaRose10un) · 24 秒 · 9:16 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=fantasy-scifi-27#fantasy-scifi-27)** · [元の投稿](https://x.com/OliviaRose10un/status/2125559698011373647)
+
+荘厳な宮殿を背景に、光り輝く蝶やピンクの薔薇、きらめく滝に包まれた幻想的な庭園をプリンセスが散策するファンタジー映像です。
+
+<a href="https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=fantasy-scifi-27#fantasy-scifi-27"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/fantasy-scifi-27.webp" width="320" alt="光る蝶と薔薇の滝が彩る魔法の王宮庭園 – Seedance 2.0"></a>
+
+**プロンプト:**
+
+```text
+A beautiful princess explores a magical royal garden, surrounded by glowing butterflies, pink roses, sparkling waterfalls, and a magnificent palace, creating a breathtaking fantasy cinematic experience.
 ```
 
 [← README に戻る](../README_ja.md)

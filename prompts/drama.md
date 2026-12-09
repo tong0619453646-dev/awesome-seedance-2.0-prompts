@@ -3,7 +3,7 @@
 <a href="https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-seedance-2.0-prompts"><img src="../assets/banner.jpg" alt="Awesome Seedance 2.0 Prompts" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-215_cases-111111)](../README.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-277_cases-111111)](../README.md#menu)
 [![Try Seedance 2.0 on APIKO](https://img.shields.io/badge/Try_Seedance_2.0-on_APIKO-4F46E5)](https://apiko.app/models/seedance-2.0?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.0-prompts&utm_content=model_try)
 [![Seedance 2.0 API docs](https://img.shields.io/badge/Seedance_2.0-API_docs-111111)](https://apiko.app/docs/api-manual/video-series/seedance/seedance-2.0?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.0-prompts&utm_content=docs)
 
@@ -17,7 +17,7 @@
 
 # 🎭 Drama and romance · Awesome Seedance 2.0 Prompts
 
-[← Back to the README](../README.md) · 8 cases on this page. The prompts are not translated.
+[← Back to the README](../README.md) · 10 cases on this page. The prompts are not translated.
 
 > Short scenes about people: goodbyes, first glances, a long day at work.
 
@@ -29,9 +29,11 @@
 - [A long day for a Korean office worker](#drama-06)
 - [A first glance in a seaside town](#drama-07)
 - [Chalk stick figures go from flower gift to karate fight](#drama-08)
+- [Rainy Street Breakup & Ring Reveal Mini-Drama](#drama-09)
+- [Giant Golden Eagle Emerging From Storm Clouds](#drama-10)
 
 <a id="drama-01"></a>
-### 48. Three friends pretend to be DJs at a night party
+### 81. Three friends pretend to be DJs at a night party
 
 by [@AIwithJessica](https://x.com/AIwithJessica) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=drama-01#drama-01)** · [Original post](https://x.com/AIwithJessica/status/2088855031864832096)
 
@@ -58,7 +60,7 @@ https://thankyouai.com/i/70WOYR
 ```
 
 <a id="drama-02"></a>
-### 49. Two women in black and white pass in a dim hallway
+### 82. Two women in black and white pass in a dim hallway
 
 by [@Aiwithmaha](https://x.com/Aiwithmaha) · 28s · 21:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=drama-02#drama-02)** · [Original post](https://x.com/Aiwithmaha/status/2112012480860000276)
 
@@ -71,7 +73,7 @@ Create a 28-second ultra-realistic cinematic Korean drama featuring two beautifu
 ```
 
 <a id="drama-03"></a>
-### 50. A runaway bride escapes in a red vintage car
+### 83. A runaway bride escapes in a red vintage car
 
 by [@Caden_Flux](https://x.com/Caden_Flux) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=drama-03#drama-03)** · [Original post](https://x.com/Caden_Flux/status/2105228156085137501)
 
@@ -105,7 +107,7 @@ Important: No slow motion, no sad mood, no dramatic romance, no dialogue, no tex
 ```
 
 <a id="drama-04"></a>
-### 51. A goodbye under rainy streetlights
+### 84. A goodbye under rainy streetlights
 
 by [@Weeleey6](https://x.com/Weeleey6) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=drama-04#drama-04)** · [Original post](https://x.com/Weeleey6/status/2095902275898126648)
 
@@ -135,7 +137,7 @@ RULES: References are appearance only, do not recreate. Keep both characters con
 ```
 
 <a id="drama-05"></a>
-### 52. An injured dancer alone in a studio corner
+### 85. An injured dancer alone in a studio corner
 
 by [@Lianaalane](https://x.com/Lianaalane) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=drama-05#drama-05)** · [Original post](https://x.com/Lianaalane/status/2109876446089134244)
 
@@ -148,7 +150,7 @@ Create a 30-second, ultra-realistic cinematic video featuring a beautiful young 
 ```
 
 <a id="drama-06"></a>
-### 53. A long day for a Korean office worker
+### 86. A long day for a Korean office worker
 
 by [@Aiwithmaha](https://x.com/Aiwithmaha) · 24s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=drama-06#drama-06)** · [Original post](https://x.com/Aiwithmaha/status/2110206983999726004)
 
@@ -161,7 +163,7 @@ Create a 24-second ultra-realistic cinematic video of a young Korean office woma
 ```
 
 <a id="drama-07"></a>
-### 54. A first glance in a seaside town
+### 87. A first glance in a seaside town
 
 by [@aiwithaayat](https://x.com/aiwithaayat) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=drama-07#drama-07)** · [Original post](https://x.com/aiwithaayat/status/2102607673501892691)
 
@@ -180,7 +182,7 @@ A beautiful Korean girl with long, straight black hair walks through a peaceful 
 ```
 
 <a id="drama-08"></a>
-### 55. Chalk stick figures go from flower gift to karate fight
+### 88. Chalk stick figures go from flower gift to karate fight
 
 by [@mrdejie](https://x.com/mrdejie) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=drama-08#drama-08)** · [Original post](https://x.com/mrdejie/status/2079463899305476233)
 
@@ -190,6 +192,36 @@ by [@mrdejie](https://x.com/mrdejie) · 15s · 16:9 · **[▶ Run on APIKO](http
 
 ```text
 15-second 2D animated video. Camera is completely steady and static the entire time. On the large green chalkboard in a elementary classroom, two simple white chalk stick figures are drawn facing each other (male on the left, female on the right with a ponytail). Sequence: 0–5 seconds: The male stick figure (left) reaches behind his back and pulls out a white chalk-drawn flower. He gently offers the flower to the female stick figure. Small white chalk hearts appear around them. The female stick figure becomes shy and kilig, covering her face slightly with one hand while little hearts float up. All hearts and effects stay strictly inside the green chalkboard. 5–7 seconds: Sudden pause. Both stick figures freeze for a moment. 7–15 seconds: They suddenly drop into intense karate fighting stances. The two stick figures start a very intense chalk-drawn karate fight — fast punches, high kicks, spins, and dramatic poses. White chalk motion lines, impact stars, and dust effects appear with every hit. All motion lines, stars, dust, and graphic effects remain completely inside the green chalkboard and never go outside the board edges. Everything stays as white chalk drawings on the green board. The classroom background, desks, chairs, and posters remain completely still and unchanged. No camera movement. Clean 2D animation style, simple chalk line art, white chalk only, highly detailed motion, 15 seconds. Negative prompt: 3D, realistic people, moving camera, colored chalk, effects going outside the board, changing background, blurry, low quality
+```
+
+<a id="drama-09"></a>
+### 89. Rainy Street Breakup & Ring Reveal Mini-Drama
+
+by [@johnAGI168](https://x.com/johnAGI168) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=drama-09#drama-09)** · [Original post](https://x.com/johnAGI168/status/2020687040853975223)
+
+A 15-second rapid-cut Chinese mini-drama where a trench-coated CEO chases his tearful white-dressed love into pouring rain and pulls out a ring to trigger an emotional embrace.
+
+<a href="https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=drama-09#drama-09"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/drama-09.webp" width="560" alt="Rainy Street Breakup &amp; Ring Reveal Mini-Drama – Seedance 2.0"></a>
+
+**Prompt:**
+
+```text
+【风格】国产热门短剧风（Mini-Drama Style），极致快剪节奏，高颜值滤镜，情绪爆发，雨夜唯美虐心。 【时长】15秒 【角色】深情霸总男主（黑风衣，湿发，眼眶通红）VS 倔强破碎感女主（白裙，满脸泪痕）。 [00:00-00:05] 镜头1：冲突快切组合（Rapid Cuts）。 暴雨街头。女主决绝转身要走（背影）。男主冲上来一把拉住她的手腕（特写）。女主猛然回头，眼神是爱恨交织的痛苦。 【对白口型指导】女主哭喊：“放手！我们结束了！” [00:05-00:10] 镜头2：真相爆发（Intense Close-ups）。 男主死不放手，雨水在两人脸上横流。男主急切地从怀里掏出一枚戒指（或一份报告），举到她眼前，手指颤抖。 【对白口型指导】男主嘶吼：“你看清楚！我从来没有骗过你！” [00:10-00:15] 镜头3：情感决堤（Climax）。 女主看清手中之物的瞬间，瞳孔地震（极近特写），捂住嘴巴，防线崩溃。下一秒，男主猛地将她拉入怀中死死抱住，仿佛要揉进骨子里。镜头快速旋转环绕拍摄相拥的两人。 【对白口型指导】女主埋头痛哭（无声/呜咽）。
+```
+
+<a id="drama-10"></a>
+### 90. Giant Golden Eagle Emerging From Storm Clouds
+
+by [@draavenai](https://x.com/draavenai) · 15s · 21:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=drama-10#drama-10)** · [Original post](https://x.com/draavenai/status/2125228862774669606)
+
+An aerial tracking shot following a colossal golden eagle with detailed plumage as it bursts through dark storm clouds into warm golden sunlight.
+
+<a href="https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=drama-10#drama-10"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/drama-10.webp" width="560" alt="Giant Golden Eagle Emerging From Storm Clouds – Seedance 2.0"></a>
+
+**Prompt:**
+
+```text
+A breathtaking cinematic fantasy scene featuring a gigantic majestic golden eagle flying through a mysterious sky filled with massive dark storm clouds. The eagle has enormous powerful wings, beautifully detailed golden-brown feathers, sharp eyes, and an impressive wingspan. As it emerges from the dark clouds, warm golden sunlight illuminates its feathers. The camera follows the eagle from behind as it spreads its wings and glides gracefully above a vast green landscape. Lightning flashes in the distant clouds, creating a dramatic atmosphere. Spectacular aerial shots, realistic feather movements, volumetric clouds, cinematic lighting, smooth camera tracking, photorealistic CGI, epic fantasy atmosphere, 4K movie quality.
 ```
 
 [← Back to the README](../README.md)

@@ -3,7 +3,7 @@
 <a href="https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-seedance-2.0-prompts"><img src="../assets/banner.jpg" alt="Awesome Seedance 2.0 プロンプト集" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-215_cases-111111)](../README_ja.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-277_cases-111111)](../README_ja.md#menu)
 [![Try Seedance 2.0 on APIKO](https://img.shields.io/badge/Try_Seedance_2.0-on_APIKO-4F46E5)](https://apiko.app/ja/models/seedance-2.0?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.0-prompts&utm_content=model_try)
 [![Seedance 2.0 API docs](https://img.shields.io/badge/Seedance_2.0-API_docs-111111)](https://apiko.app/ja/docs/api-manual/video-series/seedance/seedance-2.0?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.0-prompts&utm_content=docs)
 
@@ -17,7 +17,7 @@
 
 # ⏳ DIY・タイムラプス · Awesome Seedance 2.0 プロンプト集
 
-[← README に戻る](../README_ja.md) · このページには 23 件掲載しています。プロンプトは翻訳せず原文のままです。
+[← README に戻る](../README_ja.md) · このページには 26 件掲載しています。プロンプトは翻訳せず原文のままです。
 
 > エポキシ床、リノベーション、手作りの品、料理を最初から最後まで見せる映像。
 
@@ -44,9 +44,12 @@
 - [9コマ絵コンテに沿って作る韓国BBQ調理シーケンス](#craft-timelapse-21)
 - [ちいさなウサギ助手と作る1人称アニメ・オムレツ](#craft-timelapse-22)
 - [屋上パルクールからネオン街のバイクチェイスへ](#craft-timelapse-23)
+- [黒壁モダン部屋のターコイズ・ビー玉エポキシ床タイムラプス](#craft-timelapse-24)
+- [テラコッタ六角タイルのハニカム舗装エポキシ・タイムラプス](#craft-timelapse-25)
+- [ローズクォーツ小石の寝室エポキシ床施工（縦型9:16）](#craft-timelapse-26)
 
 <a id="craft-timelapse-01"></a>
-### 193. 朝の仕込みから夕食のピークまでのピザ店
+### 252. 朝の仕込みから夕食のピークまでのピザ店
 
 作成者 [@heyfatema](https://x.com/heyfatema) · 15 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=craft-timelapse-01#craft-timelapse-01)** · [元の投稿](https://x.com/heyfatema/status/2093288705448685975)
 
@@ -69,7 +72,7 @@ A warm, energetic 15-second ultra-realistic food commercial opens wide on a sunl
 ```
 
 <a id="craft-timelapse-02"></a>
-### 194. モダンなカフェのコーヒーのひととき
+### 253. モダンなカフェのコーヒーのひととき
 
 作成者 [@Lianaalane](https://x.com/Lianaalane) · 27 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=craft-timelapse-02#craft-timelapse-02)** · [元の投稿](https://x.com/Lianaalane/status/2102330407404572896)
 
@@ -82,7 +85,7 @@ Created this cozy cinematic coffee video, featuring the beautiful atmosphere of 
 ```
 
 <a id="craft-timelapse-03"></a>
-### 195. 固定カメラ1カットで空き部屋をリノベーション
+### 254. 固定カメラ1カットで空き部屋をリノベーション
 
 作成者 [@Naiknelofar788](https://x.com/Naiknelofar788) · 15 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=craft-timelapse-03#craft-timelapse-03)** · [元の投稿](https://x.com/Naiknelofar788/status/2081371164728041980)
 
@@ -118,7 +121,7 @@ People, workers, text, logos, watermarks, camera movement, zoom, panning, rotati
 ```
 
 <a id="craft-timelapse-04"></a>
-### 196. 間取り図から完成した家まで
+### 255. 間取り図から完成した家まで
 
 作成者 [@craftian_keskin](https://x.com/craftian_keskin) · 13 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=craft-timelapse-04#craft-timelapse-04)** · [元の投稿](https://x.com/craftian_keskin/status/2075669026508853393)
 
@@ -149,7 +152,7 @@ Audio: Soft relaxing jazz with brushed drums, upright bass, warm piano, and mell
 ```
 
 <a id="craft-timelapse-05"></a>
-### 197. 赤いフラクタル模様のエポキシ床
+### 256. 赤いフラクタル模様のエポキシ床
 
 作成者 [@Rajrana12476547](https://x.com/Rajrana12476547) · 30 秒 · 9:16 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=craft-timelapse-05#craft-timelapse-05)** · [元の投稿](https://x.com/Rajrana12476547/status/2115506584159969679)
 
@@ -162,7 +165,7 @@ Static camera framed through a doorway looking into an empty bedroom with white 
 ```
 
 <a id="craft-timelapse-06"></a>
-### 198. テラゾーの洗面ボウルを手作業で成形
+### 257. テラゾーの洗面ボウルを手作業で成形
 
 作成者 [@Rajrana12476547](https://x.com/Rajrana12476547) · 37 秒 · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=craft-timelapse-06#craft-timelapse-06)** · [元の投稿](https://x.com/Rajrana12476547/status/2116908365364256821)
 
@@ -175,7 +178,7 @@ A realistic DIY craft video filmed on a covered patio with a concrete wall and w
 ```
 
 <a id="craft-timelapse-07"></a>
-### 199. ヒマワリ柄のエポキシ床
+### 258. ヒマワリ柄のエポキシ床
 
 作成者 [@Ruslanchain](https://x.com/Ruslanchain) · 24 秒 · 9:16 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=craft-timelapse-07#craft-timelapse-07)** · [元の投稿](https://x.com/Ruslanchain/status/2116426434025504817)
 
@@ -188,7 +191,7 @@ Vertical video in a bright empty room with white walls, a large window and a raw
 ```
 
 <a id="craft-timelapse-08"></a>
-### 200. 青と金の漆喰壁をコテ塗り
+### 259. 青と金の漆喰壁をコテ塗り
 
 作成者 [@Rajrana12476547](https://x.com/Rajrana12476547) · 12 秒 · 9:16 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=craft-timelapse-08#craft-timelapse-08)** · [元の投稿](https://x.com/Rajrana12476547/status/2118803488159518901)
 
@@ -201,7 +204,7 @@ Vertical smartphone-style video, close-up shot: a hand grips a wide stainless st
 ```
 
 <a id="craft-timelapse-09"></a>
-### 201. 液体クロームでドアを塗装
+### 260. 液体クロームでドアを塗装
 
 作成者 [@Rajrana12476547](https://x.com/Rajrana12476547) · 12 秒 · 9:16 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=craft-timelapse-09#craft-timelapse-09)** · [元の投稿](https://x.com/Rajrana12476547/status/2116533263543984512)
 
@@ -214,7 +217,7 @@ Vertical photorealistic video in a bright modern home interior. A man in a fitte
 ```
 
 <a id="craft-timelapse-10"></a>
-### 202. レコード柄のエポキシ床
+### 261. レコード柄のエポキシ床
 
 作成者 [@Ruslanchain](https://x.com/Ruslanchain) · 24 秒 · 9:16 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=craft-timelapse-10#craft-timelapse-10)** · [元の投稿](https://x.com/Ruslanchain/status/2116161380516601859)
 
@@ -227,7 +230,7 @@ Vertical video, static wide shot of an empty white room with a large window show
 ```
 
 <a id="craft-timelapse-11"></a>
-### 203. 古タイヤがインフィニティミラーのテーブルに
+### 262. 古タイヤがインフィニティミラーのテーブルに
 
 作成者 [@Ruslanchain](https://x.com/Ruslanchain) · 24 秒 · 9:16 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=craft-timelapse-11#craft-timelapse-11)** · [元の投稿](https://x.com/Ruslanchain/status/2118023608815571361)
 
@@ -240,7 +243,7 @@ Vertical DIY video, photorealistic style. A man in a black baseball cap, gray t-
 ```
 
 <a id="craft-timelapse-12"></a>
-### 204. ハート柄のエポキシ床
+### 263. ハート柄のエポキシ床
 
 作成者 [@Ruslanchain](https://x.com/Ruslanchain) · 24 秒 · 9:16 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=craft-timelapse-12#craft-timelapse-12)** · [元の投稿](https://x.com/Ruslanchain/status/2118975574861336982)
 
@@ -253,7 +256,7 @@ A satisfying DIY renovation video inside a bright empty room with white walls an
 ```
 
 <a id="craft-timelapse-13"></a>
-### 205. バラの花びら柄のエポキシ床
+### 264. バラの花びら柄のエポキシ床
 
 作成者 [@Ruslanchain](https://x.com/Ruslanchain) · 24 秒 · 9:16 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=craft-timelapse-13#craft-timelapse-13)** · [元の投稿](https://x.com/Ruslanchain/status/2119093181585179086)
 
@@ -266,7 +269,7 @@ A fast-motion timelapse inside an empty modern room with white walls, polished c
 ```
 
 <a id="craft-timelapse-14"></a>
-### 206. 手元だけで見せる10秒サワードウ製パンタイムラプス
+### 265. 手元だけで見せる10秒サワードウ製パンタイムラプス
 
 作成者 [@Caden_Flux](https://x.com/Caden_Flux) · 10 秒 · 3:4 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=craft-timelapse-14#craft-timelapse-14)** · [元の投稿](https://x.com/Caden_Flux/status/2070862852735594771)
 
@@ -303,7 +306,7 @@ soft window light from left, 9:16 widescreen.
 ```
 
 <a id="craft-timelapse-15"></a>
-### 207. 手描き2Dアニメ調の4人組K-POPダンスMV
+### 266. 手描き2Dアニメ調の4人組K-POPダンスMV
 
 作成者 [@aimikoda](https://x.com/aimikoda) · 15 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=craft-timelapse-15#craft-timelapse-15)** · [元の投稿](https://x.com/aimikoda/status/2079968108303818827)
 
@@ -342,7 +345,7 @@ P12: Front 3/4 WS, pull: exactly the same four turn clockwise and dance screen r
 ```
 
 <a id="craft-timelapse-16"></a>
-### 208. 窓から糸で飛び出しニューヨークを滑空するシーン
+### 267. 窓から糸で飛び出しニューヨークを滑空するシーン
 
 作成者 [@MayaAiCreator](https://x.com/MayaAiCreator) · 10 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=craft-timelapse-16#craft-timelapse-16)** · [元の投稿](https://x.com/MayaAiCreator/status/2089326041105915906)
 
@@ -357,7 +360,7 @@ She lands on a rooftop, stands with arms outstretched in triumph, hair blowing, 
 ```
 
 <a id="craft-timelapse-17"></a>
-### 209. パーツが組み上がるクレイアニメのミニチュアカフェ
+### 268. パーツが組み上がるクレイアニメのミニチュアカフェ
 
 作成者 [@MayaAiCreator](https://x.com/MayaAiCreator) · 10 秒 · 9:16 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=craft-timelapse-17#craft-timelapse-17)** · [元の投稿](https://x.com/MayaAiCreator/status/2091397686104588650)
 
@@ -381,7 +384,7 @@ Smooth isometric and eye-level camera transitions, macro lens perspective, warm 
 ```
 
 <a id="craft-timelapse-18"></a>
-### 210. ベンに柵のペンキ塗りを代わらせるトム・ソーヤー
+### 269. ベンに柵のペンキ塗りを代わらせるトム・ソーヤー
 
 作成者 [@airina_xyz](https://x.com/airina_xyz) · 15 秒 · 9:16 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=craft-timelapse-18#craft-timelapse-18)** · [元の投稿](https://x.com/airina_xyz/status/2081078057386021026)
 
@@ -401,7 +404,7 @@ Scene: Sunny morning outside a wooden house in a small Missouri town. Tom slowly
 ```
 
 <a id="craft-timelapse-19"></a>
-### 211. 夕暮れのニューヨークを巡るワンカットFPVドローン
+### 270. 夕暮れのニューヨークを巡るワンカットFPVドローン
 
 作成者 [@KrevixAi](https://x.com/KrevixAi) · 10 秒 · 4:3 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=craft-timelapse-19#craft-timelapse-19)** · [元の投稿](https://x.com/KrevixAi/status/2081427105435255093)
 
@@ -414,7 +417,7 @@ Ultra-cinematic FPV drone flight through New York City during golden hour, hyper
 ```
 
 <a id="craft-timelapse-20"></a>
-### 212. ポータルを潜るたびに世界観が変わる連続フリーフォール
+### 271. ポータルを潜るたびに世界観が変わる連続フリーフォール
 
 作成者 [@NababUddin2](https://x.com/NababUddin2) · 15 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=craft-timelapse-20#craft-timelapse-20)** · [元の投稿](https://x.com/NababUddin2/status/2079428121133240602)
 
@@ -450,7 +453,7 @@ Maintain one continuous freefall throughout the entire sequence with accurate gr
 ```
 
 <a id="craft-timelapse-21"></a>
-### 213. 9コマ絵コンテに沿って作る韓国BBQ調理シーケンス
+### 272. 9コマ絵コンテに沿って作る韓国BBQ調理シーケンス
 
 作成者 [@Strength04_X](https://x.com/Strength04_X) · 13 秒 · 3:4 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=craft-timelapse-21#craft-timelapse-21)** · [元の投稿](https://x.com/Strength04_X/status/2070471862522695793)
 
@@ -468,7 +471,7 @@ Location: Traditional Korean BBQ restaurant with stone tabletop grill.
 ```
 
 <a id="craft-timelapse-22"></a>
-### 214. ちいさなウサギ助手と作る1人称アニメ・オムレツ
+### 273. ちいさなウサギ助手と作る1人称アニメ・オムレツ
 
 作成者 [@Jiade05](https://x.com/Jiade05) · 15 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=craft-timelapse-22#craft-timelapse-22)** · [元の投稿](https://x.com/Jiade05/status/2080643134011412961)
 
@@ -512,7 +515,7 @@ No face, no full body, no realistic human, no scary bunny, no dark mood, no burn
 ```
 
 <a id="craft-timelapse-23"></a>
-### 215. 屋上パルクールからネオン街のバイクチェイスへ
+### 274. 屋上パルクールからネオン街のバイクチェイスへ
 
 作成者 [@LANDCASTER_92](https://x.com/LANDCASTER_92) · 49 秒 · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=craft-timelapse-23#craft-timelapse-23)** · [元の投稿](https://x.com/LANDCASTER_92/status/2081432738683314614)
 
@@ -568,6 +571,51 @@ P07: The cruiser attempts the turn, clips the entrance barrier, and becomes bloc
 P08: Wide waterfront road. Vex emerges onto an open elevated route, checks behind her, and sees no police vehicles remaining on her trail.
 
 P09: Final victory shot. She accelerates toward the glowing skyline on the empty rain-slick road. The sirens fade completely as the camera holds on her taillight disappearing into the neon night.
+```
+
+<a id="craft-timelapse-24"></a>
+### 275. 黒壁モダン部屋のターコイズ・ビー玉エポキシ床タイムラプス
+
+作成者 [@Ruslanchain](https://x.com/Ruslanchain) · 24 秒 · 9:16 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=craft-timelapse-24#craft-timelapse-24)** · [元の投稿](https://x.com/Ruslanchain/status/2119023496684618046)
+
+黒い壁のモダンな部屋で山積みのターコイズ色ガラスビー玉を均等に広げ、乳白エポキシをスキージーで塗り広げて仕上げる固定広角タイムラプスです。
+
+<a href="https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=craft-timelapse-24#craft-timelapse-24"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/craft-timelapse-24.webp" width="320" alt="黒壁モダン部屋のターコイズ・ビー玉エポキシ床タイムラプス – Seedance 2.0"></a>
+
+**プロンプト:**
+
+```text
+A fixed wide shot of a modern room with black walls, a large window showing greenery, and a concrete floor. A worker in orange overalls rakes a huge mountain of shiny turquoise glass marbles, spreading the pile evenly across the floor. Another worker in red overalls pours milky white epoxy resin from a bucket over the marbles while the first worker spreads the liquid with a squeegee, the resin seeping between the beads and covering the floor edge to edge. The scene transitions: workers in yellow safety vests use industrial grinding machines and a vacuum to sand the cured surface, revealing circular spiral patterns of turquoise marble dots emerging from white terrazzo. They polish the floor until it becomes glossy, a smooth reflective surface densely speckled with blue-green glass pebbles. A woman in red kneels wiping the gleaming floor by hand. Finally, the workers carry in a wooden bed frame, and the room is instantly styled into a designer bedroom: a large upholstered bed with white and charcoal bedding, a black nightstand with a brass lamp, a potted olive tree by the window, all reflected in the mirror-glossy turquoise terrazzo floor. Time-lapse style transformation, satisfying ASMR renovation aesthetic, photorealistic, smooth transitions, vertical composition.
+```
+
+<a id="craft-timelapse-25"></a>
+### 276. テラコッタ六角タイルのハニカム舗装エポキシ・タイムラプス
+
+作成者 [@Ruslanchain](https://x.com/Ruslanchain) · 26 秒 · 9:16 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=craft-timelapse-25#craft-timelapse-25)** · [元の投稿](https://x.com/Ruslanchain/status/2118804474567205302)
+
+テラコッタ色の六角タイルを床に散らし、作業員が整然としたハチの巣状に並べ直して白い樹脂を流し込む縦型ハイパーリアル施工タイムラプスです。
+
+<a href="https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=craft-timelapse-25#craft-timelapse-25"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/craft-timelapse-25.webp" width="320" alt="テラコッタ六角タイルのハニカム舗装エポキシ・タイムラプス – Seedance 2.0"></a>
+
+**プロンプト:**
+
+```text
+Vertical hyperrealistic timelapse video of a floor renovation in a bright empty room with white walls, white ceiling and a large black-framed window. It opens on a bare concrete floor with a tall pile of terracotta hexagonal tiles in the center. A man in denim overalls and gloves spreads the pile with a long rake, scattering the hexagon tiles evenly across the room. More workers in overalls join, kneeling to align the terracotta hex tiles into a neat honeycomb pattern, then pouring thick white self-leveling compound from buckets over the tiles and spreading it with trowels and squeegees until the floor is smooth white with hexagons peeking through. The crew grinds and polishes the surface with rotary floor sanders, angle grinders and industrial vacuums, gradually revealing a glossy terrazzo-like floor with terracotta hexagons embedded in white. Workers and machines exit, leaving the gleaming empty room. Fast-motion movers then assemble a light wooden bed frame, dress it with white and rust-orange bedding, add nightstands, a lamp, a vase with branches and framed art. Final wide shot of a cozy minimalist bedroom in warm natural daylight, the polished terracotta hexagon tile floor shining softly. Smooth continuous transitions, consistent soft daylight, photorealistic textures, 4K quality.
+```
+
+<a id="craft-timelapse-26"></a>
+### 277. ローズクォーツ小石の寝室エポキシ床施工（縦型9:16）
+
+作成者 [@Ruslanchain](https://x.com/Ruslanchain) · 27 秒 · 9:16 · **[▶ APIKO で実行](https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=craft-timelapse-26#craft-timelapse-26)** · [元の投稿](https://x.com/Ruslanchain/status/2117571161642893460)
+
+磨かれたピンク色のローズクォーツ小石を寝室一面に広げ、乳白色のエポキシ樹脂に沈めてから床面を磨き上げる9:16フォトリアル施工タイムラプスです。
+
+<a href="https://apiko.app/ja/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=craft-timelapse-26#craft-timelapse-26"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/craft-timelapse-26.webp" width="320" alt="ローズクォーツ小石の寝室エポキシ床施工（縦型9:16） – Seedance 2.0"></a>
+
+**プロンプト:**
+
+```text
+Vertical 9:16 photorealistic renovation timelapse. In a bright empty white bedroom with a large sunlit window and blue painter tape along the floor edges, a bearded man in blue overalls rakes a huge mound of polished rose quartz pebbles, spreading them evenly across the entire floor. Two workers in red overalls and black gloves pour milky white epoxy resin from metal buckets over the stones and rake it smooth until every pebble is submerged. Next, a crew in high-visibility yellow vests grind the cured surface with floor polishing machines and vacuum away dust, revealing a glossy white terrazzo floor with round rose quartz stones embedded inside; include a close-up of the polished pink circles gleaming. Workers then assemble a light oak bed frame, place a mattress with blush pink and cream bedding, wooden nightstands, a table lamp, a vase of greenery and framed artwork above the headboard. End with a slow pan across the finished minimalist bedroom, the mirror-glossy pink pebble floor reflecting soft daylight, satisfying smooth transitions, natural window light, no text overlays.
 ```
 
 [← README に戻る](../README_ja.md)
