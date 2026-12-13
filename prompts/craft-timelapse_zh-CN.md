@@ -3,7 +3,7 @@
 <a href="https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-seedance-2.0-prompts"><img src="../assets/banner.jpg" alt="Awesome Seedance 2.0 提示词" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-277_cases-111111)](../README_zh-CN.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-291_cases-111111)](../README_zh-CN.md#menu)
 [![Try Seedance 2.0 on APIKO](https://img.shields.io/badge/Try_Seedance_2.0-on_APIKO-4F46E5)](https://apiko.app/zh/models/seedance-2.0?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.0-prompts&utm_content=model_try)
 [![Seedance 2.0 API docs](https://img.shields.io/badge/Seedance_2.0-API_docs-111111)](https://apiko.app/zh/docs/api-manual/video-series/seedance/seedance-2.0?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.0-prompts&utm_content=docs)
 
@@ -11,11 +11,10 @@
 [![🇨🇳 简体中文](https://img.shields.io/badge/%F0%9F%87%A8%F0%9F%87%B3_%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-Current-111111)](craft-timelapse_zh-CN.md)
 [![🇹🇼 繁體中文](https://img.shields.io/badge/%F0%9F%87%B9%F0%9F%87%BC_%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](craft-timelapse_zh-TW.md)
 [![🇰🇷 한국어](https://img.shields.io/badge/%F0%9F%87%B0%F0%9F%87%B7_%ED%95%9C%EA%B5%AD%EC%96%B4-%EB%B3%B4%EA%B8%B0-4F46E5)](craft-timelapse_ko.md)
-[![🇯🇵 日本語](https://img.shields.io/badge/%F0%9F%87%AF%F0%9F%87%B5_%E6%97%A5%E6%9C%AC%E8%AA%9E-%E8%A6%8B%E3%82%8B-4F46E5)](craft-timelapse_ja.md)
 
 </div>
 
-# ⏳ DIY 与延时 · Awesome Seedance 2.0 提示词
+# • DIY 与延时 · Awesome Seedance 2.0 提示词
 
 [← 返回 README](../README_zh-CN.md) · 本页共 26 条。提示词保持原文，未翻译。
 
@@ -49,7 +48,7 @@
 - [抛光粉晶砾石环氧地坪卧室翻新 9:16 延时](#craft-timelapse-26)
 
 <a id="craft-timelapse-01"></a>
-### 252. 披萨店从清晨备料到晚间爆满
+### 266. 披萨店从清晨备料到晚间爆满
 
 作者 [@heyfatema](https://x.com/heyfatema) · 15 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=craft-timelapse-01#craft-timelapse-01)** · [原帖](https://x.com/heyfatema/status/2093288705448685975)
 
@@ -72,7 +71,7 @@ A warm, energetic 15-second ultra-realistic food commercial opens wide on a sunl
 ```
 
 <a id="craft-timelapse-02"></a>
-### 253. 现代咖啡馆的咖啡时光
+### 267. 现代咖啡馆的咖啡时光
 
 作者 [@Lianaalane](https://x.com/Lianaalane) · 27 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=craft-timelapse-02#craft-timelapse-02)** · [原帖](https://x.com/Lianaalane/status/2102330407404572896)
 
@@ -85,7 +84,7 @@ Created this cozy cinematic coffee video, featuring the beautiful atmosphere of 
 ```
 
 <a id="craft-timelapse-03"></a>
-### 254. 固定机位的空房翻新
+### 268. 固定机位的空房翻新
 
 作者 [@Naiknelofar788](https://x.com/Naiknelofar788) · 15 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=craft-timelapse-03#craft-timelapse-03)** · [原帖](https://x.com/Naiknelofar788/status/2081371164728041980)
 
@@ -121,7 +120,7 @@ People, workers, text, logos, watermarks, camera movement, zoom, panning, rotati
 ```
 
 <a id="craft-timelapse-04"></a>
-### 255. 从户型图到建成的房子
+### 269. 从户型图到建成的房子
 
 作者 [@craftian_keskin](https://x.com/craftian_keskin) · 13 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=craft-timelapse-04#craft-timelapse-04)** · [原帖](https://x.com/craftian_keskin/status/2075669026508853393)
 
@@ -152,7 +151,7 @@ Audio: Soft relaxing jazz with brushed drums, upright bass, warm piano, and mell
 ```
 
 <a id="craft-timelapse-05"></a>
-### 256. 红色分形环氧地坪
+### 270. 红色分形环氧地坪
 
 作者 [@Rajrana12476547](https://x.com/Rajrana12476547) · 30 秒 · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=craft-timelapse-05#craft-timelapse-05)** · [原帖](https://x.com/Rajrana12476547/status/2115506584159969679)
 
@@ -165,7 +164,7 @@ Static camera framed through a doorway looking into an empty bedroom with white 
 ```
 
 <a id="craft-timelapse-06"></a>
-### 257. 手工浇筑水磨石洗手盆
+### 271. 手工浇筑水磨石洗手盆
 
 作者 [@Rajrana12476547](https://x.com/Rajrana12476547) · 37 秒 · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=craft-timelapse-06#craft-timelapse-06)** · [原帖](https://x.com/Rajrana12476547/status/2116908365364256821)
 
@@ -178,7 +177,7 @@ A realistic DIY craft video filmed on a covered patio with a concrete wall and w
 ```
 
 <a id="craft-timelapse-07"></a>
-### 258. 向日葵环氧地坪
+### 272. 向日葵环氧地坪
 
 作者 [@Ruslanchain](https://x.com/Ruslanchain) · 24 秒 · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=craft-timelapse-07#craft-timelapse-07)** · [原帖](https://x.com/Ruslanchain/status/2116426434025504817)
 
@@ -191,7 +190,7 @@ Vertical video in a bright empty room with white walls, a large window and a raw
 ```
 
 <a id="craft-timelapse-08"></a>
-### 259. 抹出蓝金色艺术墙面
+### 273. 抹出蓝金色艺术墙面
 
 作者 [@Rajrana12476547](https://x.com/Rajrana12476547) · 12 秒 · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=craft-timelapse-08#craft-timelapse-08)** · [原帖](https://x.com/Rajrana12476547/status/2118803488159518901)
 
@@ -204,7 +203,7 @@ Vertical smartphone-style video, close-up shot: a hand grips a wide stainless st
 ```
 
 <a id="craft-timelapse-09"></a>
-### 260. 用液态铬漆刷出镜面门
+### 274. 用液态铬漆刷出镜面门
 
 作者 [@Rajrana12476547](https://x.com/Rajrana12476547) · 12 秒 · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=craft-timelapse-09#craft-timelapse-09)** · [原帖](https://x.com/Rajrana12476547/status/2116533263543984512)
 
@@ -217,7 +216,7 @@ Vertical photorealistic video in a bright modern home interior. A man in a fitte
 ```
 
 <a id="craft-timelapse-10"></a>
-### 261. 黑胶唱片环氧地坪
+### 275. 黑胶唱片环氧地坪
 
 作者 [@Ruslanchain](https://x.com/Ruslanchain) · 24 秒 · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=craft-timelapse-10#craft-timelapse-10)** · [原帖](https://x.com/Ruslanchain/status/2116161380516601859)
 
@@ -230,7 +229,7 @@ Vertical video, static wide shot of an empty white room with a large window show
 ```
 
 <a id="craft-timelapse-11"></a>
-### 262. 旧轮胎改成无限镜茶几
+### 276. 旧轮胎改成无限镜茶几
 
 作者 [@Ruslanchain](https://x.com/Ruslanchain) · 24 秒 · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=craft-timelapse-11#craft-timelapse-11)** · [原帖](https://x.com/Ruslanchain/status/2118023608815571361)
 
@@ -243,7 +242,7 @@ Vertical DIY video, photorealistic style. A man in a black baseball cap, gray t-
 ```
 
 <a id="craft-timelapse-12"></a>
-### 263. 心形图案环氧地坪
+### 277. 心形图案环氧地坪
 
 作者 [@Ruslanchain](https://x.com/Ruslanchain) · 24 秒 · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=craft-timelapse-12#craft-timelapse-12)** · [原帖](https://x.com/Ruslanchain/status/2118975574861336982)
 
@@ -256,7 +255,7 @@ A satisfying DIY renovation video inside a bright empty room with white walls an
 ```
 
 <a id="craft-timelapse-13"></a>
-### 264. 玫瑰花瓣环氧地坪
+### 278. 玫瑰花瓣环氧地坪
 
 作者 [@Ruslanchain](https://x.com/Ruslanchain) · 24 秒 · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=craft-timelapse-13#craft-timelapse-13)** · [原帖](https://x.com/Ruslanchain/status/2119093181585179086)
 
@@ -269,7 +268,7 @@ A fast-motion timelapse inside an empty modern room with white walls, polished c
 ```
 
 <a id="craft-timelapse-14"></a>
-### 265. 10 秒酸种面包揉面发酵烘焙延时
+### 279. 10 秒酸种面包揉面发酵烘焙延时
 
 作者 [@Caden_Flux](https://x.com/Caden_Flux) · 10 秒 · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=craft-timelapse-14#craft-timelapse-14)** · [原帖](https://x.com/Caden_Flux/status/2070862852735594771)
 
@@ -306,7 +305,7 @@ soft window light from left, 9:16 widescreen.
 ```
 
 <a id="craft-timelapse-15"></a>
-### 266. 手绘 2D 四人女团舞曲 MV
+### 280. 手绘 2D 四人女团舞曲 MV
 
 作者 [@aimikoda](https://x.com/aimikoda) · 15 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=craft-timelapse-15#craft-timelapse-15)** · [原帖](https://x.com/aimikoda/status/2079968108303818827)
 
@@ -345,7 +344,7 @@ P12: Front 3/4 WS, pull: exactly the same four turn clockwise and dance screen r
 ```
 
 <a id="craft-timelapse-16"></a>
-### 267. 女生跃出窗外荡着蛛丝穿过纽约街头
+### 281. 女生跃出窗外荡着蛛丝穿过纽约街头
 
 作者 [@MayaAiCreator](https://x.com/MayaAiCreator) · 10 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=craft-timelapse-16#craft-timelapse-16)** · [原帖](https://x.com/MayaAiCreator/status/2089326041105915906)
 
@@ -360,7 +359,7 @@ She lands on a rooftop, stands with arms outstretched in triumph, hair blowing, 
 ```
 
 <a id="craft-timelapse-17"></a>
-### 268. 黏土微缩咖啡馆逐层搭建短片
+### 282. 黏土微缩咖啡馆逐层搭建短片
 
 作者 [@MayaAiCreator](https://x.com/MayaAiCreator) · 10 秒 · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=craft-timelapse-17#craft-timelapse-17)** · [原帖](https://x.com/MayaAiCreator/status/2091397686104588650)
 
@@ -384,7 +383,7 @@ Smooth isometric and eye-level camera transitions, macro lens perspective, warm 
 ```
 
 <a id="craft-timelapse-18"></a>
-### 269. 汤姆·索亚哄本·罗杰斯替自己刷白栅栏
+### 283. 汤姆·索亚哄本·罗杰斯替自己刷白栅栏
 
 作者 [@airina_xyz](https://x.com/airina_xyz) · 15 秒 · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=craft-timelapse-18#craft-timelapse-18)** · [原帖](https://x.com/airina_xyz/status/2081078057386021026)
 
@@ -404,7 +403,7 @@ Scene: Sunny morning outside a wooden house in a small Missouri town. Tom slowly
 ```
 
 <a id="craft-timelapse-19"></a>
-### 270. 日落一镜到底 FPV 穿行纽约
+### 284. 日落一镜到底 FPV 穿行纽约
 
 作者 [@KrevixAi](https://x.com/KrevixAi) · 10 秒 · 4:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=craft-timelapse-19#craft-timelapse-19)** · [原帖](https://x.com/KrevixAi/status/2081427105435255093)
 
@@ -417,7 +416,7 @@ Ultra-cinematic FPV drone flight through New York City during golden hour, hyper
 ```
 
 <a id="craft-timelapse-20"></a>
-### 271. 高空坠落连续穿越五重画风传送门
+### 285. 高空坠落连续穿越五重画风传送门
 
 作者 [@NababUddin2](https://x.com/NababUddin2) · 15 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=craft-timelapse-20#craft-timelapse-20)** · [原帖](https://x.com/NababUddin2/status/2079428121133240602)
 
@@ -453,7 +452,7 @@ Maintain one continuous freefall throughout the entire sequence with accurate gr
 ```
 
 <a id="craft-timelapse-21"></a>
-### 272. 按九步分镜图连续烹制韩式烤肉拼盘
+### 286. 按九步分镜图连续烹制韩式烤肉拼盘
 
 作者 [@Strength04_X](https://x.com/Strength04_X) · 13 秒 · 3:4 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=craft-timelapse-21#craft-timelapse-21)** · [原帖](https://x.com/Strength04_X/status/2070471862522695793)
 
@@ -471,7 +470,7 @@ Location: Traditional Korean BBQ restaurant with stone tabletop grill.
 ```
 
 <a id="craft-timelapse-22"></a>
-### 273. 粉嫩厨房第一视角与小兔帮厨煎蛋卷
+### 287. 粉嫩厨房第一视角与小兔帮厨煎蛋卷
 
 作者 [@Jiade05](https://x.com/Jiade05) · 15 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=craft-timelapse-22#craft-timelapse-22)** · [原帖](https://x.com/Jiade05/status/2080643134011412961)
 
@@ -515,7 +514,7 @@ No face, no full body, no realistic human, no scary bunny, no dark mood, no burn
 ```
 
 <a id="craft-timelapse-23"></a>
-### 274. 屋顶跑酷接霓虹街区摩托警匪追逐
+### 288. 屋顶跑酷接霓虹街区摩托警匪追逐
 
 作者 [@LANDCASTER_92](https://x.com/LANDCASTER_92) · 49 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=craft-timelapse-23#craft-timelapse-23)** · [原帖](https://x.com/LANDCASTER_92/status/2081432738683314614)
 
@@ -574,7 +573,7 @@ P09: Final victory shot. She accelerates toward the glowing skyline on the empty
 ```
 
 <a id="craft-timelapse-24"></a>
-### 275. 黑墙现代房绿松石玻璃弹珠环氧地板延时
+### 289. 黑墙现代房绿松石玻璃弹珠环氧地板延时
 
 作者 [@Ruslanchain](https://x.com/Ruslanchain) · 24 秒 · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=craft-timelapse-24#craft-timelapse-24)** · [原帖](https://x.com/Ruslanchain/status/2119023496684618046)
 
@@ -589,7 +588,7 @@ A fixed wide shot of a modern room with black walls, a large window showing gree
 ```
 
 <a id="craft-timelapse-25"></a>
-### 276. 红陶六角砖蜂窝拼接与白树脂地坪延时
+### 290. 红陶六角砖蜂窝拼接与白树脂地坪延时
 
 作者 [@Ruslanchain](https://x.com/Ruslanchain) · 26 秒 · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=craft-timelapse-25#craft-timelapse-25)** · [原帖](https://x.com/Ruslanchain/status/2118804474567205302)
 
@@ -604,7 +603,7 @@ Vertical hyperrealistic timelapse video of a floor renovation in a bright empty 
 ```
 
 <a id="craft-timelapse-26"></a>
-### 277. 抛光粉晶砾石环氧地坪卧室翻新 9:16 延时
+### 291. 抛光粉晶砾石环氧地坪卧室翻新 9:16 延时
 
 作者 [@Ruslanchain](https://x.com/Ruslanchain) · 27 秒 · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=craft-timelapse-26#craft-timelapse-26)** · [原帖](https://x.com/Ruslanchain/status/2117571161642893460)
 

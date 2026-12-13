@@ -3,7 +3,7 @@
 <a href="https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-seedance-2.0-prompts"><img src="../assets/banner.jpg" alt="Awesome Seedance 2.0 프롬프트" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-277_cases-111111)](../README_ko.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-291_cases-111111)](../README_ko.md#menu)
 [![Try Seedance 2.0 on APIKO](https://img.shields.io/badge/Try_Seedance_2.0-on_APIKO-4F46E5)](https://apiko.app/ko/models/seedance-2.0?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.0-prompts&utm_content=model_try)
 [![Seedance 2.0 API docs](https://img.shields.io/badge/Seedance_2.0-API_docs-111111)](https://apiko.app/docs/api-manual/video-series/seedance/seedance-2.0?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.0-prompts&utm_content=docs)
 
@@ -11,11 +11,10 @@
 [![🇨🇳 简体中文](https://img.shields.io/badge/%F0%9F%87%A8%F0%9F%87%B3_%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](drama_zh-CN.md)
 [![🇹🇼 繁體中文](https://img.shields.io/badge/%F0%9F%87%B9%F0%9F%87%BC_%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](drama_zh-TW.md)
 [![🇰🇷 한국어](https://img.shields.io/badge/%F0%9F%87%B0%F0%9F%87%B7_%ED%95%9C%EA%B5%AD%EC%96%B4-Current-111111)](drama_ko.md)
-[![🇯🇵 日本語](https://img.shields.io/badge/%F0%9F%87%AF%F0%9F%87%B5_%E6%97%A5%E6%9C%AC%E8%AA%9E-%E8%A6%8B%E3%82%8B-4F46E5)](drama_ja.md)
 
 </div>
 
-# 🎭 드라마와 로맨스 · Awesome Seedance 2.0 프롬프트
+# • 드라마와 로맨스 · Awesome Seedance 2.0 프롬프트
 
 [← README로 돌아가기](../README_ko.md) · 이 페이지에 10개가 있습니다. 프롬프트는 번역하지 않은 원문입니다.
 
@@ -33,7 +32,7 @@
 - [먹구름을 뚫고 황금빛 햇살 속으로 날아오르는 거대 검독수리](#drama-10)
 
 <a id="drama-01"></a>
-### 81. DJ인 척하는 세 친구의 밤
+### 86. DJ인 척하는 세 친구의 밤
 
 작성자 [@AIwithJessica](https://x.com/AIwithJessica) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=drama-01#drama-01)** · [원본 게시물](https://x.com/AIwithJessica/status/2088855031864832096)
 
@@ -60,7 +59,7 @@ https://thankyouai.com/i/70WOYR
 ```
 
 <a id="drama-02"></a>
-### 82. 어두운 복도에서 스치는 흑백의 두 여자
+### 87. 어두운 복도에서 스치는 흑백의 두 여자
 
 작성자 [@Aiwithmaha](https://x.com/Aiwithmaha) · 28초 · 21:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=drama-02#drama-02)** · [원본 게시물](https://x.com/Aiwithmaha/status/2112012480860000276)
 
@@ -73,7 +72,7 @@ Create a 28-second ultra-realistic cinematic Korean drama featuring two beautifu
 ```
 
 <a id="drama-03"></a>
-### 83. 빨간 클래식카로 도망치는 신부
+### 88. 빨간 클래식카로 도망치는 신부
 
 작성자 [@Caden_Flux](https://x.com/Caden_Flux) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=drama-03#drama-03)** · [원본 게시물](https://x.com/Caden_Flux/status/2105228156085137501)
 
@@ -107,7 +106,7 @@ Important: No slow motion, no sad mood, no dramatic romance, no dialogue, no tex
 ```
 
 <a id="drama-04"></a>
-### 84. 비 오는 가로등 아래의 이별
+### 89. 비 오는 가로등 아래의 이별
 
 작성자 [@Weeleey6](https://x.com/Weeleey6) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=drama-04#drama-04)** · [원본 게시물](https://x.com/Weeleey6/status/2095902275898126648)
 
@@ -137,7 +136,7 @@ RULES: References are appearance only, do not recreate. Keep both characters con
 ```
 
 <a id="drama-05"></a>
-### 85. 연습실 구석에 홀로 앉은 다친 무용수
+### 90. 연습실 구석에 홀로 앉은 다친 무용수
 
 작성자 [@Lianaalane](https://x.com/Lianaalane) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=drama-05#drama-05)** · [원본 게시물](https://x.com/Lianaalane/status/2109876446089134244)
 
@@ -150,7 +149,7 @@ Create a 30-second, ultra-realistic cinematic video featuring a beautiful young 
 ```
 
 <a id="drama-06"></a>
-### 86. 한국 직장인의 지친 하루
+### 91. 한국 직장인의 지친 하루
 
 작성자 [@Aiwithmaha](https://x.com/Aiwithmaha) · 24초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=drama-06#drama-06)** · [원본 게시물](https://x.com/Aiwithmaha/status/2110206983999726004)
 
@@ -163,7 +162,7 @@ Create a 24-second ultra-realistic cinematic video of a young Korean office woma
 ```
 
 <a id="drama-07"></a>
-### 87. 바닷가 마을의 첫눈에 반한 순간
+### 92. 바닷가 마을의 첫눈에 반한 순간
 
 작성자 [@aiwithaayat](https://x.com/aiwithaayat) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=drama-07#drama-07)** · [원본 게시물](https://x.com/aiwithaayat/status/2102607673501892691)
 
@@ -182,7 +181,7 @@ A beautiful Korean girl with long, straight black hair walks through a peaceful 
 ```
 
 <a id="drama-08"></a>
-### 88. 칠판 분필 캐릭터의 꽃 선물에서 가라테 대결 반전
+### 93. 칠판 분필 캐릭터의 꽃 선물에서 가라테 대결 반전
 
 작성자 [@mrdejie](https://x.com/mrdejie) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=drama-08#drama-08)** · [원본 게시물](https://x.com/mrdejie/status/2079463899305476233)
 
@@ -195,7 +194,7 @@ A beautiful Korean girl with long, straight black hair walks through a peaceful 
 ```
 
 <a id="drama-09"></a>
-### 89. 빗속 거리 이별과 반지 고백 미니 드라마
+### 94. 빗속 거리 이별과 반지 고백 미니 드라마
 
 작성자 [@johnAGI168](https://x.com/johnAGI168) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=drama-09#drama-09)** · [원본 게시물](https://x.com/johnAGI168/status/2020687040853975223)
 
@@ -210,7 +209,7 @@ A beautiful Korean girl with long, straight black hair walks through a peaceful 
 ```
 
 <a id="drama-10"></a>
-### 90. 먹구름을 뚫고 황금빛 햇살 속으로 날아오르는 거대 검독수리
+### 95. 먹구름을 뚫고 황금빛 햇살 속으로 날아오르는 거대 검독수리
 
 작성자 [@draavenai](https://x.com/draavenai) · 15초 · 21:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=drama-10#drama-10)** · [원본 게시물](https://x.com/draavenai/status/2125228862774669606)
 

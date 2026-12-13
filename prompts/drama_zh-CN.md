@@ -3,7 +3,7 @@
 <a href="https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-seedance-2.0-prompts"><img src="../assets/banner.jpg" alt="Awesome Seedance 2.0 提示词" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-277_cases-111111)](../README_zh-CN.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-291_cases-111111)](../README_zh-CN.md#menu)
 [![Try Seedance 2.0 on APIKO](https://img.shields.io/badge/Try_Seedance_2.0-on_APIKO-4F46E5)](https://apiko.app/zh/models/seedance-2.0?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.0-prompts&utm_content=model_try)
 [![Seedance 2.0 API docs](https://img.shields.io/badge/Seedance_2.0-API_docs-111111)](https://apiko.app/zh/docs/api-manual/video-series/seedance/seedance-2.0?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.0-prompts&utm_content=docs)
 
@@ -11,11 +11,10 @@
 [![🇨🇳 简体中文](https://img.shields.io/badge/%F0%9F%87%A8%F0%9F%87%B3_%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-Current-111111)](drama_zh-CN.md)
 [![🇹🇼 繁體中文](https://img.shields.io/badge/%F0%9F%87%B9%F0%9F%87%BC_%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](drama_zh-TW.md)
 [![🇰🇷 한국어](https://img.shields.io/badge/%F0%9F%87%B0%F0%9F%87%B7_%ED%95%9C%EA%B5%AD%EC%96%B4-%EB%B3%B4%EA%B8%B0-4F46E5)](drama_ko.md)
-[![🇯🇵 日本語](https://img.shields.io/badge/%F0%9F%87%AF%F0%9F%87%B5_%E6%97%A5%E6%9C%AC%E8%AA%9E-%E8%A6%8B%E3%82%8B-4F46E5)](drama_ja.md)
 
 </div>
 
-# 🎭 剧情与爱情 · Awesome Seedance 2.0 提示词
+# • 剧情与爱情 · Awesome Seedance 2.0 提示词
 
 [← 返回 README](../README_zh-CN.md) · 本页共 10 条。提示词保持原文，未翻译。
 
@@ -33,7 +32,7 @@
 - [巨型金雕穿破暗黑风暴云层沐浴金光](#drama-10)
 
 <a id="drama-01"></a>
-### 81. 三个女孩假装 DJ 的夜晚
+### 86. 三个女孩假装 DJ 的夜晚
 
 作者 [@AIwithJessica](https://x.com/AIwithJessica) · 30 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=drama-01#drama-01)** · [原帖](https://x.com/AIwithJessica/status/2088855031864832096)
 
@@ -60,7 +59,7 @@ https://thankyouai.com/i/70WOYR
 ```
 
 <a id="drama-02"></a>
-### 82. 昏暗走廊里黑白着装的两个女人
+### 87. 昏暗走廊里黑白着装的两个女人
 
 作者 [@Aiwithmaha](https://x.com/Aiwithmaha) · 28 秒 · 21:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=drama-02#drama-02)** · [原帖](https://x.com/Aiwithmaha/status/2112012480860000276)
 
@@ -73,7 +72,7 @@ Create a 28-second ultra-realistic cinematic Korean drama featuring two beautifu
 ```
 
 <a id="drama-03"></a>
-### 83. 落跑新娘开红色老爷车逃婚
+### 88. 落跑新娘开红色老爷车逃婚
 
 作者 [@Caden_Flux](https://x.com/Caden_Flux) · 15 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=drama-03#drama-03)** · [原帖](https://x.com/Caden_Flux/status/2105228156085137501)
 
@@ -107,7 +106,7 @@ Important: No slow motion, no sad mood, no dramatic romance, no dialogue, no tex
 ```
 
 <a id="drama-04"></a>
-### 84. 雨夜路灯下谁也不想说的告别
+### 89. 雨夜路灯下谁也不想说的告别
 
 作者 [@Weeleey6](https://x.com/Weeleey6) · 15 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=drama-04#drama-04)** · [原帖](https://x.com/Weeleey6/status/2095902275898126648)
 
@@ -137,7 +136,7 @@ RULES: References are appearance only, do not recreate. Keep both characters con
 ```
 
 <a id="drama-05"></a>
-### 85. 受伤舞者独坐练功房角落
+### 90. 受伤舞者独坐练功房角落
 
 作者 [@Lianaalane](https://x.com/Lianaalane) · 30 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=drama-05#drama-05)** · [原帖](https://x.com/Lianaalane/status/2109876446089134244)
 
@@ -150,7 +149,7 @@ Create a 30-second, ultra-realistic cinematic video featuring a beautiful young 
 ```
 
 <a id="drama-06"></a>
-### 86. 韩国上班族疲惫的一天
+### 91. 韩国上班族疲惫的一天
 
 作者 [@Aiwithmaha](https://x.com/Aiwithmaha) · 24 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=drama-06#drama-06)** · [原帖](https://x.com/Aiwithmaha/status/2110206983999726004)
 
@@ -163,7 +162,7 @@ Create a 24-second ultra-realistic cinematic video of a young Korean office woma
 ```
 
 <a id="drama-07"></a>
-### 87. 海边小镇的一眼心动
+### 92. 海边小镇的一眼心动
 
 作者 [@aiwithaayat](https://x.com/aiwithaayat) · 15 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=drama-07#drama-07)** · [原帖](https://x.com/aiwithaayat/status/2102607673501892691)
 
@@ -182,7 +181,7 @@ A beautiful Korean girl with long, straight black hair walks through a peaceful 
 ```
 
 <a id="drama-08"></a>
-### 88. 黑板粉笔小人送花秒变激烈空手道对打
+### 93. 黑板粉笔小人送花秒变激烈空手道对打
 
 作者 [@mrdejie](https://x.com/mrdejie) · 15 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=drama-08#drama-08)** · [原帖](https://x.com/mrdejie/status/2079463899305476233)
 
@@ -195,7 +194,7 @@ A beautiful Korean girl with long, straight black hair walks through a peaceful 
 ```
 
 <a id="drama-09"></a>
-### 89. 暴雨街头霸总追妻与递戒反转短剧
+### 94. 暴雨街头霸总追妻与递戒反转短剧
 
 作者 [@johnAGI168](https://x.com/johnAGI168) · 15 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=drama-09#drama-09)** · [原帖](https://x.com/johnAGI168/status/2020687040853975223)
 
@@ -210,7 +209,7 @@ A beautiful Korean girl with long, straight black hair walks through a peaceful 
 ```
 
 <a id="drama-10"></a>
-### 90. 巨型金雕穿破暗黑风暴云层沐浴金光
+### 95. 巨型金雕穿破暗黑风暴云层沐浴金光
 
 作者 [@draavenai](https://x.com/draavenai) · 15 秒 · 21:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=drama-10#drama-10)** · [原帖](https://x.com/draavenai/status/2125228862774669606)
 

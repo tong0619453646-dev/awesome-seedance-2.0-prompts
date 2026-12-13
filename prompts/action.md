@@ -3,7 +3,7 @@
 <a href="https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-seedance-2.0-prompts"><img src="../assets/banner.jpg" alt="Awesome Seedance 2.0 Prompts" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-277_cases-111111)](../README.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-291_cases-111111)](../README.md#menu)
 [![Try Seedance 2.0 on APIKO](https://img.shields.io/badge/Try_Seedance_2.0-on_APIKO-4F46E5)](https://apiko.app/models/seedance-2.0?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.0-prompts&utm_content=model_try)
 [![Seedance 2.0 API docs](https://img.shields.io/badge/Seedance_2.0-API_docs-111111)](https://apiko.app/docs/api-manual/video-series/seedance/seedance-2.0?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.0-prompts&utm_content=docs)
 
@@ -11,13 +11,12 @@
 [![🇨🇳 简体中文](https://img.shields.io/badge/%F0%9F%87%A8%F0%9F%87%B3_%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](action_zh-CN.md)
 [![🇹🇼 繁體中文](https://img.shields.io/badge/%F0%9F%87%B9%F0%9F%87%BC_%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](action_zh-TW.md)
 [![🇰🇷 한국어](https://img.shields.io/badge/%F0%9F%87%B0%F0%9F%87%B7_%ED%95%9C%EA%B5%AD%EC%96%B4-%EB%B3%B4%EA%B8%B0-4F46E5)](action_ko.md)
-[![🇯🇵 日本語](https://img.shields.io/badge/%F0%9F%87%AF%F0%9F%87%B5_%E6%97%A5%E6%9C%AC%E8%AA%9E-%E8%A6%8B%E3%82%8B-4F46E5)](action_ja.md)
 
 </div>
 
 # 🥊 Action · Awesome Seedance 2.0 Prompts
 
-[← Back to the README](../README.md) · 49 cases on this page. The prompts are not translated.
+[← Back to the README](../README.md) · 54 cases on this page. The prompts are not translated.
 
 > Fights, chases and stunts, from wuxia duels to motorcycle escapes.
 
@@ -70,6 +69,11 @@
 - [Orange Cat & Shiba Caught Scrolling Phones in Bed](#action-47)
 - [Black-Robed Wuxia Warrior Fire Sword & Shadow Beasts](#action-48)
 - [Spy-Movie Suit Brawl With Dramatic Floor Finish](#action-49)
+- [Rainy Night Le Mans Race Start](#action-50)
+- [Porcelain Gown Shatters Into Ink Swallows](#action-51)
+- [Over-the-Top Tollywood Quarry Action Brawl](#action-52)
+- [Sunset Cliff Swordswave Shatters Stones](#action-53)
+- [Moonlit Village Warrior Strikes Shadow Dragon](#action-54)
 
 <a id="action-01"></a>
 ### 32. Running with a bag of gold, diving off a ship
@@ -1444,6 +1448,120 @@ A spy-movie-inspired action skirmish pitting a man in a green logo suit against 
 
 ```text
 Man in green suit with logo fighting with man in black, in style of spy movies, X man beaten on the floor screaming elooooon! in the end #HiggsfieldAction
+```
+
+<a id="action-50"></a>
+### 81. Rainy Night Le Mans Race Start
+
+by [@johnAGI168](https://x.com/johnAGI168) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-50#action-50)** · [Original post](https://x.com/johnAGI168/status/2020515830874636716)
+
+Two rival drivers lock eyes inside rain-lashed race cars before launching off the line under streaking stadium lights.
+
+<a href="https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-50#action-50"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/action-50.webp" width="560" alt="Rainy Night Le Mans Race Start – Seedance 2.0"></a>
+
+**Prompt:**
+
+```text
+Style: Hollywood Professional Racing Movie (Le Mans Style), Cinematic Night, Rain, High Stakes Sport.
+Duration: 15s.
+
+[00-05s] Shot 1: The Veteran (Interior/Close-up).
+Rain lashes the windshield of a high-tech race car on a track. The Veteran driver (in helmet) looks over, calm and focused. Dashboard lights reflect on his visor.
+Dialogue Cue: He gives a subtle nod and mouths "Let's go."
+
+[05-10s] Shot 2: The Challenger (Interior/Close-up).
+Cut to the rival car next to him. The younger driver grips the wheel tight, breathing heavily. Eyes wide with adrenaline.
+Dialogue Cue: He whispers "Focus" to himself.
+
+[10-15s] Shot 3: The Green Light (Wide Action).
+The starting lights turn Green. Both cars accelerate in perfect sync on the wet asphalt. Water sprays massively into the camera lens. Motion blur turns the stadium lights into long streaks of color.
+```
+
+<a id="action-51"></a>
+### 82. Porcelain Gown Shatters Into Ink Swallows
+
+by [@johnAGI168](https://x.com/johnAGI168) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-51#action-51)** · [Original post](https://x.com/johnAGI168/status/2025849650654122348)
+
+A high-fashion model walks across a mirrored salt flat in a liquid blue-and-white porcelain gown that bursts into ink-wash swallows and dissolves the world.
+
+<a href="https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-51#action-51"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/action-51.webp" width="560" alt="Porcelain Gown Shatters Into Ink Swallows – Seedance 2.0"></a>
+
+**Prompt:**
+
+```text
+【风格】好莱坞奇幻高定大片(Hollywood Haute Couture Fantasy)，8K超清，真实摄影(Photorealistic)，顶级时尚杂志摄影感(High-fashion Editorial Style)，虚幻引擎5流体渲染，视觉错觉。 【时长】15秒 【场景】一面一望无际的真实天空之镜盐湖。天空是极具压迫感的乌云，地面像镜子一样完美倒映着一切，画面呈现极简的冷色调。 [00:00-00:05] 镜头1：高定登场与瓷器皮肤 机位：极低角度仰拍，超长焦镜头拉近。 动作：一名拥有极具辨识度的高级脸亚洲女模，迈着清冷的台步走在水面上。 特效：她身上穿的不是布料，而是一件由流动的真实青花瓷(Liquid Blue-and-White Porcelain)构成的长裙。随着她的步伐，裙摆像真实的陶瓷一样发出清脆的碰撞声，表面流光溢彩，青蓝色的传统花纹在白瓷质感的裙身上如同活物般游走。 [00:05-00:10] 镜头2：物理碎裂与水墨降临 机位：面部微距特写，跟焦极速拉远。 动作：女模突然停下脚步，冷冷地注视着镜头，打了一个清脆的响指。 特效：响指打响的瞬间，她身上的青花瓷长裙并没有掉落，而是瞬间炸裂成成千上万只极其逼真的水墨燕子(Photorealistic Ink-wash Swallows)。这些燕子带着真实的水滴和墨迹，在空气中拖拽出黑色的流体残影，疯狂地围绕着她旋转。 [00:10-00:15] 镜头3：维度溶解与深渊倒影 机位：高空俯拍，镜头极速旋转下降。 动作：水墨燕子群猛地扎入女模脚下的镜面湖水中。 特效：原本坚硬的盐湖水面瞬间失去了表面张力，整个极其写实的真实世界开始像滴入清水中的浓墨一样剧烈晕染、溶解。真实的乌云和女模的身影全部化作极其宏大的3D流体水墨漩涡(3D Fluid Ink Vortex)，将镜头彻底吞噬进一个黑白交织的深渊。
+```
+
+<a id="action-52"></a>
+### 83. Over-the-Top Tollywood Quarry Action Brawl
+
+by [@johnAGI168](https://x.com/johnAGI168) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-52#action-52)** · [Original post](https://x.com/johnAGI168/status/2021472044295070168)
+
+A sunglasses-wearing hero defies gravity in a dusty quarry, sending waves of henchmen and a charging jeep flying into the sky.
+
+<a href="https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-52#action-52"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/action-52.webp" width="560" alt="Over-the-Top Tollywood Quarry Action Brawl – Seedance 2.0"></a>
+
+**Prompt:**
+
+```text
+【风格】
+印度泰卢固语动作大片(Tollywood Action Blockbuster)，极致夸张的物理特效(Anti-gravity Physics)，慢动作升格与快慢镜切换(Ramp-mo)，尘土飞扬，史诗感BGM氛围，无血腥，重点展示冲击力。
+
+【时长】15秒
+
+【场景】
+一个尘土飞扬的废弃采石场或建筑工地，阳光强烈，风很大。
+
+【角色】
+主角（Hero）：留着标志性胡须，戴着墨镜，穿着牛仔夹克，走路带风，神情极度自信霸气。
+对手（Goons）：几十个穿着杂乱衣服的打手，主要作用是被打飞。
+
+【分镜详解】
+[00:00-00:05] 镜头1：神之登场与杂兵起飞(The Hero Entry)
+画面：极度慢动作（Super Slow-mo）。主角慢悠悠地走来，身后是狂风卷起的漫天黄沙。
+动作：他随意地抬手一挥（看起来没怎么用力）。
+特效奇观：仅仅是掌风，就让冲在最前面的五个打手像断了线的风筝一样，违反物理定律地向后高高飞起（至少飞出15米高），在空中慢动作旋转。
+
+[00:05-00:10] 镜头2：牛顿定律失效(Physics Defied)
+画面：快慢镜切换。主角瞬间加速冲入人群。
+动作：主角一记回旋踢。被踢中的目标瞬间撞倒身后的十个人，形成多米诺骨牌效应。
+特效奇观：巨大的冲击波让地面炸开一圈尘土。所有的打手在接触到主角拳脚的瞬间，都伴随着大量的白色粉尘（代替血液）夸张地向四周弹射飞出，撞碎周围的木箱和道具。
+
+[00:10-00:15] 镜头3：终极神力(The Ultimate Power Move)
+画面：主角摘下墨镜，对着镜头邪魅一笑（Blinking Moment）。
+动作：一辆吉普车向他冲来。他不躲不闪，正面抬脚一踹。
+特效奇观：吉普车在接触他脚尖的瞬间，像玩具车一样被垂直踢飞到空中翻滚，零件四散。主角在漫天掉落的汽车零件和飞舞的打手背景中，淡定地重新戴上墨镜，整理发型。
+#Seedance2  2.0
+```
+
+<a id="action-53"></a>
+### 84. Sunset Cliff Swordswave Shatters Stones
+
+by [@draavenai](https://x.com/draavenai) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-53#action-53)** · [Original post](https://x.com/draavenai/status/2123635495976788233)
+
+Wreathed in dark swirling energy on a rocky cliff at sunset, an embroidered Chinese fantasy warrior unleashes a ground-cracking sword strike.
+
+<a href="https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-53#action-53"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/action-53.webp" width="560" alt="Sunset Cliff Swordswave Shatters Stones – Seedance 2.0"></a>
+
+**Prompt:**
+
+```text
+A cinematic ancient Chinese fantasy warrior standing on a massive rocky cliff during a dramatic sunset. He wears an elegant black and golden embroidered battle robe with intricate dragon patterns and holds a long legendary sword. Dark mountains stretch across the horizon beneath a glowing orange and purple sky. The warrior slowly raises his sword as mysterious black smoke and magical dark energy swirl around his body. He performs a powerful sword strike, releasing a wave of supernatural energy that causes the surrounding rocks to crack and explode into flying debris. Dramatic close-up shots, dynamic camera movements, realistic fabric physics, detailed sword design, epic martial arts atmosphere, cinematic lighting, ultra-realistic 3D CGI, 4K fantasy movie quality.
+```
+
+<a id="action-54"></a>
+### 85. Moonlit Village Warrior Strikes Shadow Dragon
+
+by [@draavenai](https://x.com/draavenai) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-54#action-54)** · [Original post](https://x.com/draavenai/status/2123315564932223039)
+
+Inside a lantern-lit ancient Chinese courtyard under a towering shadow dragon, a golden-armored warrior unleashes an explosive blue-sword blast.
+
+<a href="https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-54#action-54"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/action-54.webp" width="560" alt="Moonlit Village Warrior Strikes Shadow Dragon – Seedance 2.0"></a>
+
+**Prompt:**
+
+```text
+A breathtaking cinematic dark fantasy scene set in an ancient Chinese-inspired village at night. A mysterious warrior wearing magnificent black and golden armor with glowing magical patterns walks through an atmospheric stone courtyard. His armor radiates powerful golden energy, with fiery light illuminating his body. In the background, a gigantic shadowy dragon emerges through thick mist beneath a bright full moon. Traditional Asian temples, glowing red lanterns, dramatic storm clouds, floating sparks, and magical particles create an epic atmosphere. The warrior draws his glowing blue sword and releases a powerful energy attack, creating a spectacular golden explosion. Smooth cinematic camera movements, dramatic close-ups, ultra-detailed 3D CGI, realistic lighting, fantasy movie style, 4K.
 ```
 
 [← Back to the README](../README.md)

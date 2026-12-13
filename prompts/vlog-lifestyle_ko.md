@@ -3,7 +3,7 @@
 <a href="https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-seedance-2.0-prompts"><img src="../assets/banner.jpg" alt="Awesome Seedance 2.0 프롬프트" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-277_cases-111111)](../README_ko.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-291_cases-111111)](../README_ko.md#menu)
 [![Try Seedance 2.0 on APIKO](https://img.shields.io/badge/Try_Seedance_2.0-on_APIKO-4F46E5)](https://apiko.app/ko/models/seedance-2.0?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.0-prompts&utm_content=model_try)
 [![Seedance 2.0 API docs](https://img.shields.io/badge/Seedance_2.0-API_docs-111111)](https://apiko.app/docs/api-manual/video-series/seedance/seedance-2.0?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.0-prompts&utm_content=docs)
 
@@ -11,11 +11,10 @@
 [![🇨🇳 简体中文](https://img.shields.io/badge/%F0%9F%87%A8%F0%9F%87%B3_%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](vlog-lifestyle_zh-CN.md)
 [![🇹🇼 繁體中文](https://img.shields.io/badge/%F0%9F%87%B9%F0%9F%87%BC_%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](vlog-lifestyle_zh-TW.md)
 [![🇰🇷 한국어](https://img.shields.io/badge/%F0%9F%87%B0%F0%9F%87%B7_%ED%95%9C%EA%B5%AD%EC%96%B4-Current-111111)](vlog-lifestyle_ko.md)
-[![🇯🇵 日本語](https://img.shields.io/badge/%F0%9F%87%AF%F0%9F%87%B5_%E6%97%A5%E6%9C%AC%E8%AA%9E-%E8%A6%8B%E3%82%8B-4F46E5)](vlog-lifestyle_ja.md)
 
 </div>
 
-# 🤳 브이로그와 일상 · Awesome Seedance 2.0 프롬프트
+# • 브이로그와 일상 · Awesome Seedance 2.0 프롬프트
 
 [← README로 돌아가기](../README_ko.md) · 이 페이지에 35개가 있습니다. 프롬프트는 번역하지 않은 원문입니다.
 
@@ -58,7 +57,7 @@
 - [어안 렌즈 원테이크로 담은 세일러복 소녀 DJ 클럽 샷](#vlog-lifestyle-35)
 
 <a id="vlog-lifestyle-01"></a>
-### 162. DV로 찍은 구름 위 궁전 투어
+### 173. DV로 찍은 구름 위 궁전 투어
 
 작성자 [@john87445528](https://x.com/john87445528) · 115초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=vlog-lifestyle-01#vlog-lifestyle-01)** · [원본 게시물](https://x.com/john87445528/status/2085045466719232351)
 
@@ -75,7 +74,7 @@ xin1_CG_realistic_style_high-angle_overhead_composition_epic__9a2eb3ce-7708-4506
 ```
 
 <a id="vlog-lifestyle-02"></a>
-### 163. 휴대폰으로 찍은 해변 나들이
+### 174. 휴대폰으로 찍은 해변 나들이
 
 작성자 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=vlog-lifestyle-02#vlog-lifestyle-02)** · [원본 게시물](https://x.com/Goodmanprotocol/status/2079189509586260101)
 
@@ -138,7 +137,7 @@ IMPORTANT GENERATION REQUIREMENTS:
 ```
 
 <a id="vlog-lifestyle-03"></a>
-### 164. 16mm 감성 헬스 일기
+### 175. 16mm 감성 헬스 일기
 
 작성자 [@YourAlphaMom](https://x.com/YourAlphaMom) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=vlog-lifestyle-03#vlog-lifestyle-03)** · [원본 게시물](https://x.com/YourAlphaMom/status/2085035378151510274)
 
@@ -181,7 +180,7 @@ She stands, throws the bag over her shoulder, and gives the camera a small wave.
 ```
 
 <a id="vlog-lifestyle-04"></a>
-### 165. 아침 뷰티와 카페 루틴
+### 176. 아침 뷰티와 카페 루틴
 
 작성자 [@aiwithaayat](https://x.com/aiwithaayat) · 31초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=vlog-lifestyle-04#vlog-lifestyle-04)** · [원본 게시물](https://x.com/aiwithaayat/status/2100070781174907387)
 
@@ -194,7 +193,7 @@ Created a video of a Korean girl enjoying a calm, realistic morning beauty and c
 ```
 
 <a id="vlog-lifestyle-05"></a>
-### 166. 편의점 심야 라면 모임
+### 177. 편의점 심야 라면 모임
 
 작성자 [@aiwithaayat](https://x.com/aiwithaayat) · 30초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=vlog-lifestyle-05#vlog-lifestyle-05)** · [원본 게시물](https://x.com/aiwithaayat/status/2109852187186827283)
 
@@ -207,7 +206,7 @@ Created a video 30 seconds, Beautiful Korean girls enjoying a late-night ramen b
 ```
 
 <a id="vlog-lifestyle-06"></a>
-### 167. 알프스 스노보드 점프
+### 178. 알프스 스노보드 점프
 
 작성자 [@ayzalnooor24521](https://x.com/ayzalnooor24521) · 15초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=vlog-lifestyle-06#vlog-lifestyle-06)** · [원본 게시물](https://x.com/ayzalnooor24521/status/2094243156225315270)
 
@@ -224,7 +223,7 @@ High-energy, professional ski-film aesthetic, smooth camera movement, crisp deta
 ```
 
 <a id="vlog-lifestyle-07"></a>
-### 168. 서울의 가을 하루
+### 179. 서울의 가을 하루
 
 작성자 [@Lianaalane](https://x.com/Lianaalane) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=vlog-lifestyle-07#vlog-lifestyle-07)** · [원본 게시물](https://x.com/Lianaalane/status/2116042775007474169)
 
@@ -253,7 +252,7 @@ Maintain exactly the same face, hairstyle, outfit, and body proportions in every
 ```
 
 <a id="vlog-lifestyle-08"></a>
-### 169. DV로 찍은 백스테이지 피팅 브이로그
+### 180. DV로 찍은 백스테이지 피팅 브이로그
 
 작성자 [@doctorwasif](https://x.com/doctorwasif) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=vlog-lifestyle-08#vlog-lifestyle-08)** · [원본 게시물](https://x.com/doctorwasif/status/2081353850779550056)
 
@@ -266,7 +265,7 @@ DV 16mm handheld camcorder POV, CHASE filming herself, occasionally propped agai
 ```
 
 <a id="vlog-lifestyle-09"></a>
-### 170. 시냇가 수박과 해바라기의 여름날
+### 181. 시냇가 수박과 해바라기의 여름날
 
 작성자 [@Lianaalane](https://x.com/Lianaalane) · 19초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=vlog-lifestyle-09#vlog-lifestyle-09)** · [원본 게시물](https://x.com/Lianaalane/status/2096465196856340515)
 
@@ -279,7 +278,7 @@ A graceful young Korean woman with soft short wavy brown hair, delicate features
 ```
 
 <a id="vlog-lifestyle-10"></a>
-### 171. 비, 커피, LP가 있는 오후
+### 182. 비, 커피, LP가 있는 오후
 
 작성자 [@Lianaalane](https://x.com/Lianaalane) · 10초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=vlog-lifestyle-10#vlog-lifestyle-10)** · [원본 게시물](https://x.com/Lianaalane/status/2096105365419209139)
 
@@ -292,7 +291,7 @@ A beautiful young East Asian woman with long straight black hair, wearing a soft
 ```
 
 <a id="vlog-lifestyle-11"></a>
-### 172. 일본 시장 골목을 걷는 세 친구
+### 183. 일본 시장 골목을 걷는 세 친구
 
 작성자 [@Lianaalane](https://x.com/Lianaalane) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=vlog-lifestyle-11#vlog-lifestyle-11)** · [원본 게시물](https://x.com/Lianaalane/status/2093213626664706410)
 
@@ -323,7 +322,7 @@ NEGATIVE PROMPT: No text overlays, no subtitles, no watermark, no distorted face
 ```
 
 <a id="vlog-lifestyle-12"></a>
-### 173. 해 질 녘 바닷가 마을 산책
+### 184. 해 질 녘 바닷가 마을 산책
 
 작성자 [@ayzalnooor24521](https://x.com/ayzalnooor24521) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=vlog-lifestyle-12#vlog-lifestyle-12)** · [원본 게시물](https://x.com/ayzalnooor24521/status/2109121097803374790)
 
@@ -350,7 +349,7 @@ Audio: Natural ocean waves, soft sea breeze, footsteps on the stone path, and su
 ```
 
 <a id="vlog-lifestyle-13"></a>
-### 174. 대학생의 알찬 하루
+### 185. 대학생의 알찬 하루
 
 작성자 [@ayzalnooor24521](https://x.com/ayzalnooor24521) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=vlog-lifestyle-13#vlog-lifestyle-13)** · [원본 게시물](https://x.com/ayzalnooor24521/status/2099369971206013374)
 
@@ -373,7 +372,7 @@ Style: photorealistic Korean lifestyle, cinematic storytelling, premium commerci
 ```
 
 <a id="vlog-lifestyle-14"></a>
-### 175. 침대, 와플, 바다가 있는 느린 아침
+### 186. 침대, 와플, 바다가 있는 느린 아침
 
 작성자 [@AiwithElisia](https://x.com/AiwithElisia) · 20초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=vlog-lifestyle-14#vlog-lifestyle-14)** · [원본 게시물](https://x.com/AiwithElisia/status/2088846290130190784)
 
@@ -414,7 +413,7 @@ No text, no subtitles, no watermark, no logo, no distorted hands, no extra finge
 ```
 
 <a id="vlog-lifestyle-15"></a>
-### 176. 서울의 평화로운 하루
+### 187. 서울의 평화로운 하루
 
 작성자 [@Lianaalane](https://x.com/Lianaalane) · 27초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=vlog-lifestyle-15#vlog-lifestyle-15)** · [원본 게시물](https://x.com/Lianaalane/status/2113502626016825590)
 
@@ -427,7 +426,7 @@ Create a 27-second photorealistic cinematic lifestyle film featuring a young Kor
 ```
 
 <a id="vlog-lifestyle-16"></a>
-### 177. 한국 패션 시장 쇼핑
+### 188. 한국 패션 시장 쇼핑
 
 작성자 [@ayzalnooor24521](https://x.com/ayzalnooor24521) · 15초 · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=vlog-lifestyle-16#vlog-lifestyle-16)** · [원본 게시물](https://x.com/ayzalnooor24521/status/2095356156487127394)
 
@@ -469,7 +468,7 @@ Important: Keep the same girl's identity and appearance consistent in every shot
 ```
 
 <a id="vlog-lifestyle-17"></a>
-### 178. 시골 채소 가게의 하루
+### 189. 시골 채소 가게의 하루
 
 작성자 [@ayzalnooor24521](https://x.com/ayzalnooor24521) · 33초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=vlog-lifestyle-17#vlog-lifestyle-17)** · [원본 게시물](https://x.com/ayzalnooor24521/status/2103702041365557449)
 
@@ -502,7 +501,7 @@ The overall feeling should be wholesome, peaceful, authentic and intimate — li
 ```
 
 <a id="vlog-lifestyle-18"></a>
-### 179. 눈 덮인 오두막의 느린 겨울
+### 190. 눈 덮인 오두막의 느린 겨울
 
 작성자 [@Lianaalane](https://x.com/Lianaalane) · 16초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=vlog-lifestyle-18#vlog-lifestyle-18)** · [원본 게시물](https://x.com/Lianaalane/status/2103359307874226667)
 
@@ -515,7 +514,7 @@ Create a highly realistic cinematic winter video of a peaceful woman staying in 
 ```
 
 <a id="vlog-lifestyle-19"></a>
-### 180. 대사가 이어지는 헬스장 브이로그
+### 191. 대사가 이어지는 헬스장 브이로그
 
 작성자 [@noorlewisx](https://x.com/noorlewisx) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=vlog-lifestyle-19#vlog-lifestyle-19)** · [원본 게시물](https://x.com/noorlewisx/status/2089573549044568375)
 
@@ -552,7 +551,7 @@ Important: Continuous talking from start to finish, natural lip-sync matching ev
 ```
 
 <a id="vlog-lifestyle-20"></a>
-### 181. 친구들과의 골든아워 로드트립
+### 192. 친구들과의 골든아워 로드트립
 
 작성자 [@aiwithaayat](https://x.com/aiwithaayat) · 32초 · 3:2 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=vlog-lifestyle-20#vlog-lifestyle-20)** · [원본 게시물](https://x.com/aiwithaayat/status/2103701422252683461)
 
@@ -565,7 +564,7 @@ Creative 30-second video, cinematic lifestyle road-trip short film with a warm, 
 ```
 
 <a id="vlog-lifestyle-21"></a>
-### 182. 노을에서 네온까지 도쿄 산책
+### 193. 노을에서 네온까지 도쿄 산책
 
 작성자 [@Aiwithmaha](https://x.com/Aiwithmaha) · 26초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=vlog-lifestyle-21#vlog-lifestyle-21)** · [원본 게시물](https://x.com/Aiwithmaha/status/2110597035502272787)
 
@@ -578,7 +577,7 @@ Create a 26-second ultra-realistic cinematic travel video featuring a beautiful 
 ```
 
 <a id="vlog-lifestyle-22"></a>
-### 183. 시골길 닭 쫓기 소동
+### 194. 시골길 닭 쫓기 소동
 
 작성자 [@Lianaalane](https://x.com/Lianaalane) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=vlog-lifestyle-22#vlog-lifestyle-22)** · [원본 게시물](https://x.com/Lianaalane/status/2107326795750281669)
 
@@ -596,7 +595,7 @@ Created on seedance 2.0
 ```
 
 <a id="vlog-lifestyle-23"></a>
-### 184. 빈티지 시골의 느린 날들
+### 195. 빈티지 시골의 느린 날들
 
 작성자 [@ayzalnooor24521](https://x.com/ayzalnooor24521) · 25초 · 4:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=vlog-lifestyle-23#vlog-lifestyle-23)** · [원본 게시물](https://x.com/ayzalnooor24521/status/2101911177962090931)
 
@@ -618,7 +617,7 @@ Create a beautiful 25-second cinematic montage with realistic details, natural m
 ```
 
 <a id="vlog-lifestyle-24"></a>
-### 185. 베이커리 360° 셀카 릴스
+### 196. 베이커리 360° 셀카 릴스
 
 작성자 [@NACHOS2D_](https://x.com/NACHOS2D_) · 12초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=vlog-lifestyle-24#vlog-lifestyle-24)** · [원본 게시물](https://x.com/NACHOS2D_/status/2022003177369776414)
 
@@ -633,7 +632,7 @@ different props.
 ```
 
 <a id="vlog-lifestyle-25"></a>
-### 186. 2000년대 DV 한강 자전거
+### 197. 2000년대 DV 한강 자전거
 
 작성자 [@ZephyraLeigh](https://x.com/ZephyraLeigh) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=vlog-lifestyle-25#vlog-lifestyle-25)** · [원본 게시물](https://x.com/ZephyraLeigh/status/2081195428922708039)
 
@@ -673,7 +672,7 @@ Goal: A forgotten MiniDV home video from 2004 capturing a peaceful afternoon bic
 ```
 
 <a id="vlog-lifestyle-26"></a>
-### 187. 놀이터에서의 몽환적인 하루
+### 198. 놀이터에서의 몽환적인 하루
 
 작성자 [@Lianaalane](https://x.com/Lianaalane) · 20초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=vlog-lifestyle-26#vlog-lifestyle-26)** · [원본 게시물](https://x.com/Lianaalane/status/2101889590621536594)
 
@@ -694,7 +693,7 @@ Keep the Korean girl’s identity and appearance consistent throughout the entir
 ```
 
 <a id="vlog-lifestyle-27"></a>
-### 188. 레트로 일본 POV 브이로그
+### 199. 레트로 일본 POV 브이로그
 
 작성자 [@SimplyAnnisa](https://x.com/SimplyAnnisa) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=vlog-lifestyle-27#vlog-lifestyle-27)** · [원본 게시물](https://x.com/SimplyAnnisa/status/2081342566524486102)
 
@@ -739,7 +738,7 @@ Cozy, wholesome, funny, spontaneous, highly realistic, authentic camcorder diary
 ```
 
 <a id="vlog-lifestyle-28"></a>
-### 189. 16mm 에어로빅 브이로그
+### 200. 16mm 에어로빅 브이로그
 
 작성자 [@saniaspeaks_](https://x.com/saniaspeaks_) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=vlog-lifestyle-28#vlog-lifestyle-28)** · [원본 게시물](https://x.com/saniaspeaks_/status/2080999754859991152)
 
@@ -752,7 +751,7 @@ DV 16mm handheld tape camcorder POV by CHASE, who occasionally props the camera 
 ```
 
 <a id="vlog-lifestyle-29"></a>
-### 190. 패러글라이딩 여행 브이로그
+### 201. 패러글라이딩 여행 브이로그
 
 작성자 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=vlog-lifestyle-29#vlog-lifestyle-29)** · [원본 게시물](https://x.com/Goodmanprotocol/status/2081028788771815678)
 
@@ -765,7 +764,7 @@ Ultra-realistic live-action cinematic travel vlog, absolutely NO CGI, NO animati
 ```
 
 <a id="vlog-lifestyle-30"></a>
-### 191. 비 오는 강변 다큐 장면
+### 202. 비 오는 강변 다큐 장면
 
 작성자 [@iamrealsnow](https://x.com/iamrealsnow) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=vlog-lifestyle-30#vlog-lifestyle-30)** · [원본 게시물](https://x.com/iamrealsnow/status/2080938085081403765)
 
@@ -809,7 +808,7 @@ Goal: A forgotten MiniDV home video from the mid-2000s capturing an ordinary aft
 ```
 
 <a id="vlog-lifestyle-31"></a>
-### 192. 카피바라 온천 힐링 ASMR
+### 203. 카피바라 온천 힐링 ASMR
 
 작성자 [@sebatheepan](https://x.com/sebatheepan) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=vlog-lifestyle-31#vlog-lifestyle-31)** · [원본 게시물](https://x.com/sebatheepan/status/2080942778293313949)
 
@@ -822,7 +821,7 @@ CAMERA / LOOK: Propped Mini DV camera on a wooden deck ledge, surrounded by risi
 ```
 
 <a id="vlog-lifestyle-32"></a>
-### 193. 거대한 대파를 심고 셀카 찍는 클레이 홀란드
+### 204. 거대한 대파를 심고 셀카 찍는 클레이 홀란드
 
 작성자 [@noorwithwifi](https://x.com/noorwithwifi) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=vlog-lifestyle-32#vlog-lifestyle-32)** · [원본 게시물](https://x.com/noorwithwifi/status/2079818537137475762)
 
@@ -835,7 +834,7 @@ Create a 3D claymation-style animation of a cute caricature of Erling Haaland we
 ```
 
 <a id="vlog-lifestyle-33"></a>
-### 194. 거울 속 2D 손그림 자아와 자리 바꾸는 댄스 챌린지
+### 205. 거울 속 2D 손그림 자아와 자리 바꾸는 댄스 챌린지
 
 작성자 [@johnAGI168](https://x.com/johnAGI168) · 12초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=vlog-lifestyle-33#vlog-lifestyle-33)** · [원본 게시물](https://x.com/johnAGI168/status/2080168687072379128)
 
@@ -881,7 +880,7 @@ Create a 3D claymation-style animation of a cute caricature of Erling Haaland we
 ```
 
 <a id="vlog-lifestyle-34"></a>
-### 195. 홍대 거리 타투와 와플 투어 핸드헬드 브이로그
+### 206. 홍대 거리 타투와 와플 투어 핸드헬드 브이로그
 
 작성자 [@Ziha_ai](https://x.com/Ziha_ai) · 15초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=vlog-lifestyle-34#vlog-lifestyle-34)** · [원본 게시물](https://x.com/Ziha_ai/status/2079066277650600170)
 
@@ -922,7 +921,7 @@ M-01. Hongdae Busking Street & Tattoo Shop Tour
 ```
 
 <a id="vlog-lifestyle-35"></a>
-### 196. 어안 렌즈 원테이크로 담은 세일러복 소녀 DJ 클럽 샷
+### 207. 어안 렌즈 원테이크로 담은 세일러복 소녀 DJ 클럽 샷
 
 작성자 [@Yuupapa_free](https://x.com/Yuupapa_free) · 10초 · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=vlog-lifestyle-35#vlog-lifestyle-35)** · [원본 게시물](https://x.com/Yuupapa_free/status/2080550617043587535)
 

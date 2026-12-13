@@ -3,7 +3,7 @@
 <a href="https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-seedance-2.0-prompts"><img src="../assets/banner.jpg" alt="Awesome Seedance 2.0 프롬프트" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-277_cases-111111)](../README_ko.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-291_cases-111111)](../README_ko.md#menu)
 [![Try Seedance 2.0 on APIKO](https://img.shields.io/badge/Try_Seedance_2.0-on_APIKO-4F46E5)](https://apiko.app/ko/models/seedance-2.0?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.0-prompts&utm_content=model_try)
 [![Seedance 2.0 API docs](https://img.shields.io/badge/Seedance_2.0-API_docs-111111)](https://apiko.app/docs/api-manual/video-series/seedance/seedance-2.0?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.0-prompts&utm_content=docs)
 
@@ -11,13 +11,12 @@
 [![🇨🇳 简体中文](https://img.shields.io/badge/%F0%9F%87%A8%F0%9F%87%B3_%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](fantasy-scifi_zh-CN.md)
 [![🇹🇼 繁體中文](https://img.shields.io/badge/%F0%9F%87%B9%F0%9F%87%BC_%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](fantasy-scifi_zh-TW.md)
 [![🇰🇷 한국어](https://img.shields.io/badge/%F0%9F%87%B0%F0%9F%87%B7_%ED%95%9C%EA%B5%AD%EC%96%B4-Current-111111)](fantasy-scifi_ko.md)
-[![🇯🇵 日本語](https://img.shields.io/badge/%F0%9F%87%AF%F0%9F%87%B5_%E6%97%A5%E6%9C%AC%E8%AA%9E-%E8%A6%8B%E3%82%8B-4F46E5)](fantasy-scifi_ja.md)
 
 </div>
 
 # 🐉 판타지와 SF · Awesome Seedance 2.0 프롬프트
 
-[← README로 돌아가기](../README_ko.md) · 이 페이지에 27개가 있습니다. 프롬프트는 번역하지 않은 원문입니다.
+[← README로 돌아가기](../README_ko.md) · 이 페이지에 29개가 있습니다. 프롬프트는 번역하지 않은 원문입니다.
 
 > 드래곤, 메카, 괴물, 마법이 등장하는 큰 장면.
 
@@ -48,9 +47,11 @@
 - [폐허 옥상에서 빛나는 성환 수정핵을 쥔 메카 천사](#fantasy-scifi-25)
 - [미래 도시를 폭주하는 크리처 4컷 드라이빙](#fantasy-scifi-26)
 - [빛나는 나비와 분홍 장미의 마법 왕실 정원](#fantasy-scifi-27)
+- [옥상 위 번개를 다루는 미래 도시 히어로](#fantasy-scifi-28)
+- [바다 괴수와 맞서는 부자 제트팩 히어로](#fantasy-scifi-29)
 
 <a id="fantasy-scifi-01"></a>
-### 91. 빨래 밑에 숨은 아기 드래곤과 여인
+### 96. 빨래 밑에 숨은 아기 드래곤과 여인
 
 작성자 [@ayzalnooor24521](https://x.com/ayzalnooor24521) · 25초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=fantasy-scifi-01#fantasy-scifi-01)** · [원본 게시물](https://x.com/ayzalnooor24521/status/2108503425277391053)
 
@@ -63,7 +64,7 @@ Create a 25-second cinematic, ultra-realistic fantasy video featuring a beautifu
 ```
 
 <a id="fantasy-scifi-02"></a>
-### 92. 해적선을 습격하는 크라켄
+### 97. 해적선을 습격하는 크라켄
 
 작성자 [@markgadala](https://x.com/markgadala) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=fantasy-scifi-02#fantasy-scifi-02)** · [원본 게시물](https://x.com/markgadala/status/2021615497670737953)
 
@@ -77,7 +78,7 @@ cinematic movie scene
 ```
 
 <a id="fantasy-scifi-03"></a>
-### 93. 신전에서 황금 에너지를 부르는 춤
+### 98. 신전에서 황금 에너지를 부르는 춤
 
 작성자 [@Inshrah_ali_](https://x.com/Inshrah_ali_) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=fantasy-scifi-03#fantasy-scifi-03)** · [원본 게시물](https://x.com/Inshrah_ali_/status/2082761095538790899)
 
@@ -90,7 +91,7 @@ Inside an enormous ancient temple with towering stone pillars, cracked marble fl
 ```
 
 <a id="fantasy-scifi-04"></a>
-### 94. 용암 구체를 부수는 전사와 백룡
+### 99. 용암 구체를 부수는 전사와 백룡
 
 작성자 [@Zyrellix](https://x.com/Zyrellix) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=fantasy-scifi-04#fantasy-scifi-04)** · [원본 게시물](https://x.com/Zyrellix/status/2092121112746287527)
 
@@ -103,7 +104,7 @@ A cinematic dark fantasy epic video in 8K resolution. Extreme macro close-up of 
 ```
 
 <a id="fantasy-scifi-05"></a>
-### 95. 폭풍을 멈추고 숲을 되감는 붉은 마법사
+### 100. 폭풍을 멈추고 숲을 되감는 붉은 마법사
 
 작성자 [@minuitIA](https://x.com/minuitIA) · 21초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=fantasy-scifi-05#fantasy-scifi-05)** · [원본 게시물](https://x.com/minuitIA/status/2092285935056568787)
 
@@ -137,7 +138,7 @@ no music, no subtitle
 ```
 
 <a id="fantasy-scifi-06"></a>
-### 96. 뇌우 속 떠다니는 섬 위의 전투
+### 101. 뇌우 속 떠다니는 섬 위의 전투
 
 작성자 [@Dheepanratnam](https://x.com/Dheepanratnam) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=fantasy-scifi-06#fantasy-scifi-06)** · [원본 게시물](https://x.com/Dheepanratnam/status/2021689626092589532)
 
@@ -159,7 +160,7 @@ and clears the sky in a blinding flash. 720p 16:9 15 seconds
 ```
 
 <a id="fantasy-scifi-07"></a>
-### 97. 강물 속 장난감 용이 거대해지기
+### 102. 강물 속 장난감 용이 거대해지기
 
 작성자 [@RuzainaMeer](https://x.com/RuzainaMeer) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=fantasy-scifi-07#fantasy-scifi-07)** · [원본 게시물](https://x.com/RuzainaMeer/status/2092195435385630983)
 
@@ -172,7 +173,7 @@ https://github.com/user-attachments/assets/ac56f7e2-e9bd-4114-ae6b-5d110111e5ea
 ```
 
 <a id="fantasy-scifi-08"></a>
-### 98. 추락 후 금빛 눈으로 깨어난 분홍 머리 소녀
+### 103. 추락 후 금빛 눈으로 깨어난 분홍 머리 소녀
 
 작성자 [@Aiwithmaha](https://x.com/Aiwithmaha) · 53초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=fantasy-scifi-08#fantasy-scifi-08)** · [원본 게시물](https://x.com/Aiwithmaha/status/2102572922674225517)
 
@@ -185,7 +186,7 @@ Created a dramatic top-down shot of a pink-haired anime-style girl falling throu
 ```
 
 <a id="fantasy-scifi-09"></a>
-### 99. 폭풍 하늘의 전사와 드래곤
+### 104. 폭풍 하늘의 전사와 드래곤
 
 작성자 [@Aiwithmaha](https://x.com/Aiwithmaha) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=fantasy-scifi-09#fantasy-scifi-09)** · [원본 게시물](https://x.com/Aiwithmaha/status/2100417339716141116)
 
@@ -200,7 +201,7 @@ Create a 15-second cinematic fantasy battle video matching the reference: 0–1s
 ```
 
 <a id="fantasy-scifi-10"></a>
-### 100. 석양 폐허 속 물과 불의 대결
+### 105. 석양 폐허 속 물과 불의 대결
 
 작성자 [@Aiwithmaha](https://x.com/Aiwithmaha) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=fantasy-scifi-10#fantasy-scifi-10)** · [원본 게시물](https://x.com/Aiwithmaha/status/2104754431434887271)
 
@@ -213,7 +214,7 @@ Created a 15-second cinematic fantasy battle scene in a ruined ancient city at s
 ```
 
 <a id="fantasy-scifi-11"></a>
-### 101. 지진 도시에서 날아오는 잔해를 막는 여자
+### 106. 지진 도시에서 날아오는 잔해를 막는 여자
 
 작성자 [@AIwithMinal](https://x.com/AIwithMinal) · 20초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=fantasy-scifi-11#fantasy-scifi-11)** · [원본 게시물](https://x.com/AIwithMinal/status/2094297733175902349)
 
@@ -226,7 +227,7 @@ Ultra-realistic cinematic disaster scene in a modern city, a brave young woman i
 ```
 
 <a id="fantasy-scifi-12"></a>
-### 102. 우주선 조종석 FPV 비행
+### 107. 우주선 조종석 FPV 비행
 
 작성자 [@LudovicCreator](https://x.com/LudovicCreator) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=fantasy-scifi-12#fantasy-scifi-12)** · [원본 게시물](https://x.com/LudovicCreator/status/2080593896451473497)
 
@@ -239,7 +240,7 @@ Immersive first-person spaceship cockpit perspective, no visible pilot, no HUD, 
 ```
 
 <a id="fantasy-scifi-13"></a>
-### 103. 메카로 변신해 악마와 싸우는 소녀
+### 108. 메카로 변신해 악마와 싸우는 소녀
 
 작성자 [@AvelyrahnAI](https://x.com/AvelyrahnAI) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=fantasy-scifi-13#fantasy-scifi-13)** · [원본 게시물](https://x.com/AvelyrahnAI/status/2090083594622435553)
 
@@ -260,7 +261,7 @@ Aesthetics: High-end blockbuster movie style, photorealistic textures, dramatic 
 ```
 
 <a id="fantasy-scifi-14"></a>
-### 104. 불사조 기사 변신
+### 109. 불사조 기사 변신
 
 작성자 [@LudovicCreator](https://x.com/LudovicCreator) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=fantasy-scifi-14#fantasy-scifi-14)** · [원본 게시물](https://x.com/LudovicCreator/status/2081092171428401560)
 
@@ -275,7 +276,7 @@ Made  in @LumaLabsAI #LumaCPP
 ```
 
 <a id="fantasy-scifi-15"></a>
-### 105. 얼어붙은 계곡에서 깨어나는 얼음 거인
+### 110. 얼어붙은 계곡에서 깨어나는 얼음 거인
 
 작성자 [@abxxai](https://x.com/abxxai) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=fantasy-scifi-15#fantasy-scifi-15)** · [원본 게시물](https://x.com/abxxai/status/2081023473305162165)
 
@@ -358,7 +359,7 @@ One shared valley, one @titan, same @wardens and @warhorn across all five cuts, 
 ```
 
 <a id="fantasy-scifi-16"></a>
-### 106. 건물만 한 괴물에게서 도망치기
+### 111. 건물만 한 괴물에게서 도망치기
 
 작성자 [@dipperdao](https://x.com/dipperdao) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=fantasy-scifi-16#fantasy-scifi-16)** · [원본 게시물](https://x.com/dipperdao/status/2021689147485040917)
 
@@ -372,7 +373,7 @@ is coming close, using Arcane style.
 ```
 
 <a id="fantasy-scifi-17"></a>
-### 107. 부서진 얼음에서 솟구치는 발키리
+### 112. 부서진 얼음에서 솟구치는 발키리
 
 작성자 [@IqrasaifiAI](https://x.com/IqrasaifiAI) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=fantasy-scifi-17#fantasy-scifi-17)** · [원본 게시물](https://x.com/IqrasaifiAI/status/2113351475015610871)
 
@@ -389,7 +390,7 @@ Timeline:
 ```
 
 <a id="fantasy-scifi-18"></a>
-### 108. 네온 도시를 나는 마녀
+### 113. 네온 도시를 나는 마녀
 
 작성자 [@AIwithMinal](https://x.com/AIwithMinal) · 14초 · 4:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=fantasy-scifi-18#fantasy-scifi-18)** · [원본 게시물](https://x.com/AIwithMinal/status/2117120914139619479)
 
@@ -402,7 +403,7 @@ Create an ultra-realistic cinematic fantasy video featuring a mysterious young w
 ```
 
 <a id="fantasy-scifi-19"></a>
-### 109. 어선 옆으로 솟아오르는 바다 괴물
+### 114. 어선 옆으로 솟아오르는 바다 괴물
 
 작성자 [@creativesinner2](https://x.com/creativesinner2) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=fantasy-scifi-19#fantasy-scifi-19)** · [원본 게시물](https://x.com/creativesinner2/status/2021644275201507502)
 
@@ -416,7 +417,7 @@ bites the boat with its' teeth and drags it into the ocean"
 ```
 
 <a id="fantasy-scifi-20"></a>
-### 110. 용과 불사조를 부르는 두 무사
+### 115. 용과 불사조를 부르는 두 무사
 
 작성자 [@zaviaanroy](https://x.com/zaviaanroy) · 14초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=fantasy-scifi-20#fantasy-scifi-20)** · [원본 게시물](https://x.com/zaviaanroy/status/2117760569201848392)
 
@@ -443,7 +444,7 @@ No cartoon style, no blurry faces, no distorted bodies, no extra limbs, no water
 ```
 
 <a id="fantasy-scifi-21"></a>
-### 111. 눈이 빛나며 하늘로 솟구치는 여자
+### 116. 눈이 빛나며 하늘로 솟구치는 여자
 
 작성자 [@CoffeeVectors](https://x.com/CoffeeVectors) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=fantasy-scifi-21#fantasy-scifi-21)** · [원본 게시물](https://x.com/CoffeeVectors/status/2021463701421699374)
 
@@ -458,7 +459,7 @@ rapidly zooms out as she launches powerfully upward into the air, her body
 ```
 
 <a id="fantasy-scifi-22"></a>
-### 112. 거미줄 숲의 거미 여왕
+### 117. 거미줄 숲의 거미 여왕
 
 작성자 [@ScaleCheck](https://x.com/ScaleCheck) · 9초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=fantasy-scifi-22#fantasy-scifi-22)** · [원본 게시물](https://x.com/ScaleCheck/status/2119220329570762887)
 
@@ -471,7 +472,7 @@ Cinematic horror, tense and suspenseful. Dark forest at night, thick spider webs
 ```
 
 <a id="fantasy-scifi-23"></a>
-### 113. 비행 생물과 협곡을 건너는 라이더
+### 118. 비행 생물과 협곡을 건너는 라이더
 
 작성자 [@MxCaptures](https://x.com/MxCaptures) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=fantasy-scifi-23#fantasy-scifi-23)** · [원본 게시물](https://x.com/MxCaptures/status/2114387454757134521)
 
@@ -484,7 +485,7 @@ Sera Nyx again, and this time her creature flies. A canyon, a swing on a cable o
 ```
 
 <a id="fantasy-scifi-24"></a>
-### 114. 태양에서 톱니 섬으로 떨어지기
+### 119. 태양에서 톱니 섬으로 떨어지기
 
 작성자 [@MxCaptures](https://x.com/MxCaptures) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=fantasy-scifi-24#fantasy-scifi-24)** · [원본 게시물](https://x.com/MxCaptures/status/2113525990592848305)
 
@@ -497,7 +498,7 @@ Falling from the sun toward floating islands of gears, a cyan trail behind her, 
 ```
 
 <a id="fantasy-scifi-25"></a>
-### 115. 폐허 옥상에서 빛나는 성환 수정핵을 쥔 메카 천사
+### 120. 폐허 옥상에서 빛나는 성환 수정핵을 쥔 메카 천사
 
 작성자 [@NoshiiAILab](https://x.com/NoshiiAILab) · 15초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=fantasy-scifi-25#fantasy-scifi-25)** · [원본 게시물](https://x.com/NoshiiAILab/status/2119095636331024796)
 
@@ -527,7 +528,7 @@ IMAX-style cinematography (35mm lens, f/4 aperture), film grain, soft focus, and
 ```
 
 <a id="fantasy-scifi-26"></a>
-### 116. 미래 도시를 폭주하는 크리처 4컷 드라이빙
+### 121. 미래 도시를 폭주하는 크리처 4컷 드라이빙
 
 작성자 [@Dheepanratnam](https://x.com/Dheepanratnam) · 15초 · 21:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=fantasy-scifi-26#fantasy-scifi-26)** · [원본 게시물](https://x.com/Dheepanratnam/status/2021943401198104904)
 
@@ -542,7 +543,7 @@ a Creature is driving extremely fast through the futuristic city, 4 scene cut ch
 ```
 
 <a id="fantasy-scifi-27"></a>
-### 117. 빛나는 나비와 분홍 장미의 마법 왕실 정원
+### 122. 빛나는 나비와 분홍 장미의 마법 왕실 정원
 
 작성자 [@OliviaRose10un](https://x.com/OliviaRose10un) · 24초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=fantasy-scifi-27#fantasy-scifi-27)** · [원본 게시물](https://x.com/OliviaRose10un/status/2125559698011373647)
 
@@ -554,6 +555,36 @@ a Creature is driving extremely fast through the futuristic city, 4 scene cut ch
 
 ```text
 A beautiful princess explores a magical royal garden, surrounded by glowing butterflies, pink roses, sparkling waterfalls, and a magnificent palace, creating a breathtaking fantasy cinematic experience.
+```
+
+<a id="fantasy-scifi-28"></a>
+### 123. 옥상 위 번개를 다루는 미래 도시 히어로
+
+작성자 [@draavenai](https://x.com/draavenai) · 10초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=fantasy-scifi-28#fantasy-scifi-28)** · [원본 게시물](https://x.com/draavenai/status/2124165725124182182)
+
+전통 기와지붕 위에서 미래 도시를 내려다보던 청년이 하늘의 번개를 손에 모아 거대한 전격 파동을 방출합니다.
+
+<a href="https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=fantasy-scifi-28#fantasy-scifi-28"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/fantasy-scifi-28.webp" width="560" alt="옥상 위 번개를 다루는 미래 도시 히어로 – Seedance 2.0"></a>
+
+**프롬프트:**
+
+```text
+A cinematic superhero scene featuring a young man standing fearlessly on the rooftop of a traditional Asian building overlooking a breathtaking futuristic city at night. Dark storm clouds cover the sky as powerful lightning strikes directly into his raised hand. His hand glows with intense blue-white electrical energy, creating a spectacular lightning beam stretching from the sky to his fingertips. He then extends his arm toward the glowing city, releasing a powerful electric energy wave. Skyscrapers illuminate the night, dramatic thunderstorm effects, realistic lightning, cinematic camera movements, epic superhero atmosphere, ultra-realistic VFX, 4K quality.
+```
+
+<a id="fantasy-scifi-29"></a>
+### 124. 바다 괴수와 맞서는 부자 제트팩 히어로
+
+작성자 [@draavenai](https://x.com/draavenai) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=fantasy-scifi-29#fantasy-scifi-29)** · [원본 게시물](https://x.com/draavenai/status/2122681662467371212)
+
+노을 진 미래 도시 현수교 아래 바다에서 솟아오른 거대 괴수를 향해 두 명의 아머 히어로가 하늘을 날아 돌진합니다.
+
+<a href="https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=fantasy-scifi-29#fantasy-scifi-29"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/fantasy-scifi-29.webp" width="560" alt="바다 괴수와 맞서는 부자 제트팩 히어로 – Seedance 2.0"></a>
+
+**프롬프트:**
+
+```text
+Create an epic ultra-realistic 3D superhero cinematic video. A futuristic city at golden sunset, featuring a young superhero boy and an adult male superhero wearing advanced black and blue high-tech armor with glowing energy cores. Both heroes fly through the sky using powerful blue and green jet boosters. They approach a giant mysterious monster emerging dramatically from the ocean beneath a massive suspension bridge. Huge waves crash around the monster as its glowing orange eyes and energy cracks illuminate the scene. The two superheroes prepare to face the giant creature together. Dynamic aerial camera movements, breathtaking wide shots, realistic water simulation, detailed futuristic armor, dramatic lighting, epic Hollywood movie atmosphere, stunning CGI, 4K ultra HD, vertical 9:16 format.
 ```
 
 [← README로 돌아가기](../README_ko.md)

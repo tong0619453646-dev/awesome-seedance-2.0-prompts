@@ -3,7 +3,7 @@
 <a href="https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-seedance-2.0-prompts"><img src="../assets/banner.jpg" alt="Awesome Seedance 2.0 Prompts" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-277_cases-111111)](../README.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-291_cases-111111)](../README.md#menu)
 [![Try Seedance 2.0 on APIKO](https://img.shields.io/badge/Try_Seedance_2.0-on_APIKO-4F46E5)](https://apiko.app/models/seedance-2.0?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.0-prompts&utm_content=model_try)
 [![Seedance 2.0 API docs](https://img.shields.io/badge/Seedance_2.0-API_docs-111111)](https://apiko.app/docs/api-manual/video-series/seedance/seedance-2.0?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.0-prompts&utm_content=docs)
 
@@ -11,13 +11,12 @@
 [![🇨🇳 简体中文](https://img.shields.io/badge/%F0%9F%87%A8%F0%9F%87%B3_%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](fantasy-scifi_zh-CN.md)
 [![🇹🇼 繁體中文](https://img.shields.io/badge/%F0%9F%87%B9%F0%9F%87%BC_%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](fantasy-scifi_zh-TW.md)
 [![🇰🇷 한국어](https://img.shields.io/badge/%F0%9F%87%B0%F0%9F%87%B7_%ED%95%9C%EA%B5%AD%EC%96%B4-%EB%B3%B4%EA%B8%B0-4F46E5)](fantasy-scifi_ko.md)
-[![🇯🇵 日本語](https://img.shields.io/badge/%F0%9F%87%AF%F0%9F%87%B5_%E6%97%A5%E6%9C%AC%E8%AA%9E-%E8%A6%8B%E3%82%8B-4F46E5)](fantasy-scifi_ja.md)
 
 </div>
 
 # 🐉 Fantasy and sci-fi · Awesome Seedance 2.0 Prompts
 
-[← Back to the README](../README.md) · 27 cases on this page. The prompts are not translated.
+[← Back to the README](../README.md) · 29 cases on this page. The prompts are not translated.
 
 > Dragons, mechs, monsters and magic at full scale.
 
@@ -48,9 +47,11 @@
 - [White-Mecha Angel & Glowing Crystal Core in Ruins](#fantasy-scifi-25)
 - [Creature Speeding Through Futuristic City (4 Cuts)](#fantasy-scifi-26)
 - [Princess Exploring Glowing Butterfly Royal Garden](#fantasy-scifi-27)
+- [Rooftop Hero Channels Sky Lightning Blast](#fantasy-scifi-28)
+- [Jetpack Duo Confronts Ocean Kaiju Monster](#fantasy-scifi-29)
 
 <a id="fantasy-scifi-01"></a>
-### 91. A woman and a baby dragon hiding under laundry
+### 96. A woman and a baby dragon hiding under laundry
 
 by [@ayzalnooor24521](https://x.com/ayzalnooor24521) · 25s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=fantasy-scifi-01#fantasy-scifi-01)** · [Original post](https://x.com/ayzalnooor24521/status/2108503425277391053)
 
@@ -63,7 +64,7 @@ Create a 25-second cinematic, ultra-realistic fantasy video featuring a beautifu
 ```
 
 <a id="fantasy-scifi-02"></a>
-### 92. A kraken attacks a pirate ship
+### 97. A kraken attacks a pirate ship
 
 by [@markgadala](https://x.com/markgadala) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=fantasy-scifi-02#fantasy-scifi-02)** · [Original post](https://x.com/markgadala/status/2021615497670737953)
 
@@ -77,7 +78,7 @@ cinematic movie scene
 ```
 
 <a id="fantasy-scifi-03"></a>
-### 93. A dancer summons golden energy in a temple
+### 98. A dancer summons golden energy in a temple
 
 by [@Inshrah_ali_](https://x.com/Inshrah_ali_) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=fantasy-scifi-03#fantasy-scifi-03)** · [Original post](https://x.com/Inshrah_ali_/status/2082761095538790899)
 
@@ -90,7 +91,7 @@ Inside an enormous ancient temple with towering stone pillars, cracked marble fl
 ```
 
 <a id="fantasy-scifi-04"></a>
-### 94. A warrior and a white dragon shatter a molten orb
+### 99. A warrior and a white dragon shatter a molten orb
 
 by [@Zyrellix](https://x.com/Zyrellix) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=fantasy-scifi-04#fantasy-scifi-04)** · [Original post](https://x.com/Zyrellix/status/2092121112746287527)
 
@@ -103,7 +104,7 @@ A cinematic dark fantasy epic video in 8K resolution. Extreme macro close-up of 
 ```
 
 <a id="fantasy-scifi-05"></a>
-### 95. A mage freezes a storm and rewinds the forest
+### 100. A mage freezes a storm and rewinds the forest
 
 by [@minuitIA](https://x.com/minuitIA) · 21s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=fantasy-scifi-05#fantasy-scifi-05)** · [Original post](https://x.com/minuitIA/status/2092285935056568787)
 
@@ -137,7 +138,7 @@ no music, no subtitle
 ```
 
 <a id="fantasy-scifi-06"></a>
-### 96. A battle across floating islands in a thunderstorm
+### 101. A battle across floating islands in a thunderstorm
 
 by [@Dheepanratnam](https://x.com/Dheepanratnam) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=fantasy-scifi-06#fantasy-scifi-06)** · [Original post](https://x.com/Dheepanratnam/status/2021689626092589532)
 
@@ -159,7 +160,7 @@ and clears the sky in a blinding flash. 720p 16:9 15 seconds
 ```
 
 <a id="fantasy-scifi-07"></a>
-### 97. A toy dragon grows into a giant in a river
+### 102. A toy dragon grows into a giant in a river
 
 by [@RuzainaMeer](https://x.com/RuzainaMeer) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=fantasy-scifi-07#fantasy-scifi-07)** · [Original post](https://x.com/RuzainaMeer/status/2092195435385630983)
 
@@ -172,7 +173,7 @@ https://github.com/user-attachments/assets/ac56f7e2-e9bd-4114-ae6b-5d110111e5ea
 ```
 
 <a id="fantasy-scifi-08"></a>
-### 98. A pink-haired girl falls and wakes with golden eyes
+### 103. A pink-haired girl falls and wakes with golden eyes
 
 by [@Aiwithmaha](https://x.com/Aiwithmaha) · 53s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=fantasy-scifi-08#fantasy-scifi-08)** · [Original post](https://x.com/Aiwithmaha/status/2102572922674225517)
 
@@ -185,7 +186,7 @@ Created a dramatic top-down shot of a pink-haired anime-style girl falling throu
 ```
 
 <a id="fantasy-scifi-09"></a>
-### 99. A warrior and a dragon fight in a stormy sky
+### 104. A warrior and a dragon fight in a stormy sky
 
 by [@Aiwithmaha](https://x.com/Aiwithmaha) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=fantasy-scifi-09#fantasy-scifi-09)** · [Original post](https://x.com/Aiwithmaha/status/2100417339716141116)
 
@@ -200,7 +201,7 @@ Create a 15-second cinematic fantasy battle video matching the reference: 0–1s
 ```
 
 <a id="fantasy-scifi-10"></a>
-### 100. Water and fire warriors clash in sunset ruins
+### 105. Water and fire warriors clash in sunset ruins
 
 by [@Aiwithmaha](https://x.com/Aiwithmaha) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=fantasy-scifi-10#fantasy-scifi-10)** · [Original post](https://x.com/Aiwithmaha/status/2104754431434887271)
 
@@ -213,7 +214,7 @@ Created a 15-second cinematic fantasy battle scene in a ruined ancient city at s
 ```
 
 <a id="fantasy-scifi-11"></a>
-### 101. Holding back flying debris in a quake-hit city
+### 106. Holding back flying debris in a quake-hit city
 
 by [@AIwithMinal](https://x.com/AIwithMinal) · 20s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=fantasy-scifi-11#fantasy-scifi-11)** · [Original post](https://x.com/AIwithMinal/status/2094297733175902349)
 
@@ -226,7 +227,7 @@ Ultra-realistic cinematic disaster scene in a modern city, a brave young woman i
 ```
 
 <a id="fantasy-scifi-12"></a>
-### 102. FPV flight from a spaceship cockpit
+### 107. FPV flight from a spaceship cockpit
 
 by [@LudovicCreator](https://x.com/LudovicCreator) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=fantasy-scifi-12#fantasy-scifi-12)** · [Original post](https://x.com/LudovicCreator/status/2080593896451473497)
 
@@ -239,7 +240,7 @@ Immersive first-person spaceship cockpit perspective, no visible pilot, no HUD, 
 ```
 
 <a id="fantasy-scifi-13"></a>
-### 103. A street girl transforms into a mech to fight a demon
+### 108. A street girl transforms into a mech to fight a demon
 
 by [@AvelyrahnAI](https://x.com/AvelyrahnAI) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=fantasy-scifi-13#fantasy-scifi-13)** · [Original post](https://x.com/AvelyrahnAI/status/2090083594622435553)
 
@@ -260,7 +261,7 @@ Aesthetics: High-end blockbuster movie style, photorealistic textures, dramatic 
 ```
 
 <a id="fantasy-scifi-14"></a>
-### 104. A phoenix knight's transformation
+### 109. A phoenix knight's transformation
 
 by [@LudovicCreator](https://x.com/LudovicCreator) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=fantasy-scifi-14#fantasy-scifi-14)** · [Original post](https://x.com/LudovicCreator/status/2081092171428401560)
 
@@ -275,7 +276,7 @@ Made  in @LumaLabsAI #LumaCPP
 ```
 
 <a id="fantasy-scifi-15"></a>
-### 105. An ice titan wakes in a frozen valley
+### 110. An ice titan wakes in a frozen valley
 
 by [@abxxai](https://x.com/abxxai) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=fantasy-scifi-15#fantasy-scifi-15)** · [Original post](https://x.com/abxxai/status/2081023473305162165)
 
@@ -358,7 +359,7 @@ One shared valley, one @titan, same @wardens and @warhorn across all five cuts, 
 ```
 
 <a id="fantasy-scifi-16"></a>
-### 106. Running from a building-sized monster
+### 111. Running from a building-sized monster
 
 by [@dipperdao](https://x.com/dipperdao) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=fantasy-scifi-16#fantasy-scifi-16)** · [Original post](https://x.com/dipperdao/status/2021689147485040917)
 
@@ -372,7 +373,7 @@ is coming close, using Arcane style.
 ```
 
 <a id="fantasy-scifi-17"></a>
-### 107. A Valkyrie rises from shattered ice
+### 112. A Valkyrie rises from shattered ice
 
 by [@IqrasaifiAI](https://x.com/IqrasaifiAI) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=fantasy-scifi-17#fantasy-scifi-17)** · [Original post](https://x.com/IqrasaifiAI/status/2113351475015610871)
 
@@ -389,7 +390,7 @@ Timeline:
 ```
 
 <a id="fantasy-scifi-18"></a>
-### 108. A witch flies through a neon city at night
+### 113. A witch flies through a neon city at night
 
 by [@AIwithMinal](https://x.com/AIwithMinal) · 14s · 4:3 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=fantasy-scifi-18#fantasy-scifi-18)** · [Original post](https://x.com/AIwithMinal/status/2117120914139619479)
 
@@ -402,7 +403,7 @@ Create an ultra-realistic cinematic fantasy video featuring a mysterious young w
 ```
 
 <a id="fantasy-scifi-19"></a>
-### 109. A sea monster rises beside a fishing boat
+### 114. A sea monster rises beside a fishing boat
 
 by [@creativesinner2](https://x.com/creativesinner2) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=fantasy-scifi-19#fantasy-scifi-19)** · [Original post](https://x.com/creativesinner2/status/2021644275201507502)
 
@@ -416,7 +417,7 @@ bites the boat with its' teeth and drags it into the ocean"
 ```
 
 <a id="fantasy-scifi-20"></a>
-### 110. Two warriors summon a dragon and a phoenix
+### 115. Two warriors summon a dragon and a phoenix
 
 by [@zaviaanroy](https://x.com/zaviaanroy) · 14s · 9:16 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=fantasy-scifi-20#fantasy-scifi-20)** · [Original post](https://x.com/zaviaanroy/status/2117760569201848392)
 
@@ -443,7 +444,7 @@ No cartoon style, no blurry faces, no distorted bodies, no extra limbs, no water
 ```
 
 <a id="fantasy-scifi-21"></a>
-### 111. A woman's eye glows and she launches into the sky
+### 116. A woman's eye glows and she launches into the sky
 
 by [@CoffeeVectors](https://x.com/CoffeeVectors) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=fantasy-scifi-21#fantasy-scifi-21)** · [Original post](https://x.com/CoffeeVectors/status/2021463701421699374)
 
@@ -458,7 +459,7 @@ rapidly zooms out as she launches powerfully upward into the air, her body
 ```
 
 <a id="fantasy-scifi-22"></a>
-### 112. A spider queen in a webbed forest
+### 117. A spider queen in a webbed forest
 
 by [@ScaleCheck](https://x.com/ScaleCheck) · 9s · 9:16 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=fantasy-scifi-22#fantasy-scifi-22)** · [Original post](https://x.com/ScaleCheck/status/2119220329570762887)
 
@@ -471,7 +472,7 @@ Cinematic horror, tense and suspenseful. Dark forest at night, thick spider webs
 ```
 
 <a id="fantasy-scifi-23"></a>
-### 113. A rider and her flying creature cross a canyon
+### 118. A rider and her flying creature cross a canyon
 
 by [@MxCaptures](https://x.com/MxCaptures) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=fantasy-scifi-23#fantasy-scifi-23)** · [Original post](https://x.com/MxCaptures/status/2114387454757134521)
 
@@ -484,7 +485,7 @@ Sera Nyx again, and this time her creature flies. A canyon, a swing on a cable o
 ```
 
 <a id="fantasy-scifi-24"></a>
-### 114. Falling from the sun toward islands of gears
+### 119. Falling from the sun toward islands of gears
 
 by [@MxCaptures](https://x.com/MxCaptures) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=fantasy-scifi-24#fantasy-scifi-24)** · [Original post](https://x.com/MxCaptures/status/2113525990592848305)
 
@@ -497,7 +498,7 @@ Falling from the sun toward floating islands of gears, a cyan trail behind her, 
 ```
 
 <a id="fantasy-scifi-25"></a>
-### 115. White-Mecha Angel & Glowing Crystal Core in Ruins
+### 120. White-Mecha Angel & Glowing Crystal Core in Ruins
 
 by [@NoshiiAILab](https://x.com/NoshiiAILab) · 15s · 9:16 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=fantasy-scifi-25#fantasy-scifi-25)** · [Original post](https://x.com/NoshiiAILab/status/2119095636331024796)
 
@@ -527,7 +528,7 @@ IMAX-style cinematography (35mm lens, f/4 aperture), film grain, soft focus, and
 ```
 
 <a id="fantasy-scifi-26"></a>
-### 116. Creature Speeding Through Futuristic City (4 Cuts)
+### 121. Creature Speeding Through Futuristic City (4 Cuts)
 
 by [@Dheepanratnam](https://x.com/Dheepanratnam) · 15s · 21:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=fantasy-scifi-26#fantasy-scifi-26)** · [Original post](https://x.com/Dheepanratnam/status/2021943401198104904)
 
@@ -542,7 +543,7 @@ a Creature is driving extremely fast through the futuristic city, 4 scene cut ch
 ```
 
 <a id="fantasy-scifi-27"></a>
-### 117. Princess Exploring Glowing Butterfly Royal Garden
+### 122. Princess Exploring Glowing Butterfly Royal Garden
 
 by [@OliviaRose10un](https://x.com/OliviaRose10un) · 24s · 9:16 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=fantasy-scifi-27#fantasy-scifi-27)** · [Original post](https://x.com/OliviaRose10un/status/2125559698011373647)
 
@@ -554,6 +555,36 @@ A lush fantasy cinematic scene of a princess wandering through a grand palace ga
 
 ```text
 A beautiful princess explores a magical royal garden, surrounded by glowing butterflies, pink roses, sparkling waterfalls, and a magnificent palace, creating a breathtaking fantasy cinematic experience.
+```
+
+<a id="fantasy-scifi-28"></a>
+### 123. Rooftop Hero Channels Sky Lightning Blast
+
+by [@draavenai](https://x.com/draavenai) · 10s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=fantasy-scifi-28#fantasy-scifi-28)** · [Original post](https://x.com/draavenai/status/2124165725124182182)
+
+Standing atop a traditional Asian roof overlooking a futuristic skyline, a young hero catches storm lightning and fires an electric wave.
+
+<a href="https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=fantasy-scifi-28#fantasy-scifi-28"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/fantasy-scifi-28.webp" width="560" alt="Rooftop Hero Channels Sky Lightning Blast – Seedance 2.0"></a>
+
+**Prompt:**
+
+```text
+A cinematic superhero scene featuring a young man standing fearlessly on the rooftop of a traditional Asian building overlooking a breathtaking futuristic city at night. Dark storm clouds cover the sky as powerful lightning strikes directly into his raised hand. His hand glows with intense blue-white electrical energy, creating a spectacular lightning beam stretching from the sky to his fingertips. He then extends his arm toward the glowing city, releasing a powerful electric energy wave. Skyscrapers illuminate the night, dramatic thunderstorm effects, realistic lightning, cinematic camera movements, epic superhero atmosphere, ultra-realistic VFX, 4K quality.
+```
+
+<a id="fantasy-scifi-29"></a>
+### 124. Jetpack Duo Confronts Ocean Kaiju Monster
+
+by [@draavenai](https://x.com/draavenai) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=fantasy-scifi-29#fantasy-scifi-29)** · [Original post](https://x.com/draavenai/status/2122681662467371212)
+
+Two armored heroes fly with glowing jet boosters at golden sunset toward a colossal monster rising beneath a suspension bridge.
+
+<a href="https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=fantasy-scifi-29#fantasy-scifi-29"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/fantasy-scifi-29.webp" width="560" alt="Jetpack Duo Confronts Ocean Kaiju Monster – Seedance 2.0"></a>
+
+**Prompt:**
+
+```text
+Create an epic ultra-realistic 3D superhero cinematic video. A futuristic city at golden sunset, featuring a young superhero boy and an adult male superhero wearing advanced black and blue high-tech armor with glowing energy cores. Both heroes fly through the sky using powerful blue and green jet boosters. They approach a giant mysterious monster emerging dramatically from the ocean beneath a massive suspension bridge. Huge waves crash around the monster as its glowing orange eyes and energy cracks illuminate the scene. The two superheroes prepare to face the giant creature together. Dynamic aerial camera movements, breathtaking wide shots, realistic water simulation, detailed futuristic armor, dramatic lighting, epic Hollywood movie atmosphere, stunning CGI, 4K ultra HD, vertical 9:16 format.
 ```
 
 [← Back to the README](../README.md)

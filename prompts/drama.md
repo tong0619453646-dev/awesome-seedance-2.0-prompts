@@ -3,7 +3,7 @@
 <a href="https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-seedance-2.0-prompts"><img src="../assets/banner.jpg" alt="Awesome Seedance 2.0 Prompts" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-277_cases-111111)](../README.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-291_cases-111111)](../README.md#menu)
 [![Try Seedance 2.0 on APIKO](https://img.shields.io/badge/Try_Seedance_2.0-on_APIKO-4F46E5)](https://apiko.app/models/seedance-2.0?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.0-prompts&utm_content=model_try)
 [![Seedance 2.0 API docs](https://img.shields.io/badge/Seedance_2.0-API_docs-111111)](https://apiko.app/docs/api-manual/video-series/seedance/seedance-2.0?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.0-prompts&utm_content=docs)
 
@@ -11,11 +11,10 @@
 [![🇨🇳 简体中文](https://img.shields.io/badge/%F0%9F%87%A8%F0%9F%87%B3_%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](drama_zh-CN.md)
 [![🇹🇼 繁體中文](https://img.shields.io/badge/%F0%9F%87%B9%F0%9F%87%BC_%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](drama_zh-TW.md)
 [![🇰🇷 한국어](https://img.shields.io/badge/%F0%9F%87%B0%F0%9F%87%B7_%ED%95%9C%EA%B5%AD%EC%96%B4-%EB%B3%B4%EA%B8%B0-4F46E5)](drama_ko.md)
-[![🇯🇵 日本語](https://img.shields.io/badge/%F0%9F%87%AF%F0%9F%87%B5_%E6%97%A5%E6%9C%AC%E8%AA%9E-%E8%A6%8B%E3%82%8B-4F46E5)](drama_ja.md)
 
 </div>
 
-# 🎭 Drama and romance · Awesome Seedance 2.0 Prompts
+# • Drama and romance · Awesome Seedance 2.0 Prompts
 
 [← Back to the README](../README.md) · 10 cases on this page. The prompts are not translated.
 
@@ -33,7 +32,7 @@
 - [Giant Golden Eagle Emerging From Storm Clouds](#drama-10)
 
 <a id="drama-01"></a>
-### 81. Three friends pretend to be DJs at a night party
+### 86. Three friends pretend to be DJs at a night party
 
 by [@AIwithJessica](https://x.com/AIwithJessica) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=drama-01#drama-01)** · [Original post](https://x.com/AIwithJessica/status/2088855031864832096)
 
@@ -60,7 +59,7 @@ https://thankyouai.com/i/70WOYR
 ```
 
 <a id="drama-02"></a>
-### 82. Two women in black and white pass in a dim hallway
+### 87. Two women in black and white pass in a dim hallway
 
 by [@Aiwithmaha](https://x.com/Aiwithmaha) · 28s · 21:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=drama-02#drama-02)** · [Original post](https://x.com/Aiwithmaha/status/2112012480860000276)
 
@@ -73,7 +72,7 @@ Create a 28-second ultra-realistic cinematic Korean drama featuring two beautifu
 ```
 
 <a id="drama-03"></a>
-### 83. A runaway bride escapes in a red vintage car
+### 88. A runaway bride escapes in a red vintage car
 
 by [@Caden_Flux](https://x.com/Caden_Flux) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=drama-03#drama-03)** · [Original post](https://x.com/Caden_Flux/status/2105228156085137501)
 
@@ -107,7 +106,7 @@ Important: No slow motion, no sad mood, no dramatic romance, no dialogue, no tex
 ```
 
 <a id="drama-04"></a>
-### 84. A goodbye under rainy streetlights
+### 89. A goodbye under rainy streetlights
 
 by [@Weeleey6](https://x.com/Weeleey6) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=drama-04#drama-04)** · [Original post](https://x.com/Weeleey6/status/2095902275898126648)
 
@@ -137,7 +136,7 @@ RULES: References are appearance only, do not recreate. Keep both characters con
 ```
 
 <a id="drama-05"></a>
-### 85. An injured dancer alone in a studio corner
+### 90. An injured dancer alone in a studio corner
 
 by [@Lianaalane](https://x.com/Lianaalane) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=drama-05#drama-05)** · [Original post](https://x.com/Lianaalane/status/2109876446089134244)
 
@@ -150,7 +149,7 @@ Create a 30-second, ultra-realistic cinematic video featuring a beautiful young 
 ```
 
 <a id="drama-06"></a>
-### 86. A long day for a Korean office worker
+### 91. A long day for a Korean office worker
 
 by [@Aiwithmaha](https://x.com/Aiwithmaha) · 24s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=drama-06#drama-06)** · [Original post](https://x.com/Aiwithmaha/status/2110206983999726004)
 
@@ -163,7 +162,7 @@ Create a 24-second ultra-realistic cinematic video of a young Korean office woma
 ```
 
 <a id="drama-07"></a>
-### 87. A first glance in a seaside town
+### 92. A first glance in a seaside town
 
 by [@aiwithaayat](https://x.com/aiwithaayat) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=drama-07#drama-07)** · [Original post](https://x.com/aiwithaayat/status/2102607673501892691)
 
@@ -182,7 +181,7 @@ A beautiful Korean girl with long, straight black hair walks through a peaceful 
 ```
 
 <a id="drama-08"></a>
-### 88. Chalk stick figures go from flower gift to karate fight
+### 93. Chalk stick figures go from flower gift to karate fight
 
 by [@mrdejie](https://x.com/mrdejie) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=drama-08#drama-08)** · [Original post](https://x.com/mrdejie/status/2079463899305476233)
 
@@ -195,7 +194,7 @@ by [@mrdejie](https://x.com/mrdejie) · 15s · 16:9 · **[▶ Run on APIKO](http
 ```
 
 <a id="drama-09"></a>
-### 89. Rainy Street Breakup & Ring Reveal Mini-Drama
+### 94. Rainy Street Breakup & Ring Reveal Mini-Drama
 
 by [@johnAGI168](https://x.com/johnAGI168) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=drama-09#drama-09)** · [Original post](https://x.com/johnAGI168/status/2020687040853975223)
 
@@ -210,7 +209,7 @@ A 15-second rapid-cut Chinese mini-drama where a trench-coated CEO chases his te
 ```
 
 <a id="drama-10"></a>
-### 90. Giant Golden Eagle Emerging From Storm Clouds
+### 95. Giant Golden Eagle Emerging From Storm Clouds
 
 by [@draavenai](https://x.com/draavenai) · 15s · 21:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=drama-10#drama-10)** · [Original post](https://x.com/draavenai/status/2125228862774669606)
 

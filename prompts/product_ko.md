@@ -3,7 +3,7 @@
 <a href="https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-seedance-2.0-prompts"><img src="../assets/banner.jpg" alt="Awesome Seedance 2.0 프롬프트" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-277_cases-111111)](../README_ko.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-291_cases-111111)](../README_ko.md#menu)
 [![Try Seedance 2.0 on APIKO](https://img.shields.io/badge/Try_Seedance_2.0-on_APIKO-4F46E5)](https://apiko.app/ko/models/seedance-2.0?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.0-prompts&utm_content=model_try)
 [![Seedance 2.0 API docs](https://img.shields.io/badge/Seedance_2.0-API_docs-111111)](https://apiko.app/docs/api-manual/video-series/seedance/seedance-2.0?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.0-prompts&utm_content=docs)
 
@@ -11,13 +11,12 @@
 [![🇨🇳 简体中文](https://img.shields.io/badge/%F0%9F%87%A8%F0%9F%87%B3_%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](product_zh-CN.md)
 [![🇹🇼 繁體中文](https://img.shields.io/badge/%F0%9F%87%B9%F0%9F%87%BC_%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](product_zh-TW.md)
 [![🇰🇷 한국어](https://img.shields.io/badge/%F0%9F%87%B0%F0%9F%87%B7_%ED%95%9C%EA%B5%AD%EC%96%B4-Current-111111)](product_ko.md)
-[![🇯🇵 日本語](https://img.shields.io/badge/%F0%9F%87%AF%F0%9F%87%B5_%E6%97%A5%E6%9C%AC%E8%AA%9E-%E8%A6%8B%E3%82%8B-4F46E5)](product_ja.md)
 
 </div>
 
 # 👟 제품·뷰티·패션 · Awesome Seedance 2.0 프롬프트
 
-[← README로 돌아가기](../README_ko.md) · 이 페이지에 55개가 있습니다. 프롬프트는 번역하지 않은 원문입니다.
+[← README로 돌아가기](../README_ko.md) · 이 페이지에 58개가 있습니다. 프롬프트는 번역하지 않은 원문입니다.
 
 > 스킨케어, 주얼리, 음식, 패션 광고. 상당수가 UGC 스타일입니다.
 
@@ -76,9 +75,12 @@
 - [휴일 몰래 검술 연습하다 들킨 사제지간 선협 코미디](#product-54)
 - [수명 30년을 바친 경지 돌파와 수련 포기의 선협 드라마](#product-55)
 - [사매를 기억하기 위해 승천을 베어버리는 선협 반전극](#product-56)
+- [모던 시골 주방 수확과 요리 ASMR](#product-57)
+- [소금 호수 소녀의 사이버펑크 각성](#product-58)
+- [사이버펑크 슈퍼카의 수직 이륙 변신](#product-59)
 
 <a id="product-01"></a>
-### 197. 보석 전갈이 하이힐로 변신
+### 208. 보석 전갈이 하이힐로 변신
 
 작성자 [@juliaevee](https://x.com/juliaevee) · 15초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-01#product-01)** · [원본 게시물](https://x.com/juliaevee/status/2092783528887083290)
 
@@ -91,7 +93,7 @@ A close-up vertical shot in 4K resolution depicting a magical transformation. A 
 ```
 
 <a id="product-02"></a>
-### 198. 머그샷 콘셉트 패션 화보
+### 209. 머그샷 콘셉트 패션 화보
 
 작성자 [@Caden_Flux](https://x.com/Caden_Flux) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-02#product-02)** · [원본 게시물](https://x.com/Caden_Flux/status/2103788406392213575)
 
@@ -191,7 +193,7 @@ Overall feeling: playful troublemaker + luxury fashion campaign + cinematic mugs
 ```
 
 <a id="product-03"></a>
-### 199. 고무 오리와 함께하는 스킨케어 브이로그
+### 210. 고무 오리와 함께하는 스킨케어 브이로그
 
 작성자 [@IsabellaHan_](https://x.com/IsabellaHan_) · 15초 · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-03#product-03)** · [원본 게시물](https://x.com/IsabellaHan_/status/2081055849556877749)
 
@@ -226,7 +228,7 @@ Cinematic vertical 9:16 beauty vlog style, 4k resolution, ultra-realistic textur
 ```
 
 <a id="product-04"></a>
-### 200. 파리 거리의 빨간 드레스 변신
+### 211. 파리 거리의 빨간 드레스 변신
 
 작성자 [@ayzalnooor24521](https://x.com/ayzalnooor24521) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-04#product-04)** · [원본 게시물](https://x.com/ayzalnooor24521/status/2100456445900710158)
 
@@ -239,7 +241,7 @@ Created a cinematic fashion transformation video featuring a beautiful young wom
 ```
 
 <a id="product-05"></a>
-### 201. 햇살 속 스킨케어 루틴
+### 212. 햇살 속 스킨케어 루틴
 
 작성자 [@Aiwithmaha](https://x.com/Aiwithmaha) · 15초 · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-05#product-05)** · [원본 게시물](https://x.com/Aiwithmaha/status/2101138386132386252)
 
@@ -252,7 +254,7 @@ Create a 15-second photorealistic skincare video featuring a young Korean woman 
 ```
 
 <a id="product-06"></a>
-### 202. 픽셀 필드를 지나는 연속 환복
+### 213. 픽셀 필드를 지나는 연속 환복
 
 작성자 [@Just_sharon7](https://x.com/Just_sharon7) · 9초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-06#product-06)** · [원본 게시물](https://x.com/Just_sharon7/status/2093171913698988151)
 
@@ -861,7 +863,7 @@ THE PERSON NEVER CHANGES.
 ```
 
 <a id="product-07"></a>
-### 203. 카툰 고양이가 나오는 UGC 스테이크 광고
+### 214. 카툰 고양이가 나오는 UGC 스테이크 광고
 
 작성자 [@RuzainaMeer](https://x.com/RuzainaMeer) · 12초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-07#product-07)** · [원본 게시물](https://x.com/RuzainaMeer/status/2079141591449739775)
 
@@ -874,7 +876,7 @@ A highly realistic 12-second vertical UGC-style commercial filmed on a smartphon
 ```
 
 <a id="product-08"></a>
-### 204. 럭셔리 피부과 페이셜 관리
+### 215. 럭셔리 피부과 페이셜 관리
 
 작성자 [@Lianaalane](https://x.com/Lianaalane) · 28초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-08#product-08)** · [원본 게시물](https://x.com/Lianaalane/status/2109148182873845918)
 
@@ -899,7 +901,7 @@ Maintain consistent facial identity, hairstyle, body proportions, and clothing t
 ```
 
 <a id="product-09"></a>
-### 205. 아침 햇살 속 블루 젬스톤 목걸이
+### 216. 아침 햇살 속 블루 젬스톤 목걸이
 
 작성자 [@ayzalnooor24521](https://x.com/ayzalnooor24521) · 30초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-09#product-09)** · [원본 게시물](https://x.com/ayzalnooor24521/status/2097194787564658942)
 
@@ -921,7 +923,7 @@ Soft cinematic lighting, warm golden tones, luxury commercial aesthetic, smooth 
 ```
 
 <a id="product-10"></a>
-### 206. 에어프라이어로 치킨과 감자튀김 한 번에
+### 217. 에어프라이어로 치킨과 감자튀김 한 번에
 
 작성자 [@Lianaalane](https://x.com/Lianaalane) · 15초 · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-10#product-10)** · [원본 게시물](https://x.com/Lianaalane/status/2091392675912221176)
 
@@ -966,7 +968,7 @@ Important: Keep the air fryer design consistent with the reference. Do not chang
 ```
 
 <a id="product-11"></a>
-### 207. 어두운 반사면 위 세럼 광고
+### 218. 어두운 반사면 위 세럼 광고
 
 작성자 [@Zyrellix](https://x.com/Zyrellix) · 15초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-11#product-11)** · [원본 게시물](https://x.com/Zyrellix/status/2091393149805756450)
 
@@ -981,7 +983,7 @@ Shot at 60fps slow motion, smooth cinematic camera pans, dramatic rim lighting, 
 ```
 
 <a id="product-12"></a>
-### 208. 물과 흰 꽃에 둘러싸인 크림
+### 219. 물과 흰 꽃에 둘러싸인 크림
 
 작성자 [@Aiwithmaha](https://x.com/Aiwithmaha) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-12#product-12)** · [원본 게시물](https://x.com/Aiwithmaha/status/2101887507059351894)
 
@@ -994,7 +996,7 @@ Create a 15-second ultra-realistic luxury skincare commercial featuring an elega
 ```
 
 <a id="product-13"></a>
-### 209. 핑크 립글로스 언박싱과 발색
+### 220. 핑크 립글로스 언박싱과 발색
 
 작성자 [@Aiwithmaha](https://x.com/Aiwithmaha) · 10초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-13#product-13)** · [원본 게시물](https://x.com/Aiwithmaha/status/2102952087823044888)
 
@@ -1007,7 +1009,7 @@ Create a realistic 10-second vertical beauty product video showing hands opening
 ```
 
 <a id="product-14"></a>
-### 210. 아침 근력 운동 헬스장 광고
+### 221. 아침 근력 운동 헬스장 광고
 
 작성자 [@Lianaalane](https://x.com/Lianaalane) · 16초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-14#product-14)** · [원본 게시물](https://x.com/Lianaalane/status/2093553083104350554)
 
@@ -1020,7 +1022,7 @@ Create a 15-second ultra-realistic  morning gym advertisement featuring the same
 ```
 
 <a id="product-15"></a>
-### 211. 8초 향신료 광고
+### 222. 8초 향신료 광고
 
 작성자 [@olivajaneAI](https://x.com/olivajaneAI) · 8초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-15#product-15)** · [원본 게시물](https://x.com/olivajaneAI/status/2113142343675297826)
 
@@ -1062,7 +1064,7 @@ No people. No kitchen. No utensils. Only premium ingredients, luxury food-commer
 ```
 
 <a id="product-16"></a>
-### 212. 무선 이어폰 리뷰 영상
+### 223. 무선 이어폰 리뷰 영상
 
 작성자 [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-16#product-16)** · [원본 게시물](https://x.com/Goodmanprotocol/status/2078490755958780363)
 
@@ -1075,7 +1077,7 @@ A young creator walks into a bright living room holding a pair of sleek wireless
 ```
 
 <a id="product-17"></a>
-### 213. 자수 드레스 UGC 패션 광고
+### 224. 자수 드레스 UGC 패션 광고
 
 작성자 [@Diplomeme](https://x.com/Diplomeme) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-17#product-17)** · [원본 게시물](https://x.com/Diplomeme/status/2079455816772649210)
 
@@ -1117,7 +1119,7 @@ The video should have realistic smartphone camera quality, natural handheld move
 ```
 
 <a id="product-18"></a>
-### 214. 골든아워 도시를 달리는 럭셔리카
+### 225. 골든아워 도시를 달리는 럭셔리카
 
 작성자 [@AIwithMinal](https://x.com/AIwithMinal) · 17초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-18#product-18)** · [원본 게시물](https://x.com/AIwithMinal/status/2114590512208638086)
 
@@ -1130,7 +1132,7 @@ Create a cinematic luxury car video featuring a sleek, premium vehicle cruising 
 ```
 
 <a id="product-19"></a>
-### 215. 미래형 스니커즈 분해 뷰
+### 226. 미래형 스니커즈 분해 뷰
 
 작성자 [@ZarnishNael](https://x.com/ZarnishNael) · 10초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-19#product-19)** · [원본 게시물](https://x.com/ZarnishNael/status/2118559810035593407)
 
@@ -1146,7 +1148,7 @@ Next, show hands assembling the sneaker layer by layer with precise mechanical m
 ```
 
 <a id="product-20"></a>
-### 216. 페이퍼컷 스타일 향수 쇼케이스
+### 227. 페이퍼컷 스타일 향수 쇼케이스
 
 작성자 [@thesocialalpha_](https://x.com/thesocialalpha_) · 6초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-20#product-20)** · [원본 게시물](https://x.com/thesocialalpha_/status/2073075642996777159)
 
@@ -1170,7 +1172,7 @@ Constraints: no new text, no misspellings, no duplicated labels, no warped produ
 ```
 
 <a id="product-21"></a>
-### 217. 럭셔리 살롱 메이크오버
+### 228. 럭셔리 살롱 메이크오버
 
 작성자 [@KrevixAi](https://x.com/KrevixAi) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-21#product-21)** · [원본 게시물](https://x.com/KrevixAi/status/2080960631180570913)
 
@@ -1183,7 +1185,7 @@ Ultra-realistic cinematic beauty transformation, 15s, luxury salon commercial, h
 ```
 
 <a id="product-22"></a>
-### 218. 비 내리는 영국 시골 마을을 담은 셀카 여행 브이로그
+### 229. 비 내리는 영국 시골 마을을 담은 셀카 여행 브이로그
 
 작성자 [@Lianaalane](https://x.com/Lianaalane) · 30초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-22#product-22)** · [원본 게시물](https://x.com/Lianaalane/status/2125089432965632262)
 
@@ -1220,7 +1222,7 @@ Maintain exactly the same woman's face, hairstyle, clothing, and backpack throug
 ```
 
 <a id="product-23"></a>
-### 219. 아이폰 핸드헬드로 찍은 절벽 위 바다 전망 빌라 투어
+### 230. 아이폰 핸드헬드로 찍은 절벽 위 바다 전망 빌라 투어
 
 작성자 [@techhalla](https://x.com/techhalla) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-23#product-23)** · [원본 게시물](https://x.com/techhalla/status/2077516915195736088)
 
@@ -1255,7 +1257,7 @@ Real iPhone 16 Pro footage look, natural bright daylight, authentic mobile camer
 ```
 
 <a id="product-24"></a>
-### 220. 크레페를 가져다주고 아들의 의자를 빼앗는 엄마
+### 231. 크레페를 가져다주고 아들의 의자를 빼앗는 엄마
 
 작성자 [@Just_sharon7](https://x.com/Just_sharon7) · 20초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-24#product-24)** · [원본 게시물](https://x.com/Just_sharon7/status/2091529113425297759)
 
@@ -1288,7 +1290,7 @@ Warm, wholesome mother-son atmosphere, natural movements, soft kitchen lighting,
 ```
 
 <a id="product-25"></a>
-### 221. 햇살 가득한 욕실 배경의 브라이트닝 클렌저 광고
+### 232. 햇살 가득한 욕실 배경의 브라이트닝 클렌저 광고
 
 작성자 [@Itswsm105f](https://x.com/Itswsm105f) · 15초 · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-25#product-25)** · [원본 게시물](https://x.com/Itswsm105f/status/2077666970707890376)
 
@@ -1327,7 +1329,7 @@ Luxury skincare commercial, beauty ad, cinematic lighting, realistic skin textur
 ```
 
 <a id="product-26"></a>
-### 222. 교실에서 바닷가 철길 산책로까지 이어지는 여고생 일상
+### 233. 교실에서 바닷가 철길 산책로까지 이어지는 여고생 일상
 
 작성자 [@ayzalnooor24521](https://x.com/ayzalnooor24521) · 31초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-26#product-26)** · [원본 게시물](https://x.com/ayzalnooor24521/status/2096440173072674962)
 
@@ -1340,7 +1342,7 @@ A korean girl, approximately 30-second cinematic video of a young East Asian sch
 ```
 
 <a id="product-27"></a>
-### 223. 네온 무대 위 강렬한 비트의 K-pop 댄스 퍼포먼스
+### 234. 네온 무대 위 강렬한 비트의 K-pop 댄스 퍼포먼스
 
 작성자 [@CaliraVal](https://x.com/CaliraVal) · 15초 · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-27#product-27)** · [원본 게시물](https://x.com/CaliraVal/status/2095734903883342292)
 
@@ -1357,7 +1359,7 @@ Smooth cinematic camera movement, realistic human motion, detailed skin and fabr
 ```
 
 <a id="product-28"></a>
-### 224. 지중해 해안 절벽과 올리브 숲 배경의 명품 향수 광고
+### 235. 지중해 해안 절벽과 올리브 숲 배경의 명품 향수 광고
 
 작성자 [@Zyrellix](https://x.com/Zyrellix) · 15초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-28#product-28)** · [원본 게시물](https://x.com/Zyrellix/status/2091760321866186908)
 
@@ -1370,7 +1372,7 @@ A cinematic 3D product commercial for a luxury fragrance set against a sun-drenc
 ```
 
 <a id="product-29"></a>
-### 225. 데일리 애정템 5가지를 빠르게 소개하는 UGC 영상
+### 236. 데일리 애정템 5가지를 빠르게 소개하는 UGC 영상
 
 작성자 [@sophiaparkerr_](https://x.com/sophiaparkerr_) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-29#product-29)** · [원본 게시물](https://x.com/sophiaparkerr_/status/2088966649659764899)
 
@@ -1413,7 +1415,7 @@ STYLE: Natural influencer delivery, conversational tone, subtle facial expressio
 ```
 
 <a id="product-30"></a>
-### 226. 블러시 핑크 스튜디오의 글로시 립스틱 UGC 광고
+### 237. 블러시 핑크 스튜디오의 글로시 립스틱 UGC 광고
 
 작성자 [@AIwithSynthia](https://x.com/AIwithSynthia) · 13초 · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-30#product-30)** · [원본 게시물](https://x.com/AIwithSynthia/status/2077621815598592445)
 
@@ -1450,7 +1452,7 @@ Negative Prompt: No text, no subtitles, no logos, no watermarks, no kissing, no 
 ```
 
 <a id="product-31"></a>
-### 227. 버건디 스튜디오의 4색 블러셔 팔레트 뷰티 광고
+### 238. 버건디 스튜디오의 4색 블러셔 팔레트 뷰티 광고
 
 작성자 [@sophiaparkerr_](https://x.com/sophiaparkerr_) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-31#product-31)** · [원본 게시물](https://x.com/sophiaparkerr_/status/2095862309285421150)
 
@@ -1497,7 +1499,7 @@ FINAL FEEL: Playful, glamorous, feminine, expensive, editorial, instantly eye-ca
 ```
 
 <a id="product-32"></a>
-### 228. 버스 와이프 전환과 가로등 플래시가 이어지는 야간 질주
+### 239. 버스 와이프 전환과 가로등 플래시가 이어지는 야간 질주
 
 작성자 [@bmx_ai13](https://x.com/bmx_ai13) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-32#product-32)** · [원본 게시물](https://x.com/bmx_ai13/status/2081091640857702427)
 
@@ -1510,7 +1512,7 @@ Open on an extreme close up of his face reflected in a rain covered bus stop gla
 ```
 
 <a id="product-33"></a>
-### 229. 노을 지는 홈오피스에서 즐기는 초코 웨하스 휴식 광고
+### 240. 노을 지는 홈오피스에서 즐기는 초코 웨하스 휴식 광고
 
 작성자 [@abs_crea8or](https://x.com/abs_crea8or) · 5초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-33#product-33)** · [원본 게시물](https://x.com/abs_crea8or/status/2080969538032611779)
 
@@ -1523,7 +1525,7 @@ premium UGC-style bitbyte ad showing a young professional taking a relaxing brea
 ```
 
 <a id="product-34"></a>
-### 230. 레트로 VHS 감성의 실내 헬스장 러닝머신 브이로그
+### 241. 레트로 VHS 감성의 실내 헬스장 러닝머신 브이로그
 
 작성자 [@sereinworld](https://x.com/sereinworld) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-34#product-34)** · [원본 게시물](https://x.com/sereinworld/status/2081218658618188267)
 
@@ -1573,7 +1575,7 @@ POV 第一人称视角，由 CHASE 自己拍摄。她偶尔手持拍摄，偶尔
 ```
 
 <a id="product-35"></a>
-### 231. 그래피티 지하 터널을 질주하는 애니 R34 스포츠카
+### 242. 그래피티 지하 터널을 질주하는 애니 R34 스포츠카
 
 작성자 [@TechieBySA](https://x.com/TechieBySA) · 14초 · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-35#product-35)** · [원본 게시물](https://x.com/TechieBySA/status/2081354591925305667)
 
@@ -1600,7 +1602,7 @@ Cinematic cel-shaded 3D anime, semi-realistic CGI, hand-painted textures, Unreal
 ```
 
 <a id="product-36"></a>
-### 232. 실사 볶음 요리에 소금을 붓는 2D 스티커 카피바라
+### 243. 실사 볶음 요리에 소금을 붓는 2D 스티커 카피바라
 
 작성자 [@Soranlan](https://x.com/Soranlan) · 10초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-36#product-36)** · [원본 게시물](https://x.com/Soranlan/status/2081386564525953050)
 
@@ -1613,7 +1615,7 @@ Cinematic cel-shaded 3D anime, semi-realistic CGI, hand-painted textures, Unreal
 ```
 
 <a id="product-37"></a>
-### 233. 물 위를 걷는 무협 사저의 숨겨진 돌기둥 반전 코미디
+### 244. 물 위를 걷는 무협 사저의 숨겨진 돌기둥 반전 코미디
 
 작성자 [@Soranlan](https://x.com/Soranlan) · 10초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-37#product-37)** · [원본 게시물](https://x.com/Soranlan/status/2081379282442420321)
 
@@ -1626,7 +1628,7 @@ Cinematic cel-shaded 3D anime, semi-realistic CGI, hand-painted textures, Unreal
 ```
 
 <a id="product-38"></a>
-### 234. 야간 공부부터 루프탑 모임까지 이어지는 매운 스낵 광고
+### 245. 야간 공부부터 루프탑 모임까지 이어지는 매운 스낵 광고
 
 작성자 [@kentdhani](https://x.com/kentdhani) · 15초 · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-38#product-38)** · [원본 게시물](https://x.com/kentdhani/status/2080945278392406294)
 
@@ -1661,7 +1663,7 @@ End with a cinematic macro shot of the glossy latiao arranged on a black plate, 
 ```
 
 <a id="product-39"></a>
-### 235. 아침부터 심야까지 이어지는 미니멀 무선 이어폰 광고
+### 246. 아침부터 심야까지 이어지는 미니멀 무선 이어폰 광고
 
 작성자 [@hiapi_ai](https://x.com/hiapi_ai) · 15초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-39#product-39)** · [원본 게시물](https://x.com/hiapi_ai/status/2081294040415482322)
 
@@ -1687,7 +1689,7 @@ End with a cinematic macro shot of the glossy latiao arranged on a black plate, 
 ```
 
 <a id="product-40"></a>
-### 236. 스크립트·제품 레퍼런스 기반 자연광 향수 광고
+### 247. 스크립트·제품 레퍼런스 기반 자연광 향수 광고
 
 작성자 [@BFAVicky](https://x.com/BFAVicky) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-40#product-40)** · [원본 게시물](https://x.com/BFAVicky/status/2020267913316561195)
 
@@ -1705,7 +1707,7 @@ End with a cinematic macro shot of the glossy latiao arranged on a black plate, 
 ```
 
 <a id="product-41"></a>
-### 237. 미니어처 모던 브리지 정밀 DIY 타임랩스
+### 248. 미니어처 모던 브리지 정밀 DIY 타임랩스
 
 작성자 [@OliviaRose10un](https://x.com/OliviaRose10un) · 53초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-41#product-41)** · [원본 게시물](https://x.com/OliviaRose10un/status/2125822470519472466)
 
@@ -1720,7 +1722,7 @@ Watch a stunning miniature modern bridge come to life through realistic DIY cons
 ```
 
 <a id="product-42"></a>
-### 238. 진주 망사 헤어피스의 따스한 9:16 원테이크 단편
+### 249. 진주 망사 헤어피스의 따스한 9:16 원테이크 단편
 
 작성자 [@tongqinai](https://x.com/tongqinai) · 10초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-42#product-42)** · [원본 게시물](https://x.com/tongqinai/status/2126284904606666792)
 
@@ -1749,7 +1751,7 @@ Aspect ratio: 9:16, 15s, 720p
 ```
 
 <a id="product-43"></a>
-### 239. 미니멀 화이트 화장대의 광채 피부 스킨케어 광고
+### 250. 미니멀 화이트 화장대의 광채 피부 스킨케어 광고
 
 작성자 [@AIwithRubii](https://x.com/AIwithRubii) · 15초 · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-43#product-43)** · [원본 게시물](https://x.com/AIwithRubii/status/2125814942603563083)
 
@@ -1784,7 +1786,7 @@ Aspect Ratio: 9:16 vertical.
 ```
 
 <a id="product-44"></a>
-### 240. 미니어처 2층 럭셔리 맨션 DIY 건축 타임랩스
+### 251. 미니어처 2층 럭셔리 맨션 DIY 건축 타임랩스
 
 작성자 [@OliviaRose10un](https://x.com/OliviaRose10un) · 65초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-44#product-44)** · [원본 게시물](https://x.com/OliviaRose10un/status/2124834716192747660)
 
@@ -1799,7 +1801,7 @@ Watch a stunning miniature two-story luxury mansion come to life through realist
 ```
 
 <a id="product-45"></a>
-### 241. 화이트 하이넥 모델과 골드 디테일 향수 광고
+### 252. 화이트 하이넥 모델과 골드 디테일 향수 광고
 
 작성자 [@AIwithRubii](https://x.com/AIwithRubii) · 20초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-45#product-45)** · [원본 게시물](https://x.com/AIwithRubii/status/2125469696275497437)
 
@@ -1820,7 +1822,7 @@ Camera: Cinematic macro shots, slow-motion movements, smooth transitions, shallo
 ```
 
 <a id="product-46"></a>
-### 242. 붉은 파우더와 꽃잎이 피어나는 버건디 마스크 튜브 광고
+### 253. 붉은 파우더와 꽃잎이 피어나는 버건디 마스크 튜브 광고
 
 작성자 [@AIwithRubii](https://x.com/AIwithRubii) · 5초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-46#product-46)** · [원본 게시물](https://x.com/AIwithRubii/status/2124737214777282802)
 
@@ -1835,7 +1837,7 @@ Create a luxurious cinematic skincare product advertisement featuring a deep bur
 ```
 
 <a id="product-47"></a>
-### 243. 블랙 골드 리브드 향수병 물보라·스모크 매크로 광고
+### 254. 블랙 골드 리브드 향수병 물보라·스모크 매크로 광고
 
 작성자 [@AIwithRubii](https://x.com/AIwithRubii) · 10초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-47#product-47)** · [원본 게시물](https://x.com/AIwithRubii/status/2123825895358279903)
 
@@ -1850,7 +1852,7 @@ Create a cinematic luxury perfume commercial featuring a sophisticated black rib
 ```
 
 <a id="product-49"></a>
-### 244. 수천 개 병뚜껑 모자이크 에폭시 바닥 시공기
+### 255. 수천 개 병뚜껑 모자이크 에폭시 바닥 시공기
 
 작성자 [@Rajrana12476547](https://x.com/Rajrana12476547) · 24초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-49#product-49)** · [원본 게시물](https://x.com/Rajrana12476547/status/2119092317059481917)
 
@@ -1865,7 +1867,7 @@ Vertical satisfying renovation video in a bright empty room with white walls and
 ```
 
 <a id="product-50"></a>
-### 245. 청록·브론즈 조약돌 에폭시 테라조 바닥 시공
+### 256. 청록·브론즈 조약돌 에폭시 테라조 바닥 시공
 
 작성자 [@Rajrana12476547](https://x.com/Rajrana12476547) · 24초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-50#product-50)** · [원본 게시물](https://x.com/Rajrana12476547/status/2117619279042363438)
 
@@ -1880,7 +1882,7 @@ A man in blue overalls uses a long rake to spread a large pile of smooth colorfu
 ```
 
 <a id="product-51"></a>
-### 246. 원목 슬라이스 모자이크 에폭시 바닥 타임랩스
+### 257. 원목 슬라이스 모자이크 에폭시 바닥 타임랩스
 
 작성자 [@Ruslanchain](https://x.com/Ruslanchain) · 24초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-51#product-51)** · [원본 게시물](https://x.com/Ruslanchain/status/2117620262606614546)
 
@@ -1895,7 +1897,7 @@ Vertical timelapse-style renovation video, fixed wide shot of a bright empty roo
 ```
 
 <a id="product-52"></a>
-### 247. 블루·퍼플 아크릴 보석 바닥 도포 패스트 타임랩스
+### 258. 블루·퍼플 아크릴 보석 바닥 도포 패스트 타임랩스
 
 작성자 [@Rajrana12476547](https://x.com/Rajrana12476547) · 30초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-52#product-52)** · [원본 게시물](https://x.com/Rajrana12476547/status/2117570244390629582)
 
@@ -1910,7 +1912,7 @@ Vertical 9:16 video, fast-motion timelapse style in a bright empty room with whi
 ```
 
 <a id="product-53"></a>
-### 248. 생일 서프라이즈를 모반으로 오해한 사부의 선협 코미디
+### 259. 생일 서프라이즈를 모반으로 오해한 사부의 선협 코미디
 
 작성자 [@Soranlan](https://x.com/Soranlan) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-53#product-53)** · [원본 게시물](https://x.com/Soranlan/status/2119271742443327736)
 
@@ -2342,7 +2344,7 @@ blurry, bad quality, low quality, low resolution, noisy, jpeg artifacts, waterma
 ```
 
 <a id="product-54"></a>
-### 249. 휴일 몰래 검술 연습하다 들킨 사제지간 선협 코미디
+### 260. 휴일 몰래 검술 연습하다 들킨 사제지간 선협 코미디
 
 작성자 [@Soranlan](https://x.com/Soranlan) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-54#product-54)** · [원본 게시물](https://x.com/Soranlan/status/2117171375064719437)
 
@@ -3212,7 +3214,7 @@ blurry, bad quality, low quality, low resolution, noisy, jpeg artifacts, waterma
 ```
 
 <a id="product-55"></a>
-### 250. 수명 30년을 바친 경지 돌파와 수련 포기의 선협 드라마
+### 261. 수명 30년을 바친 경지 돌파와 수련 포기의 선협 드라마
 
 작성자 [@Soranlan](https://x.com/Soranlan) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-55#product-55)** · [원본 게시물](https://x.com/Soranlan/status/2117152909758730271)
 
@@ -3861,7 +3863,7 @@ blurry, bad quality, low quality, low resolution, noisy, jpeg artifacts, waterma
 ```
 
 <a id="product-56"></a>
-### 251. 사매를 기억하기 위해 승천을 베어버리는 선협 반전극
+### 262. 사매를 기억하기 위해 승천을 베어버리는 선협 반전극
 
 작성자 [@Soranlan](https://x.com/Soranlan) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-56#product-56)** · [원본 게시물](https://x.com/Soranlan/status/2117159952251040147)
 
@@ -4678,6 +4680,108 @@ Arri Alexa 电影机质感
 所有剧情、动作、对白和情绪转折，严格服从 Seedance 2.0 Mini 的 15 秒完整时长。
 十六、Negative Prompt
 blurry, bad quality, low quality, low resolution, noisy, jpeg artifacts, watermark, text, error; deformed, mutated, bad anatomy, poorly drawn hands, bad composition, out of frame, disfigured; inconsistent character, changing clothes, face morphing, background shift, glitching cuts, disappearing props
+```
+
+<a id="product-57"></a>
+### 263. 모던 시골 주방 수확과 요리 ASMR
+
+작성자 [@johnAGI168](https://x.com/johnAGI168) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-57#product-57)** · [원본 게시물](https://x.com/johnAGI168/status/2021818021354848258)
+
+햇살 가득한 텃밭에서 이슬 맺힌 토마토를 따고 정성껏 요리해 따뜻한 집밥을 차려내는 힐링 영상입니다.
+
+<a href="https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-57#product-57"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/product-57.webp" width="560" alt="모던 시골 주방 수확과 요리 ASMR – Seedance 2.0"></a>
+
+**프롬프트:**
+
+```text
+【风格】
+现代田园美学(Modern Rural Aesthetics)，电影级广告大片质感(Cinematic Commercial)，索尼A7S3/电影机拍摄，4K/8K超清，极致微距(Extreme Macro)，自然通透光感，治愈系ASMR，无古装剧感。
+
+【场景】
+一个打理得井井有条的现代农家开放式厨房，背景是郁郁葱葱的菜园，阳光明媚。
+
+【角色】
+现代田园博主(Modern Creator)，黑色长发随意用一根木簪挽起，身穿深蓝色的舒适棉麻套装(Modern Linen Outfit)，妆容清透，眼神专注宁静。
+
+【分镜详解】
+[00:00-00:05] 镜头1：清晨采摘(The Freshness)
+画面：高清特写。清晨的阳光侧逆光打在植物上。
+动作：博主的一双素手（手指修长干净）从藤蔓上摘下一个带着晶莹露水的鲜红番茄。
+细节：焦点极锐，能看清番茄表面的绒毛和水珠滑落的轨迹。背景是虚化的高级绿。
+
+[00:05-00:10] 镜头2：极致手作(The Craft)
+画面：室内灶台，充满生活气息但一尘不染。
+动作：博主正在切菜，动作熟练利落（非表演性质）。
+细节：微距镜头捕捉刀刃切开食材的瞬间，汁水飞溅。接着切换到土灶膛里跳动的橙色火焰，光影温暖而真实。
+
+[00:10-00:15] 镜头3：静谧时光(The Moment)
+画面：全景/中景。
+动作：一道精致的家常菜被端上院子里的原木长桌。博主安静地坐下，轻轻整理了一下耳边的碎发，夹起一口菜。
+氛围：蒸汽在逆光中缓缓升腾，画面安静得仿佛能听到风声，展现出一种现代人向往的极致松弛感。
+```
+
+<a id="product-58"></a>
+### 264. 소금 호수 소녀의 사이버펑크 각성
+
+작성자 [@johnAGI168](https://x.com/johnAGI168) · 10초 · 21:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-58#product-58)** · [원본 게시물](https://x.com/johnAGI168/status/2021577731826213121)
+
+설산 아래 소금 호수에 서 있던 소녀의 눈동자가 글리치 전환과 함께 네온 빛 사이버 도시의 전사로 변모합니다.
+
+<a href="https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-58#product-58"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/product-58.webp" width="560" alt="소금 호수 소녀의 사이버펑크 각성 – Seedance 2.0"></a>
+
+**프롬프트:**
+
+```text
+【影片设定】电影级质感，IMAX画幅，ARRI Alexa 65mm，高对比度，赛博朋克美学，8K分辨率。
+
+【核心概念】时空折叠。从古老纯净的盐湖神女，瞬间觉醒为未来都市的霓虹战士。
+
+镜头1：全景，缓慢推镜头。 画面极静。少女身穿红白民族盛装，戴银饰，伫立在如镜面的白色盐湖。阳光圣洁，背景雪山连绵，风吹衣角，神性满满。
+
+镜头2：超特写（ECU），匹配剪辑。 镜头急速推进至少女眼睛。瞳孔瞬间放大，瞳孔中映射出倒退的数字流和蓝色数据光效。
+
+镜头3：跳切，故障艺术干扰。 画面瞬间被强烈的霓虹光撕裂。白色的盐湖背景瞬间变成雨夜中闪烁的赛博城市全息广告牌。
+
+镜头4：中景，低角度仰拍。 视觉重击。她依然站在画面中央，但民族长袍已变成高科技反光机能服。原本的银质头饰变成了金属流光耳机。
+
+镜头5：特写，光影流转。 雨水落在她脸上，反射着粉紫色的霓虹灯光。她对着镜头冷冷一笑，伸手戴上护目镜，气场全开。
+
+镜头6：大远景，定格。 她站在摩天大楼顶端俯瞰整个钢铁森林，身后是巨大的全息投影鲸鱼游过。字幕：“觉醒·未来”。
+
+时长：10秒 | 风格：好莱坞顶级商业片 | 视觉冲击：极强
+```
+
+<a id="product-59"></a>
+### 265. 사이버펑크 슈퍼카의 수직 이륙 변신
+
+작성자 [@johnAGI168](https://x.com/johnAGI168) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-59#product-59)** · [원본 게시물](https://x.com/johnAGI168/status/2021928568272412985)
+
+비 내리는 네온 도심에 갇혀 있던 은빛 슈퍼카가 바퀴를 플라즈마 추진기로 변형해 마천루 사이로 날아오릅니다.
+
+<a href="https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-59#product-59"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/product-59.webp" width="560" alt="사이버펑크 슈퍼카의 수직 이륙 변신 – Seedance 2.0"></a>
+
+**프롬프트:**
+
+```text
+品牌Y·未来已至（15秒·好莱坞商业大片版）
+核心创意
+拥堵的地面（现实困境） -> 机械变形（科技高光） -> 垂直起飞（自由与未来）。
+
+风格设定
+顶级汽车广告质感(High-end Car Commercial)。赛博朋克未来城市，冷雨夜，霓虹光影。8K超清，变形金刚级别的机械细节，极速流光感。
+
+分镜详解
+镜头1：地面困境
+画面：特写。一辆极具流线型的银色超跑“Y”在拥堵的霓虹雨夜街道上静止。雨水滑过它光滑的车漆，反射着红色的尾灯。
+细节：车头极简的“Y”发光Logo微微闪烁呼吸灯。周围是嘈杂的喇叭声，主角（车）显得冷静而优雅。
+镜头2：机械觉醒
+画面：极致微距特写(Extreme Macro)。
+动作：驾驶模式切换。车轮内部发出精密的机械咬合声，轮胎向下翻转90度，内部喷射口露出。
+特效：幽蓝色的等离子推进器瞬间点火，将路面的雨水瞬间蒸发成白雾。车身在众人的惊呼中平稳垂直悬浮。
+镜头3：凌空未来
+画面：广角跟随镜头。
+动作：由静止瞬间加速。汽车“Y”化作一道银色闪电，垂直拉升，在摩天大楼之间极速穿梭，将地面的红色车流抛在脚下。
+结尾定格：车身飞向巨大的满月，画面中心浮现银色金属立体Logo：“Y - Drive the Future”。
 ```
 
 [← README로 돌아가기](../README_ko.md)

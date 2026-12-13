@@ -3,7 +3,7 @@
 <a href="https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-seedance-2.0-prompts"><img src="assets/banner.jpg" alt="Awesome Seedance 2.0 提示词" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-277_cases-111111)](README_zh-CN.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-291_cases-111111)](README_zh-CN.md#menu)
 [![Try Seedance 2.0 on APIKO](https://img.shields.io/badge/Try_Seedance_2.0-on_APIKO-4F46E5)](https://apiko.app/zh/models/seedance-2.0?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.0-prompts&utm_content=model_try)
 [![Seedance 2.0 API docs](https://img.shields.io/badge/Seedance_2.0-API_docs-111111)](https://apiko.app/zh/docs/api-manual/video-series/seedance/seedance-2.0?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.0-prompts&utm_content=docs)
 
@@ -11,7 +11,6 @@
 [![🇨🇳 简体中文](https://img.shields.io/badge/%F0%9F%87%A8%F0%9F%87%B3_%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-Current-111111)](README_zh-CN.md)
 [![🇹🇼 繁體中文](https://img.shields.io/badge/%F0%9F%87%B9%F0%9F%87%BC_%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](README_zh-TW.md)
 [![🇰🇷 한국어](https://img.shields.io/badge/%F0%9F%87%B0%F0%9F%87%B7_%ED%95%9C%EA%B5%AD%EC%96%B4-%EB%B3%B4%EA%B8%B0-4F46E5)](README_ko.md)
-[![🇯🇵 日本語](https://img.shields.io/badge/%F0%9F%87%AF%F0%9F%87%B5_%E6%97%A5%E6%9C%AC%E8%AA%9E-%E8%A6%8B%E3%82%8B-4F46E5)](README_ja.md)
 
 </div>
 
@@ -20,7 +19,7 @@
 <a id="introduction"></a>
 ## 🌟 简介
 
-**Seedance 2.0 提示词：277 条可复制的视频提示词，每条附生成的片段，涵盖动漫、黏土动画、动作、美妆广告、Vlog 和 DIY 延时。**
+**Seedance 2.0 提示词：291 条可复制的视频提示词，每条附生成的片段，涵盖动漫、黏土动画、动作、美妆广告、Vlog 和 DIY 延时。**
 
 每条提示词都附上它生成的视频：直接复制，或在模型页打开，时长和画幅已按示例设好。 所有成片都能在 GitHub 页面上直接播放。
 
@@ -84,13 +83,13 @@ done
 
 - [⭐ 精选](#featured) (6)
 - [🎬 电影感](prompts/cinematic_zh-CN.md) (31) — 靠一个镜头创意撑起的单场景：像人一样的动物、微距、超现实瞬间。
-- [🥊 动作](prompts/action_zh-CN.md) (49) — 打斗、追逐和特技，从武侠对决到摩托逃亡。
-- [🎭 剧情与爱情](prompts/drama_zh-CN.md) (10) — 关于人的小场景：告别、心动、疲惫的一天。
-- [🐉 奇幻与科幻](prompts/fantasy-scifi_zh-CN.md) (27) — 巨龙、机甲、怪兽和魔法，场面都很大。
-- [🧸 动画](prompts/animation_zh-CN.md) (44) — 日式动画、3D 卡通、黏土、水墨和手绘定格。
-- [🤳 Vlog 与生活](prompts/vlog-lifestyle_zh-CN.md) (35) — 手机和 DV 质感的素材、旅行漫步和日常慢镜头。
-- [👟 产品、美妆与时尚](prompts/product_zh-CN.md) (55) — 护肤、珠宝、食品和服装广告，很多是 UGC 风格。
-- [⏳ DIY 与延时](prompts/craft-timelapse_zh-CN.md) (26) — 环氧地坪、翻新、手作和烹饪，从开始拍到完成。
+- [🥊 动作](prompts/action_zh-CN.md) (54) — 打斗、追逐和特技，从武侠对决到摩托逃亡。
+- [• 剧情与爱情](prompts/drama_zh-CN.md) (10) — 关于人的小场景：告别、心动、疲惫的一天。
+- [🐉 奇幻与科幻](prompts/fantasy-scifi_zh-CN.md) (29) — 巨龙、机甲、怪兽和魔法，场面都很大。
+- [🧸 动画](prompts/animation_zh-CN.md) (48) — 日式动画、3D 卡通、黏土、水墨和手绘定格。
+- [• Vlog 与生活](prompts/vlog-lifestyle_zh-CN.md) (35) — 手机和 DV 质感的素材、旅行漫步和日常慢镜头。
+- [👟 产品、美妆与时尚](prompts/product_zh-CN.md) (58) — 护肤、珠宝、食品和服装广告，很多是 UGC 风格。
+- [• DIY 与延时](prompts/craft-timelapse_zh-CN.md) (26) — 环氧地坪、翻新、手作和烹饪，从开始拍到完成。
 - [❓ 常见问题](#faq)
 - [🔗 相关链接](#related)
 
@@ -111,7 +110,7 @@ A highly realistic cinematic shot filmed from inside a moving car looking out th
 ```
 
 <a id="fantasy-scifi-04"></a>
-### 94. 女武士与白龙击碎熔岩星球
+### 99. 女武士与白龙击碎熔岩星球
 
 作者 [@Zyrellix](https://x.com/Zyrellix) · 30 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=fantasy-scifi-04#fantasy-scifi-04)** · [原帖](https://x.com/Zyrellix/status/2092121112746287527)
 
@@ -124,7 +123,7 @@ A cinematic dark fantasy epic video in 8K resolution. Extreme macro close-up of 
 ```
 
 <a id="animation-19"></a>
-### 136. 黏土版奥德修斯遇独眼巨人
+### 143. 黏土版奥德修斯遇独眼巨人
 
 作者 [@miilesus](https://x.com/miilesus) · 15 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-19#animation-19)** · [原帖](https://x.com/miilesus/status/2080744222571848176)
 
@@ -137,7 +136,7 @@ Create a 3D claymation style animation of a cute caricature of Odysseus, wearing
 ```
 
 <a id="craft-timelapse-11"></a>
-### 262. 旧轮胎改成无限镜茶几
+### 276. 旧轮胎改成无限镜茶几
 
 作者 [@Ruslanchain](https://x.com/Ruslanchain) · 24 秒 · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=craft-timelapse-11#craft-timelapse-11)** · [原帖](https://x.com/Ruslanchain/status/2118023608815571361)
 
@@ -191,13 +190,13 @@ Sound: Wood creak, plank snap, rope fray, running footsteps, landing thud, silen
 ```
 
 - **[🎬 查看「电影感」全部 31 条](prompts/cinematic_zh-CN.md)**
-- **[🥊 查看「动作」全部 49 条](prompts/action_zh-CN.md)**
-- **[🎭 查看「剧情与爱情」全部 10 条](prompts/drama_zh-CN.md)**
-- **[🐉 查看「奇幻与科幻」全部 27 条](prompts/fantasy-scifi_zh-CN.md)**
-- **[🧸 查看「动画」全部 44 条](prompts/animation_zh-CN.md)**
-- **[🤳 查看「Vlog 与生活」全部 35 条](prompts/vlog-lifestyle_zh-CN.md)**
-- **[👟 查看「产品、美妆与时尚」全部 55 条](prompts/product_zh-CN.md)**
-- **[⏳ 查看「DIY 与延时」全部 26 条](prompts/craft-timelapse_zh-CN.md)**
+- **[🥊 查看「动作」全部 54 条](prompts/action_zh-CN.md)**
+- **[• 查看「剧情与爱情」全部 10 条](prompts/drama_zh-CN.md)**
+- **[🐉 查看「奇幻与科幻」全部 29 条](prompts/fantasy-scifi_zh-CN.md)**
+- **[🧸 查看「动画」全部 48 条](prompts/animation_zh-CN.md)**
+- **[• 查看「Vlog 与生活」全部 35 条](prompts/vlog-lifestyle_zh-CN.md)**
+- **[👟 查看「产品、美妆与时尚」全部 58 条](prompts/product_zh-CN.md)**
+- **[• 查看「DIY 与延时」全部 26 条](prompts/craft-timelapse_zh-CN.md)**
 
 <a id="faq"></a>
 ## ❓ 常见问题
@@ -272,6 +271,7 @@ Seedance 2.5 最长 30 秒，参考素材更多（30 张图、10 段视频、10 
 
 **更多提示词合集**
 
+- [Awesome HappyWan Prompts](https://github.com/tong0619453646-dev/awesome-happywan-prompts/blob/main/README_zh-CN.md)
 - [Awesome Seedance 2.5 Prompts](https://github.com/tong0619453646-dev/awesome-seedance-2.5-prompts/blob/main/README_zh-CN.md)
 - [Awesome Kling 4.0 Prompts](https://github.com/tong0619453646-dev/awesome-kling-4.0-prompts/blob/main/README_zh-CN.md)
 - [Awesome GPT Image 2.6 Prompts](https://github.com/tong0619453646-dev/awesome-gpt-image-2.6-prompts/blob/main/README_zh-CN.md)

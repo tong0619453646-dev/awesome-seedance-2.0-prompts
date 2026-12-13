@@ -3,7 +3,7 @@
 <a href="https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-seedance-2.0-prompts"><img src="../assets/banner.jpg" alt="Awesome Seedance 2.0 提示詞" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-277_cases-111111)](../README_zh-TW.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-291_cases-111111)](../README_zh-TW.md#menu)
 [![Try Seedance 2.0 on APIKO](https://img.shields.io/badge/Try_Seedance_2.0-on_APIKO-4F46E5)](https://apiko.app/zh-tw/models/seedance-2.0?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.0-prompts&utm_content=model_try)
 [![Seedance 2.0 API docs](https://img.shields.io/badge/Seedance_2.0-API_docs-111111)](https://apiko.app/zh-tw/docs/api-manual/video-series/seedance/seedance-2.0?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.0-prompts&utm_content=docs)
 
@@ -11,13 +11,12 @@
 [![🇨🇳 简体中文](https://img.shields.io/badge/%F0%9F%87%A8%F0%9F%87%B3_%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](animation_zh-CN.md)
 [![🇹🇼 繁體中文](https://img.shields.io/badge/%F0%9F%87%B9%F0%9F%87%BC_%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-Current-111111)](animation_zh-TW.md)
 [![🇰🇷 한국어](https://img.shields.io/badge/%F0%9F%87%B0%F0%9F%87%B7_%ED%95%9C%EA%B5%AD%EC%96%B4-%EB%B3%B4%EA%B8%B0-4F46E5)](animation_ko.md)
-[![🇯🇵 日本語](https://img.shields.io/badge/%F0%9F%87%AF%F0%9F%87%B5_%E6%97%A5%E6%9C%AC%E8%AA%9E-%E8%A6%8B%E3%82%8B-4F46E5)](animation_ja.md)
 
 </div>
 
 # 🧸 動畫 · Awesome Seedance 2.0 提示詞
 
-[← 回到 README](../README_zh-TW.md) · 本頁共 44 則。提示詞保持原文，未翻譯。
+[← 回到 README](../README_zh-TW.md) · 本頁共 48 則。提示詞保持原文，未翻譯。
 
 > 日式動畫、3D 卡通、黏土、水墨和手繪定格。
 
@@ -65,9 +64,13 @@
 - [暮色森林舉火把護童對抗狼群 3D 奇幻動畫](#animation-42)
 - [雨夜日式古木長廊裡的斗笠武士 9:16 3D 短片](#animation-43)
 - [陽光房間男孩拼裝樂高積木 3D 縮時動畫](#animation-44)
+- [九十年代港風雨夜電話亭獨白](#animation-45)
+- [梵谷後印象派厚塗星空流動動畫](#animation-46)
+- [暗夜密林女戰士舉火圈護幼童戰群狼](#animation-47)
+- [浮空古剎猴將大戰紫膚泰坦](#animation-48)
 
 <a id="animation-01"></a>
-### 118. 水獺駕駛機甲大戰章魚
+### 125. 水獺駕駛機甲大戰章魚
 
 作者 [@emollick](https://x.com/emollick) · 15 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-01#animation-01)** · [原帖](https://x.com/emollick/status/2021412306291392535)
 
@@ -80,7 +83,7 @@ An anime where an otter goes into a large mech, with lots of quick shots of mech
 ```
 
 <a id="animation-02"></a>
-### 119. 一條提示詞，十種動畫風格
+### 126. 一條提示詞，十種動畫風格
 
 作者 [@Framer_X](https://x.com/Framer_X) · 10 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-02#animation-02)** · [原帖](https://x.com/Framer_X/status/2028144981631029408)
 
@@ -97,7 +100,7 @@ Seedance 2.0 nails style consistency.
 ```
 
 <a id="animation-03"></a>
-### 120. 河狸與猩猩的水果之爭
+### 127. 河狸與猩猩的水果之爭
 
 作者 [@Zarnab_with_Ai](https://x.com/Zarnab_with_Ai) · 53 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-03#animation-03)** · [原帖](https://x.com/Zarnab_with_Ai/status/2105256819623129130)
 
@@ -146,7 +149,7 @@ Use cinematic establishing shots, extreme close-ups, medium shots, tracking shot
 ```
 
 <a id="animation-04"></a>
-### 121. 紅色捲髮高髻突然散開
+### 128. 紅色捲髮高髻突然散開
 
 作者 [@soulful__ai](https://x.com/soulful__ai) · 15 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-04#animation-04)** · [原帖](https://x.com/soulful__ai/status/2100050884835332169)
 
@@ -206,7 +209,7 @@ No text, subtitles, logos, watermark, extra characters, or changes to her appear
 ```
 
 <a id="animation-05"></a>
-### 122. 兩個孩子與風箏的 2D 動畫
+### 129. 兩個孩子與風箏的 2D 動畫
 
 作者 [@Lianaalane](https://x.com/Lianaalane) · 16 秒 · 2:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-05#animation-05)** · [原帖](https://x.com/Lianaalane/status/2089563357074559014)
 
@@ -219,7 +222,7 @@ Create a cute cinematic 14-second 2D anime-style video featuring two completely 
 ```
 
 <a id="animation-06"></a>
-### 123. 動態圖像風角色登場預告
+### 130. 動態圖像風角色登場預告
 
 作者 [@ChillaiKalan__](https://x.com/ChillaiKalan__) · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-06#animation-06)** · [原帖](https://x.com/ChillaiKalan__/status/2095005119134020059)
 
@@ -268,7 +271,7 @@ Premium AAA quality, anime-inspired cinematic rendering, stylish and explosive, 
 ```
 
 <a id="animation-07"></a>
-### 124. 蒙眼女戰士躍入霓虹都市
+### 131. 蒙眼女戰士躍入霓虹都市
 
 作者 [@laviniavelle](https://x.com/laviniavelle) · 18 秒 · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-07#animation-07)** · [原帖](https://x.com/laviniavelle/status/2092793943599755621)
 
@@ -281,7 +284,7 @@ A cinematic 3D anime action sequence featuring a blindfolded woman with long pas
 ```
 
 <a id="animation-08"></a>
-### 125. 少女與白狼的魔法旅程
+### 132. 少女與白狼的魔法旅程
 
 作者 [@ayzalnooor24521](https://x.com/ayzalnooor24521) · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-08#animation-08)** · [原帖](https://x.com/ayzalnooor24521/status/2100036712873488488)
 
@@ -294,7 +297,7 @@ Created a 30-second cinematic 3D animated video in a premium fantasy-adventure s
 ```
 
 <a id="animation-09"></a>
-### 126. 銀髮騎手的霓虹公路逃亡
+### 133. 銀髮騎手的霓虹公路逃亡
 
 作者 [@Zyrellix](https://x.com/Zyrellix) · 30 秒 · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-09#animation-09)** · [原帖](https://x.com/Zyrellix/status/2093340253755232681)
 
@@ -307,7 +310,7 @@ High-octane 3D animated cinematic action scene. A young female protagonist with 
 ```
 
 <a id="animation-10"></a>
-### 127. 手繪風療癒系烤雞料理
+### 134. 手繪風療癒系烤雞料理
 
 作者 [@AiwithLariab](https://x.com/AiwithLariab) · 11 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-10#animation-10)** · [原帖](https://x.com/AiwithLariab/status/2088848553863233935)
 
@@ -320,7 +323,7 @@ A cozy Studio Ghibli-inspired cinematic cooking animation showing a delicious gr
 ```
 
 <a id="animation-11"></a>
-### 128. 潮池裡笨拙起舞的石頭小人
+### 135. 潮池裡笨拙起舞的石頭小人
 
 作者 [@arsalannazir07](https://x.com/arsalannazir07) · 21 秒 · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-11#animation-11)** · [原帖](https://x.com/arsalannazir07/status/2096791786807275583)
 
@@ -349,7 +352,7 @@ Negative prompt: cartoon, plastic-looking stones, exaggerated facial features, s
 ```
 
 <a id="animation-12"></a>
-### 129. 兩個卡通角色追蝴蝶
+### 136. 兩個卡通角色追蝴蝶
 
 作者 [@ayzalnooor24521](https://x.com/ayzalnooor24521) · 15 秒 · 3:2 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-12#animation-12)** · [原帖](https://x.com/ayzalnooor24521/status/2089559741718548578)
 
@@ -364,7 +367,7 @@ Create a cute cinematic 14-second 3D cartoon using the two reference characters,
 ```
 
 <a id="animation-13"></a>
-### 130. 雨中魔法都市的少女戰鬥
+### 137. 雨中魔法都市的少女戰鬥
 
 作者 [@haruuraeadss](https://x.com/haruuraeadss) · 8 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-13#animation-13)** · [原帖](https://x.com/haruuraeadss/status/2080976327231107259)
 
@@ -402,7 +405,7 @@ https://github.com/user-attachments/assets/781372e6-14b1-4faf-b0ef-5e9e8b3585f2
 ```
 
 <a id="animation-14"></a>
-### 131. 蓬鬆白貓的動畫早晨
+### 138. 蓬鬆白貓的動畫早晨
 
 作者 [@ayzalnooor24521](https://x.com/ayzalnooor24521) · 25 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-14#animation-14)** · [原帖](https://x.com/ayzalnooor24521/status/2096085776735912274)
 
@@ -415,7 +418,7 @@ Created a video in soft anime style of a fluffy white cat with big sparkling tea
 ```
 
 <a id="animation-15"></a>
-### 132. 手繪動畫裡的麻婆豆腐
+### 139. 手繪動畫裡的麻婆豆腐
 
 作者 [@ozuozuai99](https://x.com/ozuozuai99) · 15 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-15#animation-15)** · [原帖](https://x.com/ozuozuai99/status/2078854293818622124)
 
@@ -452,7 +455,7 @@ https://github.com/user-attachments/assets/93b16300-bd28-43e5-8faf-94b4ec558f7f
 ```
 
 <a id="animation-16"></a>
-### 133. 3D 卡通女孩烤杯子蛋糕
+### 140. 3D 卡通女孩烤杯子蛋糕
 
 作者 [@HaniaAi12](https://x.com/HaniaAi12) · 10 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-16#animation-16)** · [原帖](https://x.com/HaniaAi12/status/2076979039747920309)
 
@@ -489,7 +492,7 @@ Important: Treat the uploaded storyboard only as a reference. Never animate the 
 ```
 
 <a id="animation-17"></a>
-### 134. 手繪定格：暴風雪營地
+### 141. 手繪定格：暴風雪營地
 
 作者 [@piotrbinkowski](https://x.com/piotrbinkowski) · 15 秒 · 21:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-17#animation-17)** · [原帖](https://x.com/piotrbinkowski/status/2078515110855753844)
 
@@ -504,7 +507,7 @@ Style: STOP-MOTION ANIMATION — stepped, frame-by-frame motion brought to a HAN
 ```
 
 <a id="animation-18"></a>
-### 135. 屋頂上的動畫劍戰
+### 142. 屋頂上的動畫劍戰
 
 作者 [@haruuraeadss](https://x.com/haruuraeadss) · 8 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-18#animation-18)** · [原帖](https://x.com/haruuraeadss/status/2080539077603172597)
 
@@ -571,7 +574,7 @@ Aの攻撃色とBの防御色が別々に立ち上がり、中心の狭い白熱
 ```
 
 <a id="animation-19"></a>
-### 136. 黏土版奧德修斯遇獨眼巨人
+### 143. 黏土版奧德修斯遇獨眼巨人
 
 作者 [@miilesus](https://x.com/miilesus) · 15 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-19#animation-19)** · [原帖](https://x.com/miilesus/status/2080744222571848176)
 
@@ -584,7 +587,7 @@ Create a 3D claymation style animation of a cute caricature of Odysseus, wearing
 ```
 
 <a id="animation-20"></a>
-### 137. 在 2D 與 3D 間故障切換的臉
+### 144. 在 2D 與 3D 間故障切換的臉
 
 作者 [@Ushizaru_LAB](https://x.com/Ushizaru_LAB) · 10 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-20#animation-20)** · [原帖](https://x.com/Ushizaru_LAB/status/2081258810405175362)
 
@@ -597,7 +600,7 @@ https://github.com/user-attachments/assets/7d5b926e-f77b-4c43-a69b-22e364f2710d
 ```
 
 <a id="animation-21"></a>
-### 138. 動畫 ASMR：壓花書籤
+### 145. 動畫 ASMR：壓花書籤
 
 作者 [@noorwithwifi](https://x.com/noorwithwifi) · 15 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-21#animation-21)** · [原帖](https://x.com/noorwithwifi/status/2076415711375970372)
 
@@ -610,7 +613,7 @@ ASMR anime scene of hands creating a pressed-flower bookmark on a warm wooden de
 ```
 
 <a id="animation-22"></a>
-### 139. 黏土貓把世界塗上顏色
+### 146. 黏土貓把世界塗上顏色
 
 作者 [@noorwithwifi](https://x.com/noorwithwifi) · 15 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-22#animation-22)** · [原帖](https://x.com/noorwithwifi/status/2078535850745626926)
 
@@ -623,7 +626,7 @@ Create a whimsical, cinematic claymation-style animation of a playful black-and-
 ```
 
 <a id="animation-23"></a>
-### 140. 墨線風 2D 海盜決鬥
+### 147. 墨線風 2D 海盜決鬥
 
 作者 [@itsshara_ai](https://x.com/itsshara_ai) · 15 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-23#animation-23)** · [原帖](https://x.com/itsshara_ai/status/2079565454436426187)
 
@@ -664,7 +667,7 @@ Overall: premium stylized 2D/cel-shaded animated quality throughout, bold consis
 ```
 
 <a id="animation-24"></a>
-### 141. 雪中神社的浪人與紙鶴
+### 148. 雪中神社的浪人與紙鶴
 
 作者 [@yourPlugAI](https://x.com/yourPlugAI) · 15 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-24#animation-24)** · [原帖](https://x.com/yourPlugAI/status/2092269036167934445)
 
@@ -700,7 +703,7 @@ Fast camera tracking, dynamic angle cuts, close-up blade clangs, wide dramatic e
 ```
 
 <a id="animation-25"></a>
-### 142. 手繪定格：山脊上的狼群
+### 149. 手繪定格：山脊上的狼群
 
 作者 [@ai_animer](https://x.com/ai_animer) · 15 秒 · 21:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-25#animation-25)** · [原帖](https://x.com/ai_animer/status/2078023536992735573)
 
@@ -742,7 +745,7 @@ Constraints: stop-motion stepped cadence on twos at 12fps with painterly boil, f
 ```
 
 <a id="animation-26"></a>
-### 143. 黏土海盜鴨在浴缸裡航行
+### 150. 黏土海盜鴨在浴缸裡航行
 
 作者 [@CharaspowerAI](https://x.com/CharaspowerAI) · 15 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-26#animation-26)** · [原帖](https://x.com/CharaspowerAI/status/2078072313686184334)
 
@@ -758,7 +761,7 @@ Bathroom fantasy world with bubbles, towels as cliffs and warm light reflecting 
 ```
 
 <a id="animation-27"></a>
-### 144. 3D 卡通裡手忙腳亂的早晨
+### 151. 3D 卡通裡手忙腳亂的早晨
 
 作者 [@noorwithwifi](https://x.com/noorwithwifi) · 15 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-27#animation-27)** · [原帖](https://x.com/noorwithwifi/status/2080354151750668360)
 
@@ -771,7 +774,7 @@ Create a humorous animated short showing a chaotic morning where a man oversleep
 ```
 
 <a id="animation-28"></a>
-### 145. 照動畫分鏡做蘆筍肉捲
+### 152. 照動畫分鏡做蘆筍肉捲
 
 作者 [@tanabe_fragm](https://x.com/tanabe_fragm) · 15 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-28#animation-28)** · [原帖](https://x.com/tanabe_fragm/status/2076508810190225846)
 
@@ -855,7 +858,7 @@ NO UI ELEMENTS. NO SPEECH BUBBLES.
 ```
 
 <a id="animation-29"></a>
-### 146. 一疊撲克牌上的定格動畫
+### 153. 一疊撲克牌上的定格動畫
 
 作者 [@bmx_ai13](https://x.com/bmx_ai13) · 8 秒 · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-29#animation-29)** · [原帖](https://x.com/bmx_ai13/status/2077208527840391188)
 
@@ -884,7 +887,7 @@ Avoid: moving camera, zooming, human hands, floating cards, cards flying away, m
 ```
 
 <a id="animation-30"></a>
-### 147. 水墨畫中躍出的老虎
+### 154. 水墨畫中躍出的老虎
 
 作者 [@AllaAisling](https://x.com/AllaAisling) · 15 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-30#animation-30)** · [原帖](https://x.com/AllaAisling/status/2118872216741749097)
 
@@ -904,7 +907,7 @@ Mountain wind, creaking rope bridge, rustling bamboo, a brush sweeping across pa
 ```
 
 <a id="animation-31"></a>
-### 148. 昭和客廳裡奶奶喊孫女洗澡
+### 155. 昭和客廳裡奶奶喊孫女洗澡
 
 作者 [@SanShiroH_X](https://x.com/SanShiroH_X) · 6 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-31#animation-31)** · [原帖](https://x.com/SanShiroH_X/status/2081189582553657528)
 
@@ -917,7 +920,7 @@ https://github.com/user-attachments/assets/d8087cb6-26da-4a66-8f87-da1ee4baf4d0
 ```
 
 <a id="animation-32"></a>
-### 149. 照分鏡海報做的奶昔小店動畫
+### 156. 照分鏡海報做的奶昔小店動畫
 
 作者 [@gptproto](https://x.com/gptproto) · 15 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-32#animation-32)** · [原帖](https://x.com/gptproto/status/2071501518679998922)
 
@@ -930,7 +933,7 @@ Create a crisp, clean infographic storyboard poster for THE MILKSHAKE MAKER. Wid
 ```
 
 <a id="animation-33"></a>
-### 150. 12 幀動起來的京都旅行 Vlog
+### 157. 12 幀動起來的京都旅行 Vlog
 
 作者 [@MrDasCreates](https://x.com/MrDasCreates) · 15 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-33#animation-33)** · [原帖](https://x.com/MrDasCreates/status/2080908954079760476)
 
@@ -945,7 +948,7 @@ https://github.com/user-attachments/assets/81e87b95-53c2-4b0c-ba89-167339009639
 ```
 
 <a id="animation-34"></a>
-### 151. 手繪森林裡的野餐小意外
+### 158. 手繪森林裡的野餐小意外
 
 作者 [@samaote](https://x.com/samaote) · 15 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-34#animation-34)** · [原帖](https://x.com/samaote/status/2080638821557731785)
 
@@ -958,7 +961,7 @@ Classic 1990s Disney-style hand-drawn animation, colorful forest, expressive ani
 ```
 
 <a id="animation-35"></a>
-### 152. 暮色高樓露台上的禮服群像四分鏡
+### 159. 暮色高樓露台上的禮服群像四分鏡
 
 作者 [@lanshu](https://x.com/lanshu) · 15 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-35#animation-35)** · [原帖](https://x.com/lanshu/status/2081365529101815987)
 
@@ -982,7 +985,7 @@ Classic 1990s Disney-style hand-drawn animation, colorful forest, expressive ani
 ```
 
 <a id="animation-36"></a>
-### 153. 森林溪邊現撈銀魚煮野炊熱湯
+### 160. 森林溪邊現撈銀魚煮野炊熱湯
 
 作者 [@0xluffy_eth](https://x.com/0xluffy_eth) · 11 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-36#animation-36)** · [原帖](https://x.com/0xluffy_eth/status/2079374857159270882)
 
@@ -1003,7 +1006,7 @@ Classic 1990s Disney-style hand-drawn animation, colorful forest, expressive ani
 ```
 
 <a id="animation-37"></a>
-### 154. 浮島神戰與底部 16 宮格運鏡示範
+### 161. 浮島神戰與底部 16 宮格運鏡示範
 
 作者 [@noorwithwifi](https://x.com/noorwithwifi) · 15 秒 · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-37#animation-37)** · [原帖](https://x.com/noorwithwifi/status/2079150941648150607)
 
@@ -1016,7 +1019,7 @@ Create an epic cinematic 3D animation/VFX camera showcase featuring a golden Gar
 ```
 
 <a id="animation-38"></a>
-### 155. 洋芋片定格動畫堆疊成品牌標誌後炸開
+### 162. 洋芋片定格動畫堆疊成品牌標誌後炸開
 
 作者 [@abs_crea8or](https://x.com/abs_crea8or) · 10 秒 · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-38#animation-38)** · [原帖](https://x.com/abs_crea8or/status/2074744763505324502)
 
@@ -1029,7 +1032,7 @@ Stop-Motion Chip Stacking — Chips stack themselves into the logo shape or bran
 ```
 
 <a id="animation-39"></a>
-### 156. 荒漠前哨站裡的綠色電漿劍動作蒙太奇
+### 163. 荒漠前哨站裡的綠色電漿劍動作蒙太奇
 
 作者 [@itsPixieVerse](https://x.com/itsPixieVerse) · 15 秒 · 4:5 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-39#animation-39)** · [原帖](https://x.com/itsPixieVerse/status/2081161446671651074)
 
@@ -1077,7 +1080,7 @@ whip-pans between beats; kinetic precision.
 ```
 
 <a id="animation-40"></a>
-### 157. 月夜迷霧森林真人版「水之呼吸」流體特效
+### 164. 月夜迷霧森林真人版「水之呼吸」流體特效
 
 作者 [@johnAGI168](https://x.com/johnAGI168) · 15 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-40#animation-40)** · [原帖](https://x.com/johnAGI168/status/2021786934536740871)
 
@@ -1109,7 +1112,7 @@ whip-pans between beats; kinetic precision.
 ```
 
 <a id="animation-41"></a>
-### 158. 硝煙廢墟戰場上持武士刀的白兔小武士
+### 165. 硝煙廢墟戰場上持武士刀的白兔小武士
 
 作者 [@draavenai](https://x.com/draavenai) · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-41#animation-41)** · [原帖](https://x.com/draavenai/status/2126313066413642091)
 
@@ -1124,7 +1127,7 @@ A cinematic dark fantasy scene featuring a small anthropomorphic white rabbit wa
 ```
 
 <a id="animation-42"></a>
-### 159. 暮色森林舉火把護童對抗狼群 3D 奇幻動畫
+### 166. 暮色森林舉火把護童對抗狼群 3D 奇幻動畫
 
 作者 [@CodesWithAli](https://x.com/CodesWithAli) · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-42#animation-42)** · [原帖](https://x.com/CodesWithAli/status/2124166885826871631)
 
@@ -1145,7 +1148,7 @@ Maintain consistent character appearances throughout the video. Make the action 
 ```
 
 <a id="animation-43"></a>
-### 160. 雨夜日式古木長廊裡的斗笠武士 9:16 3D 短片
+### 167. 雨夜日式古木長廊裡的斗笠武士 9:16 3D 短片
 
 作者 [@CodesWithAli](https://x.com/CodesWithAli) · 20 秒 · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-43#animation-43)** · [原帖](https://x.com/CodesWithAli/status/2123125816213299296)
 
@@ -1172,7 +1175,7 @@ Style: Hyper-realistic 3D animation, Japanese historical atmosphere, dark moody 
 ```
 
 <a id="animation-44"></a>
-### 161. 陽光房間男孩拼裝樂高積木 3D 縮時動畫
+### 168. 陽光房間男孩拼裝樂高積木 3D 縮時動畫
 
 作者 [@siveill](https://x.com/siveill) · 14 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-44#animation-44)** · [原帖](https://x.com/siveill/status/2021635240985604526)
 
@@ -1189,6 +1192,90 @@ Style: Hyper-realistic 3D animation, Japanese historical atmosphere, dark moody 
 6-9秒：手部特写，展示男孩子熟练地拼接乐高积木的细节，手指灵活地操作积木块，镜头跟随手部动作移动
 9-12秒：延时摄影效果继续展示组装过程，积木作品逐渐变得完整，男孩子的表情从专注到满意
 12-15秒：男孩子抬起头，露出满意的笑容，镜头拉远展示他已经完成的乐高作品。
+```
+
+<a id="animation-45"></a>
+### 169. 九十年代港風雨夜電話亭獨白
+
+作者 [@johnAGI168](https://x.com/johnAGI168) · 10 秒 · 21:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-45#animation-45)** · [原帖](https://x.com/johnAGI168/status/2020415877993156966)
+
+身穿卡其風衣的身影在雨水沖刷的紅色電話亭裡靜默聆聽，隨後在抽格拖影中緩緩走入霓虹車流。
+
+<a href="https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-45#animation-45"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/animation-45.webp" width="560" alt="九十年代港風雨夜電話亭獨白 – Seedance 2.0"></a>
+
+**提示詞:**
+
+```text
+【电影风格】：90年代香港文艺片风格（90s Hong Kong Art Cinema），复古胶片感，高感光度噪点（High ISO Grain），暧昧的黄绿色调（Yellow-Green Tint），抽帧效果（Step-printing），忧郁氛围。
+
+【核心台词（用于控制情绪）】：“如果记忆是一个罐头，我希望它永远不会过期。”
+
+【视频时长】：10秒
+【分镜脚本】：
+
+[00:00-00:04] 镜头1：隔着玻璃的窥视（Through the Glass）。
+画面：一个满是雨水的红色公用电话亭。
+人物：一位穿着卡其色风衣的男士（或女士），手里紧握着听筒，并没有说话，只是在听。
+情绪表演：通过玻璃的折射，看到他/她的眼神空洞而深情。雨水在玻璃上流淌，把他的脸扭曲得像一幅油画。
+字幕/旁白感：画面仿佛凝固，只有雨声。
+
+[00:04-00:07] 镜头2：极度特写与微表情（Extreme Close-up & Micro-expression）。
+画面：聚焦于人物的嘴唇和半张脸。
+动作：他/她轻轻对着话筒低语。嘴唇微微颤动，似乎想说什么又咽了回去。
+光影：路边的霓虹灯光斑（Bokeh）在他的脸上流转，忽明忽暗。
+台词情绪映射：表现出一种“想触碰又收回手”的极致克制和孤独。
+
+[00:07-00:10] 镜头3：标志性的慢快门拖影（Signature Smeary Slow Motion）。
+画面：人物挂断电话，转身走入雨夜的人群中。
+视觉特效：使用抽帧效果（Stop-motion feel），人物的背影变得模糊且有拖影（Motion Blur），仿佛灵魂留在了原地，只有身体在走。
+环境：背景是流动的城市车灯，形成拉长的光轨。
+
+【技术参数】：模拟手持摄影（Handheld Camera），浅景深，色彩偏移，情感浓郁。
+```
+
+<a id="animation-46"></a>
+### 170. 梵谷後印象派厚塗星空流動動畫
+
+作者 [@johnAGI168](https://x.com/johnAGI168) · 15 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-46#animation-46)** · [原帖](https://x.com/johnAGI168/status/2020778466405159207)
+
+深藍夜空中金色星月與星雲沿著厚重油畫筆觸不斷漩渦流動，黑色柏樹與山谷燈火隨之呼吸。
+
+<a href="https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-46#animation-46"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/animation-46.webp" width="560" alt="梵谷後印象派厚塗星空流動動畫 – Seedance 2.0"></a>
+
+**提示詞:**
+
+```text
+【风格】梵高后印象派油画（Van Gogh Post-Impressionism），厚重颜料肌理（Heavy Impasto），标志性漩涡笔触，梦幻感，高饱和度蓝黄对比。 【时长】15秒动画 [视觉内容] 这是一个完全由厚重油彩构成的动态世界。 天空：深蓝色的夜空中，巨大的黄色星体和弯月被一圈圈辐射状的短笔触包围，星云像湍急的河流一样在空中疯狂地打着漩涡（Swirling motion）。 前景：左侧是一棵巨大的、如黑色火焰般燃烧扭曲的柏树，直冲云霄。 背景：山谷中沉睡的小镇，房屋窗口透出温暖的、也是一圈圈涂抹出来的黄色灯光。整个画面随着笔触的走向在缓慢流动、呼吸。
+```
+
+<a id="animation-47"></a>
+### 171. 暗夜密林女戰士舉火圈護幼童戰群狼
+
+作者 [@draavenai](https://x.com/draavenai) · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-47#animation-47)** · [原帖](https://x.com/draavenai/status/2124003994762903950)
+
+迷霧古林深夜裡，身披墨綠斗篷的女戰士高舉火把喚起魔法火環，迎戰撲來的灰狼群守護孩童。
+
+<a href="https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-47#animation-47"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/animation-47.webp" width="560" alt="暗夜密林女戰士舉火圈護幼童戰群狼 – Seedance 2.0"></a>
+
+**提示詞:**
+
+```text
+A cinematic dark fantasy adventure in a mysterious ancient forest at night. A brave young female warrior with long brown hair, wearing a dark green medieval cloak, protects a frightened little child from a pack of terrifying grey wolves. She holds a burning torch in one hand while standing fearlessly between the child and the approaching wolves. The wolves surround them in the foggy forest, their glowing eyes watching every movement. The warrior raises her torch, creating a magical circle of fire around them. Suddenly, the wolves leap forward as she prepares to defend the child. Dramatic moonlight, dense forest mist, emotional storytelling, detailed character expressions, cinematic camera angles, realistic fire effects, dark fantasy animation, ultra-detailed 3D visuals, 4K quality.
+```
+
+<a id="animation-48"></a>
+### 172. 浮空古剎猴將大戰紫膚泰坦
+
+作者 [@draavenai](https://x.com/draavenai) · 15 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-48#animation-48)** · [原帖](https://x.com/draavenai/status/2122907719191470174)
+
+雷暴群山間的浮空中式古廟上，紅金戰甲猴將揮舞發光金棍迎戰紫電泰坦，碎石伴隨能量爆發四濺。
+
+<a href="https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-48#animation-48"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/animation-48.webp" width="560" alt="浮空古剎猴將大戰紫膚泰坦 – Seedance 2.0"></a>
+
+**提示詞:**
+
+```text
+Create an epic ultra-realistic 3D fantasy action movie set in an ancient Chinese temple floating among dark stormy mountains. A giant muscular purple titan wearing golden armor and a powerful golden gauntlet faces a legendary monkey warrior dressed in traditional red and golden battle armor, holding a magical golden staff. The two warriors stand face to face before an intense battle begins. The monkey warrior spins his glowing golden staff, creating powerful golden energy waves. The purple titan unleashes mysterious purple lightning energy. Both warriors clash in an explosive magical battle, destroying the ancient stone platform as rocks fly through the air. Dramatic close-up shots, powerful fight choreography, cinematic slow motion, realistic facial expressions, spectacular magical visual effects, volumetric lighting, detailed 3D animation, Hollywood fantasy movie quality, 4K resolution, vertical 9:16 format.
 ```
 
 [← 回到 README](../README_zh-TW.md)
