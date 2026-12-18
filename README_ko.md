@@ -3,7 +3,7 @@
 <a href="https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-seedance-2.0-prompts"><img src="assets/banner.jpg" alt="Awesome Seedance 2.0 프롬프트" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-291_cases-111111)](README_ko.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-314_cases-111111)](README_ko.md#menu)
 [![Try Seedance 2.0 on APIKO](https://img.shields.io/badge/Try_Seedance_2.0-on_APIKO-4F46E5)](https://apiko.app/ko/models/seedance-2.0?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.0-prompts&utm_content=model_try)
 [![Seedance 2.0 API docs](https://img.shields.io/badge/Seedance_2.0-API_docs-111111)](https://apiko.app/docs/api-manual/video-series/seedance/seedance-2.0?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.0-prompts&utm_content=docs)
 
@@ -19,7 +19,7 @@
 <a id="introduction"></a>
 ## 🌟 소개
 
-**Seedance 2.0 프롬프트: 결과 클립이 붙은 복사 가능한 영상 프롬프트 291개. 애니메이션과 클레이부터 액션, 뷰티 광고, 브이로그, DIY 타임랩스까지.**
+**Seedance 2.0 프롬프트: 결과 클립이 붙은 복사 가능한 영상 프롬프트 314개. 애니메이션과 클레이부터 액션, 뷰티 광고, 브이로그, DIY 타임랩스까지.**
 
 프롬프트마다 그 프롬프트로 만든 클립이 붙어 있습니다. 복사하거나, 길이와 화면 비율이 맞춰진 채로 모델 페이지에서 여세요. 결과 영상은 모두 GitHub에서 바로 재생됩니다.
 
@@ -82,14 +82,14 @@ done
 ## 📑 목차
 
 - [⭐ 추천](#featured) (6)
-- [🎬 시네마틱](prompts/cinematic_ko.md) (31) — 카메라 아이디어 하나로 만든 장면: 사람처럼 구는 동물, 매크로, 초현실적인 순간.
-- [🥊 액션](prompts/action_ko.md) (54) — 무협 결투부터 오토바이 탈출까지, 격투·추격·스턴트.
-- [• 드라마와 로맨스](prompts/drama_ko.md) (10) — 사람 이야기: 이별, 첫눈에 반한 순간, 지친 하루.
+- [🎬 시네마틱](prompts/cinematic_ko.md) (35) — 카메라 아이디어 하나로 만든 장면: 사람처럼 구는 동물, 매크로, 초현실적인 순간.
+- [🥊 액션](prompts/action_ko.md) (55) — 무협 결투부터 오토바이 탈출까지, 격투·추격·스턴트.
+- [• 드라마와 로맨스](prompts/drama_ko.md) (13) — 사람 이야기: 이별, 첫눈에 반한 순간, 지친 하루.
 - [🐉 판타지와 SF](prompts/fantasy-scifi_ko.md) (29) — 드래곤, 메카, 괴물, 마법이 등장하는 큰 장면.
-- [🧸 애니메이션](prompts/animation_ko.md) (48) — 애니, 3D 카툰, 클레이, 수묵화, 손그림 스톱모션.
+- [🧸 애니메이션](prompts/animation_ko.md) (54) — 애니, 3D 카툰, 클레이, 수묵화, 손그림 스톱모션.
 - [• 브이로그와 일상](prompts/vlog-lifestyle_ko.md) (35) — 휴대폰·DV 감성 영상, 여행 산책, 느린 일상.
-- [👟 제품·뷰티·패션](prompts/product_ko.md) (58) — 스킨케어, 주얼리, 음식, 패션 광고. 상당수가 UGC 스타일입니다.
-- [• DIY와 타임랩스](prompts/craft-timelapse_ko.md) (26) — 에폭시 바닥, 리모델링, 핸드메이드, 요리를 처음부터 끝까지.
+- [👟 제품·뷰티·패션](prompts/product_ko.md) (66) — 스킨케어, 주얼리, 음식, 패션 광고. 상당수가 UGC 스타일입니다.
+- [• DIY와 타임랩스](prompts/craft-timelapse_ko.md) (27) — 에폭시 바닥, 리모델링, 핸드메이드, 요리를 처음부터 끝까지.
 - [❓ 자주 묻는 질문](#faq)
 - [🔗 관련 링크](#related)
 
@@ -110,7 +110,7 @@ A highly realistic cinematic shot filmed from inside a moving car looking out th
 ```
 
 <a id="fantasy-scifi-04"></a>
-### 99. 용암 구체를 부수는 전사와 백룡
+### 107. 용암 구체를 부수는 전사와 백룡
 
 작성자 [@Zyrellix](https://x.com/Zyrellix) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=fantasy-scifi-04#fantasy-scifi-04)** · [원본 게시물](https://x.com/Zyrellix/status/2092121112746287527)
 
@@ -123,7 +123,7 @@ A cinematic dark fantasy epic video in 8K resolution. Extreme macro close-up of 
 ```
 
 <a id="animation-19"></a>
-### 143. 클레이로 만든 오디세우스와 키클롭스
+### 151. 클레이로 만든 오디세우스와 키클롭스
 
 작성자 [@miilesus](https://x.com/miilesus) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-19#animation-19)** · [원본 게시물](https://x.com/miilesus/status/2080744222571848176)
 
@@ -136,7 +136,7 @@ Create a 3D claymation style animation of a cute caricature of Odysseus, wearing
 ```
 
 <a id="craft-timelapse-11"></a>
-### 276. 폐타이어로 만든 인피니티 미러 테이블
+### 298. 폐타이어로 만든 인피니티 미러 테이블
 
 작성자 [@Ruslanchain](https://x.com/Ruslanchain) · 24초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=craft-timelapse-11#craft-timelapse-11)** · [원본 게시물](https://x.com/Ruslanchain/status/2118023608815571361)
 
@@ -149,7 +149,7 @@ Vertical DIY video, photorealistic style. A man in a black baseball cap, gray t-
 ```
 
 <a id="action-02"></a>
-### 33. 보석 매장 안의 무술 액션
+### 37. 보석 매장 안의 무술 액션
 
 작성자 [@mimu_ai1](https://x.com/mimu_ai1) · 10초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-02#action-02)** · [원본 게시물](https://x.com/mimu_ai1/status/2091215411341930633)
 
@@ -189,14 +189,14 @@ The traveler lands on solid ground. They turn. The entire bridge is gone. Only t
 Sound: Wood creak, plank snap, rope fray, running footsteps, landing thud, silence.
 ```
 
-- **[🎬 시네마틱 전체 31개 보기](prompts/cinematic_ko.md)**
-- **[🥊 액션 전체 54개 보기](prompts/action_ko.md)**
-- **[• 드라마와 로맨스 전체 10개 보기](prompts/drama_ko.md)**
+- **[🎬 시네마틱 전체 35개 보기](prompts/cinematic_ko.md)**
+- **[🥊 액션 전체 55개 보기](prompts/action_ko.md)**
+- **[• 드라마와 로맨스 전체 13개 보기](prompts/drama_ko.md)**
 - **[🐉 판타지와 SF 전체 29개 보기](prompts/fantasy-scifi_ko.md)**
-- **[🧸 애니메이션 전체 48개 보기](prompts/animation_ko.md)**
+- **[🧸 애니메이션 전체 54개 보기](prompts/animation_ko.md)**
 - **[• 브이로그와 일상 전체 35개 보기](prompts/vlog-lifestyle_ko.md)**
-- **[👟 제품·뷰티·패션 전체 58개 보기](prompts/product_ko.md)**
-- **[• DIY와 타임랩스 전체 26개 보기](prompts/craft-timelapse_ko.md)**
+- **[👟 제품·뷰티·패션 전체 66개 보기](prompts/product_ko.md)**
+- **[• DIY와 타임랩스 전체 27개 보기](prompts/craft-timelapse_ko.md)**
 
 <a id="faq"></a>
 ## ❓ 자주 묻는 질문
@@ -271,6 +271,7 @@ model을 seedance-2.0으로, prompt에 프롬프트를 넣어 /v1/videos로 POST
 
 **다른 프롬프트 모음**
 
+- [Awesome Kling 4.5 Prompts](https://github.com/tong0619453646-dev/awesome-kling-4.5-prompts/blob/main/README_ko.md)
 - [Awesome HappyWan Prompts](https://github.com/tong0619453646-dev/awesome-happywan-prompts/blob/main/README_ko.md)
 - [Awesome Seedance 2.5 Prompts](https://github.com/tong0619453646-dev/awesome-seedance-2.5-prompts/blob/main/README_ko.md)
 - [Awesome Kling 4.0 Prompts](https://github.com/tong0619453646-dev/awesome-kling-4.0-prompts/blob/main/README_ko.md)

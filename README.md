@@ -3,7 +3,7 @@
 <a href="https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-seedance-2.0-prompts"><img src="assets/banner.jpg" alt="Awesome Seedance 2.0 Prompts" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-291_cases-111111)](README.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-314_cases-111111)](README.md#menu)
 [![Try Seedance 2.0 on APIKO](https://img.shields.io/badge/Try_Seedance_2.0-on_APIKO-4F46E5)](https://apiko.app/models/seedance-2.0?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.0-prompts&utm_content=model_try)
 [![Seedance 2.0 API docs](https://img.shields.io/badge/Seedance_2.0-API_docs-111111)](https://apiko.app/docs/api-manual/video-series/seedance/seedance-2.0?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.0-prompts&utm_content=docs)
 
@@ -19,7 +19,7 @@
 <a id="introduction"></a>
 ## 🌟 Introduction
 
-**Seedance 2.0 prompts: 291 copyable video prompts with the clips they made, from anime and claymation to action, beauty ads, vlogs and DIY time-lapses.**
+**Seedance 2.0 prompts: 314 copyable video prompts with the clips they made, from anime and claymation to action, beauty ads, vlogs and DIY time-lapses.**
 
 Each prompt is shown with the clip it produced. Copy it, or open it on the model page with the duration and aspect already set. Every result video plays right here on GitHub.
 
@@ -82,14 +82,14 @@ Four structures that recur in the prompts on this page.
 ## 📑 Menu
 
 - [⭐ Featured](#featured) (6)
-- [🎬 Cinematic](prompts/cinematic.md) (31) — Single scenes with a strong camera idea: animals behaving like people, macro shots, surreal moments.
-- [🥊 Action](prompts/action.md) (54) — Fights, chases and stunts, from wuxia duels to motorcycle escapes.
-- [• Drama and romance](prompts/drama.md) (10) — Short scenes about people: goodbyes, first glances, a long day at work.
+- [🎬 Cinematic](prompts/cinematic.md) (35) — Single scenes with a strong camera idea: animals behaving like people, macro shots, surreal moments.
+- [🥊 Action](prompts/action.md) (55) — Fights, chases and stunts, from wuxia duels to motorcycle escapes.
+- [• Drama and romance](prompts/drama.md) (13) — Short scenes about people: goodbyes, first glances, a long day at work.
 - [🐉 Fantasy and sci-fi](prompts/fantasy-scifi.md) (29) — Dragons, mechs, monsters and magic at full scale.
-- [🧸 Animation](prompts/animation.md) (48) — Anime, 3D cartoon, claymation, ink wash and hand-painted stop motion.
+- [🧸 Animation](prompts/animation.md) (54) — Anime, 3D cartoon, claymation, ink wash and hand-painted stop motion.
 - [• Vlogs and lifestyle](prompts/vlog-lifestyle.md) (35) — Phone and MiniDV footage, travel walks and slow everyday moments.
-- [👟 Products, beauty and fashion](prompts/product.md) (58) — Skincare, jewelry, food and fashion spots, many in a UGC style.
-- [• DIY and time-lapse](prompts/craft-timelapse.md) (26) — Epoxy floors, renovations, handmade objects and cooking from start to finish.
+- [👟 Products, beauty and fashion](prompts/product.md) (66) — Skincare, jewelry, food and fashion spots, many in a UGC style.
+- [• DIY and time-lapse](prompts/craft-timelapse.md) (27) — Epoxy floors, renovations, handmade objects and cooking from start to finish.
 - [❓ FAQ](#faq)
 - [🔗 Related](#related)
 
@@ -110,7 +110,7 @@ A highly realistic cinematic shot filmed from inside a moving car looking out th
 ```
 
 <a id="fantasy-scifi-04"></a>
-### 99. A warrior and a white dragon shatter a molten orb
+### 107. A warrior and a white dragon shatter a molten orb
 
 by [@Zyrellix](https://x.com/Zyrellix) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=fantasy-scifi-04#fantasy-scifi-04)** · [Original post](https://x.com/Zyrellix/status/2092121112746287527)
 
@@ -123,7 +123,7 @@ A cinematic dark fantasy epic video in 8K resolution. Extreme macro close-up of 
 ```
 
 <a id="animation-19"></a>
-### 143. Claymation Odysseus meets the Cyclops
+### 151. Claymation Odysseus meets the Cyclops
 
 by [@miilesus](https://x.com/miilesus) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-19#animation-19)** · [Original post](https://x.com/miilesus/status/2080744222571848176)
 
@@ -136,7 +136,7 @@ Create a 3D claymation style animation of a cute caricature of Odysseus, wearing
 ```
 
 <a id="craft-timelapse-11"></a>
-### 276. An old tire becomes an infinity-mirror table
+### 298. An old tire becomes an infinity-mirror table
 
 by [@Ruslanchain](https://x.com/Ruslanchain) · 24s · 9:16 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=craft-timelapse-11#craft-timelapse-11)** · [Original post](https://x.com/Ruslanchain/status/2118023608815571361)
 
@@ -149,7 +149,7 @@ Vertical DIY video, photorealistic style. A man in a black baseball cap, gray t-
 ```
 
 <a id="action-02"></a>
-### 33. A martial arts fight inside a jewelry boutique
+### 37. A martial arts fight inside a jewelry boutique
 
 by [@mimu_ai1](https://x.com/mimu_ai1) · 10s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-02#action-02)** · [Original post](https://x.com/mimu_ai1/status/2091215411341930633)
 
@@ -189,14 +189,14 @@ The traveler lands on solid ground. They turn. The entire bridge is gone. Only t
 Sound: Wood creak, plank snap, rope fray, running footsteps, landing thud, silence.
 ```
 
-- **[🎬 All 31 Cinematic cases](prompts/cinematic.md)**
-- **[🥊 All 54 Action cases](prompts/action.md)**
-- **[• All 10 Drama and romance cases](prompts/drama.md)**
+- **[🎬 All 35 Cinematic cases](prompts/cinematic.md)**
+- **[🥊 All 55 Action cases](prompts/action.md)**
+- **[• All 13 Drama and romance cases](prompts/drama.md)**
 - **[🐉 All 29 Fantasy and sci-fi cases](prompts/fantasy-scifi.md)**
-- **[🧸 All 48 Animation cases](prompts/animation.md)**
+- **[🧸 All 54 Animation cases](prompts/animation.md)**
 - **[• All 35 Vlogs and lifestyle cases](prompts/vlog-lifestyle.md)**
-- **[👟 All 58 Products, beauty and fashion cases](prompts/product.md)**
-- **[• All 26 DIY and time-lapse cases](prompts/craft-timelapse.md)**
+- **[👟 All 66 Products, beauty and fashion cases](prompts/product.md)**
+- **[• All 27 DIY and time-lapse cases](prompts/craft-timelapse.md)**
 
 <a id="faq"></a>
 ## ❓ FAQ
@@ -271,6 +271,7 @@ POST it as prompt to /v1/videos with model seedance-2.0, poll the task, then dow
 
 **More prompt collections**
 
+- [Awesome Kling 4.5 Prompts](https://github.com/tong0619453646-dev/awesome-kling-4.5-prompts)
 - [Awesome HappyWan Prompts](https://github.com/tong0619453646-dev/awesome-happywan-prompts)
 - [Awesome Seedance 2.5 Prompts](https://github.com/tong0619453646-dev/awesome-seedance-2.5-prompts)
 - [Awesome Kling 4.0 Prompts](https://github.com/tong0619453646-dev/awesome-kling-4.0-prompts)

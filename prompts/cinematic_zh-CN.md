@@ -3,7 +3,7 @@
 <a href="https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-seedance-2.0-prompts"><img src="../assets/banner.jpg" alt="Awesome Seedance 2.0 提示词" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-291_cases-111111)](../README_zh-CN.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-314_cases-111111)](../README_zh-CN.md#menu)
 [![Try Seedance 2.0 on APIKO](https://img.shields.io/badge/Try_Seedance_2.0-on_APIKO-4F46E5)](https://apiko.app/zh/models/seedance-2.0?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.0-prompts&utm_content=model_try)
 [![Seedance 2.0 API docs](https://img.shields.io/badge/Seedance_2.0-API_docs-111111)](https://apiko.app/zh/docs/api-manual/video-series/seedance/seedance-2.0?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.0-prompts&utm_content=docs)
 
@@ -16,7 +16,7 @@
 
 # 🎬 电影感 · Awesome Seedance 2.0 提示词
 
-[← 返回 README](../README_zh-CN.md) · 本页共 31 条。提示词保持原文，未翻译。
+[← 返回 README](../README_zh-CN.md) · 本页共 35 条。提示词保持原文，未翻译。
 
 > 靠一个镜头创意撑起的单场景：像人一样的动物、微距、超现实瞬间。
 
@@ -51,6 +51,10 @@
 - [阴冷灰房内诡异兔子悬空高速自转](#cinematic-29)
 - [红辣椒铺满地板再浇鲜牛奶的奇葩装修秀](#cinematic-30)
 - [自然日光极简米白焦糖色卧室推进镜头](#cinematic-31)
+- [夜场球赛电视转播看台抓拍](#cinematic-32)
+- [西甲焦点战直播看台女球迷镜头](#cinematic-33)
+- [教授黑板推导三角恒等式课堂](#cinematic-35)
+- [世界杯六国快闪卡点热血宣传片](#cinematic-39)
 
 <a id="cinematic-01"></a>
 ### 1. 从车里拍到两只猫骑红色小摩托
@@ -696,6 +700,142 @@ In a bright empty room with white walls and a sunlit window, a bearded man in bl
 
 ```text
 A slow, smooth cinematic push-in shot of a bright minimalist bedroom with white walls and a large window on the right letting in soft natural daylight. The centerpiece is a beige upholstered bed with a channel-tufted headboard, dressed in crisp white bedding, two burnt-orange accent pillows, and a textured terracotta-orange throw runner across the foot. To the left stands a small wooden nightstand with a glowing ceramic table lamp and a tiny green plant. Above the bed hangs a framed abstract art print in warm beige and orange tones. In the corner near the window, a leafy olive tree in a white pot adds organic texture. The floor is the star: glossy polished terrazzo tiles covered in a dense pattern of orange and green clover-shaped motifs that reflect the light. Gentle camera movement, subtle soft shadows, warm serene atmosphere, photorealistic interior design showcase, 4K quality, no people.
+```
+
+<a id="cinematic-32"></a>
+### 32. 夜场球赛电视转播看台抓拍
+
+作者 [@Ciri_ai](https://x.com/Ciri_ai) · 15 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=cinematic-32#cinematic-32)** · [原帖](https://x.com/Ciri_ai/status/2054056372321587555)
+
+逼真的夜间足球赛直播转播镜头，展现一名时髦女球迷在沸腾看台中自然享用汉堡与罐装饮品的松弛瞬间。
+
+<a href="https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=cinematic-32#cinematic-32"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/cinematic-32.webp" width="560" alt="夜场球赛电视转播看台抓拍 – Seedance 2.0"></a>
+
+**提示词:**
+
+```text
+Ultra-realistic sports broadcast still of a glamorous woman sitting in a packed football stadium crowd during a night match, wearing a dark brown sleeveless high-neck satin top and black square earrings, shoulder-length light brown/blonde hair styled in soft waves. She is casually drinking from a tall blue aluminum can while holding a half-eaten cheeseburger in the other hand. Around her are fans in bright yellow and blue football jerseys and scarves, creating strong team-color contrast. The scene feels candid and cinematic, captured mid-game from a TV broadcast camera angle with shallow depth of field. Include realistic stadium seating, crowded audience atmosphere, broadcast overlay graphics in the top-left corner showing a live football score and match timer, and a sports network watermark in the top-right. Natural arena lighting, detailed skin texture, sharp focus on the woman, slightly blurred background crowd, authentic live sports broadcast aesthetic, 16:9 composition.
+```
+
+<a id="cinematic-33"></a>
+### 33. 西甲焦点战直播看台女球迷镜头
+
+作者 [@Sairah_0](https://x.com/Sairah_0) · 15 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=cinematic-33#cinematic-33)** · [原帖](https://x.com/Sairah_0/status/2054177744419000812)
+
+高清电视体育转播质感，身穿白色球衣的年轻女球迷在熙攘球场中托腮观赛，画面配有逼真比分栏与直播台标。
+
+<a href="https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=cinematic-33#cinematic-33"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/cinematic-33.webp" width="560" alt="西甲焦点战直播看台女球迷镜头 – Seedance 2.0"></a>
+
+**提示词:**
+
+```text
+A high-definition, realistic broadcast shot of a young woman sitting in a crowded football stadium during a Real Madrid vs. Barcelona match. She has long, straight black hair, pale skin with light freckles, and striking blue eyes with cat-eye eyeliner. She is wearing a white Real Madrid home jersey. The scene captures her sitting pensively with her hand on her chin, occasionally looking around and tucking her hair behind her ear. Cinematic lighting, shallow depth of field with the crowd blurred in the background. In the top corner, a realistic sports scoreboard displays '64:30 RMA 2-1 BAR' with a 'bein SPORTS 1 LIVE' logo. The video has the slight grain and motion of a professional TV camera broadcast.
+```
+
+<a id="cinematic-35"></a>
+### 34. 教授黑板推导三角恒等式课堂
+
+作者 [@Mho_23](https://x.com/Mho_23) · 10 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=cinematic-35#cinematic-35)** · [原帖](https://x.com/Mho_23/status/2053857256509243497)
+
+写实高校课堂画面，教授在传统黑板上逐步板书推导三角恒等式证明，同时自然讲解当前公式步骤。
+
+<a href="https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=cinematic-35#cinematic-35"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/cinematic-35.webp" width="560" alt="教授黑板推导三角恒等式课堂 – Seedance 2.0"></a>
+
+**提示词:**
+
+```text
+A professor writes out a mathematical proof for trigonometric identities on a traditional chalkboard, explaining the step he is currently on in the equation.
+```
+
+<a id="cinematic-39"></a>
+### 35. 世界杯六国快闪卡点热血宣传片
+
+作者 [@johnAGI168](https://x.com/johnAGI168) · 15 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=cinematic-39#cinematic-39)** · [原帖](https://x.com/johnAGI168/status/2065808507912229305)
+
+15秒演播室级世界杯热血宣传片，通过甩镜、足球匹配剪辑与立体动态文字无缝串联主持开场与六国主题场景。
+
+<a href="https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=cinematic-39#cinematic-39"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/cinematic-39.webp" width="560" alt="世界杯六国快闪卡点热血宣传片 – Seedance 2.0"></a>
+
+> 📎 这条需要你自己上传参考图或参考视频。
+
+**提示词:**
+
+```text
+【风格】世界杯热血宣传片（FIFA Hype Reel），动感快闪卡点（Kinetic Typography + Whip-Pan Match Cut），电视演播室级画质，8K超清，高帧率
+
+【时长】15秒
+
+【场景】新闻演播室开场，随后依次切入六张国家主题海报场景，每个场景严格还原参考图对应分格的人物、服装、配色与背景版式，全程满幅单画面输出，禁止出现分屏、网格、白色边框
+
+【角色】@ 为七格拼图参考：第一行左=主持人、第一行右=巴西；第二行左=美国、中=阿根廷、右=法国；第三行左=加拿大、右=墨西哥。每个镜头只取对应一格
+
+[00:00-00:03] 镜头1：演播室开场
+
+中景：主持人格。她抬头看向镜头，手持平板抬手一挥，笑容展开，身后大屏体育场画面缓缓推近。
+
+【台词/对白口型指导】英文播报，口型清晰："The World Cup has begun — choose your hero team!"
+
+特效：金色粒子从大屏中喷涌而出汇聚成"FIFA WORLD CUP"立体字悬浮在她身前，镜头猛然向右甩动（Whip Pan），粒子拉成光轨带入下一场景。
+
+[00:03-00:05] 镜头2：巴西
+
+中景：巴西格。人物双手合十后猛然展开，肩膀随桑巴节奏摆动，辫子甩动，碎金亮片从她指尖炸开。
+
+特效：背景"BRAZIL"立体大字带运动模糊从纵深处冲向镜头（3D Text Fly-through），黄绿颜料在空中泼洒成流体拖尾。
+
+【旁白】"Brazil!"
+
+转场：她向镜头抛出一道黄绿光带，光带缠绕镜头旋转一周（Lens Roll）甩入下一格。
+
+[00:05-00:07] 镜头3：美国
+
+中景：美国格。光带落下化作足球进入她手中，她将球向上抛起又稳稳接住，抬手敬礼眨眼。
+
+特效：背景"USA"与"SOCCER"红白立体字分别从左右两侧呼啸交错而过（Crossing Kinetic Text），尾部拖出星条火花流。
+
+【旁白】"USA!"
+
+转场：足球被她轻轻一拨飞向镜头，球面占满画面瞬间切换（Match Cut on Ball）。
+
+[00:07-00:09] 镜头4：阿根廷
+
+中景：阿根廷格。镜头从球面拉开，球已在她怀中，她低头亲吻足球再抬头举球，王冠折射出星芒。
+
+特效：背景"ARGENTINA"蓝白立体字逐字母弹跳落位（Letter-by-Letter Bounce），每个字母落地激起蓝白光尘，金色彩带螺旋飘落。
+
+【旁白】"Argentina!"
+
+转场：彩带在镜头前汇成漩涡，漩涡转白化作漫天飞雪（Particle Morph）。
+
+[00:09-00:11] 镜头5：加拿大
+
+中景：加拿大格。雪花飘落，人物抱球转身，抬手拍掉帽檐积雪，呼出白气，雪粒在逆光中闪烁。
+
+特效：背景"CANADA"红色立体字破雪而出向前推进，巨型枫叶旋转着掠过前景带起雪雾。
+
+【旁白】"Canada!"
+
+转场：枫叶旋转放大占满画面，红色化为烈焰火星（Color Morph）。
+
+[00:11-00:13] 镜头6：墨西哥
+
+中景：墨西哥格。火星散开，人物单手托球，另一只手潇洒压草帽帽檐致意，咧嘴大笑。
+
+特效：背景"MEXICO"绿白红立体字带故障抖动逐层撞入（Glitch Slam），每次撞击伴随画面轻微震屏，红色火星粒子四溅。
+
+【旁白】"Mexico!"
+
+转场：草帽边缘扬起的金色尘粒在镜头前散开化作香槟色光斑（Bokeh Bloom）。
+
+[00:13-00:15] 镜头7：法国收尾
+
+中景：法国格。光斑落定，人物优雅举起红酒杯向镜头轻轻致意微笑，埃菲尔铁塔灯光闪烁。
+
+特效：背景"FRANCE"立体字缓滑入定，金色大力神杯从画面右下升起绽放光芒，六国国名化作环形光带绕杯旋转一周后定格。
+
+【旁白】"France! ...Who's your hero?"
+
+结尾：画面定格，金色字幕"2026 FIFA WORLD CUP"浮现，配观众欢呼声浪。
 ```
 
 [← 返回 README](../README_zh-CN.md)

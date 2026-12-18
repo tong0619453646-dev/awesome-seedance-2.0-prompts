@@ -3,7 +3,7 @@
 <a href="https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-seedance-2.0-prompts"><img src="../assets/banner.jpg" alt="Awesome Seedance 2.0 Prompts" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-291_cases-111111)](../README.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-314_cases-111111)](../README.md#menu)
 [![Try Seedance 2.0 on APIKO](https://img.shields.io/badge/Try_Seedance_2.0-on_APIKO-4F46E5)](https://apiko.app/models/seedance-2.0?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.0-prompts&utm_content=model_try)
 [![Seedance 2.0 API docs](https://img.shields.io/badge/Seedance_2.0-API_docs-111111)](https://apiko.app/docs/api-manual/video-series/seedance/seedance-2.0?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.0-prompts&utm_content=docs)
 
@@ -16,7 +16,7 @@
 
 # • Drama and romance · Awesome Seedance 2.0 Prompts
 
-[← Back to the README](../README.md) · 10 cases on this page. The prompts are not translated.
+[← Back to the README](../README.md) · 13 cases on this page. The prompts are not translated.
 
 > Short scenes about people: goodbyes, first glances, a long day at work.
 
@@ -30,9 +30,12 @@
 - [Chalk stick figures go from flower gift to karate fight](#drama-08)
 - [Rainy Street Breakup & Ring Reveal Mini-Drama](#drama-09)
 - [Giant Golden Eagle Emerging From Storm Clouds](#drama-10)
+- [KBO Baseball Stadium Candid Fan Cam Moment](#drama-11)
+- [Golden-Hour Glass Atrium Luxury Handbag Campaign](#drama-12)
+- [Mustard Dress Twirling on Bustling City Sidewalk](#drama-13)
 
 <a id="drama-01"></a>
-### 86. Three friends pretend to be DJs at a night party
+### 91. Three friends pretend to be DJs at a night party
 
 by [@AIwithJessica](https://x.com/AIwithJessica) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=drama-01#drama-01)** · [Original post](https://x.com/AIwithJessica/status/2088855031864832096)
 
@@ -59,7 +62,7 @@ https://thankyouai.com/i/70WOYR
 ```
 
 <a id="drama-02"></a>
-### 87. Two women in black and white pass in a dim hallway
+### 92. Two women in black and white pass in a dim hallway
 
 by [@Aiwithmaha](https://x.com/Aiwithmaha) · 28s · 21:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=drama-02#drama-02)** · [Original post](https://x.com/Aiwithmaha/status/2112012480860000276)
 
@@ -72,7 +75,7 @@ Create a 28-second ultra-realistic cinematic Korean drama featuring two beautifu
 ```
 
 <a id="drama-03"></a>
-### 88. A runaway bride escapes in a red vintage car
+### 93. A runaway bride escapes in a red vintage car
 
 by [@Caden_Flux](https://x.com/Caden_Flux) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=drama-03#drama-03)** · [Original post](https://x.com/Caden_Flux/status/2105228156085137501)
 
@@ -106,7 +109,7 @@ Important: No slow motion, no sad mood, no dramatic romance, no dialogue, no tex
 ```
 
 <a id="drama-04"></a>
-### 89. A goodbye under rainy streetlights
+### 94. A goodbye under rainy streetlights
 
 by [@Weeleey6](https://x.com/Weeleey6) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=drama-04#drama-04)** · [Original post](https://x.com/Weeleey6/status/2095902275898126648)
 
@@ -136,7 +139,7 @@ RULES: References are appearance only, do not recreate. Keep both characters con
 ```
 
 <a id="drama-05"></a>
-### 90. An injured dancer alone in a studio corner
+### 95. An injured dancer alone in a studio corner
 
 by [@Lianaalane](https://x.com/Lianaalane) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=drama-05#drama-05)** · [Original post](https://x.com/Lianaalane/status/2109876446089134244)
 
@@ -149,7 +152,7 @@ Create a 30-second, ultra-realistic cinematic video featuring a beautiful young 
 ```
 
 <a id="drama-06"></a>
-### 91. A long day for a Korean office worker
+### 96. A long day for a Korean office worker
 
 by [@Aiwithmaha](https://x.com/Aiwithmaha) · 24s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=drama-06#drama-06)** · [Original post](https://x.com/Aiwithmaha/status/2110206983999726004)
 
@@ -162,7 +165,7 @@ Create a 24-second ultra-realistic cinematic video of a young Korean office woma
 ```
 
 <a id="drama-07"></a>
-### 92. A first glance in a seaside town
+### 97. A first glance in a seaside town
 
 by [@aiwithaayat](https://x.com/aiwithaayat) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=drama-07#drama-07)** · [Original post](https://x.com/aiwithaayat/status/2102607673501892691)
 
@@ -181,7 +184,7 @@ A beautiful Korean girl with long, straight black hair walks through a peaceful 
 ```
 
 <a id="drama-08"></a>
-### 93. Chalk stick figures go from flower gift to karate fight
+### 98. Chalk stick figures go from flower gift to karate fight
 
 by [@mrdejie](https://x.com/mrdejie) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=drama-08#drama-08)** · [Original post](https://x.com/mrdejie/status/2079463899305476233)
 
@@ -194,7 +197,7 @@ by [@mrdejie](https://x.com/mrdejie) · 15s · 16:9 · **[▶ Run on APIKO](http
 ```
 
 <a id="drama-09"></a>
-### 94. Rainy Street Breakup & Ring Reveal Mini-Drama
+### 99. Rainy Street Breakup & Ring Reveal Mini-Drama
 
 by [@johnAGI168](https://x.com/johnAGI168) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=drama-09#drama-09)** · [Original post](https://x.com/johnAGI168/status/2020687040853975223)
 
@@ -209,7 +212,7 @@ A 15-second rapid-cut Chinese mini-drama where a trench-coated CEO chases his te
 ```
 
 <a id="drama-10"></a>
-### 95. Giant Golden Eagle Emerging From Storm Clouds
+### 100. Giant Golden Eagle Emerging From Storm Clouds
 
 by [@draavenai](https://x.com/draavenai) · 15s · 21:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=drama-10#drama-10)** · [Original post](https://x.com/draavenai/status/2125228862774669606)
 
@@ -221,6 +224,55 @@ An aerial tracking shot following a colossal golden eagle with detailed plumage 
 
 ```text
 A breathtaking cinematic fantasy scene featuring a gigantic majestic golden eagle flying through a mysterious sky filled with massive dark storm clouds. The eagle has enormous powerful wings, beautifully detailed golden-brown feathers, sharp eyes, and an impressive wingspan. As it emerges from the dark clouds, warm golden sunlight illuminates its feathers. The camera follows the eagle from behind as it spreads its wings and glides gracefully above a vast green landscape. Lightning flashes in the distant clouds, creating a dramatic atmosphere. Spectacular aerial shots, realistic feather movements, volumetric clouds, cinematic lighting, smooth camera tracking, photorealistic CGI, epic fantasy atmosphere, 4K movie quality.
+```
+
+<a id="drama-11"></a>
+### 101. KBO Baseball Stadium Candid Fan Cam Moment
+
+by [@MissDelulu9](https://x.com/MissDelulu9) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=drama-11#drama-11)** · [Original post](https://x.com/MissDelulu9/status/2054056420061098114)
+
+An unscripted Korean baseball broadcast clip capturing a young woman noticing the stadium fan cam and reacting with a shy smile amid cheering fans.
+
+<a href="https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=drama-11#drama-11"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/drama-11.webp" width="560" alt="KBO Baseball Stadium Candid Fan Cam Moment – Seedance 2.0"></a>
+
+**Prompt:**
+
+```text
+A young Korean woman sits naturally in the audience during a live baseball game. She appears calm and focused on the match. Fans around her wave cheering sticks and react to the game in a lively, authentic stadium environment. Real KBO telephoto broadcast camera style, shallow depth of field, subtle handheld micro shake, natural live TV framing, and authentic Korean stadium lighting with real broadcast overlays (scoreboard, team logos, sponsor graphics, compression artifacts).
+After a few seconds, she realizes the fan cam is focused on her. She slowly turns toward the camera with a shy, slightly surprised smile, gently tucks her hair behind her ear, then looks down briefly in an embarrassed way. Nearby fans notice and react naturally, smiling and laughing softly.
+Authentic stadium ambience with loud crowd noise, thunder sticks, announcer echo, and commentator presence. Korean commentator softly says:
+“와… 정말 아름다우시네요…”
+No cinematic look, no posing, no beauty filters, no dramatic lighting, no slow motion, no cuts, pure candid, unscripted live sports broadcast realism.
+```
+
+<a id="drama-12"></a>
+### 102. Golden-Hour Glass Atrium Luxury Handbag Campaign
+
+by [@AIwithRubii](https://x.com/AIwithRubii) · 10s · 9:16 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=drama-12#drama-12)** · [Original post](https://x.com/AIwithRubii/status/2129869933492195369)
+
+A sleek 4K fashion campaign following a woman in a black leather jacket carrying an ivory gold-hardware handbag through a sunlit modern glass building.
+
+<a href="https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=drama-12#drama-12"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/drama-12.webp" width="320" alt="Golden-Hour Glass Atrium Luxury Handbag Campaign – Seedance 2.0"></a>
+
+**Prompt:**
+
+```text
+A cinematic photorealistic luxury fashion campaign featuring a stylish young woman with straight black hair and bangs, wearing a black leather jacket, elegant brown trousers, and carrying a sophisticated ivory leather handbag with gold hardware. She walks confidently through a modern luxury glass building during golden hour. Warm sunlight streams through floor-to-ceiling windows, creating beautiful golden reflections and dramatic shadows. Include close-up shots of the handbag, gold details, and stylish poses. High-end fashion advertisement, editorial photography, natural skin texture, cinematic lighting, luxury aesthetic, ultra-realistic 4K quality.
+```
+
+<a id="drama-13"></a>
+### 103. Mustard Dress Twirling on Bustling City Sidewalk
+
+by [@AIwithMinal](https://x.com/AIwithMinal) · 14s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=drama-13#drama-13)** · [Original post](https://x.com/AIwithMinal/status/2096098378744471985)
+
+A golden-daylight street-fashion clip of a young woman in a flowing mustard-yellow dress twirling gracefully amid flying pigeons and yellow taxis.
+
+<a href="https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=drama-13#drama-13"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/drama-13.webp" width="560" alt="Mustard Dress Twirling on Bustling City Sidewalk – Seedance 2.0"></a>
+
+**Prompt:**
+
+```text
+Ultra-realistic cinematic street-fashion scene in a busy modern city, a graceful young woman in a flowing mustard-yellow sleeveless dress dramatically twirling on a crowded sidewalk, her long wavy brown hair flowing in the wind, surrounded by flying pigeons, yellow taxis, pedestrians, and tall urban buildings. Dynamic movement, elegant pose, natural facial features, realistic fabric motion, golden daylight, shallow depth of field, cinematic composition, professional fashion photography, photorealistic, ultra-detailed, HDR, 8K, 85mm lens, f/1.8, natural color grading, vertical.
 ```
 
 [← Back to the README](../README.md)

@@ -3,7 +3,7 @@
 <a href="https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-seedance-2.0-prompts"><img src="../assets/banner.jpg" alt="Awesome Seedance 2.0 프롬프트" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-291_cases-111111)](../README_ko.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-314_cases-111111)](../README_ko.md#menu)
 [![Try Seedance 2.0 on APIKO](https://img.shields.io/badge/Try_Seedance_2.0-on_APIKO-4F46E5)](https://apiko.app/ko/models/seedance-2.0?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.0-prompts&utm_content=model_try)
 [![Seedance 2.0 API docs](https://img.shields.io/badge/Seedance_2.0-API_docs-111111)](https://apiko.app/docs/api-manual/video-series/seedance/seedance-2.0?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.0-prompts&utm_content=docs)
 
@@ -16,7 +16,7 @@
 
 # 🧸 애니메이션 · Awesome Seedance 2.0 프롬프트
 
-[← README로 돌아가기](../README_ko.md) · 이 페이지에 48개가 있습니다. 프롬프트는 번역하지 않은 원문입니다.
+[← README로 돌아가기](../README_ko.md) · 이 페이지에 54개가 있습니다. 프롬프트는 번역하지 않은 원문입니다.
 
 > 애니, 3D 카툰, 클레이, 수묵화, 손그림 스톱모션.
 
@@ -68,9 +68,15 @@
 - [살아 움직이는 반 고흐 별이 빛나는 밤](#animation-46)
 - [불의 결계로 아이를 지키는 숲속 여전사](#animation-47)
 - [부유 사원 위 원숭이 전사와 보라 타이탄 격돌](#animation-48)
+- [90년대 레트로 애니메이션 아누비스 꽃 선물](#animation-50)
+- [한국 고교 교실 액션 시퀀스 15초 단편](#animation-54)
+- [사이버펑크 포스트아포칼립스 15초 액션](#animation-55)
+- [아말피 해안 빈티지 오픈카 주얼리 광고](#animation-56)
+- [Y2K 핑크 화장대 글램 에디토리얼 매거진 릴](#animation-57)
+- [골든아워 파리 스트리트웨어 5씬 캠페인](#animation-58)
 
 <a id="animation-01"></a>
-### 125. 문어와 싸우는 수달 메카 조종사
+### 133. 문어와 싸우는 수달 메카 조종사
 
 작성자 [@emollick](https://x.com/emollick) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-01#animation-01)** · [원본 게시물](https://x.com/emollick/status/2021412306291392535)
 
@@ -83,7 +89,7 @@ An anime where an otter goes into a large mech, with lots of quick shots of mech
 ```
 
 <a id="animation-02"></a>
-### 126. 프롬프트 하나, 애니메이션 스타일 열 가지
+### 134. 프롬프트 하나, 애니메이션 스타일 열 가지
 
 작성자 [@Framer_X](https://x.com/Framer_X) · 10초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-02#animation-02)** · [원본 게시물](https://x.com/Framer_X/status/2028144981631029408)
 
@@ -100,7 +106,7 @@ Seedance 2.0 nails style consistency.
 ```
 
 <a id="animation-03"></a>
-### 127. 과일을 두고 다투는 비버와 고릴라
+### 135. 과일을 두고 다투는 비버와 고릴라
 
 작성자 [@Zarnab_with_Ai](https://x.com/Zarnab_with_Ai) · 53초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-03#animation-03)** · [원본 게시물](https://x.com/Zarnab_with_Ai/status/2105256819623129130)
 
@@ -149,7 +155,7 @@ Use cinematic establishing shots, extreme close-ups, medium shots, tracking shot
 ```
 
 <a id="animation-04"></a>
-### 128. 빨간 곱슬 똥머리가 풀려 버리는 순간
+### 136. 빨간 곱슬 똥머리가 풀려 버리는 순간
 
 작성자 [@soulful__ai](https://x.com/soulful__ai) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-04#animation-04)** · [원본 게시물](https://x.com/soulful__ai/status/2100050884835332169)
 
@@ -209,7 +215,7 @@ No text, subtitles, logos, watermark, extra characters, or changes to her appear
 ```
 
 <a id="animation-05"></a>
-### 129. 아이 둘과 연의 2D 애니
+### 137. 아이 둘과 연의 2D 애니
 
 작성자 [@Lianaalane](https://x.com/Lianaalane) · 16초 · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-05#animation-05)** · [원본 게시물](https://x.com/Lianaalane/status/2089563357074559014)
 
@@ -222,7 +228,7 @@ Create a cute cinematic 14-second 2D anime-style video featuring two completely 
 ```
 
 <a id="animation-06"></a>
-### 130. 모션그래픽 캐릭터 공개 트레일러
+### 138. 모션그래픽 캐릭터 공개 트레일러
 
 작성자 [@ChillaiKalan__](https://x.com/ChillaiKalan__) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-06#animation-06)** · [원본 게시물](https://x.com/ChillaiKalan__/status/2095005119134020059)
 
@@ -271,7 +277,7 @@ Premium AAA quality, anime-inspired cinematic rendering, stylish and explosive, 
 ```
 
 <a id="animation-07"></a>
-### 131. 네온 도시로 뛰어드는 눈가리개 히로인
+### 139. 네온 도시로 뛰어드는 눈가리개 히로인
 
 작성자 [@laviniavelle](https://x.com/laviniavelle) · 18초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-07#animation-07)** · [원본 게시물](https://x.com/laviniavelle/status/2092793943599755621)
 
@@ -284,7 +290,7 @@ A cinematic 3D anime action sequence featuring a blindfolded woman with long pas
 ```
 
 <a id="animation-08"></a>
-### 132. 소녀와 흰 늑대의 마법 여행
+### 140. 소녀와 흰 늑대의 마법 여행
 
 작성자 [@ayzalnooor24521](https://x.com/ayzalnooor24521) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-08#animation-08)** · [원본 게시물](https://x.com/ayzalnooor24521/status/2100036712873488488)
 
@@ -297,7 +303,7 @@ Created a 30-second cinematic 3D animated video in a premium fantasy-adventure s
 ```
 
 <a id="animation-09"></a>
-### 133. 은발 라이더의 네온 고속도로 탈출
+### 141. 은발 라이더의 네온 고속도로 탈출
 
 작성자 [@Zyrellix](https://x.com/Zyrellix) · 30초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-09#animation-09)** · [원본 게시물](https://x.com/Zyrellix/status/2093340253755232681)
 
@@ -310,7 +316,7 @@ High-octane 3D animated cinematic action scene. A young female protagonist with 
 ```
 
 <a id="animation-10"></a>
-### 134. 손그림 감성 힐링 요리: 치킨 구이
+### 142. 손그림 감성 힐링 요리: 치킨 구이
 
 작성자 [@AiwithLariab](https://x.com/AiwithLariab) · 11초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-10#animation-10)** · [원본 게시물](https://x.com/AiwithLariab/status/2088848553863233935)
 
@@ -323,7 +329,7 @@ A cozy Studio Ghibli-inspired cinematic cooking animation showing a delicious gr
 ```
 
 <a id="animation-11"></a>
-### 135. 조수 웅덩이에서 춤추는 돌 인형
+### 143. 조수 웅덩이에서 춤추는 돌 인형
 
 작성자 [@arsalannazir07](https://x.com/arsalannazir07) · 21초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-11#animation-11)** · [원본 게시물](https://x.com/arsalannazir07/status/2096791786807275583)
 
@@ -352,7 +358,7 @@ Negative prompt: cartoon, plastic-looking stones, exaggerated facial features, s
 ```
 
 <a id="animation-12"></a>
-### 136. 나비를 쫓는 두 카툰 캐릭터
+### 144. 나비를 쫓는 두 카툰 캐릭터
 
 작성자 [@ayzalnooor24521](https://x.com/ayzalnooor24521) · 15초 · 3:2 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-12#animation-12)** · [원본 게시물](https://x.com/ayzalnooor24521/status/2089559741718548578)
 
@@ -367,7 +373,7 @@ Create a cute cinematic 14-second 3D cartoon using the two reference characters,
 ```
 
 <a id="animation-13"></a>
-### 137. 비 내리는 마법 도시의 소녀 전투
+### 145. 비 내리는 마법 도시의 소녀 전투
 
 작성자 [@haruuraeadss](https://x.com/haruuraeadss) · 8초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-13#animation-13)** · [원본 게시물](https://x.com/haruuraeadss/status/2080976327231107259)
 
@@ -405,7 +411,7 @@ https://github.com/user-attachments/assets/781372e6-14b1-4faf-b0ef-5e9e8b3585f2
 ```
 
 <a id="animation-14"></a>
-### 138. 복슬복슬 흰 고양이의 애니 아침
+### 146. 복슬복슬 흰 고양이의 애니 아침
 
 작성자 [@ayzalnooor24521](https://x.com/ayzalnooor24521) · 25초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-14#animation-14)** · [원본 게시물](https://x.com/ayzalnooor24521/status/2096085776735912274)
 
@@ -418,7 +424,7 @@ Created a video in soft anime style of a fluffy white cat with big sparkling tea
 ```
 
 <a id="animation-15"></a>
-### 139. 손그림 애니로 만드는 마파두부
+### 147. 손그림 애니로 만드는 마파두부
 
 작성자 [@ozuozuai99](https://x.com/ozuozuai99) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-15#animation-15)** · [원본 게시물](https://x.com/ozuozuai99/status/2078854293818622124)
 
@@ -455,7 +461,7 @@ https://github.com/user-attachments/assets/93b16300-bd28-43e5-8faf-94b4ec558f7f
 ```
 
 <a id="animation-16"></a>
-### 140. 컵케이크 굽는 3D 카툰 소녀
+### 148. 컵케이크 굽는 3D 카툰 소녀
 
 작성자 [@HaniaAi12](https://x.com/HaniaAi12) · 10초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-16#animation-16)** · [원본 게시물](https://x.com/HaniaAi12/status/2076979039747920309)
 
@@ -492,7 +498,7 @@ Important: Treat the uploaded storyboard only as a reference. Never animate the 
 ```
 
 <a id="animation-17"></a>
-### 141. 손그림 스톱모션: 눈보라 속 야영지
+### 149. 손그림 스톱모션: 눈보라 속 야영지
 
 작성자 [@piotrbinkowski](https://x.com/piotrbinkowski) · 15초 · 21:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-17#animation-17)** · [원본 게시물](https://x.com/piotrbinkowski/status/2078515110855753844)
 
@@ -507,7 +513,7 @@ Style: STOP-MOTION ANIMATION — stepped, frame-by-frame motion brought to a HAN
 ```
 
 <a id="animation-18"></a>
-### 142. 옥상 위 애니 검술 대결
+### 150. 옥상 위 애니 검술 대결
 
 작성자 [@haruuraeadss](https://x.com/haruuraeadss) · 8초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-18#animation-18)** · [원본 게시물](https://x.com/haruuraeadss/status/2080539077603172597)
 
@@ -574,7 +580,7 @@ Aの攻撃色とBの防御色が別々に立ち上がり、中心の狭い白熱
 ```
 
 <a id="animation-19"></a>
-### 143. 클레이로 만든 오디세우스와 키클롭스
+### 151. 클레이로 만든 오디세우스와 키클롭스
 
 작성자 [@miilesus](https://x.com/miilesus) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-19#animation-19)** · [원본 게시물](https://x.com/miilesus/status/2080744222571848176)
 
@@ -587,7 +593,7 @@ Create a 3D claymation style animation of a cute caricature of Odysseus, wearing
 ```
 
 <a id="animation-20"></a>
-### 144. 2D와 3D를 오가며 글리치되는 얼굴
+### 152. 2D와 3D를 오가며 글리치되는 얼굴
 
 작성자 [@Ushizaru_LAB](https://x.com/Ushizaru_LAB) · 10초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-20#animation-20)** · [원본 게시물](https://x.com/Ushizaru_LAB/status/2081258810405175362)
 
@@ -600,7 +606,7 @@ https://github.com/user-attachments/assets/7d5b926e-f77b-4c43-a69b-22e364f2710d
 ```
 
 <a id="animation-21"></a>
-### 145. 애니 ASMR: 압화 책갈피 만들기
+### 153. 애니 ASMR: 압화 책갈피 만들기
 
 작성자 [@noorwithwifi](https://x.com/noorwithwifi) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-21#animation-21)** · [원본 게시물](https://x.com/noorwithwifi/status/2076415711375970372)
 
@@ -613,7 +619,7 @@ ASMR anime scene of hands creating a pressed-flower bookmark on a warm wooden de
 ```
 
 <a id="animation-22"></a>
-### 146. 세상을 색칠하는 클레이 고양이
+### 154. 세상을 색칠하는 클레이 고양이
 
 작성자 [@noorwithwifi](https://x.com/noorwithwifi) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-22#animation-22)** · [원본 게시물](https://x.com/noorwithwifi/status/2078535850745626926)
 
@@ -626,7 +632,7 @@ Create a whimsical, cinematic claymation-style animation of a playful black-and-
 ```
 
 <a id="animation-23"></a>
-### 147. 잉크 선화 2D 해적 결투
+### 155. 잉크 선화 2D 해적 결투
 
 작성자 [@itsshara_ai](https://x.com/itsshara_ai) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-23#animation-23)** · [원본 게시물](https://x.com/itsshara_ai/status/2079565454436426187)
 
@@ -667,7 +673,7 @@ Overall: premium stylized 2D/cel-shaded animated quality throughout, bold consis
 ```
 
 <a id="animation-24"></a>
-### 148. 눈 덮인 신사의 낭인과 종이학
+### 156. 눈 덮인 신사의 낭인과 종이학
 
 작성자 [@yourPlugAI](https://x.com/yourPlugAI) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-24#animation-24)** · [원본 게시물](https://x.com/yourPlugAI/status/2092269036167934445)
 
@@ -703,7 +709,7 @@ Fast camera tracking, dynamic angle cuts, close-up blade clangs, wide dramatic e
 ```
 
 <a id="animation-25"></a>
-### 149. 손그림 스톱모션: 능선의 늑대들
+### 157. 손그림 스톱모션: 능선의 늑대들
 
 작성자 [@ai_animer](https://x.com/ai_animer) · 15초 · 21:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-25#animation-25)** · [원본 게시물](https://x.com/ai_animer/status/2078023536992735573)
 
@@ -745,7 +751,7 @@ Constraints: stop-motion stepped cadence on twos at 12fps with painterly boil, f
 ```
 
 <a id="animation-26"></a>
-### 150. 욕조를 항해하는 클레이 해적 오리
+### 158. 욕조를 항해하는 클레이 해적 오리
 
 작성자 [@CharaspowerAI](https://x.com/CharaspowerAI) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-26#animation-26)** · [원본 게시물](https://x.com/CharaspowerAI/status/2078072313686184334)
 
@@ -761,7 +767,7 @@ Bathroom fantasy world with bubbles, towels as cliffs and warm light reflecting 
 ```
 
 <a id="animation-27"></a>
-### 151. 3D 카툰으로 그린 정신없는 아침
+### 159. 3D 카툰으로 그린 정신없는 아침
 
 작성자 [@noorwithwifi](https://x.com/noorwithwifi) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-27#animation-27)** · [원본 게시물](https://x.com/noorwithwifi/status/2080354151750668360)
 
@@ -774,7 +780,7 @@ Create a humorous animated short showing a chaotic morning where a man oversleep
 ```
 
 <a id="animation-28"></a>
-### 152. 애니 콘티로 만드는 아스파라거스 베이컨말이
+### 160. 애니 콘티로 만드는 아스파라거스 베이컨말이
 
 작성자 [@tanabe_fragm](https://x.com/tanabe_fragm) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-28#animation-28)** · [원본 게시물](https://x.com/tanabe_fragm/status/2076508810190225846)
 
@@ -858,7 +864,7 @@ NO UI ELEMENTS. NO SPEECH BUBBLES.
 ```
 
 <a id="animation-29"></a>
-### 153. 트럼프 카드 위의 스톱모션
+### 161. 트럼프 카드 위의 스톱모션
 
 작성자 [@bmx_ai13](https://x.com/bmx_ai13) · 8초 · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-29#animation-29)** · [원본 게시물](https://x.com/bmx_ai13/status/2077208527840391188)
 
@@ -887,7 +893,7 @@ Avoid: moving camera, zooming, human hands, floating cards, cards flying away, m
 ```
 
 <a id="animation-30"></a>
-### 154. 수묵화 속에서 뛰어오르는 호랑이
+### 162. 수묵화 속에서 뛰어오르는 호랑이
 
 작성자 [@AllaAisling](https://x.com/AllaAisling) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-30#animation-30)** · [원본 게시물](https://x.com/AllaAisling/status/2118872216741749097)
 
@@ -907,7 +913,7 @@ Mountain wind, creaking rope bridge, rustling bamboo, a brush sweeping across pa
 ```
 
 <a id="animation-31"></a>
-### 155. 쇼와 시대 거실, 목욕하라는 할머니
+### 163. 쇼와 시대 거실, 목욕하라는 할머니
 
 작성자 [@SanShiroH_X](https://x.com/SanShiroH_X) · 6초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-31#animation-31)** · [원본 게시물](https://x.com/SanShiroH_X/status/2081189582553657528)
 
@@ -920,7 +926,7 @@ https://github.com/user-attachments/assets/d8087cb6-26da-4a66-8f87-da1ee4baf4d0
 ```
 
 <a id="animation-32"></a>
-### 156. 콘티 포스터로 만든 밀크셰이크 가게
+### 164. 콘티 포스터로 만든 밀크셰이크 가게
 
 작성자 [@gptproto](https://x.com/gptproto) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-32#animation-32)** · [원본 게시물](https://x.com/gptproto/status/2071501518679998922)
 
@@ -933,7 +939,7 @@ Create a crisp, clean infographic storyboard poster for THE MILKSHAKE MAKER. Wid
 ```
 
 <a id="animation-33"></a>
-### 157. 12프레임으로 만든 교토 여행 브이로그
+### 165. 12프레임으로 만든 교토 여행 브이로그
 
 작성자 [@MrDasCreates](https://x.com/MrDasCreates) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-33#animation-33)** · [원본 게시물](https://x.com/MrDasCreates/status/2080908954079760476)
 
@@ -948,7 +954,7 @@ https://github.com/user-attachments/assets/81e87b95-53c2-4b0c-ba89-167339009639
 ```
 
 <a id="animation-34"></a>
-### 158. 손그림 숲속 소풍 대소동
+### 166. 손그림 숲속 소풍 대소동
 
 작성자 [@samaote](https://x.com/samaote) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-34#animation-34)** · [원본 게시물](https://x.com/samaote/status/2080638821557731785)
 
@@ -961,7 +967,7 @@ Classic 1990s Disney-style hand-drawn animation, colorful forest, expressive ani
 ```
 
 <a id="animation-35"></a>
-### 159. 황혼 루프탑 테라스의 드레스 군상 멀티샷
+### 167. 황혼 루프탑 테라스의 드레스 군상 멀티샷
 
 작성자 [@lanshu](https://x.com/lanshu) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-35#animation-35)** · [원본 게시물](https://x.com/lanshu/status/2081365529101815987)
 
@@ -985,7 +991,7 @@ Classic 1990s Disney-style hand-drawn animation, colorful forest, expressive ani
 ```
 
 <a id="animation-36"></a>
-### 160. 숲속 시냇가에서 갓 잡은 생선탕 요리
+### 168. 숲속 시냇가에서 갓 잡은 생선탕 요리
 
 작성자 [@0xluffy_eth](https://x.com/0xluffy_eth) · 11초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-36#animation-36)** · [원본 게시물](https://x.com/0xluffy_eth/status/2079374857159270882)
 
@@ -1006,7 +1012,7 @@ Classic 1990s Disney-style hand-drawn animation, colorful forest, expressive ani
 ```
 
 <a id="animation-37"></a>
-### 161. 부유섬 공중전과 하단 16분할 카메라 그리드
+### 169. 부유섬 공중전과 하단 16분할 카메라 그리드
 
 작성자 [@noorwithwifi](https://x.com/noorwithwifi) · 15초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-37#animation-37)** · [원본 게시물](https://x.com/noorwithwifi/status/2079150941648150607)
 
@@ -1019,7 +1025,7 @@ Create an epic cinematic 3D animation/VFX camera showcase featuring a golden Gar
 ```
 
 <a id="animation-38"></a>
-### 162. 로고 모양으로 쌓였다가 터지는 스톱모션 감자칩
+### 170. 로고 모양으로 쌓였다가 터지는 스톱모션 감자칩
 
 작성자 [@abs_crea8or](https://x.com/abs_crea8or) · 10초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-38#animation-38)** · [원본 게시물](https://x.com/abs_crea8or/status/2074744763505324502)
 
@@ -1032,7 +1038,7 @@ Stop-Motion Chip Stacking — Chips stack themselves into the logo shape or bran
 ```
 
 <a id="animation-39"></a>
-### 163. 사막 전초기지에서 녹색 플라즈마 검으로 싸우는 액션
+### 171. 사막 전초기지에서 녹색 플라즈마 검으로 싸우는 액션
 
 작성자 [@itsPixieVerse](https://x.com/itsPixieVerse) · 15초 · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-39#animation-39)** · [원본 게시물](https://x.com/itsPixieVerse/status/2081161446671651074)
 
@@ -1080,7 +1086,7 @@ whip-pans between beats; kinetic precision.
 ```
 
 <a id="animation-40"></a>
-### 164. 달빛 안개 숲의 실사판 물의 호흡 유체 VFX
+### 172. 달빛 안개 숲의 실사판 물의 호흡 유체 VFX
 
 작성자 [@johnAGI168](https://x.com/johnAGI168) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-40#animation-40)** · [원본 게시물](https://x.com/johnAGI168/status/2021786934536740871)
 
@@ -1112,7 +1118,7 @@ whip-pans between beats; kinetic precision.
 ```
 
 <a id="animation-41"></a>
-### 165. 폐허 전장에 홀로 선 사무라이 흰 토끼 전사
+### 173. 폐허 전장에 홀로 선 사무라이 흰 토끼 전사
 
 작성자 [@draavenai](https://x.com/draavenai) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-41#animation-41)** · [원본 게시물](https://x.com/draavenai/status/2126313066413642091)
 
@@ -1127,7 +1133,7 @@ A cinematic dark fantasy scene featuring a small anthropomorphic white rabbit wa
 ```
 
 <a id="animation-42"></a>
-### 166. 어두운 숲에서 횃불로 늑대 떼를 막아서는 3D 판타지
+### 174. 어두운 숲에서 횃불로 늑대 떼를 막아서는 3D 판타지
 
 작성자 [@CodesWithAli](https://x.com/CodesWithAli) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-42#animation-42)** · [원본 게시물](https://x.com/CodesWithAli/status/2124166885826871631)
 
@@ -1148,7 +1154,7 @@ Maintain consistent character appearances throughout the video. Make the action 
 ```
 
 <a id="animation-43"></a>
-### 167. 비 내리는 목조 마을 회랑을 걷는 삿갓 사무라이 (9:16)
+### 175. 비 내리는 목조 마을 회랑을 걷는 삿갓 사무라이 (9:16)
 
 작성자 [@CodesWithAli](https://x.com/CodesWithAli) · 20초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-43#animation-43)** · [원본 게시물](https://x.com/CodesWithAli/status/2123125816213299296)
 
@@ -1175,7 +1181,7 @@ Style: Hyper-realistic 3D animation, Japanese historical atmosphere, dark moody 
 ```
 
 <a id="animation-44"></a>
-### 168. 햇살 드는 방에서 레고 조립하는 소년 3D 타임랩스
+### 176. 햇살 드는 방에서 레고 조립하는 소년 3D 타임랩스
 
 작성자 [@siveill](https://x.com/siveill) · 14초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-44#animation-44)** · [원본 게시물](https://x.com/siveill/status/2021635240985604526)
 
@@ -1195,7 +1201,7 @@ Style: Hyper-realistic 3D animation, Japanese historical atmosphere, dark moody 
 ```
 
 <a id="animation-45"></a>
-### 169. 90년대 홍콩 비 내리는 공중전화 박스
+### 177. 90년대 홍콩 비 내리는 공중전화 박스
 
 작성자 [@johnAGI168](https://x.com/johnAGI168) · 10초 · 21:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-45#animation-45)** · [원본 게시물](https://x.com/johnAGI168/status/2020415877993156966)
 
@@ -1234,7 +1240,7 @@ Style: Hyper-realistic 3D animation, Japanese historical atmosphere, dark moody 
 ```
 
 <a id="animation-46"></a>
-### 170. 살아 움직이는 반 고흐 별이 빛나는 밤
+### 178. 살아 움직이는 반 고흐 별이 빛나는 밤
 
 작성자 [@johnAGI168](https://x.com/johnAGI168) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-46#animation-46)** · [원본 게시물](https://x.com/johnAGI168/status/2020778466405159207)
 
@@ -1249,7 +1255,7 @@ Style: Hyper-realistic 3D animation, Japanese historical atmosphere, dark moody 
 ```
 
 <a id="animation-47"></a>
-### 171. 불의 결계로 아이를 지키는 숲속 여전사
+### 179. 불의 결계로 아이를 지키는 숲속 여전사
 
 작성자 [@draavenai](https://x.com/draavenai) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-47#animation-47)** · [원본 게시물](https://x.com/draavenai/status/2124003994762903950)
 
@@ -1264,7 +1270,7 @@ A cinematic dark fantasy adventure in a mysterious ancient forest at night. A br
 ```
 
 <a id="animation-48"></a>
-### 172. 부유 사원 위 원숭이 전사와 보라 타이탄 격돌
+### 180. 부유 사원 위 원숭이 전사와 보라 타이탄 격돌
 
 작성자 [@draavenai](https://x.com/draavenai) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-48#animation-48)** · [원본 게시물](https://x.com/draavenai/status/2122907719191470174)
 
@@ -1276,6 +1282,236 @@ A cinematic dark fantasy adventure in a mysterious ancient forest at night. A br
 
 ```text
 Create an epic ultra-realistic 3D fantasy action movie set in an ancient Chinese temple floating among dark stormy mountains. A giant muscular purple titan wearing golden armor and a powerful golden gauntlet faces a legendary monkey warrior dressed in traditional red and golden battle armor, holding a magical golden staff. The two warriors stand face to face before an intense battle begins. The monkey warrior spins his glowing golden staff, creating powerful golden energy waves. The purple titan unleashes mysterious purple lightning energy. Both warriors clash in an explosive magical battle, destroying the ancient stone platform as rocks fly through the air. Dramatic close-up shots, powerful fight choreography, cinematic slow motion, realistic facial expressions, spectacular magical visual effects, volumetric lighting, detailed 3D animation, Hollywood fantasy movie quality, 4K resolution, vertical 9:16 format.
+```
+
+<a id="animation-50"></a>
+### 181. 90년대 레트로 애니메이션 아누비스 꽃 선물
+
+작성자 [@migrok293703](https://x.com/migrok293703) · 14초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-50#animation-50)** · [원본 게시물](https://x.com/migrok293703/status/2061102860004098310)
+
+위엄 있는 아누비스가 신하들을 물린 뒤 수줍게 인간 하인에게 꽃다발을 건네는 90년대 클래식 애니메이션 스타일 단편입니다.
+
+<a href="https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-50#animation-50"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/animation-50.webp" width="560" alt="90년대 레트로 애니메이션 아누비스 꽃 선물 – Seedance 2.0"></a>
+
+**프롬프트:**
+
+```text
+经典的90年代迪士尼动画风格。
+
+场景一：在埃及的一座宫殿里，镜头切换到王座厅内部，我们看到：威严的胡狼神阿努比斯端坐在王座上，一群下属（士兵、顾问和一些卑微的仆人，都是人类）跪在他面前。他漫不经心地挥了挥手，轻蔑地对他们说：“现在离开。”然后便懒洋洋地靠回王座，一副百无聊赖的样子。
+
+场景二：下属们毫不犹豫地遵从他的命令，缓缓离去，阿努比斯注视着他们。但最后一个，一个卑微的人类仆人，阿努比斯却特意吩咐道：“你，仆人，等等。”仆人转过身来，一脸困惑和惊讶，不明白威严的阿努比斯究竟想要什么。
+
+场景三：其他下属都已离开，阿努比斯说：“过来。”仆人有些紧张，仍然一头雾水，走向阿努比斯。
+
+场景4：阿努比斯从王座后取出一束鲜花，神情漫不经心地将花束递到一脸惊讶的仆人面前。他微微侧过头，略显尴尬，不愿直视仆人的眼睛，说道：“拿着吧。”
+
+场景5：仆人接过花束，脸上依然带着困惑。阿努比斯仍然没有看向他，挥了挥手，说道：“你可以走了。”仆人点点头，拿着花束，一脸茫然地离开了。
+
+场景6：阿努比斯目送仆人离去，脸上依旧是漫不经心的表情，但嘴角却浮现出一丝微笑。他手托着下巴，目送仆人离去，似乎对这位仆人颇有好感。
+
+阿努比斯肌肉发达，手臂、脖子和脖子上都戴着环和耳环。他赤裸着上身。他的声音低沉而富有磁性。语音为英文。
+```
+
+<a id="animation-54"></a>
+### 182. 한국 고교 교실 액션 시퀀스 15초 단편
+
+작성자 [@iam_mian7](https://x.com/iam_mian7) · 13초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-54#animation-54)** · [원본 게시물](https://x.com/iam_mian7/status/2058146351326593219)
+
+괴롭힘을 당하던 여고생이 역동적인 360도 카메라와 슬로모션 회전 발차기로 반격하고 담담한 대사로 마무리하는 K-액션 영상입니다.
+
+<a href="https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-54#animation-54"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/animation-54.webp" width="560" alt="한국 고교 교실 액션 시퀀스 15초 단편 – Seedance 2.0"></a>
+
+**프롬프트:**
+
+```text
+Main Character:
+A beautiful Korean high school girl wearing a realistic Korean summer school uniform (하복). Natural skin texture with no beauty retouching. Hair becomes messy during combat, with expressive emotional acting. Facial proportions remain fully consistent throughout all shots. She begins timid and shocked, then gradually becomes determined and defiant.
+
+0–1.5 seconds:
+The female lead quietly studies at her desk. Four delinquent schoolgirls surround her and begin bullying her. They mock her for studying, aggressively sweep her books off the desk, and shove her shoulders. Wide-angle handheld camera movement. Books fly in slow motion. Tense classroom atmosphere. Realistic school bullying energy, shaky camera motion, cinematic realism.
+
+1.5–3 seconds:
+Close-up of the protagonist’s face. She slowly stands up. Her expression shifts from fear to cold determination. The bullies remain blurred in shallow depth of field behind her. A 0.5-second moment of silence. Slow cinematic push-in shot. Silence except for ambient classroom sound and tense breathing.
+
+3–5 seconds:
+First confrontation. One bully throws a punch; the protagonist blocks and counters with a strike to the stomach. Another attacker rushes from the side; she dodges and retaliates with a spinning elbow strike. Handheld tracking shots follow the motion closely. Dynamic motion blur, impact camera shake, realistic fight choreography. No supernatural effects.
+
+5–8 seconds:
+The remaining two bullies attack simultaneously with punches and kicks. The protagonist uses quick footwork and evasive movement to avoid hits. Dynamic 360-degree rotating camera movement. Rapid chained kicks and elbow attacks knock the attackers down. Classroom desks and objects shift from the impacts. Intense cinematic action pacing.
+
+8–10 seconds:
+The final attacker charges toward the protagonist. The female lead leaps high into the air. Low-angle shot from the ground. 30% slow motion. Hair and skirt flow naturally. Dramatic cinematic lighting. Floating dust and airborne particles drift slowly through the air.
+
+10–12 seconds:
+Midair 360-degree spinning kick. Slow-motion impact directly hits the final bully’s chest. Extreme close-up of the collision. The bully is launched backward into the classroom wall. Debris and dust explode outward. All bullies collapse onto the floor. Immediately after landing, the camera speed snaps back to normal for dramatic impact.
+
+12–14 seconds:
+Victory moment. The protagonist stands alone in the center of the classroom, breathing heavily. The four bullies lie defeated around the room. The camera slowly and dramatically pushes toward her face. Soft cinematic bokeh background. Her expression is determined yet emotional.
+
+14–15 seconds:
+Freeze-frame close-up. The protagonist stares directly into the camera and calmly says in Korean:
+(“I need to get into college.”)
+Delivery is realistic and emotionally restrained. After the line ends, she returns to looking like an ordinary student. Calm, emotional ending. The film emphasizes the intense academic pressure faced by Korean students.
+
+Style References:
+Korean action cinema, ultra-realistic cinematography, cinematic handheld action, emotional realism, grounded fight choreography, realistic Korean classroom atmosphere, high-budget Netflix K-drama aesthetics, cinematic lighting, dramatic silence beats, powerful female protagonist, grounded emotional tone.
+
+Negative Prompt:
+Cartoon, anime, CGI-looking textures, fake skin, extra limbs, distorted faces, exaggerated fantasy armor, unrealistic physics, low quality, blurry faces, overexposed lighting, comedic tone, childish style, fantasy classroom, male protagonist, bad anatomy, unrealistic body proportions, supernatural effects, glowing eyes, energy auras, magic.
+```
+
+<a id="animation-55"></a>
+### 183. 사이버펑크 포스트아포칼립스 15초 액션
+
+작성자 [@iam_mian7](https://x.com/iam_mian7) · 15초 · 4:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-55#animation-55)** · [원본 게시물](https://x.com/iam_mian7/status/2061371826320933043)
+
+은청색 장발의 전사가 폭발하는 폐허 복도를 질주하고 쌍권총 사격과 유리창 돌파 점프를 펼치는 15초 사이버펑크 액션 영상입니다.
+
+<a href="https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-55#animation-55"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/animation-55.webp" width="560" alt="사이버펑크 포스트아포칼립스 15초 액션 – Seedance 2.0"></a>
+
+**프롬프트:**
+
+```text
+A high-octane 15-second cinematic action sequence featuring a stylish young Asian man with long, flowing silver-blue hair and sharp facial features, in a dark cyberpunk post-apocalyptic world.
+
+He is wearing a black leather jacket, tactical pants, and heavy combat boots. Dynamic, fluid, and extremely detailed animation.
+
+Scene sequence:
+
+0-3s: 
+He runs powerfully through a dark abandoned industrial hallway filled with smoke and sparks, back view showing "LRG" text on his jacket, then turns and sprints forward as explosions and muzzle flashes light up the corridor.
+
+3-6s: 
+Intense close-ups of his face and hair flowing dramatically, followed by a powerful boot kick that shatters debris, then he dives and rolls while firing dual pistols with bright muzzle flashes.
+
+6-9s: 
+Epic slow-motion jumps — he leaps through a large glass window, shattering it into thousands of pieces, then performs a mid-air acrobatic flip while surrounded by flying glass and fire.
+
+9-12s: 
+He jumps out of a burning building through flames, lands in a destroyed city street at night with burning cars and explosions in the background, then crouches low in a dramatic hero pose.
+
+12-15s: 
+Final intense close-up of his determined face with hair dramatically blowing, then he charges forward directly toward camera with intense expression as the entire city burns behind him.
+
+Cinematic lighting, dramatic rim lighting, heavy smoke and sparks, realistic physics on hair and clothing, highly detailed, photorealistic, epic action movie style like John Wick meets Cyberpunk 2077, dark moody color grading, 8K quality, smooth 60fps motion.
+```
+
+<a id="animation-56"></a>
+### 184. 아말피 해안 빈티지 오픈카 주얼리 광고
+
+작성자 [@Just_sharon7](https://x.com/Just_sharon7) · 15초 · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-56#animation-56)** · [원본 게시물](https://x.com/Just_sharon7/status/2080973878705434901)
+
+황금빛 아말피 해안 도로와 빈티지 컨버터블을 배경으로 다이아몬드 목걸이의 찬란한 빛을 담아낸 15초 럭셔리 주얼리 광고입니다.
+
+<a href="https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-56#animation-56"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/animation-56.webp" width="320" alt="아말피 해안 빈티지 오픈카 주얼리 광고 – Seedance 2.0"></a>
+
+**프롬프트:**
+
+```text
+Create a 15-second hyper-realistic cinematic luxury jewelry commercial in 16:9, featuring an elegant East Asian woman with long, glossy platinum-blonde wavy hair styled in a classic 1950s pin-up look, flawless porcelain skin, soft glamorous makeup, red lipstick, matching red nail polish, wearing a fitted red-and-white gingham halter mini dress with white piping and a heart-shaped bodice, white ankle-strap high heels, and a breathtaking luxury diamond necklace as the hero product. The necklace is the visual centerpiece throughout the commercial, sparkling naturally in warm golden sunlight with realistic diamond dispersion, premium craftsmanship, and elegant reflections.
+
+The setting is a spectacular Amalfi Coast-inspired cliffside road overlooking the turquoise Mediterranean Sea, colorful Positano hillside houses, stone walls, flowering bougainvillea, and a vintage black BMW 507 convertible with rich red leather interior and license plate DEMCDESIGN.
+
+Shot Breakdown
+
+0–3s
+Extreme macro close-up of elegant white heels walking slowly across warm sunlit asphalt. The camera tilts upward just enough to reveal the diamond necklace shimmering against her neckline with every graceful step. Golden-hour sunlight creates brilliant sparkle across each gemstone.
+3–6s
+She walks toward the vintage BMW 507 from behind. Smooth cinematic tracking shot. As she reaches for the chrome door handle, the camera briefly pushes in on the necklace as it catches the sunlight. She smiles softly and says:
+
+"Some jewels shine... this one tells my story."
+6–9s
+She gracefully sits inside the convertible. Close-up through the side mirror as she gently adjusts her platinum-blonde waves while her necklace remains perfectly framed, glittering naturally. Elegant reflections dance across the polished gemstones.
+
+9–12s
+Close-up of her hand inserting the key and pressing the classic start button. The engine starts with a refined vintage sound. She lightly touches the necklace with her fingertips and looks toward the sea.
+
+She softly says:
+"Rivelazione... elegance you'll always remember."
+
+12–15s
+She slowly puts on luxurious white cat-eye sunglasses with subtle gold accents. Close-up beauty shot emphasizing the necklace resting elegantly on her collarbone. Soft wind moves her blonde hair while cinematic sunlight enhances every diamond sparkle.
+15–17s
+Wide aerial tracking shot from behind as the black BMW 507 drives along the winding Amalfi Coast road overlooking the colorful seaside town, cliffs, beach, and turquoise sea. The necklace remains visible as she turns slightly toward the sunlight.
+
+Elegant cream-colored cursive typography fades into the landscape:
+
+Rivelazione
+
+"Reveal Your Brilliance."
+Premium luxury logo animation. Fade to black.
+```
+
+<a id="animation-57"></a>
+### 185. Y2K 핑크 화장대 글램 에디토리얼 매거진 릴
+
+작성자 [@Caden_Flux](https://x.com/Caden_Flux) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-57#animation-57)** · [원본 게시물](https://x.com/Caden_Flux/status/2106000754922184872)
+
+참조 인물의 정체성을 유지한 채 립스틱, 핑크 폴더폰 컷, 90년대 매거진 커버 프리즈 프레임으로 이어지는 15초 뷰티 패션 영상입니다.
+
+<a href="https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-57#animation-57"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/animation-57.webp" width="560" alt="Y2K 핑크 화장대 글램 에디토리얼 매거진 릴 – Seedance 2.0"></a>
+
+**프롬프트:**
+
+```text
+Use the provided character image as the strict identity and styling reference. Keep the exact same woman, face, hair, body proportions, makeup, outfit, and accessories throughout the entire video. Photorealistic live-action, not animation or 3D.
+
+0–3 sec
+Extreme close-up at a vintage vanity. She slowly applies glossy pink lipstick while looking into a small mirror. Warm, dim bedroom lighting, soft film grain, subtle camera movement. Her rhinestone pink flip phone sits beside the makeup.
+On-screen typography appears briefly: “I was trying to be subtle…”
+
+3–6 sec
+Fast editorial cuts synced to the beat:
+— her glossy pink nails tapping the flip phone
+— pearl earrings being put on
+— sunglasses picked up from the vanity
+— a quick close-up of her lipstick and eyes
+— she snaps the flip phone shut.
+
+Text flashes: “oops.”
+6–10 sec
+Camera pulls back as she stands from the vanity, revealing her full outfit. She puts on the oversized pink sunglasses, grabs her small handbag, checks herself in the mirror, then gives the tiniest confident smile.
+Smooth camera movement, like a real fashion commercial.
+10–13 sec
+She walks past the camera through the bedroom with effortless confidence. Slight slow motion, vintage flash photography effect, soft motion blur, realistic fabric movement and natural body movement. Camera subtly tracks her.
+13–15 sec
+She suddenly stops and turns back toward the camera. Close-up. She lowers her sunglasses slightly, gives a tiny knowing smirk, then the frame freezes like a 1990s fashion magazine cover.
+Large pink editorial typography:
+“ICONIC, ACTUALLY.”
+
+Visual style: late-90s/early-2000s fashion editorial, vintage Hollywood glamour, pink and black palette, glossy beauty campaign, film grain, subtle imperfections, flash photography, realistic skin and hair, cinematic depth of field, playful but sophisticated, fast-paced editorial cuts. No exaggerated acting, no cheesy posing, no cartoon look, no random outfit/face changes.
+```
+
+<a id="animation-58"></a>
+### 186. 골든아워 파리 스트리트웨어 5씬 캠페인
+
+작성자 [@ZDuo_MoreAi](https://x.com/ZDuo_MoreAi) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-58#animation-58)** · [원본 게시물](https://x.com/ZDuo_MoreAi/status/2121229090678313268)
+
+베이비핑크 가죽 백을 멘 모델이 파리 오스만 거리, 샹젤리제, 개선문, 파리 지하철을 누비는 15초 필름 톤 패션 캠페인입니다.
+
+<a href="https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-58#animation-58"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/animation-58.webp" width="560" alt="골든아워 파리 스트리트웨어 5씬 캠페인 – Seedance 2.0"></a>
+
+**프롬프트:**
+
+```text
+👇
+
+A 15-second hyper-realistic cinematic fashion campaign video. European woman, fair glowing skin, sharp features, wavy blonde hair in sleek high ponytail, small dark rectangular sunglasses, pearl drop earring, oversized light blue black-red graphic streetwear jersey, sage green wide-leg trousers, black pointed-toe heels, babypink smooth leather hobo shoulder bag with gold dome studs hanging naturally on arm throughout all scenes.
+Scene 1 · 3 sec Full body wide shot. She stands alone on Paris cobblestone street corner, adjusting sunglasses with one hand, babypink bag hanging naturally on arm, warm golden hour light, real people and city
+chaos blurring around her, classic Haussmann buildings background.
+Scene 2 · 3 sec Full body shot. She strides boldly across Paris zebra crossing on Champs-Elysees, iced coffee cup in one hand, babypink bag with gold studs swinging on other arm, mouth slightly open as if singing,
+bold confident walk, cars and city blurring behind her.
+Scene 3 · 3 sec Full cinematic wide establishing shot. She is tiny in center of frame walking down grand Paris
+boulevard, Arc de Triomphe massive in background, real crowd of people around her, babypink bag clearly visible as burgundy detail on her arm.
+Scene 4 · 3 sec Medium shot. She stops on a sunlit Paris cobblestone street, spontaneous small carefree dance move, arms slightly out, babypink bag swinging naturally, street musician blurred in background, joyful open expression, warm golden light on face.
+Scene 5 · 3 sec Medium close-up. She stands inside Paris Metro carriage holding pole, slowly pushes sunglasses up with one finger, slight smirk, babypink bag with gold dome studs clearly visible on arm, moody
+warm metro overhead lighting, other passengers naturally blurred in background.
+Smooth seamless transitions between all 5 scenes. Overall mood: Candid chaotic Parisian city energy, luxury streetwear editorial, golden hour warmth, shot on Canon EOS R5 35mm f/1.4, Kodak Portra 400 film tone, natural film grain, handheld
+camera movement, real people in background every scene, hyper-realistic photography feel, no plastic skin, no robotic movement, no stiff poses, no AI artifacts.
+AVOID: cartoon, CGI, plastic skin, robotic movement, stiff poses, blurry face, overexposed, watermark, text overlay, logo, AI generated look, jerky motion, empty streets, studio background, fake crowd, extra fingers, deformed
+
+#aivideo #seedance2 #StreetStyle ☀️
 ```
 
 [← README로 돌아가기](../README_ko.md)

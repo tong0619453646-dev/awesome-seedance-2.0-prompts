@@ -3,7 +3,7 @@
 <a href="https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-seedance-2.0-prompts"><img src="../assets/banner.jpg" alt="Awesome Seedance 2.0 提示词" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-291_cases-111111)](../README_zh-CN.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-314_cases-111111)](../README_zh-CN.md#menu)
 [![Try Seedance 2.0 on APIKO](https://img.shields.io/badge/Try_Seedance_2.0-on_APIKO-4F46E5)](https://apiko.app/zh/models/seedance-2.0?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.0-prompts&utm_content=model_try)
 [![Seedance 2.0 API docs](https://img.shields.io/badge/Seedance_2.0-API_docs-111111)](https://apiko.app/zh/docs/api-manual/video-series/seedance/seedance-2.0?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.0-prompts&utm_content=docs)
 
@@ -16,7 +16,7 @@
 
 # • 剧情与爱情 · Awesome Seedance 2.0 提示词
 
-[← 返回 README](../README_zh-CN.md) · 本页共 10 条。提示词保持原文，未翻译。
+[← 返回 README](../README_zh-CN.md) · 本页共 13 条。提示词保持原文，未翻译。
 
 > 关于人的小场景：告别、心动、疲惫的一天。
 
@@ -30,9 +30,12 @@
 - [黑板粉笔小人送花秒变激烈空手道对打](#drama-08)
 - [暴雨街头霸总追妻与递戒反转短剧](#drama-09)
 - [巨型金雕穿破暗黑风暴云层沐浴金光](#drama-10)
+- [韩国棒球赛场大屏互动抓拍镜头](#drama-11)
+- [黄金时刻玻璃大厦奢华手袋广告](#drama-12)
+- [都市街头姜黄长裙翩跹旋转街拍](#drama-13)
 
 <a id="drama-01"></a>
-### 86. 三个女孩假装 DJ 的夜晚
+### 91. 三个女孩假装 DJ 的夜晚
 
 作者 [@AIwithJessica](https://x.com/AIwithJessica) · 30 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=drama-01#drama-01)** · [原帖](https://x.com/AIwithJessica/status/2088855031864832096)
 
@@ -59,7 +62,7 @@ https://thankyouai.com/i/70WOYR
 ```
 
 <a id="drama-02"></a>
-### 87. 昏暗走廊里黑白着装的两个女人
+### 92. 昏暗走廊里黑白着装的两个女人
 
 作者 [@Aiwithmaha](https://x.com/Aiwithmaha) · 28 秒 · 21:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=drama-02#drama-02)** · [原帖](https://x.com/Aiwithmaha/status/2112012480860000276)
 
@@ -72,7 +75,7 @@ Create a 28-second ultra-realistic cinematic Korean drama featuring two beautifu
 ```
 
 <a id="drama-03"></a>
-### 88. 落跑新娘开红色老爷车逃婚
+### 93. 落跑新娘开红色老爷车逃婚
 
 作者 [@Caden_Flux](https://x.com/Caden_Flux) · 15 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=drama-03#drama-03)** · [原帖](https://x.com/Caden_Flux/status/2105228156085137501)
 
@@ -106,7 +109,7 @@ Important: No slow motion, no sad mood, no dramatic romance, no dialogue, no tex
 ```
 
 <a id="drama-04"></a>
-### 89. 雨夜路灯下谁也不想说的告别
+### 94. 雨夜路灯下谁也不想说的告别
 
 作者 [@Weeleey6](https://x.com/Weeleey6) · 15 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=drama-04#drama-04)** · [原帖](https://x.com/Weeleey6/status/2095902275898126648)
 
@@ -136,7 +139,7 @@ RULES: References are appearance only, do not recreate. Keep both characters con
 ```
 
 <a id="drama-05"></a>
-### 90. 受伤舞者独坐练功房角落
+### 95. 受伤舞者独坐练功房角落
 
 作者 [@Lianaalane](https://x.com/Lianaalane) · 30 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=drama-05#drama-05)** · [原帖](https://x.com/Lianaalane/status/2109876446089134244)
 
@@ -149,7 +152,7 @@ Create a 30-second, ultra-realistic cinematic video featuring a beautiful young 
 ```
 
 <a id="drama-06"></a>
-### 91. 韩国上班族疲惫的一天
+### 96. 韩国上班族疲惫的一天
 
 作者 [@Aiwithmaha](https://x.com/Aiwithmaha) · 24 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=drama-06#drama-06)** · [原帖](https://x.com/Aiwithmaha/status/2110206983999726004)
 
@@ -162,7 +165,7 @@ Create a 24-second ultra-realistic cinematic video of a young Korean office woma
 ```
 
 <a id="drama-07"></a>
-### 92. 海边小镇的一眼心动
+### 97. 海边小镇的一眼心动
 
 作者 [@aiwithaayat](https://x.com/aiwithaayat) · 15 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=drama-07#drama-07)** · [原帖](https://x.com/aiwithaayat/status/2102607673501892691)
 
@@ -181,7 +184,7 @@ A beautiful Korean girl with long, straight black hair walks through a peaceful 
 ```
 
 <a id="drama-08"></a>
-### 93. 黑板粉笔小人送花秒变激烈空手道对打
+### 98. 黑板粉笔小人送花秒变激烈空手道对打
 
 作者 [@mrdejie](https://x.com/mrdejie) · 15 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=drama-08#drama-08)** · [原帖](https://x.com/mrdejie/status/2079463899305476233)
 
@@ -194,7 +197,7 @@ A beautiful Korean girl with long, straight black hair walks through a peaceful 
 ```
 
 <a id="drama-09"></a>
-### 94. 暴雨街头霸总追妻与递戒反转短剧
+### 99. 暴雨街头霸总追妻与递戒反转短剧
 
 作者 [@johnAGI168](https://x.com/johnAGI168) · 15 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=drama-09#drama-09)** · [原帖](https://x.com/johnAGI168/status/2020687040853975223)
 
@@ -209,7 +212,7 @@ A beautiful Korean girl with long, straight black hair walks through a peaceful 
 ```
 
 <a id="drama-10"></a>
-### 95. 巨型金雕穿破暗黑风暴云层沐浴金光
+### 100. 巨型金雕穿破暗黑风暴云层沐浴金光
 
 作者 [@draavenai](https://x.com/draavenai) · 15 秒 · 21:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=drama-10#drama-10)** · [原帖](https://x.com/draavenai/status/2125228862774669606)
 
@@ -221,6 +224,55 @@ A beautiful Korean girl with long, straight black hair walks through a peaceful 
 
 ```text
 A breathtaking cinematic fantasy scene featuring a gigantic majestic golden eagle flying through a mysterious sky filled with massive dark storm clouds. The eagle has enormous powerful wings, beautifully detailed golden-brown feathers, sharp eyes, and an impressive wingspan. As it emerges from the dark clouds, warm golden sunlight illuminates its feathers. The camera follows the eagle from behind as it spreads its wings and glides gracefully above a vast green landscape. Lightning flashes in the distant clouds, creating a dramatic atmosphere. Spectacular aerial shots, realistic feather movements, volumetric clouds, cinematic lighting, smooth camera tracking, photorealistic CGI, epic fantasy atmosphere, 4K movie quality.
+```
+
+<a id="drama-11"></a>
+### 101. 韩国棒球赛场大屏互动抓拍镜头
+
+作者 [@MissDelulu9](https://x.com/MissDelulu9) · 15 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=drama-11#drama-11)** · [原帖](https://x.com/MissDelulu9/status/2054056420061098114)
+
+真实韩国棒球转播长焦镜头，记录看台上的年轻女子发现镜头对准自己后害羞微笑、轻撩耳发并引来解说赞叹的瞬间。
+
+<a href="https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=drama-11#drama-11"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/drama-11.webp" width="560" alt="韩国棒球赛场大屏互动抓拍镜头 – Seedance 2.0"></a>
+
+**提示词:**
+
+```text
+A young Korean woman sits naturally in the audience during a live baseball game. She appears calm and focused on the match. Fans around her wave cheering sticks and react to the game in a lively, authentic stadium environment. Real KBO telephoto broadcast camera style, shallow depth of field, subtle handheld micro shake, natural live TV framing, and authentic Korean stadium lighting with real broadcast overlays (scoreboard, team logos, sponsor graphics, compression artifacts).
+After a few seconds, she realizes the fan cam is focused on her. She slowly turns toward the camera with a shy, slightly surprised smile, gently tucks her hair behind her ear, then looks down briefly in an embarrassed way. Nearby fans notice and react naturally, smiling and laughing softly.
+Authentic stadium ambience with loud crowd noise, thunder sticks, announcer echo, and commentator presence. Korean commentator softly says:
+“와… 정말 아름다우시네요…”
+No cinematic look, no posing, no beauty filters, no dramatic lighting, no slow motion, no cuts, pure candid, unscripted live sports broadcast realism.
+```
+
+<a id="drama-12"></a>
+### 102. 黄金时刻玻璃大厦奢华手袋广告
+
+作者 [@AIwithRubii](https://x.com/AIwithRubii) · 10 秒 · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=drama-12#drama-12)** · [原帖](https://x.com/AIwithRubii/status/2129869933492195369)
+
+4K 电影感轻奢时尚广告，身穿黑皮衣的模特手提象牙白金扣手袋穿行于落日余晖洒满的现代玻璃大厦中。
+
+<a href="https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=drama-12#drama-12"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/drama-12.webp" width="320" alt="黄金时刻玻璃大厦奢华手袋广告 – Seedance 2.0"></a>
+
+**提示词:**
+
+```text
+A cinematic photorealistic luxury fashion campaign featuring a stylish young woman with straight black hair and bangs, wearing a black leather jacket, elegant brown trousers, and carrying a sophisticated ivory leather handbag with gold hardware. She walks confidently through a modern luxury glass building during golden hour. Warm sunlight streams through floor-to-ceiling windows, creating beautiful golden reflections and dramatic shadows. Include close-up shots of the handbag, gold details, and stylish poses. High-end fashion advertisement, editorial photography, natural skin texture, cinematic lighting, luxury aesthetic, ultra-realistic 4K quality.
+```
+
+<a id="drama-13"></a>
+### 103. 都市街头姜黄长裙翩跹旋转街拍
+
+作者 [@AIwithMinal](https://x.com/AIwithMinal) · 14 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=drama-13#drama-13)** · [原帖](https://x.com/AIwithMinal/status/2096098378744471985)
+
+暖阳下的繁忙现代都市街头，身穿飘逸姜黄色无袖长裙的女子在飞舞白鸽与黄色出租车之间优雅旋转。
+
+<a href="https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=drama-13#drama-13"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/drama-13.webp" width="560" alt="都市街头姜黄长裙翩跹旋转街拍 – Seedance 2.0"></a>
+
+**提示词:**
+
+```text
+Ultra-realistic cinematic street-fashion scene in a busy modern city, a graceful young woman in a flowing mustard-yellow sleeveless dress dramatically twirling on a crowded sidewalk, her long wavy brown hair flowing in the wind, surrounded by flying pigeons, yellow taxis, pedestrians, and tall urban buildings. Dynamic movement, elegant pose, natural facial features, realistic fabric motion, golden daylight, shallow depth of field, cinematic composition, professional fashion photography, photorealistic, ultra-detailed, HDR, 8K, 85mm lens, f/1.8, natural color grading, vertical.
 ```
 
 [← 返回 README](../README_zh-CN.md)

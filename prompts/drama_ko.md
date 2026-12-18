@@ -3,7 +3,7 @@
 <a href="https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-seedance-2.0-prompts"><img src="../assets/banner.jpg" alt="Awesome Seedance 2.0 프롬프트" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-291_cases-111111)](../README_ko.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-314_cases-111111)](../README_ko.md#menu)
 [![Try Seedance 2.0 on APIKO](https://img.shields.io/badge/Try_Seedance_2.0-on_APIKO-4F46E5)](https://apiko.app/ko/models/seedance-2.0?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.0-prompts&utm_content=model_try)
 [![Seedance 2.0 API docs](https://img.shields.io/badge/Seedance_2.0-API_docs-111111)](https://apiko.app/docs/api-manual/video-series/seedance/seedance-2.0?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.0-prompts&utm_content=docs)
 
@@ -16,7 +16,7 @@
 
 # • 드라마와 로맨스 · Awesome Seedance 2.0 프롬프트
 
-[← README로 돌아가기](../README_ko.md) · 이 페이지에 10개가 있습니다. 프롬프트는 번역하지 않은 원문입니다.
+[← README로 돌아가기](../README_ko.md) · 이 페이지에 13개가 있습니다. 프롬프트는 번역하지 않은 원문입니다.
 
 > 사람 이야기: 이별, 첫눈에 반한 순간, 지친 하루.
 
@@ -30,9 +30,12 @@
 - [칠판 분필 캐릭터의 꽃 선물에서 가라테 대결 반전](#drama-08)
 - [빗속 거리 이별과 반지 고백 미니 드라마](#drama-09)
 - [먹구름을 뚫고 황금빛 햇살 속으로 날아오르는 거대 검독수리](#drama-10)
+- [KBO 야구장 생중계 팬캠 수줍은 미소](#drama-11)
+- [골든아워 유리 빌딩 럭셔리 핸드백 캠페인](#drama-12)
+- [도심 보도 머스터드 드레스 회전 스트리트 씬](#drama-13)
 
 <a id="drama-01"></a>
-### 86. DJ인 척하는 세 친구의 밤
+### 91. DJ인 척하는 세 친구의 밤
 
 작성자 [@AIwithJessica](https://x.com/AIwithJessica) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=drama-01#drama-01)** · [원본 게시물](https://x.com/AIwithJessica/status/2088855031864832096)
 
@@ -59,7 +62,7 @@ https://thankyouai.com/i/70WOYR
 ```
 
 <a id="drama-02"></a>
-### 87. 어두운 복도에서 스치는 흑백의 두 여자
+### 92. 어두운 복도에서 스치는 흑백의 두 여자
 
 작성자 [@Aiwithmaha](https://x.com/Aiwithmaha) · 28초 · 21:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=drama-02#drama-02)** · [원본 게시물](https://x.com/Aiwithmaha/status/2112012480860000276)
 
@@ -72,7 +75,7 @@ Create a 28-second ultra-realistic cinematic Korean drama featuring two beautifu
 ```
 
 <a id="drama-03"></a>
-### 88. 빨간 클래식카로 도망치는 신부
+### 93. 빨간 클래식카로 도망치는 신부
 
 작성자 [@Caden_Flux](https://x.com/Caden_Flux) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=drama-03#drama-03)** · [원본 게시물](https://x.com/Caden_Flux/status/2105228156085137501)
 
@@ -106,7 +109,7 @@ Important: No slow motion, no sad mood, no dramatic romance, no dialogue, no tex
 ```
 
 <a id="drama-04"></a>
-### 89. 비 오는 가로등 아래의 이별
+### 94. 비 오는 가로등 아래의 이별
 
 작성자 [@Weeleey6](https://x.com/Weeleey6) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=drama-04#drama-04)** · [원본 게시물](https://x.com/Weeleey6/status/2095902275898126648)
 
@@ -136,7 +139,7 @@ RULES: References are appearance only, do not recreate. Keep both characters con
 ```
 
 <a id="drama-05"></a>
-### 90. 연습실 구석에 홀로 앉은 다친 무용수
+### 95. 연습실 구석에 홀로 앉은 다친 무용수
 
 작성자 [@Lianaalane](https://x.com/Lianaalane) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=drama-05#drama-05)** · [원본 게시물](https://x.com/Lianaalane/status/2109876446089134244)
 
@@ -149,7 +152,7 @@ Create a 30-second, ultra-realistic cinematic video featuring a beautiful young 
 ```
 
 <a id="drama-06"></a>
-### 91. 한국 직장인의 지친 하루
+### 96. 한국 직장인의 지친 하루
 
 작성자 [@Aiwithmaha](https://x.com/Aiwithmaha) · 24초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=drama-06#drama-06)** · [원본 게시물](https://x.com/Aiwithmaha/status/2110206983999726004)
 
@@ -162,7 +165,7 @@ Create a 24-second ultra-realistic cinematic video of a young Korean office woma
 ```
 
 <a id="drama-07"></a>
-### 92. 바닷가 마을의 첫눈에 반한 순간
+### 97. 바닷가 마을의 첫눈에 반한 순간
 
 작성자 [@aiwithaayat](https://x.com/aiwithaayat) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=drama-07#drama-07)** · [원본 게시물](https://x.com/aiwithaayat/status/2102607673501892691)
 
@@ -181,7 +184,7 @@ A beautiful Korean girl with long, straight black hair walks through a peaceful 
 ```
 
 <a id="drama-08"></a>
-### 93. 칠판 분필 캐릭터의 꽃 선물에서 가라테 대결 반전
+### 98. 칠판 분필 캐릭터의 꽃 선물에서 가라테 대결 반전
 
 작성자 [@mrdejie](https://x.com/mrdejie) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=drama-08#drama-08)** · [원본 게시물](https://x.com/mrdejie/status/2079463899305476233)
 
@@ -194,7 +197,7 @@ A beautiful Korean girl with long, straight black hair walks through a peaceful 
 ```
 
 <a id="drama-09"></a>
-### 94. 빗속 거리 이별과 반지 고백 미니 드라마
+### 99. 빗속 거리 이별과 반지 고백 미니 드라마
 
 작성자 [@johnAGI168](https://x.com/johnAGI168) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=drama-09#drama-09)** · [원본 게시물](https://x.com/johnAGI168/status/2020687040853975223)
 
@@ -209,7 +212,7 @@ A beautiful Korean girl with long, straight black hair walks through a peaceful 
 ```
 
 <a id="drama-10"></a>
-### 95. 먹구름을 뚫고 황금빛 햇살 속으로 날아오르는 거대 검독수리
+### 100. 먹구름을 뚫고 황금빛 햇살 속으로 날아오르는 거대 검독수리
 
 작성자 [@draavenai](https://x.com/draavenai) · 15초 · 21:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=drama-10#drama-10)** · [원본 게시물](https://x.com/draavenai/status/2125228862774669606)
 
@@ -221,6 +224,55 @@ A beautiful Korean girl with long, straight black hair walks through a peaceful 
 
 ```text
 A breathtaking cinematic fantasy scene featuring a gigantic majestic golden eagle flying through a mysterious sky filled with massive dark storm clouds. The eagle has enormous powerful wings, beautifully detailed golden-brown feathers, sharp eyes, and an impressive wingspan. As it emerges from the dark clouds, warm golden sunlight illuminates its feathers. The camera follows the eagle from behind as it spreads its wings and glides gracefully above a vast green landscape. Lightning flashes in the distant clouds, creating a dramatic atmosphere. Spectacular aerial shots, realistic feather movements, volumetric clouds, cinematic lighting, smooth camera tracking, photorealistic CGI, epic fantasy atmosphere, 4K movie quality.
+```
+
+<a id="drama-11"></a>
+### 101. KBO 야구장 생중계 팬캠 수줍은 미소
+
+작성자 [@MissDelulu9](https://x.com/MissDelulu9) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=drama-11#drama-11)** · [원본 게시물](https://x.com/MissDelulu9/status/2054056420061098114)
+
+야구장 관중석에서 경기를 보던 여성이 팬캠을 알아차리고 수줍게 미소 짓는 순간을 실제 KBO 중계처럼 담은 캔디드 영상입니다.
+
+<a href="https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=drama-11#drama-11"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/drama-11.webp" width="560" alt="KBO 야구장 생중계 팬캠 수줍은 미소 – Seedance 2.0"></a>
+
+**프롬프트:**
+
+```text
+A young Korean woman sits naturally in the audience during a live baseball game. She appears calm and focused on the match. Fans around her wave cheering sticks and react to the game in a lively, authentic stadium environment. Real KBO telephoto broadcast camera style, shallow depth of field, subtle handheld micro shake, natural live TV framing, and authentic Korean stadium lighting with real broadcast overlays (scoreboard, team logos, sponsor graphics, compression artifacts).
+After a few seconds, she realizes the fan cam is focused on her. She slowly turns toward the camera with a shy, slightly surprised smile, gently tucks her hair behind her ear, then looks down briefly in an embarrassed way. Nearby fans notice and react naturally, smiling and laughing softly.
+Authentic stadium ambience with loud crowd noise, thunder sticks, announcer echo, and commentator presence. Korean commentator softly says:
+“와… 정말 아름다우시네요…”
+No cinematic look, no posing, no beauty filters, no dramatic lighting, no slow motion, no cuts, pure candid, unscripted live sports broadcast realism.
+```
+
+<a id="drama-12"></a>
+### 102. 골든아워 유리 빌딩 럭셔리 핸드백 캠페인
+
+작성자 [@AIwithRubii](https://x.com/AIwithRubii) · 10초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=drama-12#drama-12)** · [원본 게시물](https://x.com/AIwithRubii/status/2129869933492195369)
+
+블랙 레더 재킷 차림의 모델이 아이보리 가죽 핸드백을 들고 황금빛 유리 건물 로비를 걷는 4K 럭셔리 패션 캠페인입니다.
+
+<a href="https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=drama-12#drama-12"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/drama-12.webp" width="320" alt="골든아워 유리 빌딩 럭셔리 핸드백 캠페인 – Seedance 2.0"></a>
+
+**프롬프트:**
+
+```text
+A cinematic photorealistic luxury fashion campaign featuring a stylish young woman with straight black hair and bangs, wearing a black leather jacket, elegant brown trousers, and carrying a sophisticated ivory leather handbag with gold hardware. She walks confidently through a modern luxury glass building during golden hour. Warm sunlight streams through floor-to-ceiling windows, creating beautiful golden reflections and dramatic shadows. Include close-up shots of the handbag, gold details, and stylish poses. High-end fashion advertisement, editorial photography, natural skin texture, cinematic lighting, luxury aesthetic, ultra-realistic 4K quality.
+```
+
+<a id="drama-13"></a>
+### 103. 도심 보도 머스터드 드레스 회전 스트리트 씬
+
+작성자 [@AIwithMinal](https://x.com/AIwithMinal) · 14초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=drama-13#drama-13)** · [원본 게시물](https://x.com/AIwithMinal/status/2096098378744471985)
+
+비둘기와 노란 택시가 어우러진 활기찬 도심 보도 위에서 머스터드 옐로 드레스를 입고 우아하게 회전하는 패션 영상입니다.
+
+<a href="https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=drama-13#drama-13"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/drama-13.webp" width="560" alt="도심 보도 머스터드 드레스 회전 스트리트 씬 – Seedance 2.0"></a>
+
+**프롬프트:**
+
+```text
+Ultra-realistic cinematic street-fashion scene in a busy modern city, a graceful young woman in a flowing mustard-yellow sleeveless dress dramatically twirling on a crowded sidewalk, her long wavy brown hair flowing in the wind, surrounded by flying pigeons, yellow taxis, pedestrians, and tall urban buildings. Dynamic movement, elegant pose, natural facial features, realistic fabric motion, golden daylight, shallow depth of field, cinematic composition, professional fashion photography, photorealistic, ultra-detailed, HDR, 8K, 85mm lens, f/1.8, natural color grading, vertical.
 ```
 
 [← README로 돌아가기](../README_ko.md)

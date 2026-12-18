@@ -16,7 +16,7 @@
    "product",
    "craft-timelapse"
   ],
-  "updatedAt": "2026-12-09",
+  "updatedAt": "2026-12-19",
   "cover": "/imgs/prompts/seedance-2-0-prompts.jpg"
  },
  "featured": [
@@ -17665,6 +17665,1478 @@
       "슈퍼히어로",
       "괴수",
       "SF"
+     ]
+    }
+   }
+  },
+  {
+   "id": "cinematic-32",
+   "category": "cinematic",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "cinematic-32.mp4"
+    ],
+    "poster": "cinematic-32.webp",
+    "width": 1276,
+    "height": 720
+   },
+   "seconds": 15,
+   "ratio": "16:9",
+   "author": {
+    "name": "Ciri_ai",
+    "url": "https://x.com/Ciri_ai"
+   },
+   "sourceUrl": "https://x.com/Ciri_ai/status/2054056372321587555",
+   "needsReference": false,
+   "preview": "Ultra-realistic sports broadcast still of a glamorous woman sitting in a packed football stadium crowd during a night match, wearing a dark brown sleeveless high-neck satin top and black square earrings, shoulder-length light brown/blonde hair styled in soft waves. She is",
+   "complete": false,
+   "prompt": "Ultra-realistic sports broadcast still of a glamorous woman sitting in a packed football stadium crowd during a night match, wearing a dark brown sleeveless high-neck satin top and black square earrings, shoulder-length light brown/blonde hair styled in soft waves. She is casually drinking from a tall blue aluminum can while holding a half-eaten cheeseburger in the other hand. Around her are fans in bright yellow and blue football jerseys and scarves, creating strong team-color contrast. The scene feels candid and cinematic, captured mid-game from a TV broadcast camera angle with shallow depth of field. Include realistic stadium seating, crowded audience atmosphere, broadcast overlay graphics in the top-left corner showing a live football score and match timer, and a sports network watermark in the top-right. Natural arena lighting, detailed skin texture, sharp focus on the woman, slightly blurred background crowd, authentic live sports broadcast aesthetic, 16:9 composition.",
+   "text": {
+    "en": {
+     "title": "Night Stadium Broadcast Crowd Candid Shot",
+     "summary": "A realistic live TV sports broadcast shot of a glamorous fan casually enjoying a burger and canned drink amid a packed night football crowd.",
+     "tags": [
+      "Sports Broadcast",
+      "Stadium Crowd",
+      "Candid Realism",
+      "16:9"
+     ]
+    },
+    "zh": {
+     "title": "夜场球赛电视转播看台抓拍",
+     "summary": "逼真的夜间足球赛直播转播镜头，展现一名时髦女球迷在沸腾看台中自然享用汉堡与罐装饮品的松弛瞬间。",
+     "tags": [
+      "体育转播",
+      "球场看台",
+      "写实抓拍"
+     ]
+    },
+    "zh-TW": {
+     "title": "夜場球賽電視轉播看台抓拍",
+     "summary": "逼真的夜間足球賽直播轉播鏡頭，展現一名時髦女球迷在沸騰看台中自然享用漢堡與罐裝飲品的鬆弛瞬間。",
+     "tags": [
+      "體育轉播",
+      "球場看台",
+      "寫實抓拍"
+     ]
+    },
+    "ko": {
+     "title": "야간 축구장 생중계 관중석 캔디드 샷",
+     "summary": "열광적인 야간 축구장 관중석에서 버거와 음료 캔을 즐기는 여성 팬을 생생한 TV 스포츠 중계 화질로 포착한 영상입니다.",
+     "tags": [
+      "스포츠중계",
+      "경기장관중",
+      "리얼리즘"
+     ]
+    }
+   }
+  },
+  {
+   "id": "cinematic-33",
+   "category": "cinematic",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "cinematic-33.mp4"
+    ],
+    "poster": "cinematic-33.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 15,
+   "ratio": "16:9",
+   "author": {
+    "name": "Sairah_0",
+    "url": "https://x.com/Sairah_0"
+   },
+   "sourceUrl": "https://x.com/Sairah_0/status/2054177744419000812",
+   "needsReference": false,
+   "preview": "A high-definition, realistic broadcast shot of a young woman sitting in a crowded football stadium during a Real Madrid vs. Barcelona match. She has long, straight black hair, pale skin with light freckles, and striking blue eyes with cat-eye eyeliner. She is wearing a white",
+   "complete": false,
+   "prompt": "A high-definition, realistic broadcast shot of a young woman sitting in a crowded football stadium during a Real Madrid vs. Barcelona match. She has long, straight black hair, pale skin with light freckles, and striking blue eyes with cat-eye eyeliner. She is wearing a white Real Madrid home jersey. The scene captures her sitting pensively with her hand on her chin, occasionally looking around and tucking her hair behind her ear. Cinematic lighting, shallow depth of field with the crowd blurred in the background. In the top corner, a realistic sports scoreboard displays '64:30 RMA 2-1 BAR' with a 'bein SPORTS 1 LIVE' logo. The video has the slight grain and motion of a professional TV camera broadcast.",
+   "text": {
+    "en": {
+     "title": "El Clasico Live Broadcast Fan Close-Up",
+     "summary": "A high-definition TV broadcast shot of a pensive woman in a white football jersey seated in a packed stadium with realistic live scoreboard overlays.",
+     "tags": [
+      "Football Broadcast",
+      "Fan Cam",
+      "Scoreboard Overlay",
+      "Realism"
+     ]
+    },
+    "zh": {
+     "title": "西甲焦点战直播看台女球迷镜头",
+     "summary": "高清电视体育转播质感，身穿白色球衣的年轻女球迷在熙攘球场中托腮观赛，画面配有逼真比分栏与直播台标。",
+     "tags": [
+      "足球转播",
+      "看台特写",
+      "电视质感"
+     ]
+    },
+    "zh-TW": {
+     "title": "西甲焦點戰直播看台女球迷鏡頭",
+     "summary": "高畫質電視體育轉播質感，身穿白色球衣的年輕女球迷在熱鬧球場中托腮觀賽，畫面配有逼真比分欄與直播台標。",
+     "tags": [
+      "足球轉播",
+      "看台特寫",
+      "電視質感"
+     ]
+    },
+    "ko": {
+     "title": "축구 생중계 관중석 팬 클로즈업 샷",
+     "summary": "스코어보드와 중계 로고가 어우러진 만원 경기장에서 흰 유니폼을 입은 여성 팬이 턱을 괴고 경기를 지켜보는 TV 중계 영상입니다.",
+     "tags": [
+      "축구중계",
+      "팬캠",
+      "TV화질"
+     ]
+    }
+   }
+  },
+  {
+   "id": "animation-50",
+   "category": "animation",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "animation-50.mp4"
+    ],
+    "poster": "animation-50.webp",
+    "width": 864,
+    "height": 496
+   },
+   "seconds": 14,
+   "ratio": "16:9",
+   "author": {
+    "name": "migrok293703",
+    "url": "https://x.com/migrok293703"
+   },
+   "sourceUrl": "https://x.com/migrok293703/status/2061102860004098310",
+   "needsReference": false,
+   "preview": "经典的90年代迪士尼动画风格。 场景一：在埃及的一座宫殿里，镜头切换到王座厅内部，我们看到：威严的胡狼神阿努比斯端坐在王座上，一群下属（士兵、顾问和一些卑微的仆人，都是人类）跪在他面前。他漫不经心地挥了挥手，轻蔑地对他们说：“现在离开。”然后便懒洋洋地靠回王座，一副百无聊赖的样子。 场景二：下属们毫不犹豫地遵从他的命令，缓缓离去，阿努比斯注视着他们。但最后一个，一个卑微的人类仆人，阿努比斯却特意吩咐道：“你，仆人，等等。”仆人转过身来，一脸困惑和惊讶，不明白威严的阿努比斯究竟想要什么。 场景三：其他下属都已离开，阿努比斯说：“过来。”仆人有些紧张",
+   "complete": false,
+   "prompt": "经典的90年代迪士尼动画风格。\n\n场景一：在埃及的一座宫殿里，镜头切换到王座厅内部，我们看到：威严的胡狼神阿努比斯端坐在王座上，一群下属（士兵、顾问和一些卑微的仆人，都是人类）跪在他面前。他漫不经心地挥了挥手，轻蔑地对他们说：“现在离开。”然后便懒洋洋地靠回王座，一副百无聊赖的样子。\n\n场景二：下属们毫不犹豫地遵从他的命令，缓缓离去，阿努比斯注视着他们。但最后一个，一个卑微的人类仆人，阿努比斯却特意吩咐道：“你，仆人，等等。”仆人转过身来，一脸困惑和惊讶，不明白威严的阿努比斯究竟想要什么。\n\n场景三：其他下属都已离开，阿努比斯说：“过来。”仆人有些紧张，仍然一头雾水，走向阿努比斯。\n\n场景4：阿努比斯从王座后取出一束鲜花，神情漫不经心地将花束递到一脸惊讶的仆人面前。他微微侧过头，略显尴尬，不愿直视仆人的眼睛，说道：“拿着吧。”\n\n场景5：仆人接过花束，脸上依然带着困惑。阿努比斯仍然没有看向他，挥了挥手，说道：“你可以走了。”仆人点点头，拿着花束，一脸茫然地离开了。\n\n场景6：阿努比斯目送仆人离去，脸上依旧是漫不经心的表情，但嘴角却浮现出一丝微笑。他手托着下巴，目送仆人离去，似乎对这位仆人颇有好感。\n\n阿努比斯肌肉发达，手臂、脖子和脖子上都戴着环和耳环。他赤裸着上身。他的声音低沉而富有磁性。语音为英文。",
+   "text": {
+    "en": {
+     "title": "90s Retro Animated Anubis Flower Gift Scene",
+     "summary": "A multi-scene 1990s hand-drawn style animated short where a stern Egyptian jackal god dismisses his court to awkwardly gift a bouquet to a servant.",
+     "tags": [
+      "90s Animation",
+      "Egyptian Myth",
+      "Multi-Scene",
+      "Character Acting"
+     ]
+    },
+    "zh": {
+     "title": "九零年代复古动画阿努比斯赠花",
+     "summary": "90年代手绘动画风格多场景短片，威严的阿努比斯遣散众臣后略显羞涩地向人类仆人递出一束鲜花。",
+     "tags": [
+      "复古动画",
+      "埃及神话",
+      "多镜头叙事"
+     ]
+    },
+    "zh-TW": {
+     "title": "九零年代復古動畫阿努比斯贈花",
+     "summary": "90 年代手繪動畫風格多場景短片，威嚴的阿努比斯遣散眾臣後略顯羞澀地向人類僕人遞出一束鮮花。",
+     "tags": [
+      "復古動畫",
+      "埃及神話",
+      "多鏡頭敘事"
+     ]
+    },
+    "ko": {
+     "title": "90년대 레트로 애니메이션 아누비스 꽃 선물",
+     "summary": "위엄 있는 아누비스가 신하들을 물린 뒤 수줍게 인간 하인에게 꽃다발을 건네는 90년대 클래식 애니메이션 스타일 단편입니다.",
+     "tags": [
+      "90년대애니",
+      "이집트신화",
+      "멀티씬"
+     ]
+    }
+   }
+  },
+  {
+   "id": "cinematic-35",
+   "category": "cinematic",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "cinematic-35.mp4"
+    ],
+    "poster": "cinematic-35.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 10,
+   "ratio": "16:9",
+   "author": {
+    "name": "Mho_23",
+    "url": "https://x.com/Mho_23"
+   },
+   "sourceUrl": "https://x.com/Mho_23/status/2053857256509243497",
+   "needsReference": false,
+   "preview": "A professor writes out a mathematical proof for trigonometric identities on a traditional chalkboard, explaining the step he is currently on in the equation.",
+   "complete": true,
+   "prompt": "A professor writes out a mathematical proof for trigonometric identities on a traditional chalkboard, explaining the step he is currently on in the equation.",
+   "text": {
+    "en": {
+     "title": "Professor Chalkboard Trigonometry Proof Lecture",
+     "summary": "A realistic classroom video of a professor writing a trigonometric identity proof on a traditional chalkboard while explaining each step.",
+     "tags": [
+      "Education",
+      "Chalkboard",
+      "Classroom",
+      "Realistic Video"
+     ]
+    },
+    "zh": {
+     "title": "教授黑板推导三角恒等式课堂",
+     "summary": "写实高校课堂画面，教授在传统黑板上逐步板书推导三角恒等式证明，同时自然讲解当前公式步骤。",
+     "tags": [
+      "课堂教学",
+      "黑板板书",
+      "写实视频"
+     ]
+    },
+    "zh-TW": {
+     "title": "教授黑板推導三角恆等式課堂",
+     "summary": "寫實大學課堂畫面，教授在傳統黑板上逐步板書推導三角恆等式證明，同時自然講解當前公式步驟。",
+     "tags": [
+      "課堂教學",
+      "黑板板書",
+      "寫實影片"
+     ]
+    },
+    "ko": {
+     "title": "칠판 삼각함수 증명 강의 교수 영상",
+     "summary": "교수가 전통적인 칠판에 삼각항등식 증명을 직접 적으며 단계별로 설명하는 자연스러운 강의실 영상입니다.",
+     "tags": [
+      "강의실",
+      "칠판판서",
+      "실사영상"
+     ]
+    }
+   }
+  },
+  {
+   "id": "action-55",
+   "category": "action",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "action-55.mp4"
+    ],
+    "poster": "action-55.webp",
+    "width": 1080,
+    "height": 1080
+   },
+   "seconds": 10,
+   "ratio": "1:1",
+   "author": {
+    "name": "Ratul_AI",
+    "url": "https://x.com/Ratul_AI"
+   },
+   "sourceUrl": "https://x.com/Ratul_AI/status/2056969972556222690",
+   "needsReference": false,
+   "preview": "Female Olympic diver from platform takeoff to mid-air perfect dive into blue pool, full sequence action, colorful swimsuit, dynamic shot.",
+   "complete": true,
+   "prompt": "Female Olympic diver from platform takeoff to mid-air perfect dive into blue pool, full sequence action, colorful swimsuit, dynamic shot.",
+   "text": {
+    "en": {
+     "title": "Olympic Platform Diver Full Mid-Air Sequence",
+     "summary": "A dynamic full-sequence sports video tracking a female Olympic diver from platform takeoff through a clean mid-air dive into a blue pool.",
+     "tags": [
+      "Sports Action",
+      "Olympic Diving",
+      "Dynamic Camera",
+      "Full Sequence"
+     ]
+    },
+    "zh": {
+     "title": "女子跳台跳水起跳入水连贯动作",
+     "summary": "动感连贯体育镜头，完整追踪女子奥运跳水运动员从高台起跳、空中翻腾到完美入水的全过程。",
+     "tags": [
+      "体育动作",
+      "跳水运动",
+      "动感镜头"
+     ]
+    },
+    "zh-TW": {
+     "title": "女子跳台跳水起跳入水連貫動作",
+     "summary": "動感連貫體育鏡頭，完整追蹤女子奧運跳水運動員從高台起跳、空中翻騰到完美入水的全過程。",
+     "tags": [
+      "體育動作",
+      "跳水運動",
+      "動感鏡頭"
+     ]
+    },
+    "ko": {
+     "title": "올림픽 여자 플랫폼 다이빙 풀 시퀀스",
+     "summary": "여자 올림픽 다이빙 선수가 플랫폼 도약부터 공중 동작, 푸른 수영장 입수까지 완벽히 이어가는 역동적인 스포츠 영상입니다.",
+     "tags": [
+      "스포츠액션",
+      "다이빙",
+      "다이내믹샷"
+     ]
+    }
+   }
+  },
+  {
+   "id": "drama-11",
+   "category": "drama",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "drama-11.mp4"
+    ],
+    "poster": "drama-11.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 15,
+   "ratio": "16:9",
+   "author": {
+    "name": "MissDelulu9",
+    "url": "https://x.com/MissDelulu9"
+   },
+   "sourceUrl": "https://x.com/MissDelulu9/status/2054056420061098114",
+   "needsReference": false,
+   "preview": "A young Korean woman sits naturally in the audience during a live baseball game. She appears calm and focused on the match. Fans around her wave cheering sticks and react to the game in a lively, authentic stadium environment. Real KBO telephoto broadcast camera style, shallow",
+   "complete": false,
+   "prompt": "A young Korean woman sits naturally in the audience during a live baseball game. She appears calm and focused on the match. Fans around her wave cheering sticks and react to the game in a lively, authentic stadium environment. Real KBO telephoto broadcast camera style, shallow depth of field, subtle handheld micro shake, natural live TV framing, and authentic Korean stadium lighting with real broadcast overlays (scoreboard, team logos, sponsor graphics, compression artifacts).\nAfter a few seconds, she realizes the fan cam is focused on her. She slowly turns toward the camera with a shy, slightly surprised smile, gently tucks her hair behind her ear, then looks down briefly in an embarrassed way. Nearby fans notice and react naturally, smiling and laughing softly.\nAuthentic stadium ambience with loud crowd noise, thunder sticks, announcer echo, and commentator presence. Korean commentator softly says:\n“와… 정말 아름다우시네요…”\nNo cinematic look, no posing, no beauty filters, no dramatic lighting, no slow motion, no cuts, pure candid, unscripted live sports broadcast realism.",
+   "text": {
+    "en": {
+     "title": "KBO Baseball Stadium Candid Fan Cam Moment",
+     "summary": "An unscripted Korean baseball broadcast clip capturing a young woman noticing the stadium fan cam and reacting with a shy smile amid cheering fans.",
+     "tags": [
+      "Baseball Fan Cam",
+      "KBO Broadcast",
+      "Candid Reaction",
+      "Live TV"
+     ]
+    },
+    "zh": {
+     "title": "韩国棒球赛场大屏互动抓拍镜头",
+     "summary": "真实韩国棒球转播长焦镜头，记录看台上的年轻女子发现镜头对准自己后害羞微笑、轻撩耳发并引来解说赞叹的瞬间。",
+     "tags": [
+      "棒球转播",
+      "看台抓拍",
+      "真实反应"
+     ]
+    },
+    "zh-TW": {
+     "title": "韓國棒球賽場大螢幕互動抓拍鏡頭",
+     "summary": "真實韓國棒球轉播長焦鏡頭，記錄看台上的年輕女子發現鏡頭對準自己後害羞微笑、輕撥耳髮並引來主播讚嘆的瞬間。",
+     "tags": [
+      "棒球轉播",
+      "看台抓拍",
+      "真實反應"
+     ]
+    },
+    "ko": {
+     "title": "KBO 야구장 생중계 팬캠 수줍은 미소",
+     "summary": "야구장 관중석에서 경기를 보던 여성이 팬캠을 알아차리고 수줍게 미소 짓는 순간을 실제 KBO 중계처럼 담은 캔디드 영상입니다.",
+     "tags": [
+      "야구생중계",
+      "팬캠",
+      "리얼리액션"
+     ]
+    }
+   }
+  },
+  {
+   "id": "animation-54",
+   "category": "animation",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "animation-54.mp4"
+    ],
+    "poster": "animation-54.webp",
+    "width": 1280,
+    "height": 714
+   },
+   "seconds": 13,
+   "ratio": "16:9",
+   "author": {
+    "name": "iam_mian7",
+    "url": "https://x.com/iam_mian7"
+   },
+   "sourceUrl": "https://x.com/iam_mian7/status/2058146351326593219",
+   "needsReference": false,
+   "preview": "Main Character: A beautiful Korean high school girl wearing a realistic Korean summer school uniform (하복). Natural skin texture with no beauty retouching. Hair becomes messy during combat, with expressive emotional acting. Facial proportions remain fully consistent throughout",
+   "complete": false,
+   "prompt": "Main Character:\nA beautiful Korean high school girl wearing a realistic Korean summer school uniform (하복). Natural skin texture with no beauty retouching. Hair becomes messy during combat, with expressive emotional acting. Facial proportions remain fully consistent throughout all shots. She begins timid and shocked, then gradually becomes determined and defiant.\n\n0–1.5 seconds:\nThe female lead quietly studies at her desk. Four delinquent schoolgirls surround her and begin bullying her. They mock her for studying, aggressively sweep her books off the desk, and shove her shoulders. Wide-angle handheld camera movement. Books fly in slow motion. Tense classroom atmosphere. Realistic school bullying energy, shaky camera motion, cinematic realism.\n\n1.5–3 seconds:\nClose-up of the protagonist’s face. She slowly stands up. Her expression shifts from fear to cold determination. The bullies remain blurred in shallow depth of field behind her. A 0.5-second moment of silence. Slow cinematic push-in shot. Silence except for ambient classroom sound and tense breathing.\n\n3–5 seconds:\nFirst confrontation. One bully throws a punch; the protagonist blocks and counters with a strike to the stomach. Another attacker rushes from the side; she dodges and retaliates with a spinning elbow strike. Handheld tracking shots follow the motion closely. Dynamic motion blur, impact camera shake, realistic fight choreography. No supernatural effects.\n\n5–8 seconds:\nThe remaining two bullies attack simultaneously with punches and kicks. The protagonist uses quick footwork and evasive movement to avoid hits. Dynamic 360-degree rotating camera movement. Rapid chained kicks and elbow attacks knock the attackers down. Classroom desks and objects shift from the impacts. Intense cinematic action pacing.\n\n8–10 seconds:\nThe final attacker charges toward the protagonist. The female lead leaps high into the air. Low-angle shot from the ground. 30% slow motion. Hair and skirt flow naturally. Dramatic cinematic lighting. Floating dust and airborne particles drift slowly through the air.\n\n10–12 seconds:\nMidair 360-degree spinning kick. Slow-motion impact directly hits the final bully’s chest. Extreme close-up of the collision. The bully is launched backward into the classroom wall. Debris and dust explode outward. All bullies collapse onto the floor. Immediately after landing, the camera speed snaps back to normal for dramatic impact.\n\n12–14 seconds:\nVictory moment. The protagonist stands alone in the center of the classroom, breathing heavily. The four bullies lie defeated around the room. The camera slowly and dramatically pushes toward her face. Soft cinematic bokeh background. Her expression is determined yet emotional.\n\n14–15 seconds:\nFreeze-frame close-up. The protagonist stares directly into the camera and calmly says in Korean:\n(“I need to get into college.”)\nDelivery is realistic and emotionally restrained. After the line ends, she returns to looking like an ordinary student. Calm, emotional ending. The film emphasizes the intense academic pressure faced by Korean students.\n\nStyle References:\nKorean action cinema, ultra-realistic cinematography, cinematic handheld action, emotional realism, grounded fight choreography, realistic Korean classroom atmosphere, high-budget Netflix K-drama aesthetics, cinematic lighting, dramatic silence beats, powerful female protagonist, grounded emotional tone.\n\nNegative Prompt:\nCartoon, anime, CGI-looking textures, fake skin, extra limbs, distorted faces, exaggerated fantasy armor, unrealistic physics, low quality, blurry faces, overexposed lighting, comedic tone, childish style, fantasy classroom, male protagonist, bad anatomy, unrealistic body proportions, supernatural effects, glowing eyes, energy auras, magic.",
+   "text": {
+    "en": {
+     "title": "Korean High School Classroom Action Fight Scene",
+     "summary": "A 15-second K-drama action sequence where a bullied student fights back with grounded martial choreography, 360-degree tracking, and a deadpan closing line.",
+     "tags": [
+      "Action Choreography",
+      "K-Drama",
+      "Slow Motion",
+      "Multi-Shot"
+     ]
+    },
+    "zh": {
+     "title": "韩剧风教室反击高燃动作长镜头",
+     "summary": "15秒高预算韩剧质感动作短片，原本安静学习的女生在教室反击霸凌者，融合360度环绕运镜、慢动作旋踢与冷静结尾台词。",
+     "tags": [
+      "动作打戏",
+      "韩剧质感",
+      "多镜头剪辑"
+     ]
+    },
+    "zh-TW": {
+     "title": "韓劇風教室反擊高燃動作長鏡頭",
+     "summary": "15 秒高預算韓劇質感動作短片，原本安靜讀書的女生在教室反擊霸凌者，融合 360 度環繞運鏡、慢動作旋踢與冷靜結尾台詞。",
+     "tags": [
+      "動作打戲",
+      "韓劇質感",
+      "多鏡頭剪輯"
+     ]
+    },
+    "ko": {
+     "title": "한국 고교 교실 액션 시퀀스 15초 단편",
+     "summary": "괴롭힘을 당하던 여고생이 역동적인 360도 카메라와 슬로모션 회전 발차기로 반격하고 담담한 대사로 마무리하는 K-액션 영상입니다.",
+     "tags": [
+      "액션시퀀스",
+      "K드라마",
+      "슬로모션"
+     ]
+    }
+   }
+  },
+  {
+   "id": "product-61",
+   "category": "product",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "product-61.mp4"
+    ],
+    "poster": "product-61.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 15,
+   "ratio": "16:9",
+   "author": {
+    "name": "sophiaparkerr_",
+    "url": "https://x.com/sophiaparkerr_"
+   },
+   "sourceUrl": "https://x.com/sophiaparkerr_/status/2080117119694602738",
+   "needsReference": false,
+   "preview": "Create a 15-second high energy luxury fashion commercial featuring a stylish young woman wearing a white, black, and red color block FILA puffer jacket with a high stand collar, front zipper, quilted padding, and iconic chest logo. Film inside a premium fashion studio with a",
+   "complete": false,
+   "prompt": "Create a 15-second high energy luxury fashion commercial  featuring a stylish young woman wearing a white, black, and red color block FILA puffer jacket with a high stand collar, front zipper, quilted padding, and iconic chest logo. Film inside a premium fashion studio with a clean white seamless backdrop, professional softbox lighting, dramatic rim lights, and subtle haze for cinematic depth.\n\nShot on ARRI Alexa 35, Cooke Anamorphic lenses, ultra-realistic 4K HDR, 120fps slow motion for selected moments, crisp editorial color grading, shallow depth of field, premium sportswear campaign aesthetic.\n\nSequence\n\n0–2 sec\nRapid macro cuts of the jacket:\n\n Close-up of the FILA logo\n Zipper being pulled up\n Puffy quilted texture\n Sleeve color blocking\n Light gliding across the fabric\n\n2–5 sec\nThe model throws the jacket onto her shoulders in one fluid motion, then quickly zips it up. Fast dolly push-in with dynamic lighting transitions.\n\n5–8 sec\nConfident runway walk toward the camera. Quick alternating shots:\n\n Full-body tracking shot\n Low-angle hero shot\n Side profile\n Close-up of the jacket moving naturally\n\n8–12 sec\nQuick fashion poses:\n\n Adjusting the collar\n Hands in pockets\n Looking over the shoulder\n Half spin\n Slow-motion hair movement\n Camera circles around the model\n\n12–15 sec\nHero ending. The model stops in the center of the studio, confidently facing the camera. Slow push-in as the jacket fills the frame. End with a clean luxury brand reveal and space for the FILA logo.\n\nStyle\n\nLuxury sportswear campaign, modern streetwear fashion, premium studio production, Vogue editorial, energetic editing, fast-paced cuts every 0.5–1 second, cinematic lighting, ultra-realistic fabric texture, dramatic highlights, smooth gimbal movement, subtle handheld energy, premium commercial quality, stylish, youthful, confident, visually striking.\n\nAudio\n\nModern upbeat electronic instrumental with cinematic bass and rhythmic beats. No voiceover. No dialogue. No ambient sounds. No subtitles. Music synchronized with every fast cut for maximum impact.",
+   "text": {
+    "en": {
+     "title": "High-Energy Puffer Jacket Studio Fashion Commercial",
+     "summary": "A 15-second luxury sportswear studio ad combining rapid macro fabric cuts, confident runway tracking, slow-motion spins, and beat-synced editing.",
+     "tags": [
+      "Fashion Commercial",
+      "Sportswear",
+      "Studio Lighting",
+      "Fast Cuts"
+     ]
+    },
+    "zh": {
+     "title": "动感拼色羽绒服棚拍高定广告",
+     "summary": "15秒高能运动时尚商业广告，在纯净白棚内融合微距拉链材质快切、T台推镜与慢动作转身，节奏感拉满。",
+     "tags": [
+      "时尚广告",
+      "运动羽绒服",
+      "快节奏剪辑"
+     ]
+    },
+    "zh-TW": {
+     "title": "動感拼色羽絨外套棚拍高訂廣告",
+     "summary": "15 秒高能運動時尚商業廣告，在純淨白棚內融合微距拉鍊材質快切、伸展台推鏡與慢動作轉身，視覺節奏明快。",
+     "tags": [
+      "時尚廣告",
+      "運動羽絨服",
+      "快節奏剪輯"
+     ]
+    },
+    "ko": {
+     "title": "하이 에너지 패딩 재킷 스튜디오 패션 광고",
+     "summary": "매크로 디테일 컷과 런웨이 워킹, 슬로모션 포즈를 빠른 비트로 편집한 15초 럭셔리 스포츠웨어 스튜디오 커머셜입니다.",
+     "tags": [
+      "패션광고",
+      "스포츠웨어",
+      "스튜디오촬영"
+     ]
+    }
+   }
+  },
+  {
+   "id": "product-62",
+   "category": "product",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "product-62.mp4"
+    ],
+    "poster": "product-62.webp",
+    "width": 720,
+    "height": 1280
+   },
+   "seconds": 15,
+   "ratio": "9:16",
+   "author": {
+    "name": "doctorwasif",
+    "url": "https://x.com/doctorwasif"
+   },
+   "sourceUrl": "https://x.com/doctorwasif/status/2064221412420948212",
+   "needsReference": false,
+   "preview": "@ Img use attached photo as the main character, preserve exact face and identity throughout. Vertical 9:16 raw smartphone UGC footage, handheld, no stabilization, nighttime in São Paulo, Brazil, dense high-rise skyline with hundreds of lit apartment windows, blinking red tower",
+   "complete": false,
+   "prompt": "@ Img use attached photo as the main character, preserve exact face and identity throughout. Vertical 9:16 raw smartphone UGC footage, handheld, no stabilization, nighttime in São Paulo, Brazil, dense high-rise skyline with hundreds of lit apartment windows, blinking red tower lights, deep navy-black sky. Rooftop helipad 25 floors high with olive-green surface, white H and yellow circle. Main character stands near the edge while 3–4 male friends cheer and film on phones. He suddenly jumps from the rooftop and enters a fast freefall, camera tracking from above as building facades blur past and the street rushes closer. Aerial view looking straight down reveals a giant rectangular elastic stunt pad on the street surrounded by bright blue and rainbow LED lights; he falls directly toward its center. Massive impact: the elastic surface stretches dramatically downward, LEDs flare, camera shakes, then launches him explosively back upward. Tracking shot follows him soaring alongside the building past floor after floor of lit windows, face visible, exhilarated expression, arms spread, clothes and hair whipping in the wind. He reaches rooftop height and silhouettes briefly against the night sky before landing back on the helipad. Friends rush toward him celebrating, jumping, shouting, filming on phones, ending in a chaotic group hug full of genuine excitement and laughter. Style: authentic viral thrill-seeking UGC, realistic physics, low-light sensor grain, handheld shake in every shot, natural motion blur, dangerous spontaneous energy, no color grading, no filters, no cinematic look, no VFX, no slow motion, no AI faces, no unrealistic physics.",
+   "text": {
+    "en": {
+     "title": "São Paulo Rooftop Night Stunt Jump UGC",
+     "summary": "Vertical handheld night smartphone footage of a daredevil leaping off a 25-story helipad onto a glowing elastic street pad and rebounding back up.",
+     "tags": [
+      "Handheld UGC",
+      "Stunt Action",
+      "Night City",
+      "Vertical 9:16"
+     ]
+    },
+    "zh": {
+     "title": "圣保罗夜空高楼停机坪极限弹跳",
+     "summary": "9:16 手机手持纪实风格，记录挑战者夜间从25层停机坪跃下撞击发光巨型弹力垫并瞬间弹回天台的惊险全程。",
+     "tags": [
+      "手持UGC",
+      "极限特技",
+      "城市夜景"
+     ]
+    },
+    "zh-TW": {
+     "title": "聖保羅夜空高樓停機坪極限彈跳",
+     "summary": "9:16 手機手持紀實風格，記錄挑戰者夜間從 25 層停機坪躍下撞擊發光巨型彈力墊並瞬間彈回頂樓的驚險全程。",
+     "tags": [
+      "手持UGC",
+      "極限特技",
+      "城市夜景"
+     ]
+    },
+    "ko": {
+     "title": "상파울루 야간 옥상 헬리패드 스턴트 UGC",
+     "summary": "25층 옥상 헬리패드에서 LED 탄성 패드로 뛰어내려 다시 솟구치는 아찔한 스턴트를 9:16 스마트폰 핸드헬드로 담은 영상입니다.",
+     "tags": [
+      "핸드헬드UGC",
+      "스턴트액션",
+      "야간도심"
+     ]
+    }
+   }
+  },
+  {
+   "id": "animation-55",
+   "category": "animation",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "animation-55.mp4"
+    ],
+    "poster": "animation-55.webp",
+    "width": 1280,
+    "height": 952
+   },
+   "seconds": 15,
+   "ratio": "4:3",
+   "author": {
+    "name": "iam_mian7",
+    "url": "https://x.com/iam_mian7"
+   },
+   "sourceUrl": "https://x.com/iam_mian7/status/2061371826320933043",
+   "needsReference": false,
+   "preview": "A high-octane 15-second cinematic action sequence featuring a stylish young Asian man with long, flowing silver-blue hair and sharp facial features, in a dark cyberpunk post-apocalyptic world. He is wearing a black leather jacket, tactical pants, and heavy combat boots. Dynamic",
+   "complete": false,
+   "prompt": "A high-octane 15-second cinematic action sequence featuring a stylish young Asian man with long, flowing silver-blue hair and sharp facial features, in a dark cyberpunk post-apocalyptic world.\n\nHe is wearing a black leather jacket, tactical pants, and heavy combat boots. Dynamic, fluid, and extremely detailed animation.\n\nScene sequence:\n\n0-3s: \nHe runs powerfully through a dark abandoned industrial hallway filled with smoke and sparks, back view showing \"LRG\" text on his jacket, then turns and sprints forward as explosions and muzzle flashes light up the corridor.\n\n3-6s: \nIntense close-ups of his face and hair flowing dramatically, followed by a powerful boot kick that shatters debris, then he dives and rolls while firing dual pistols with bright muzzle flashes.\n\n6-9s: \nEpic slow-motion jumps — he leaps through a large glass window, shattering it into thousands of pieces, then performs a mid-air acrobatic flip while surrounded by flying glass and fire.\n\n9-12s: \nHe jumps out of a burning building through flames, lands in a destroyed city street at night with burning cars and explosions in the background, then crouches low in a dramatic hero pose.\n\n12-15s: \nFinal intense close-up of his determined face with hair dramatically blowing, then he charges forward directly toward camera with intense expression as the entire city burns behind him.\n\nCinematic lighting, dramatic rim lighting, heavy smoke and sparks, realistic physics on hair and clothing, highly detailed, photorealistic, epic action movie style like John Wick meets Cyberpunk 2077, dark moody color grading, 8K quality, smooth 60fps motion.",
+   "text": {
+    "en": {
+     "title": "Cyberpunk Post-Apocalyptic 15s Action Sequence",
+     "summary": "A high-octane 15-second cyberpunk action reel featuring a silver-blue haired fighter sprinting through explosions, firing dual pistols, and leaping through shattering glass.",
+     "tags": [
+      "Cyberpunk",
+      "Action Sequence",
+      "Slow Motion",
+      "Explosions"
+     ]
+    },
+    "zh": {
+     "title": "赛博废土双枪破窗高燃动作短片",
+     "summary": "15秒高燃赛博末日动作序列，银蓝长发男子穿越爆炸废墟走廊、双枪翻滚射击并慢动作破窗跃入火海街头。",
+     "tags": [
+      "赛博朋克",
+      "高燃动作",
+      "破窗特效"
+     ]
+    },
+    "zh-TW": {
+     "title": "賽博廢土雙槍破窗高燃動作短片",
+     "summary": "15 秒高燃賽博末日動作序列，銀藍長髮男子穿越爆炸廢墟走廊、雙槍翻滾射擊並慢動作破窗躍入火海街頭。",
+     "tags": [
+      "賽博龐克",
+      "高燃動作",
+      "破窗特效"
+     ]
+    },
+    "ko": {
+     "title": "사이버펑크 포스트아포칼립스 15초 액션",
+     "summary": "은청색 장발의 전사가 폭발하는 폐허 복도를 질주하고 쌍권총 사격과 유리창 돌파 점프를 펼치는 15초 사이버펑크 액션 영상입니다.",
+     "tags": [
+      "사이버펑크",
+      "액션시퀀스",
+      "슬로모션"
+     ]
+    }
+   }
+  },
+  {
+   "id": "animation-56",
+   "category": "animation",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "animation-56.mp4"
+    ],
+    "poster": "animation-56.webp",
+    "width": 1080,
+    "height": 1200
+   },
+   "seconds": 15,
+   "ratio": "1:1",
+   "author": {
+    "name": "Just_sharon7",
+    "url": "https://x.com/Just_sharon7"
+   },
+   "sourceUrl": "https://x.com/Just_sharon7/status/2080973878705434901",
+   "needsReference": false,
+   "preview": "Create a 15-second hyper-realistic cinematic luxury jewelry commercial in 16:9, featuring an elegant East Asian woman with long, glossy platinum-blonde wavy hair styled in a classic 1950s pin-up look, flawless porcelain skin, soft glamorous makeup, red lipstick, matching red",
+   "complete": false,
+   "prompt": "Create a 15-second hyper-realistic cinematic luxury jewelry commercial in 16:9, featuring an elegant East Asian woman with long, glossy platinum-blonde wavy hair styled in a classic 1950s pin-up look, flawless porcelain skin, soft glamorous makeup, red lipstick, matching red nail polish, wearing a fitted red-and-white gingham halter mini dress with white piping and a heart-shaped bodice, white ankle-strap high heels, and a breathtaking luxury diamond necklace as the hero product. The necklace is the visual centerpiece throughout the commercial, sparkling naturally in warm golden sunlight with realistic diamond dispersion, premium craftsmanship, and elegant reflections.\n\nThe setting is a spectacular Amalfi Coast-inspired cliffside road overlooking the turquoise Mediterranean Sea, colorful Positano hillside houses, stone walls, flowering bougainvillea, and a vintage black BMW 507 convertible with rich red leather interior and license plate DEMCDESIGN.\n\nShot Breakdown\n\n0–3s\nExtreme macro close-up of elegant white heels walking slowly across warm sunlit asphalt. The camera tilts upward just enough to reveal the diamond necklace shimmering against her neckline with every graceful step. Golden-hour sunlight creates brilliant sparkle across each gemstone.\n3–6s\nShe walks toward the vintage BMW 507 from behind. Smooth cinematic tracking shot. As she reaches for the chrome door handle, the camera briefly pushes in on the necklace as it catches the sunlight. She smiles softly and says:\n\n\"Some jewels shine... this one tells my story.\"\n6–9s\nShe gracefully sits inside the convertible. Close-up through the side mirror as she gently adjusts her platinum-blonde waves while her necklace remains perfectly framed, glittering naturally. Elegant reflections dance across the polished gemstones.\n\n9–12s\nClose-up of her hand inserting the key and pressing the classic start button. The engine starts with a refined vintage sound. She lightly touches the necklace with her fingertips and looks toward the sea.\n\nShe softly says:\n\"Rivelazione... elegance you'll always remember.\"\n\n12–15s\nShe slowly puts on luxurious white cat-eye sunglasses with subtle gold accents. Close-up beauty shot emphasizing the necklace resting elegantly on her collarbone. Soft wind moves her blonde hair while cinematic sunlight enhances every diamond sparkle.\n15–17s\nWide aerial tracking shot from behind as the black BMW 507 drives along the winding Amalfi Coast road overlooking the colorful seaside town, cliffs, beach, and turquoise sea. The necklace remains visible as she turns slightly toward the sunlight.\n\nElegant cream-colored cursive typography fades into the landscape:\n\nRivelazione\n\n\"Reveal Your Brilliance.\"\nPremium luxury logo animation. Fade to black.",
+   "text": {
+    "en": {
+     "title": "Amalfi Coast Luxury Diamond Necklace Commercial",
+     "summary": "A sun-drenched 15-second Italian Riviera jewelry ad featuring a vintage convertible, sparkling diamond close-ups, and an aerial coastal drive finale.",
+     "tags": [
+      "Luxury Jewelry",
+      "Amalfi Coast",
+      "Commercial",
+      "Vintage Car"
+     ]
+    },
+    "zh": {
+     "title": "阿马尔菲海岸复古敞篷珠宝广告",
+     "summary": "15秒金色阳光下的意式奢华珠宝大片，复古红裙女郎驾驶经典敞篷车驰骋阿马尔菲悬崖公路，钻石项链全程闪耀。",
+     "tags": [
+      "奢华珠宝",
+      "阿马尔菲海岸",
+      "商业广告"
+     ]
+    },
+    "zh-TW": {
+     "title": "阿瑪菲海岸復古敞篷珠寶廣告",
+     "summary": "15 秒金色陽光下的義式奢華珠寶大片，復古紅裙女郎駕駛經典敞篷車馳騁阿瑪菲懸崖公路，鑽石項鍊全程閃耀。",
+     "tags": [
+      "奢華珠寶",
+      "阿瑪菲海岸",
+      "商業廣告"
+     ]
+    },
+    "ko": {
+     "title": "아말피 해안 빈티지 오픈카 주얼리 광고",
+     "summary": "황금빛 아말피 해안 도로와 빈티지 컨버터블을 배경으로 다이아몬드 목걸이의 찬란한 빛을 담아낸 15초 럭셔리 주얼리 광고입니다.",
+     "tags": [
+      "럭셔리주얼리",
+      "아말피해안",
+      "상업광고"
+     ]
+    }
+   }
+  },
+  {
+   "id": "product-64",
+   "category": "product",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "product-64.mp4"
+    ],
+    "poster": "product-64.webp",
+    "width": 720,
+    "height": 1280
+   },
+   "seconds": 10,
+   "ratio": "9:16",
+   "author": {
+    "name": "juliaevee",
+    "url": "https://x.com/juliaevee"
+   },
+   "sourceUrl": "https://x.com/juliaevee/status/2095038505046978886",
+   "needsReference": false,
+   "preview": "Hyper-realistic cinematic video of a woman wearing a strapless royal blue dress. A large, ornate gold spider brooch—encrusted with emerald green and sapphire blue enamel and dazzling diamonds—begins crawling up her hand, wrist, and across her chest. As she watches it with an",
+   "complete": false,
+   "prompt": "Hyper-realistic cinematic video of a woman wearing a strapless royal blue dress. A large, ornate gold spider brooch—encrusted with emerald green and sapphire blue enamel and dazzling diamonds—begins crawling up her hand, wrist, and across her chest. As she watches it with an anxious, startled expression, the spider transforms dynamically: its legs spread out into an elaborate, multi-tiered bib necklace of vibrant blue, purple, and green gemstones with a giant central sapphire. Her expression shifts from fear to awe and delight as she smiles at the stunning luxury necklace. Soft studio lighting, high contrast, smooth motion, 8k resolution.",
+   "text": {
+    "en": {
+     "title": "Jeweled Spider Brooch Transforming Into Necklace",
+     "summary": "A hyper-realistic studio video where an ornate gemstone spider brooch crawls up a woman's arm and morphs into a dazzling multi-tiered sapphire bib necklace.",
+     "tags": [
+      "Jewelry VFX",
+      "Transformation",
+      "Luxury Fashion",
+      "Macro Detail"
+     ]
+    },
+    "zh": {
+     "title": "宝石蜘蛛胸针幻化奢华项链特效",
+     "summary": "超写实棚拍珠宝创意短片，镶满祖母绿与蓝宝石的金蛛胸针沿手臂攀爬并动态幻化为华丽多层宝石项链。",
+     "tags": [
+      "珠宝特效",
+      "形态变换",
+      "奢华质感"
+     ]
+    },
+    "zh-TW": {
+     "title": "寶石蜘蛛胸針幻化奢華項鍊特效",
+     "summary": "超寫實棚拍珠寶創意短片，鑲滿祖母綠與藍寶石的金蛛胸針沿手臂攀爬並動態幻化為華麗多層寶石項鍊。",
+     "tags": [
+      "珠寶特效",
+      "形態變換",
+      "奢華質感"
+     ]
+    },
+    "ko": {
+     "title": "보석 거미 브로치 목걸이 변신 럭셔리 영상",
+     "summary": "화려한 보석 거미 브로치가 여성의 팔을 타고 올라가 눈부신 사파이어 목걸이로 변신하는 초현실 럭셔리 주얼리 영상입니다.",
+     "tags": [
+      "주얼리VFX",
+      "변신연출",
+      "럭셔리패션"
+     ]
+    }
+   }
+  },
+  {
+   "id": "drama-12",
+   "category": "drama",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "drama-12.mp4"
+    ],
+    "poster": "drama-12.webp",
+    "width": 720,
+    "height": 1280
+   },
+   "seconds": 10,
+   "ratio": "9:16",
+   "author": {
+    "name": "AIwithRubii",
+    "url": "https://x.com/AIwithRubii"
+   },
+   "sourceUrl": "https://x.com/AIwithRubii/status/2129869933492195369",
+   "needsReference": false,
+   "preview": "A cinematic photorealistic luxury fashion campaign featuring a stylish young woman with straight black hair and bangs, wearing a black leather jacket, elegant brown trousers, and carrying a sophisticated ivory leather handbag with gold hardware. She walks confidently through a",
+   "complete": false,
+   "prompt": "A cinematic photorealistic luxury fashion campaign featuring a stylish young woman with straight black hair and bangs, wearing a black leather jacket, elegant brown trousers, and carrying a sophisticated ivory leather handbag with gold hardware. She walks confidently through a modern luxury glass building during golden hour. Warm sunlight streams through floor-to-ceiling windows, creating beautiful golden reflections and dramatic shadows. Include close-up shots of the handbag, gold details, and stylish poses. High-end fashion advertisement, editorial photography, natural skin texture, cinematic lighting, luxury aesthetic, ultra-realistic 4K quality.",
+   "text": {
+    "en": {
+     "title": "Golden-Hour Glass Atrium Luxury Handbag Campaign",
+     "summary": "A sleek 4K fashion campaign following a woman in a black leather jacket carrying an ivory gold-hardware handbag through a sunlit modern glass building.",
+     "tags": [
+      "Luxury Handbag",
+      "Golden Hour",
+      "Fashion Film",
+      "Editorial"
+     ]
+    },
+    "zh": {
+     "title": "黄金时刻玻璃大厦奢华手袋广告",
+     "summary": "4K 电影感轻奢时尚广告，身穿黑皮衣的模特手提象牙白金扣手袋穿行于落日余晖洒满的现代玻璃大厦中。",
+     "tags": [
+      "奢华手袋",
+      "黄金时刻",
+      "时尚大片"
+     ]
+    },
+    "zh-TW": {
+     "title": "黃金時刻玻璃大廈奢華手袋廣告",
+     "summary": "4K 電影感輕奢時尚廣告，身穿黑皮衣的模特手提象牙白金扣手袋穿行於落日餘暉灑滿的現代玻璃大廈中。",
+     "tags": [
+      "奢華手袋",
+      "黃金時刻",
+      "時尚大片"
+     ]
+    },
+    "ko": {
+     "title": "골든아워 유리 빌딩 럭셔리 핸드백 캠페인",
+     "summary": "블랙 레더 재킷 차림의 모델이 아이보리 가죽 핸드백을 들고 황금빛 유리 건물 로비를 걷는 4K 럭셔리 패션 캠페인입니다.",
+     "tags": [
+      "럭셔리백",
+      "골든아워",
+      "패션필름"
+     ]
+    }
+   }
+  },
+  {
+   "id": "animation-57",
+   "category": "animation",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "animation-57.mp4"
+    ],
+    "poster": "animation-57.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 15,
+   "ratio": "16:9",
+   "author": {
+    "name": "Caden_Flux",
+    "url": "https://x.com/Caden_Flux"
+   },
+   "sourceUrl": "https://x.com/Caden_Flux/status/2106000754922184872",
+   "needsReference": false,
+   "preview": "Use the provided character image as the strict identity and styling reference. Keep the exact same woman, face, hair, body proportions, makeup, outfit, and accessories throughout the entire video. Photorealistic live-action, not animation or 3D. 0–3 sec Extreme close-up at a",
+   "complete": false,
+   "prompt": "Use the provided character image as the strict identity and styling reference. Keep the exact same woman, face, hair, body proportions, makeup, outfit, and accessories throughout the entire video. Photorealistic live-action, not animation or 3D.\n\n0–3 sec\nExtreme close-up at a vintage vanity. She slowly applies glossy pink lipstick while looking into a small mirror. Warm, dim bedroom lighting, soft film grain, subtle camera movement. Her rhinestone pink flip phone sits beside the makeup.\nOn-screen typography appears briefly: “I was trying to be subtle…”\n\n3–6 sec\nFast editorial cuts synced to the beat:\n— her glossy pink nails tapping the flip phone\n— pearl earrings being put on\n— sunglasses picked up from the vanity\n— a quick close-up of her lipstick and eyes\n— she snaps the flip phone shut.\n\nText flashes: “oops.”\n6–10 sec\nCamera pulls back as she stands from the vanity, revealing her full outfit. She puts on the oversized pink sunglasses, grabs her small handbag, checks herself in the mirror, then gives the tiniest confident smile.\nSmooth camera movement, like a real fashion commercial.\n10–13 sec\nShe walks past the camera through the bedroom with effortless confidence. Slight slow motion, vintage flash photography effect, soft motion blur, realistic fabric movement and natural body movement. Camera subtly tracks her.\n13–15 sec\nShe suddenly stops and turns back toward the camera. Close-up. She lowers her sunglasses slightly, gives a tiny knowing smirk, then the frame freezes like a 1990s fashion magazine cover.\nLarge pink editorial typography:\n“ICONIC, ACTUALLY.”\n\nVisual style: late-90s/early-2000s fashion editorial, vintage Hollywood glamour, pink and black palette, glossy beauty campaign, film grain, subtle imperfections, flash photography, realistic skin and hair, cinematic depth of field, playful but sophisticated, fast-paced editorial cuts. No exaggerated acting, no cheesy posing, no cartoon look, no random outfit/face changes.",
+   "text": {
+    "en": {
+     "title": "Y2K Pink Vanity Glam Editorial Magazine Reel",
+     "summary": "A 15-second late-90s beauty editorial with strict identity lock, vanity lipstick shots, rhinestone flip-phone cuts, and a freeze-frame magazine cover.",
+     "tags": [
+      "Y2K Glam",
+      "Identity Lock",
+      "Beauty Editorial",
+      "Magazine Cover"
+     ]
+    },
+    "zh": {
+     "title": "千禧复古粉色梳妆台时尚杂志短片",
+     "summary": "严格锁定参考人物的15秒90年代末美妆时尚短片，串联梳妆涂唇、水钻翻盖手机快切与复古杂志封面定格。",
+     "tags": [
+      "Y2K复古",
+      "身份锁定",
+      "美妆大片"
+     ]
+    },
+    "zh-TW": {
+     "title": "千禧復古粉色梳妝台時尚雜誌短片",
+     "summary": "嚴格鎖定參考人物的 15 秒 90 年代末美妝時尚短片，串聯梳妝塗唇、水鑽摺疊手機快切與復古雜誌封面定格。",
+     "tags": [
+      "Y2K復古",
+      "身分鎖定",
+      "美妝大片"
+     ]
+    },
+    "ko": {
+     "title": "Y2K 핑크 화장대 글램 에디토리얼 매거진 릴",
+     "summary": "참조 인물의 정체성을 유지한 채 립스틱, 핑크 폴더폰 컷, 90년대 매거진 커버 프리즈 프레임으로 이어지는 15초 뷰티 패션 영상입니다.",
+     "tags": [
+      "Y2K무드",
+      "인물유지",
+      "뷰티화보"
+     ]
+    }
+   }
+  },
+  {
+   "id": "drama-13",
+   "category": "drama",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "drama-13.mp4"
+    ],
+    "poster": "drama-13.webp",
+    "width": 1080,
+    "height": 608
+   },
+   "seconds": 14,
+   "ratio": "16:9",
+   "author": {
+    "name": "AIwithMinal",
+    "url": "https://x.com/AIwithMinal"
+   },
+   "sourceUrl": "https://x.com/AIwithMinal/status/2096098378744471985",
+   "needsReference": false,
+   "preview": "Ultra-realistic cinematic street-fashion scene in a busy modern city, a graceful young woman in a flowing mustard-yellow sleeveless dress dramatically twirling on a crowded sidewalk, her long wavy brown hair flowing in the wind, surrounded by flying pigeons, yellow taxis",
+   "complete": false,
+   "prompt": "Ultra-realistic cinematic street-fashion scene in a busy modern city, a graceful young woman in a flowing mustard-yellow sleeveless dress dramatically twirling on a crowded sidewalk, her long wavy brown hair flowing in the wind, surrounded by flying pigeons, yellow taxis, pedestrians, and tall urban buildings. Dynamic movement, elegant pose, natural facial features, realistic fabric motion, golden daylight, shallow depth of field, cinematic composition, professional fashion photography, photorealistic, ultra-detailed, HDR, 8K, 85mm lens, f/1.8, natural color grading, vertical.",
+   "text": {
+    "en": {
+     "title": "Mustard Dress Twirling on Bustling City Sidewalk",
+     "summary": "A golden-daylight street-fashion clip of a young woman in a flowing mustard-yellow dress twirling gracefully amid flying pigeons and yellow taxis.",
+     "tags": [
+      "Street Fashion",
+      "Dress Motion",
+      "Golden Daylight",
+      "City Scene"
+     ]
+    },
+    "zh": {
+     "title": "都市街头姜黄长裙翩跹旋转街拍",
+     "summary": "暖阳下的繁忙现代都市街头，身穿飘逸姜黄色无袖长裙的女子在飞舞白鸽与黄色出租车之间优雅旋转。",
+     "tags": [
+      "街头时尚",
+      "裙摆动态",
+      "暖阳街拍"
+     ]
+    },
+    "zh-TW": {
+     "title": "都市街頭薑黃長裙翩躚旋轉街拍",
+     "summary": "暖陽下的繁忙現代都市街頭，身穿飄逸薑黃色無袖長裙的女子在飛舞白鴿與黃色計程車之間優雅旋轉。",
+     "tags": [
+      "街頭時尚",
+      "裙擺動態",
+      "暖陽街拍"
+     ]
+    },
+    "ko": {
+     "title": "도심 보도 머스터드 드레스 회전 스트리트 씬",
+     "summary": "비둘기와 노란 택시가 어우러진 활기찬 도심 보도 위에서 머스터드 옐로 드레스를 입고 우아하게 회전하는 패션 영상입니다.",
+     "tags": [
+      "스트리트패션",
+      "드레스모션",
+      "도심스냅"
+     ]
+    }
+   }
+  },
+  {
+   "id": "cinematic-39",
+   "category": "cinematic",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "cinematic-39.mp4"
+    ],
+    "poster": "cinematic-39.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 15,
+   "ratio": "16:9",
+   "author": {
+    "name": "johnAGI168",
+    "url": "https://x.com/johnAGI168"
+   },
+   "sourceUrl": "https://x.com/johnAGI168/status/2065808507912229305",
+   "needsReference": true,
+   "preview": "【风格】世界杯热血宣传片（FIFA Hype Reel），动感快闪卡点（Kinetic Typography + Whip-Pan Match Cut），电视演播室级画质，8K超清，高帧率 【时长】15秒 【场景】新闻演播室开场，随后依次切入六张国家主题海报场景，每个场景严格还原参考图对应分格的人物、服装、配色与背景版式，全程满幅单画面输出，禁止出现分屏、网格、白色边框 【角色】@ 为七格拼图参考：第一行左=主持人、第一行右=巴西；第二行左=美国、中=阿根廷、右=法国；第三行左=加拿大、右=墨西哥。每个镜头只取对应一格 [00:00-00:03]",
+   "complete": false,
+   "prompt": "【风格】世界杯热血宣传片（FIFA Hype Reel），动感快闪卡点（Kinetic Typography + Whip-Pan Match Cut），电视演播室级画质，8K超清，高帧率\n\n【时长】15秒\n\n【场景】新闻演播室开场，随后依次切入六张国家主题海报场景，每个场景严格还原参考图对应分格的人物、服装、配色与背景版式，全程满幅单画面输出，禁止出现分屏、网格、白色边框\n\n【角色】@ 为七格拼图参考：第一行左=主持人、第一行右=巴西；第二行左=美国、中=阿根廷、右=法国；第三行左=加拿大、右=墨西哥。每个镜头只取对应一格\n\n[00:00-00:03] 镜头1：演播室开场\n\n中景：主持人格。她抬头看向镜头，手持平板抬手一挥，笑容展开，身后大屏体育场画面缓缓推近。\n\n【台词/对白口型指导】英文播报，口型清晰：\"The World Cup has begun — choose your hero team!\"\n\n特效：金色粒子从大屏中喷涌而出汇聚成\"FIFA WORLD CUP\"立体字悬浮在她身前，镜头猛然向右甩动（Whip Pan），粒子拉成光轨带入下一场景。\n\n[00:03-00:05] 镜头2：巴西\n\n中景：巴西格。人物双手合十后猛然展开，肩膀随桑巴节奏摆动，辫子甩动，碎金亮片从她指尖炸开。\n\n特效：背景\"BRAZIL\"立体大字带运动模糊从纵深处冲向镜头（3D Text Fly-through），黄绿颜料在空中泼洒成流体拖尾。\n\n【旁白】\"Brazil!\"\n\n转场：她向镜头抛出一道黄绿光带，光带缠绕镜头旋转一周（Lens Roll）甩入下一格。\n\n[00:05-00:07] 镜头3：美国\n\n中景：美国格。光带落下化作足球进入她手中，她将球向上抛起又稳稳接住，抬手敬礼眨眼。\n\n特效：背景\"USA\"与\"SOCCER\"红白立体字分别从左右两侧呼啸交错而过（Crossing Kinetic Text），尾部拖出星条火花流。\n\n【旁白】\"USA!\"\n\n转场：足球被她轻轻一拨飞向镜头，球面占满画面瞬间切换（Match Cut on Ball）。\n\n[00:07-00:09] 镜头4：阿根廷\n\n中景：阿根廷格。镜头从球面拉开，球已在她怀中，她低头亲吻足球再抬头举球，王冠折射出星芒。\n\n特效：背景\"ARGENTINA\"蓝白立体字逐字母弹跳落位（Letter-by-Letter Bounce），每个字母落地激起蓝白光尘，金色彩带螺旋飘落。\n\n【旁白】\"Argentina!\"\n\n转场：彩带在镜头前汇成漩涡，漩涡转白化作漫天飞雪（Particle Morph）。\n\n[00:09-00:11] 镜头5：加拿大\n\n中景：加拿大格。雪花飘落，人物抱球转身，抬手拍掉帽檐积雪，呼出白气，雪粒在逆光中闪烁。\n\n特效：背景\"CANADA\"红色立体字破雪而出向前推进，巨型枫叶旋转着掠过前景带起雪雾。\n\n【旁白】\"Canada!\"\n\n转场：枫叶旋转放大占满画面，红色化为烈焰火星（Color Morph）。\n\n[00:11-00:13] 镜头6：墨西哥\n\n中景：墨西哥格。火星散开，人物单手托球，另一只手潇洒压草帽帽檐致意，咧嘴大笑。\n\n特效：背景\"MEXICO\"绿白红立体字带故障抖动逐层撞入（Glitch Slam），每次撞击伴随画面轻微震屏，红色火星粒子四溅。\n\n【旁白】\"Mexico!\"\n\n转场：草帽边缘扬起的金色尘粒在镜头前散开化作香槟色光斑（Bokeh Bloom）。\n\n[00:13-00:15] 镜头7：法国收尾\n\n中景：法国格。光斑落定，人物优雅举起红酒杯向镜头轻轻致意微笑，埃菲尔铁塔灯光闪烁。\n\n特效：背景\"FRANCE\"立体字缓滑入定，金色大力神杯从画面右下升起绽放光芒，六国国名化作环形光带绕杯旋转一周后定格。\n\n【旁白】\"France! ...Who's your hero?\"\n\n结尾：画面定格，金色字幕\"2026 FIFA WORLD CUP\"浮现，配观众欢呼声浪。",
+   "text": {
+    "en": {
+     "title": "World Cup Six-Nation Kinetic Hype Reel",
+     "summary": "A 15-second broadcast-grade World Cup promo cutting from a live studio anchor through six national hero scenes with whip-pan transitions and 3D typography.",
+     "tags": [
+      "World Cup Promo",
+      "Kinetic Typography",
+      "Match Cuts",
+      "Broadcast"
+     ]
+    },
+    "zh": {
+     "title": "世界杯六国快闪卡点热血宣传片",
+     "summary": "15秒演播室级世界杯热血宣传片，通过甩镜、足球匹配剪辑与立体动态文字无缝串联主持开场与六国主题场景。",
+     "tags": [
+      "世界杯宣传",
+      "动态文字",
+      "卡点转场"
+     ]
+    },
+    "zh-TW": {
+     "title": "世界盃六國快閃卡點熱血宣傳片",
+     "summary": "15 秒攝影棚級世界盃熱血宣傳片，透過甩鏡、足球匹配剪輯與立體動態文字無縫串聯主持開場與六國主題場景。",
+     "tags": [
+      "世界盃宣傳",
+      "動態文字",
+      "卡點轉場"
+     ]
+    },
+    "ko": {
+     "title": "월드컵 6개국 키네틱 타이포 하이프 릴",
+     "summary": "뉴스 스튜디오 오프닝에서 6개국 테마 장면으로 휩팬과 매치컷, 3D 키네틱 타이포그래피로 이어지는 15초 월드컵 홍보 영상입니다.",
+     "tags": [
+      "월드컵홍보",
+      "키네틱타이포",
+      "매치컷"
+     ]
+    }
+   }
+  },
+  {
+   "id": "product-65",
+   "category": "product",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "product-65.mp4"
+    ],
+    "poster": "product-65.webp",
+    "width": 720,
+    "height": 1280
+   },
+   "seconds": 10,
+   "ratio": "9:16",
+   "author": {
+    "name": "AIwithMinal",
+    "url": "https://x.com/AIwithMinal"
+   },
+   "sourceUrl": "https://x.com/AIwithMinal/status/2116387165341110470",
+   "needsReference": false,
+   "preview": "Create an ultra-realistic, cinematic luxury motorsport fashion commercial featuring a beautiful young woman wearing a premium white, black, and red racing suit with professional racing boots and gloves. She confidently walks through a dramatic underground racing garage",
+   "complete": false,
+   "prompt": "Create an ultra-realistic, cinematic luxury motorsport fashion commercial featuring a beautiful young woman wearing a premium white, black, and red racing suit with professional racing boots and gloves. She confidently walks through a dramatic underground racing garage surrounded by powerful black sports cars, atmospheric smoke, and glowing red LED lights.\nBegin with a cinematic wide shot as she walks confidently toward the camera, holding a racing helmet. Show dramatic close-ups of her racing outfit, embroidered logos, helmet details, and confident facial expression.\nInclude a premium red-and-black luxury perfume bottle displayed in a dramatic close-up, surrounded by subtle smoke, reflections, and cinematic lighting.\nUse smooth camera movements, slow-motion walking shots, dynamic close-ups, realistic fabric textures, glossy reflections, dramatic shadows, and professional commercial cinematography.\nVisual Style: Photorealistic, luxury motorsport aesthetic, bold red lighting, 8K details, HDR, shallow depth of field, cinematic atmosphere, vertical 9:16 composition.\nImportant: Maintain consistent character identity, outfit design, product appearance, and realistic proportions throughout the video.",
+   "text": {
+    "en": {
+     "title": "Underground Garage Motorsport Perfume Commercial",
+     "summary": "A 9:16 luxury motorsport ad pairing a female racer walking past black supercars in red LED smoke with dramatic macro shots of a red-and-black perfume bottle.",
+     "tags": [
+      "Motorsport Ad",
+      "Perfume Commercial",
+      "Red LED",
+      "Vertical 9:16"
+     ]
+    },
+    "zh": {
+     "title": "地下赛车库红光香水时尚大片",
+     "summary": "9:16 奢华赛车风商业广告，身着赛车服的女车手穿过红光烟雾缭绕的黑色超跑车库，穿插红黑高定香水瓶特写。",
+     "tags": [
+      "赛车美学",
+      "香水广告",
+      "红光氛围"
+     ]
+    },
+    "zh-TW": {
+     "title": "地下賽車庫紅光香水時尚大片",
+     "summary": "9:16 奢華賽車風商業廣告，身著賽車服的女車手穿過紅光煙霧繚繞的黑色超跑車庫，穿插紅黑高訂香水瓶特寫。",
+     "tags": [
+      "賽車美學",
+      "香水廣告",
+      "紅光氛圍"
+     ]
+    },
+    "ko": {
+     "title": "지하 레이싱 차고 모터스포츠 향수 광고",
+     "summary": "붉은 LED와 연기 속 블랙 슈퍼카 사이를 걷는 레이서와 럭셔리 향수 보틀 클로즈업을 결합한 9:16 모터스포츠 패션 광고입니다.",
+     "tags": [
+      "모터스포츠",
+      "향수광고",
+      "레드조명"
+     ]
+    }
+   }
+  },
+  {
+   "id": "product-66",
+   "category": "product",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "product-66.mp4"
+    ],
+    "poster": "product-66.webp",
+    "width": 1276,
+    "height": 720
+   },
+   "seconds": 10,
+   "ratio": "16:9",
+   "author": {
+    "name": "AIwithRubii",
+    "url": "https://x.com/AIwithRubii"
+   },
+   "sourceUrl": "https://x.com/AIwithRubii/status/2130518312232931400",
+   "needsReference": false,
+   "preview": "Create a cinematic luxury fashion commercial featuring a premium burgundy leather backpack with black front pockets and elegant silver zippers. Set the scene inside a futuristic dark luxury showroom with subtle burgundy LED lighting. Start with a black-gloved hand holding a",
+   "complete": false,
+   "prompt": "Create a cinematic luxury fashion commercial featuring a premium burgundy leather backpack with black front pockets and elegant silver zippers. Set the scene inside a futuristic dark luxury showroom with subtle burgundy LED lighting.\n\nStart with a black-gloved hand holding a sleek remote control, revealing the backpack on a large illuminated display. Slowly zoom in to showcase the premium leather texture, metallic logo, detailed stitching, smooth zippers, and spacious interior compartments.\n\nTransition to a stylish model wearing a black futuristic outfit and helmet, carrying the backpack confidently. Use dramatic camera movements, smooth cinematic transitions, luxury product close-ups, realistic reflections, and premium commercial lighting.\n\nEnd with a stunning hero shot of the backpack and elegant text: \"OWN YOUR STYLE\".\n\nUltra-realistic 3D product advertising, 4K quality, luxury brand aesthetic, cinematic atmosphere, sophisticated color grading.",
+   "text": {
+    "en": {
+     "title": "Futuristic Dark Showroom Leather Backpack Ad",
+     "summary": "A sleek 4K product commercial revealing a burgundy leather backpack inside a dark LED showroom before cutting to a futuristic helmeted model.",
+     "tags": [
+      "Backpack Ad",
+      "Futuristic Showroom",
+      "Product Reveal",
+      "4K Commercial"
+     ]
+    },
+    "zh": {
+     "title": "未来感暗黑展厅酒红皮质双肩包广告",
+     "summary": "4K 高端皮具商业广告，黑手套遥控揭幕酒红暗黑展厅中的皮质双肩包，随后切入佩戴未来感头盔的模特演绎。",
+     "tags": [
+      "箱包广告",
+      "未来展厅",
+      "产品揭幕"
+     ]
+    },
+    "zh-TW": {
+     "title": "未來感暗黑展廳酒紅皮質後背包廣告",
+     "summary": "4K 高端皮件商業廣告，黑手套遙控揭幕酒紅暗黑展廳中的皮質後背包，隨後切入配戴未來感頭盔的模特演繹。",
+     "tags": [
+      "箱包廣告",
+      "未來展廳",
+      "產品揭幕"
+     ]
+    },
+    "ko": {
+     "title": "미래형 다크 쇼룸 버건디 가죽 백팩 광고",
+     "summary": "버건디 LED 다크 쇼룸에서 가죽 백팩의 디테일을 공개한 뒤 미래형 헬멧 모델 컷으로 전환되는 4K 럭셔리 제품 광고입니다.",
+     "tags": [
+      "백팩광고",
+      "미래형쇼룸",
+      "제품공개"
+     ]
+    }
+   }
+  },
+  {
+   "id": "product-67",
+   "category": "product",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "product-67.mp4"
+    ],
+    "poster": "product-67.webp",
+    "width": 720,
+    "height": 1280
+   },
+   "seconds": 32,
+   "ratio": "9:16",
+   "author": {
+    "name": "AIwithRubii",
+    "url": "https://x.com/AIwithRubii"
+   },
+   "sourceUrl": "https://x.com/AIwithRubii/status/2121808985217266135",
+   "needsReference": false,
+   "preview": "Create a high-end luxury handbag commercial for a premium fashion brand. A sophisticated female model with slicked-back dark hair wears an elegant dark burgundy leather outfit, showcasing a collection of crocodile-textured leather handbags in burgundy, ivory, and black. Start",
+   "complete": false,
+   "prompt": "Create a high-end luxury handbag commercial for a premium fashion brand. A sophisticated female model with slicked-back dark hair wears an elegant dark burgundy leather outfit, showcasing a collection of crocodile-textured leather handbags in burgundy, ivory, and black. \nStart with an extreme close-up of the model holding a glossy burgundy handbag, highlighting its crocodile texture, golden hardware, and intricate stitching. Transition into elegant full-body fashion poses against a clean minimalist white studio background. Show artistic product shots of handbags displayed on marble surfaces with soft atmospheric smoke, delicate gold chain details, and dramatic close-ups. Finish with a premium collection showcase featuring all three handbag colors.\nUltra-realistic luxury fashion photography, cinematic studio lighting, editorial Vogue aesthetic, sophisticated composition, smooth camera movements, realistic leather textures, premium commercial production, 4K, vertical 9:16. No extra text, no watermark.",
+   "text": {
+    "en": {
+     "title": "Crocodile Leather Luxury Handbag Trio Showcase",
+     "summary": "A 9:16 editorial commercial showcasing burgundy, ivory, and black crocodile-textured leather handbags through model poses and smoky marble product shots.",
+     "tags": [
+      "Luxury Handbags",
+      "Leather Texture",
+      "Editorial Ad",
+      "Vertical 9:16"
+     ]
+    },
+    "zh": {
+     "title": "鳄鱼纹奢华手袋三色高定展示片",
+     "summary": "9:16 杂志级奢华皮具广告，通过模特棚拍与大理石薄雾微距镜头全面展示酒红、象牙白与黑色鳄鱼纹手袋。",
+     "tags": [
+      "奢华手袋",
+      "鳄鱼皮纹",
+      "棚拍广告"
+     ]
+    },
+    "zh-TW": {
+     "title": "鱷魚紋奢華手袋三色高訂展示片",
+     "summary": "9:16 雜誌級奢華皮件廣告，透過模特棚拍與大理石薄霧微距鏡頭全面展示酒紅、象牙白與黑色鱷魚紋手袋。",
+     "tags": [
+      "奢華手袋",
+      "鱷魚皮紋",
+      "棚拍廣告"
+     ]
+    },
+    "ko": {
+     "title": "악어 가죽 3색 럭셔리 핸드백 컬렉션 광고",
+     "summary": "버건디·아이보리·블랙 악어 가죽 핸드백을 모델 포즈와 대리석 스모크 제품 컷으로 우아하게 담아낸 9:16 하이패션 광고입니다.",
+     "tags": [
+      "럭셔리핸드백",
+      "가죽질감",
+      "에디토리얼"
+     ]
+    }
+   }
+  },
+  {
+   "id": "product-69",
+   "category": "product",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "product-69.mp4"
+    ],
+    "poster": "product-69.webp",
+    "width": 720,
+    "height": 810
+   },
+   "seconds": 20,
+   "ratio": "4:5",
+   "author": {
+    "name": "insmind_com",
+    "url": "https://x.com/insmind_com"
+   },
+   "sourceUrl": "https://x.com/insmind_com/status/2086097705340964918",
+   "needsReference": true,
+   "preview": "Use the uploaded product image as the main reference. Keep the same garment, logo, colors, shape, proportions, fabric, and visible details throughout. Do not change the product or add extra clothing. Start with a close-up fabric reveal, then show the full product from the front",
+   "complete": false,
+   "prompt": "Use the uploaded product image as the main reference. Keep the same garment, logo, colors, shape, proportions, fabric, and visible details throughout. Do not change the product or add extra clothing. Start with a close-up fabric reveal, then show the full product from the front in a pale gray concrete display space. Use clean cuts to show the fabric texture, main seam or panel, logo, and collar or other key detail. Return to the full front view, then add one thin warm-white light line moving around the product with a few small particles. Keep the product stable and front-facing. End in a tighter gray display space with the same product centered. Use slow camera movement, soft lighting, realistic fabric texture, and clear product details. No people, no voice-over, no extra objects.\n\nSee the final version 👏",
+   "text": {
+    "en": {
+     "title": "Minimal Concrete Studio Garment Product Showcase",
+     "summary": "A clean reference-locked ecommerce video highlighting an uploaded garment's fabric, seams, and logo in a pale gray concrete space with a subtle light trail.",
+     "tags": [
+      "Ecommerce Video",
+      "Product Reference",
+      "Concrete Studio",
+      "Garment Detail"
+     ]
+    },
+    "zh": {
+     "title": "极简水泥棚服装细节光效展示片",
+     "summary": "严格保持参考图服饰不变的电商展示视频，在浅灰水泥空间内以舒缓运镜呈现面料、走线与标志，并辅以暖白光轨环绕。",
+     "tags": [
+      "电商展示",
+      "服装细节",
+      "极简灰棚"
+     ]
+    },
+    "zh-TW": {
+     "title": "極簡水泥棚服裝細節光效展示片",
+     "summary": "嚴格保持參考圖服飾不變的電商展示影片，在淺灰水泥空間內以舒緩運鏡呈現面料、車縫與標誌，並輔以暖白光軌環繞。",
+     "tags": [
+      "電商展示",
+      "服裝細節",
+      "極簡灰棚"
+     ]
+    },
+    "ko": {
+     "title": "미니멀 콘크리트 스튜디오 의류 제품 쇼케이스",
+     "summary": "업로드한 의류의 원단·봉제선·로고를 그대로 유지한 채 회색 콘크리트 공간에서 은은한 빛줄기와 함께 보여주는 이커머스 영상입니다.",
+     "tags": [
+      "이커머스영상",
+      "제품디테일",
+      "미니멀스튜디오"
+     ]
+    }
+   }
+  },
+  {
+   "id": "product-70",
+   "category": "product",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "product-70.mp4"
+    ],
+    "poster": "product-70.webp",
+    "width": 720,
+    "height": 1280
+   },
+   "seconds": 10,
+   "ratio": "9:16",
+   "author": {
+    "name": "carolletta",
+    "url": "https://x.com/carolletta"
+   },
+   "sourceUrl": "https://x.com/carolletta/status/2113964100166525208",
+   "needsReference": false,
+   "preview": "The video was generated with Seedance 2.0 inside ImagineArt. Holographic Sunshine Video Prompt Share✨🌟 Luxury fashion advertisement, multi-shot, 9:16, bright summer sun, deep cobalt-blue sky. Shot 1: Low-angle slow zoom-out from her face to a waist-up shot. She runs her hand",
+   "complete": false,
+   "prompt": "The video was generated with Seedance 2.0 inside ImagineArt.\n\nHolographic Sunshine Video Prompt Share✨🌟\n\nLuxury fashion advertisement, multi-shot, 9:16, bright summer sun, deep cobalt-blue sky.\nShot 1: Low-angle slow zoom-out from her face to a waist-up shot. She runs her hand back throughher windswept blonde hair, and the oversized peach holographic jacket billows in the breeze.\nShot 2: Macro detail. The camera slowly tracks across the iridescent PVC jacket as sunlight passesthrough the plastic and peach, gold and aqua reflections shimmer and shift.\nShot 3: Slow push-in to a close-up of her face. She tilts her head down toward the camera, a sun glintflashes across her rimless glasses, and she gives a confident, subtle smile.Elegant, graceful, slow motion, the same model throughout, warm and luminous, no text.",
+   "text": {
+    "en": {
+     "title": "Holographic Sunshine Summer Fashion 3-Shot Ad",
+     "summary": "A luminous 9:16 slow-motion fashion clip under a deep cobalt sky highlighting an iridescent peach PVC jacket shimmering in bright summer sunlight.",
+     "tags": [
+      "Holographic Fashion",
+      "Summer Sun",
+      "Slow Motion",
+      "Multi-Shot"
+     ]
+    },
+    "zh": {
+     "title": "夏日晴空全息幻彩外套三镜头广告",
+     "summary": "9:16 璀璨夏日时尚慢动作短片，深蓝晴空下微风拂动金色长发，蜜桃色全息 PVC 外套在阳光折射下流光溢彩。",
+     "tags": [
+      "全息幻彩",
+      "夏日时尚",
+      "三镜头广告"
+     ]
+    },
+    "zh-TW": {
+     "title": "夏日晴空全息幻彩外套三鏡頭廣告",
+     "summary": "9:16 璀璨夏日時尚慢動作短片，深藍晴空下微風拂動金色長髮，蜜桃色全息 PVC 外套在陽光折射下流光溢彩。",
+     "tags": [
+      "全息幻彩",
+      "夏日時尚",
+      "三鏡頭廣告"
+     ]
+    },
+    "ko": {
+     "title": "홀로그래픽 선샤인 여름 패션 3컷 광고",
+     "summary": "코발트빛 하늘 아래 피치 홀로그래픽 PVC 재킷이 여름 햇살에 영롱하게 빛나는 9:16 슬로모션 럭셔리 패션 광고입니다.",
+     "tags": [
+      "홀로그래픽",
+      "여름패션",
+      "슬로모션"
+     ]
+    }
+   }
+  },
+  {
+   "id": "craft-timelapse-27",
+   "category": "craft-timelapse",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "craft-timelapse-27.mp4"
+    ],
+    "poster": "craft-timelapse-27.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 20,
+   "ratio": "16:9",
+   "author": {
+    "name": "itslilyta",
+    "url": "https://x.com/itslilyta"
+   },
+   "sourceUrl": "https://x.com/itslilyta/status/2097285583643279669",
+   "needsReference": false,
+   "preview": "cinematic luxury bridal fashion runway film, set on an enchanting outdoor garden runway inspired by vintage European cottagecore aesthetics. The entire runway is surrounded by lush greenery, blooming white and pastel flowers, wildflowers, climbing roses, tall elegant trees, soft",
+   "complete": false,
+   "prompt": "cinematic luxury bridal fashion runway film, set on an enchanting outdoor garden runway inspired by vintage European cottagecore aesthetics. The entire runway is surrounded by lush greenery, blooming white and pastel flowers, wildflowers, climbing roses, tall elegant trees, soft grass and delicate butterflies naturally flying through the scene. The atmosphere feels like an expensive vintage European garden fashion show, romantic, dreamy, timeless and slightly magical.\n\nA breathtaking female haute couture bridal model walks confidently and gracefully toward the camera. She wears an extraordinary custom-made PURE WHITE wedding gown, entirely white with absolutely no colored fabric. The gown is crafted from luxurious silk, delicate translucent tulle, fine couture lace and layered flowing fabric, completely embellished with thousands of tiny sparkling crystal and diamond-like details. Intricate white-on-white embroidery covers the bodice, with elegant off-shoulder details, a sculpted couture silhouette and an enormous cathedral-length flowing train.\n\nShe wears an extravagant diamond necklace, matching diamond earrings, an elegant sparkling bridal tiara and a long translucent white veil. Her face is ethereally beautiful and almost unreal, with perfectly symmetrical high-fashion features, flawless yet realistic skin texture, natural expression and sophisticated bridal elegance.\n\n0–4s: Wide cinematic establishing shot. The bride emerges from a charming ivy-covered garden entrance and slowly begins walking along the outdoor runway. The runway is surrounded by abundant flowers, ancient trees, lush greenery and butterflies gently flying around her. Vintage European cottagecore atmosphere, soft morning sunlight filtering through the trees, subtle film grain, dreamy natural haze.\n\n4–8s: The camera smoothly tracks backward in front of her, capturing her entire body. Her pure white couture gown and enormous cathedral train flow naturally with every step. The silk, tulle and lace move realistically in the gentle garden breeze. Thousands of crystals catch the sunlight and sparkle naturally. Small butterflies occasionally pass through the foreground.\n\n8–12s: The camera slowly moves closer from a medium shot into an elegant close-up, revealing her ethereal face, sparkling diamond necklace, tiara, translucent veil and extremely intricate white crystal embroidery. Soft sunlight creates beautiful highlights across the diamonds while flowers and greenery become creamy bokeh in the background. She maintains a calm, elegant and confident expression.\n\n12–15s: The camera gently moves slightly around her as she reaches the end of the garden runway and makes a graceful subtle turn. The enormous white cathedral train sweeps beautifully across the flower-covered path, revealing its full dramatic scale. Butterflies flutter around the train as sunlight shines through the translucent veil. A breathtaking final luxury bridal fashion moment, like a vintage European couture film.\n\nPhotorealistic human movement, realistic walking motion, realistic silk and tulle fabric physics, physically accurate veil and train movement, natural wind interaction, realistic sparkling crystals, premium haute couture craftsmanship, pure white bridal color palette, outdoor natural lighting, vintage European cottagecore aesthetic, romantic garden atmosphere, soft cinematic film grain, subtle vintage lens characteristics, dreamy shallow depth of field, sophisticated fashion photography, elegant composition, luxurious but natural, timeless, ethereal, cinematic 8K, no text, no logo, no watermark, no modern buildings, no indoor runway, no colored wedding gown.",
+   "text": {
+    "en": {
+     "title": "Vintage European Garden Bridal Couture Runway",
+     "summary": "A dreamy 15-second cottagecore outdoor runway film following a couture bride in a crystal-embroidered pure white cathedral-train gown among blooming flowers and butterflies.",
+     "tags": [
+      "Bridal Couture",
+      "Garden Runway",
+      "Cottagecore",
+      "Luxury Film"
+     ]
+    },
+    "zh": {
+     "title": "复古欧式庄园高定纯白婚纱大秀",
+     "summary": "15秒梦幻欧式田园户外婚纱秀场短片，身穿纯白水晶刺绣长拖尾高定婚纱的新娘在繁花与飞舞彩蝶间优雅漫步。",
+     "tags": [
+      "高定婚纱",
+      "花园秀场",
+      "复古浪漫"
+     ]
+    },
+    "zh-TW": {
+     "title": "復古歐式莊園高訂純白婚紗大秀",
+     "summary": "15 秒夢幻歐式田園戶外婚紗秀場短片，身穿純白水晶刺繡長拖尾高訂婚紗的新娘在繁花與飛舞彩蝶間優雅漫步。",
+     "tags": [
+      "高訂婚紗",
+      "花園秀場",
+      "復古浪漫"
+     ]
+    },
+    "ko": {
+     "title": "빈티지 유럽 정원 오트쿠튀르 브라이덜 런웨이",
+     "summary": "꽃과 나비가 어우러진 유럽 정원 런웨이에서 순백의 크리스털 웨딩드레스를 입은 모델이 우아하게 걷는 15초 브라이덜 필름입니다.",
+     "tags": [
+      "웨딩쿠튀르",
+      "가든런웨이",
+      "코티지코어"
+     ]
+    }
+   }
+  },
+  {
+   "id": "animation-58",
+   "category": "animation",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "animation-58.mp4"
+    ],
+    "poster": "animation-58.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 15,
+   "ratio": "16:9",
+   "author": {
+    "name": "ZDuo_MoreAi",
+    "url": "https://x.com/ZDuo_MoreAi"
+   },
+   "sourceUrl": "https://x.com/ZDuo_MoreAi/status/2121229090678313268",
+   "needsReference": false,
+   "preview": "👇 A 15-second hyper-realistic cinematic fashion campaign video. European woman, fair glowing skin, sharp features, wavy blonde hair in sleek high ponytail, small dark rectangular sunglasses, pearl drop earring, oversized light blue black-red graphic streetwear jersey, sage",
+   "complete": false,
+   "prompt": "👇\n\nA 15-second hyper-realistic cinematic fashion campaign video. European woman, fair glowing skin, sharp features, wavy blonde hair in sleek high ponytail, small dark rectangular sunglasses, pearl drop earring, oversized light blue black-red graphic streetwear jersey, sage green wide-leg trousers, black pointed-toe heels, babypink smooth leather hobo shoulder bag with gold dome studs hanging naturally on arm throughout all scenes.\nScene 1 · 3 sec Full body wide shot. She stands alone on Paris cobblestone street corner, adjusting sunglasses with one hand, babypink bag hanging naturally on arm, warm golden hour light, real people and city\nchaos blurring around her, classic Haussmann buildings background.\nScene 2 · 3 sec Full body shot. She strides boldly across Paris zebra crossing on Champs-Elysees, iced coffee cup in one hand, babypink bag with gold studs swinging on other arm, mouth slightly open as if singing,\nbold confident walk, cars and city blurring behind her.\nScene 3 · 3 sec Full cinematic wide establishing shot. She is tiny in center of frame walking down grand Paris\nboulevard, Arc de Triomphe massive in background, real crowd of people around her, babypink bag clearly visible as burgundy detail on her arm.\nScene 4 · 3 sec Medium shot. She stops on a sunlit Paris cobblestone street, spontaneous small carefree dance move, arms slightly out, babypink bag swinging naturally, street musician blurred in background, joyful open expression, warm golden light on face.\nScene 5 · 3 sec Medium close-up. She stands inside Paris Metro carriage holding pole, slowly pushes sunglasses up with one finger, slight smirk, babypink bag with gold dome studs clearly visible on arm, moody\nwarm metro overhead lighting, other passengers naturally blurred in background.\nSmooth seamless transitions between all 5 scenes. Overall mood: Candid chaotic Parisian city energy, luxury streetwear editorial, golden hour warmth, shot on Canon EOS R5 35mm f/1.4, Kodak Portra 400 film tone, natural film grain, handheld\ncamera movement, real people in background every scene, hyper-realistic photography feel, no plastic skin, no robotic movement, no stiff poses, no AI artifacts.\nAVOID: cartoon, CGI, plastic skin, robotic movement, stiff poses, blurry face, overexposed, watermark, text overlay, logo, AI generated look, jerky motion, empty streets, studio background, fake crowd, extra fingers, deformed\n\n#aivideo #seedance2 #StreetStyle ☀️",
+   "text": {
+    "en": {
+     "title": "Golden-Hour Paris Streetwear Five-Scene Campaign",
+     "summary": "A 15-second Kodak-toned Parisian fashion reel following a model with a baby-pink leather bag from Haussmann streets and Champs-Élysées to the Paris Metro.",
+     "tags": [
+      "Paris Streetwear",
+      "Five Scenes",
+      "Golden Hour",
+      "Film Tone"
+     ]
+    },
+    "zh": {
+     "title": "巴黎落日街头五场景潮流短片",
+     "summary": "15秒柯达胶片色调巴黎街拍时尚短片，跟随背着淡粉皮包的模特穿梭于奥斯曼街角、香榭丽舍、凯旋门与巴黎地铁。",
+     "tags": [
+      "巴黎街拍",
+      "五场景切换",
+      "胶片色调"
+     ]
+    },
+    "zh-TW": {
+     "title": "巴黎落日街頭五場景潮流短片",
+     "summary": "15 秒柯達底片色調巴黎街拍時尚短片，跟隨揹著淡粉皮包的模特穿梭於奧斯曼街角、香榭麗舍、凱旋門與巴黎地鐵。",
+     "tags": [
+      "巴黎街拍",
+      "五場景切換",
+      "底片色調"
+     ]
+    },
+    "ko": {
+     "title": "골든아워 파리 스트리트웨어 5씬 캠페인",
+     "summary": "베이비핑크 가죽 백을 멘 모델이 파리 오스만 거리, 샹젤리제, 개선문, 파리 지하철을 누비는 15초 필름 톤 패션 캠페인입니다.",
+     "tags": [
+      "파리스트리트",
+      "5씬구성",
+      "필름톤"
      ]
     }
    }

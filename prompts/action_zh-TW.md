@@ -3,7 +3,7 @@
 <a href="https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-seedance-2.0-prompts"><img src="../assets/banner.jpg" alt="Awesome Seedance 2.0 提示詞" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-291_cases-111111)](../README_zh-TW.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-314_cases-111111)](../README_zh-TW.md#menu)
 [![Try Seedance 2.0 on APIKO](https://img.shields.io/badge/Try_Seedance_2.0-on_APIKO-4F46E5)](https://apiko.app/zh-tw/models/seedance-2.0?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.0-prompts&utm_content=model_try)
 [![Seedance 2.0 API docs](https://img.shields.io/badge/Seedance_2.0-API_docs-111111)](https://apiko.app/zh-tw/docs/api-manual/video-series/seedance/seedance-2.0?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.0-prompts&utm_content=docs)
 
@@ -16,7 +16,7 @@
 
 # 🥊 動作 · Awesome Seedance 2.0 提示詞
 
-[← 回到 README](../README_zh-TW.md) · 本頁共 54 則。提示詞保持原文，未翻譯。
+[← 回到 README](../README_zh-TW.md) · 本頁共 55 則。提示詞保持原文，未翻譯。
 
 > 打鬥、追逐和特技，從武俠對決到機車逃亡。
 
@@ -74,9 +74,10 @@
 - [印度動作大片採石場反重力群戰](#action-52)
 - [落日懸崖龍袍劍客聚暗能劈碎山岩](#action-53)
 - [月夜古村金紋戰士揮藍劍抗巨龍](#action-54)
+- [女子跳台跳水起跳入水連貫動作](#action-55)
 
 <a id="action-01"></a>
-### 32. 抱著金幣袋衝下甲板跳海
+### 36. 抱著金幣袋衝下甲板跳海
 
 作者 [@CoffeeVectors](https://x.com/CoffeeVectors) · 14 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-01#action-01)** · [原帖](https://x.com/CoffeeVectors/status/2021713445855355226)
 
@@ -90,7 +91,7 @@ camera follow him underwater.
 ```
 
 <a id="action-02"></a>
-### 33. 珠寶店裡的武打戲
+### 37. 珠寶店裡的武打戲
 
 作者 [@mimu_ai1](https://x.com/mimu_ai1) · 10 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-02#action-02)** · [原帖](https://x.com/mimu_ai1/status/2091215411341930633)
 
@@ -103,7 +104,7 @@ A dynamic, cinematic action sequence inside a luxury jewelry boutique at night. 
 ```
 
 <a id="action-03"></a>
-### 34. 機車壓彎穿越山路
+### 38. 機車壓彎穿越山路
 
 作者 [@Just_sharon7](https://x.com/Just_sharon7) · 17 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-03#action-03)** · [原帖](https://x.com/Just_sharon7/status/2091546827212636576)
 
@@ -185,7 +186,7 @@ Premium AAA quality, photorealistic cinematic rendering, pure speed and freedom 
 ```
 
 <a id="action-04"></a>
-### 35. 捷運站裡破柱而出的女打星
+### 39. 捷運站裡破柱而出的女打星
 
 作者 [@ayzalnooor24521](https://x.com/ayzalnooor24521) · 20 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-04#action-04)** · [原帖](https://x.com/ayzalnooor24521/status/2099725642736845113)
 
@@ -198,7 +199,7 @@ Created a 20-second cinematic video in a realistic Korean action-drama style, fe
 ```
 
 <a id="action-05"></a>
-### 36. 龍騎士劈向裝甲巨人
+### 40. 龍騎士劈向裝甲巨人
 
 作者 [@Zyrellix](https://x.com/Zyrellix) · 15 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-05#action-05)** · [原帖](https://x.com/Zyrellix/status/2092828997662978051)
 
@@ -211,7 +212,7 @@ A low-angle dynamic action tracking shot in a apocalyptic, ruined city modern ur
 ```
 
 <a id="action-06"></a>
-### 37. 機械翼女戰士大戰巨獸
+### 41. 機械翼女戰士大戰巨獸
 
 作者 [@Aiwithmaha](https://x.com/Aiwithmaha) · 32 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-06#action-06)** · [原帖](https://x.com/Aiwithmaha/status/2104390191352103147)
 
@@ -224,7 +225,7 @@ Create a 31-second ultra-realistic cinematic action sequence set in a destroyed 
 ```
 
 <a id="action-07"></a>
-### 38. 白衣人在湖上高樁間騰躍
+### 42. 白衣人在湖上高樁間騰躍
 
 作者 [@ayzalnooor24521](https://x.com/ayzalnooor24521) · 30 秒 · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-07#action-07)** · [原帖](https://x.com/ayzalnooor24521/status/2113128549930729895)
 
@@ -237,7 +238,7 @@ Create it 30-second video featuring a breathtaking cinematic acrobatic performan
 ```
 
 <a id="action-08"></a>
-### 39. 韓式庭院裡的女武者
+### 43. 韓式庭院裡的女武者
 
 作者 [@AIwithMinal](https://x.com/AIwithMinal) · 30 秒 · 21:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-08#action-08)** · [原帖](https://x.com/AIwithMinal/status/2100444829880914240)
 
@@ -250,7 +251,7 @@ Ultra-realistic cinematic scene of a fierce young woman standing confidently in 
 ```
 
 <a id="action-09"></a>
-### 40. 動物園拍照時獅子撲來
+### 44. 動物園拍照時獅子撲來
 
 作者 [@Aiwithmaha](https://x.com/Aiwithmaha) · 20 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-09#action-09)** · [原帖](https://x.com/Aiwithmaha/status/2111646777187450940)
 
@@ -263,7 +264,7 @@ Create a 20-second cinematic, ultra-realistic AI video featuring a young Korean 
 ```
 
 <a id="action-10"></a>
-### 41. 巨龍追著女子穿過貨櫃碼頭
+### 45. 巨龍追著女子穿過貨櫃碼頭
 
 作者 [@Aiwithmaha](https://x.com/Aiwithmaha) · 46 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-10#action-10)** · [原帖](https://x.com/Aiwithmaha/status/2108380075796418791)
 
@@ -276,7 +277,7 @@ Create a 45-second ultra-realistic cinematic action video set in a large shippin
 ```
 
 <a id="action-11"></a>
-### 42. 雨夜街頭的扭打與追逐
+### 46. 雨夜街頭的扭打與追逐
 
 作者 [@Lianaalane](https://x.com/Lianaalane) · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-11#action-11)** · [原帖](https://x.com/Lianaalane/status/2100088243492385019)
 
@@ -289,7 +290,7 @@ Create a 30-second cinematic, ultra-realistic live-action video set on a rainy c
 ```
 
 <a id="action-12"></a>
-### 43. 手持步槍逃出戰火中的城市
+### 47. 手持步槍逃出戰火中的城市
 
 作者 [@Aiwithmaha](https://x.com/Aiwithmaha) · 28 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-12#action-12)** · [原帖](https://x.com/Aiwithmaha/status/2112389039341113538)
 
@@ -311,7 +312,7 @@ Avoid cartoon effects, distorted anatomy, extra fingers, flickering, unwanted te
 ```
 
 <a id="action-13"></a>
-### 44. 老虎戰士在燃燒的廢墟中激戰
+### 48. 老虎戰士在燃燒的廢墟中激戰
 
 作者 [@Aiwithmaha](https://x.com/Aiwithmaha) · 15 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-13#action-13)** · [原帖](https://x.com/Aiwithmaha/status/2106938584431526162)
 
@@ -324,7 +325,7 @@ Create a cinematic 14.6-second action scene featuring a powerful anthropomorphic
 ```
 
 <a id="action-14"></a>
-### 45. 穿韓服奔過古代市集
+### 49. 穿韓服奔過古代市集
 
 作者 [@Aiwithmaha](https://x.com/Aiwithmaha) · 50 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-14#action-14)** · [原帖](https://x.com/Aiwithmaha/status/2102260032348078455)
 
@@ -337,7 +338,7 @@ Created a beautiful Korean girl walking confidently through a traditional Korean
 ```
 
 <a id="action-15"></a>
-### 46. 銀髮女戰士持火焰長矛衝鋒
+### 50. 銀髮女戰士持火焰長矛衝鋒
 
 作者 [@Aiwithmaha](https://x.com/Aiwithmaha) · 15 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-15#action-15)** · [原帖](https://x.com/Aiwithmaha/status/2109137173224337478)
 
@@ -350,7 +351,7 @@ Created a 15-second ultra-realistic cinematic fantasy action video featuring a p
 ```
 
 <a id="action-16"></a>
-### 47. 紅衣女劍客夜戰古村
+### 51. 紅衣女劍客夜戰古村
 
 作者 [@Aiwithmaha](https://x.com/Aiwithmaha) · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-16#action-16)** · [原帖](https://x.com/Aiwithmaha/status/2105162931847807476)
 
@@ -363,7 +364,7 @@ Create a 30-second cinematic, ultra-realistic wuxia-style video set at night in 
 ```
 
 <a id="action-17"></a>
-### 48. 一鏡到底的戰機迎擊海怪
+### 52. 一鏡到底的戰機迎擊海怪
 
 作者 [@Weeleey6](https://x.com/Weeleey6) · 15 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-17#action-17)** · [原帖](https://x.com/Weeleey6/status/2089244905960821226)
 
@@ -397,7 +398,7 @@ RULES: References are appearance only, do not recreate. The monster is a stylize
 ```
 
 <a id="action-18"></a>
-### 49. 黃金時刻澀谷路口近身格鬥
+### 53. 黃金時刻澀谷路口近身格鬥
 
 作者 [@yourPlugAI](https://x.com/yourPlugAI) · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-18#action-18)** · [原帖](https://x.com/yourPlugAI/status/2089009512854200745)
 
@@ -455,7 +456,7 @@ Flow: rapid circular redirects (Tai Chi) into lightning-fast hard strikes (Muay 
 ```
 
 <a id="action-19"></a>
-### 50. 用 YAML 寫的跑酷鏡頭
+### 54. 用 YAML 寫的跑酷鏡頭
 
 作者 [@yudotanaka](https://x.com/yudotanaka) · 15 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-19#action-19)** · [原帖](https://x.com/yudotanaka/status/2079900274064490842)
 
@@ -609,7 +610,7 @@ output_rules:
 ```
 
 <a id="action-20"></a>
-### 51. 7 秒賽博龐克刀戰
+### 55. 7 秒賽博龐克刀戰
 
 作者 [@luxaios](https://x.com/luxaios) · 9 秒 · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-20#action-20)** · [原帖](https://x.com/luxaios/status/2080628740955218120)
 
@@ -650,7 +651,7 @@ Negative prompt: blood, gore, wounds, severed limbs, visible injury, slow clumsy
 ```
 
 <a id="action-21"></a>
-### 52. 分開的海牆間車隊突圍
+### 56. 分開的海牆間車隊突圍
 
 作者 [@DanaGreenAI](https://x.com/DanaGreenAI) · 15 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-21#action-21)** · [原帖](https://x.com/DanaGreenAI/status/2022060390411383290)
 
@@ -663,7 +664,7 @@ A multi shot high action epic video about exodus story in the style of mad max
 ```
 
 <a id="action-22"></a>
-### 53. 韓服女戰士夜巷決鬥
+### 57. 韓服女戰士夜巷決鬥
 
 作者 [@AIwithMinal](https://x.com/AIwithMinal) · 15 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-22#action-22)** · [原帖](https://x.com/AIwithMinal/status/2113849008812872170)
 
@@ -676,7 +677,7 @@ Create a cinematic, ultra-realistic video of a fearless warrior with intense eye
 ```
 
 <a id="action-23"></a>
-### 54. 手持環繞兩名拳手對練
+### 58. 手持環繞兩名拳手對練
 
 作者 [@AIVideoDotCom](https://x.com/AIVideoDotCom) · 7 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-23#action-23)** · [原帖](https://x.com/AIVideoDotCom/status/2021708002286501951)
 
@@ -693,7 +694,7 @@ movement: smooth parallax, consistent objects, stable faces; no text
 ```
 
 <a id="action-24"></a>
-### 55. 二戰機車突圍
+### 59. 二戰機車突圍
 
 作者 [@pewdenai](https://x.com/pewdenai) · 20 秒 · 21:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-24#action-24)** · [原帖](https://x.com/pewdenai/status/2021648907915411795)
 
@@ -706,7 +707,7 @@ Create a cinematic WW2 motorcycle escape sequence that makes sora and veo questi
 ```
 
 <a id="action-25"></a>
-### 56. 黃昏竹林對決
+### 60. 黃昏竹林對決
 
 作者 [@hckinz](https://x.com/hckinz) · 15 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-25#action-25)** · [原帖](https://x.com/hckinz/status/2022062799732777214)
 
@@ -726,7 +727,7 @@ back-to-back. The straw-caped blademaster's bamboo hat splits open, and the scen
 ```
 
 <a id="action-26"></a>
-### 57. 地鐵站內的近身格鬥對決
+### 61. 地鐵站內的近身格鬥對決
 
 作者 [@laviniavelle](https://x.com/laviniavelle) · 20 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-26#action-26)** · [原帖](https://x.com/laviniavelle/status/2093162800747282739)
 
@@ -739,7 +740,7 @@ A dynamic, cinematic action scene set inside a underground subway station. A you
 ```
 
 <a id="action-27"></a>
-### 58. 浴室鏡中倒影延遲壞笑偽紀錄片
+### 62. 浴室鏡中倒影延遲壞笑偽紀錄片
 
 作者 [@johnAGI168](https://x.com/johnAGI168) · 15 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-27#action-27)** · [原帖](https://x.com/johnAGI168/status/2020788951678607813)
 
@@ -754,7 +755,7 @@ A dynamic, cinematic action scene set inside a underground subway station. A you
 ```
 
 <a id="action-28"></a>
-### 59. 巨手拉開藍天拉鍊顯露賽博龐克世界
+### 63. 巨手拉開藍天拉鍊顯露賽博龐克世界
 
 作者 [@johnAGI168](https://x.com/johnAGI168) · 15 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-28#action-28)** · [原帖](https://x.com/johnAGI168/status/2020727853281628276)
 
@@ -784,7 +785,7 @@ A dynamic, cinematic action scene set inside a underground subway station. A you
 ```
 
 <a id="action-29"></a>
-### 60. 月下森林水龍與金色閃電雙劍客極速對決
+### 64. 月下森林水龍與金色閃電雙劍客極速對決
 
 作者 [@johnAGI168](https://x.com/johnAGI168) · 15 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-29#action-29)** · [原帖](https://x.com/johnAGI168/status/2021610292979876208)
 
@@ -821,7 +822,7 @@ A dynamic, cinematic action scene set inside a underground subway station. A you
 ```
 
 <a id="action-30"></a>
-### 61. 婚禮退婚書撕碎瞬間直升機轟鳴反轉
+### 65. 婚禮退婚書撕碎瞬間直升機轟鳴反轉
 
 作者 [@johnAGI168](https://x.com/johnAGI168) · 15 秒 · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-30#action-30)** · [原帖](https://x.com/johnAGI168/status/2020688711172620665)
 
@@ -836,7 +837,7 @@ A dynamic, cinematic action scene set inside a underground subway station. A you
 ```
 
 <a id="action-31"></a>
-### 62. 重慶摩天樓間卡住的哥吉拉級大橘貓
+### 66. 重慶摩天樓間卡住的哥吉拉級大橘貓
 
 作者 [@johnAGI168](https://x.com/johnAGI168) · 15 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-31#action-31)** · [原帖](https://x.com/johnAGI168/status/2020717903134204344)
 
@@ -851,7 +852,7 @@ A dynamic, cinematic action scene set inside a underground subway station. A you
 ```
 
 <a id="action-32"></a>
-### 63. 海上摩托墜入大白鯊群後的虎鯨救援
+### 67. 海上摩托墜入大白鯊群後的虎鯨救援
 
 作者 [@AvelyrahnAI](https://x.com/AvelyrahnAI) · 30 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-32#action-32)** · [原帖](https://x.com/AvelyrahnAI/status/2121113408485617748)
 
@@ -868,7 +869,7 @@ Cinematic 4K action shot, low-angle perspective. A young blonde woman in a schoo
 ```
 
 <a id="action-33"></a>
-### 64. 帶人物參考鎖定的浴室鏡面延遲驚悚片
+### 68. 帶人物參考鎖定的浴室鏡面延遲驚悚片
 
 作者 [@msjiaozhu](https://x.com/msjiaozhu) · 15 秒 · 4:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-33#action-33)** · [原帖](https://x.com/msjiaozhu/status/2021777584913363052)
 
@@ -892,7 +893,7 @@ Cinematic 4K action shot, low-angle perspective. A young blonde woman in a schoo
 ```
 
 <a id="action-34"></a>
-### 65. 霓虹街頭 80 歲銀髮酷奶奶饒舌 MV
+### 69. 霓虹街頭 80 歲銀髮酷奶奶饒舌 MV
 
 作者 [@songguoxiansen](https://x.com/songguoxiansen) · 15 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-34#action-34)** · [原帖](https://x.com/songguoxiansen/status/2033175478765289598)
 
@@ -907,7 +908,7 @@ Cinematic 4K action shot, low-angle perspective. A young blonde woman in a schoo
 ```
 
 <a id="action-35"></a>
-### 66. 霓虹地鐵內持電化巨鐮連斬骷髏戰士
+### 70. 霓虹地鐵內持電化巨鐮連斬骷髏戰士
 
 作者 [@liluocheng13](https://x.com/liluocheng13) · 15 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-35#action-35)** · [原帖](https://x.com/liluocheng13/status/2119302185263743113)
 
@@ -950,7 +951,7 @@ Cinematic 4K action shot, low-angle perspective. A young blonde woman in a schoo
 ```
 
 <a id="action-36"></a>
-### 67. 老式火車車廂內無慢動作寫實鐵鍊格鬥
+### 71. 老式火車車廂內無慢動作寫實鐵鍊格鬥
 
 作者 [@Adam38363368936](https://x.com/Adam38363368936) · 15 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-36#action-36)** · [原帖](https://x.com/Adam38363368936/status/2123082060323754024)
 
@@ -995,7 +996,7 @@ Cinematic 4K action shot, low-angle perspective. A young blonde woman in a schoo
 ```
 
 <a id="action-37"></a>
-### 68. 荒原廢墟孤膽黑甲騎士迎戰熔岩巨獸
+### 72. 荒原廢墟孤膽黑甲騎士迎戰熔岩巨獸
 
 作者 [@draavenai](https://x.com/draavenai) · 31 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-37#action-37)** · [原帖](https://x.com/draavenai/status/2125631977210720296)
 
@@ -1010,7 +1011,7 @@ A dark cinematic medieval fantasy battle in a ruined wasteland under a cloudy gr
 ```
 
 <a id="action-38"></a>
-### 69. 一女敵二壯漢 10 鏡即時高燃近身格鬥
+### 73. 一女敵二壯漢 10 鏡即時高燃近身格鬥
 
 作者 [@Adam38363368936](https://x.com/Adam38363368936) · 15 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-38#action-38)** · [原帖](https://x.com/Adam38363368936/status/2121537568961384863)
 
@@ -1090,7 +1091,7 @@ Seedance 2.0 prompt
 ```
 
 <a id="action-39"></a>
-### 70. 冰封雪峰雷暴高空雙龍騎士烈焰對決
+### 74. 冰封雪峰雷暴高空雙龍騎士烈焰對決
 
 作者 [@draavenai](https://x.com/draavenai) · 15 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-39#action-39)** · [原帖](https://x.com/draavenai/status/2123036871651704840)
 
@@ -1105,7 +1106,7 @@ Epic cinematic fantasy scene of two powerful dragon riders battling in the skies
 ```
 
 <a id="action-40"></a>
-### 71. 火山戰場上托起迷你火龍晶球的黑銀龍甲巫師
+### 75. 火山戰場上托起迷你火龍晶球的黑銀龍甲巫師
 
 作者 [@draavenai](https://x.com/draavenai) · 15 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-40#action-40)** · [原帖](https://x.com/draavenai/status/2123414771961872677)
 
@@ -1120,7 +1121,7 @@ A powerful dark fantasy sorcerer wearing majestic black and silver dragon-themed
 ```
 
 <a id="action-41"></a>
-### 72. 陰雲泥濘廢土上的科幻機甲部隊環繞鏡頭
+### 76. 陰雲泥濘廢土上的科幻機甲部隊環繞鏡頭
 
 作者 [@draavenai](https://x.com/draavenai) · 22 秒 · 4:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-41#action-41)** · [原帖](https://x.com/draavenai/status/2122648114737840216)
 
@@ -1135,7 +1136,7 @@ Create an ultra-realistic cinematic dark sci-fi battlefield video. A team of fut
 ```
 
 <a id="action-42"></a>
-### 73. 烈焰戰場龍甲巫師背後現身的多臂暗影惡魔
+### 77. 烈焰戰場龍甲巫師背後現身的多臂暗影惡魔
 
 作者 [@draavenai](https://x.com/draavenai) · 15 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-42#action-42)** · [原帖](https://x.com/draavenai/status/2124796323593424900)
 
@@ -1150,7 +1151,7 @@ A powerful dark fantasy sorcerer wearing magnificent black and silver dragon arm
 ```
 
 <a id="action-43"></a>
-### 74. 電光藍巨劍戰士疾衝斬殺赤眼觸手巨獸
+### 78. 電光藍巨劍戰士疾衝斬殺赤眼觸手巨獸
 
 作者 [@draavenai](https://x.com/draavenai) · 17 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-43#action-43)** · [原帖](https://x.com/draavenai/status/2123786562139984156)
 
@@ -1165,7 +1166,7 @@ A breathtaking cinematic fantasy battle between a fearless young warrior and a g
 ```
 
 <a id="action-44"></a>
-### 75. 貼頭辮女格鬥手 10 鏡即時逆轉刺青光頭壯漢
+### 79. 貼頭辮女格鬥手 10 鏡即時逆轉刺青光頭壯漢
 
 作者 [@Adam38363368936](https://x.com/Adam38363368936) · 15 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-44#action-44)** · [原帖](https://x.com/Adam38363368936/status/2121952543366648318)
 
@@ -1240,7 +1241,7 @@ A breathtaking cinematic fantasy battle between a fearless young warrior and a g
 ```
 
 <a id="action-45"></a>
-### 76. 暴雨深夜後巷徒手奪棍反殺高大歹徒
+### 80. 暴雨深夜後巷徒手奪棍反殺高大歹徒
 
 作者 [@Adam38363368936](https://x.com/Adam38363368936) · 15 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-45#action-45)** · [原帖](https://x.com/Adam38363368936/status/2120891700050903324)
 
@@ -1316,7 +1317,7 @@ A breathtaking cinematic fantasy battle between a fearless young warrior and a g
 ```
 
 <a id="action-46"></a>
-### 77. 民國長衫高手以一敵二傳統近身功夫短片
+### 81. 民國長衫高手以一敵二傳統近身功夫短片
 
 作者 [@Adam38363368936](https://x.com/Adam38363368936) · 15 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-46#action-46)** · [原帖](https://x.com/Adam38363368936/status/2122687390368284951)
 
@@ -1394,7 +1395,7 @@ A breathtaking cinematic fantasy battle between a fearless young warrior and a g
 ```
 
 <a id="action-47"></a>
-### 78. 橘貓與柴犬躲被窩偷看手機被金毛查房
+### 82. 橘貓與柴犬躲被窩偷看手機被金毛查房
 
 作者 [@Michell81147285](https://x.com/Michell81147285) · 15 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-47#action-47)** · [原帖](https://x.com/Michell81147285/status/2021625396027088907)
 
@@ -1419,7 +1420,7 @@ A breathtaking cinematic fantasy battle between a fearless young warrior and a g
 ```
 
 <a id="action-48"></a>
-### 79. 荒草地黑袍武者旋轉火劍震碎暗影獸潮
+### 83. 荒草地黑袍武者旋轉火劍震碎暗影獸潮
 
 作者 [@ZDuo_MoreAi](https://x.com/ZDuo_MoreAi) · 15 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-48#action-48)** · [原帖](https://x.com/ZDuo_MoreAi/status/2121076838600487401)
 
@@ -1436,7 +1437,7 @@ Cinematic dark fantasy wuxia action scene, low angle dynamic tracking shot. A ma
 ```
 
 <a id="action-49"></a>
-### 80. 諜戰電影風綠西裝與黑衣男戲劇化打鬥
+### 84. 諜戰電影風綠西裝與黑衣男戲劇化打鬥
 
 作者 [@Restlessperson1](https://x.com/Restlessperson1) · 17 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-49#action-49)** · [原帖](https://x.com/Restlessperson1/status/2022059501348856015)
 
@@ -1451,7 +1452,7 @@ Man in green suit with logo fighting with man in black, in style of spy movies, 
 ```
 
 <a id="action-50"></a>
-### 81. 雨夜利曼賽道雙車起跑對決
+### 85. 雨夜利曼賽道雙車起跑對決
 
 作者 [@johnAGI168](https://x.com/johnAGI168) · 15 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-50#action-50)** · [原帖](https://x.com/johnAGI168/status/2020515830874636716)
 
@@ -1478,7 +1479,7 @@ The starting lights turn Green. Both cars accelerate in perfect sync on the wet 
 ```
 
 <a id="action-51"></a>
-### 82. 青花瓷高訂禮服碎裂化墨燕
+### 86. 青花瓷高訂禮服碎裂化墨燕
 
 作者 [@johnAGI168](https://x.com/johnAGI168) · 15 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-51#action-51)** · [原帖](https://x.com/johnAGI168/status/2025849650654122348)
 
@@ -1493,7 +1494,7 @@ The starting lights turn Green. Both cars accelerate in perfect sync on the wet 
 ```
 
 <a id="action-52"></a>
-### 83. 印度動作大片採石場反重力群戰
+### 87. 印度動作大片採石場反重力群戰
 
 作者 [@johnAGI168](https://x.com/johnAGI168) · 15 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-52#action-52)** · [原帖](https://x.com/johnAGI168/status/2021472044295070168)
 
@@ -1535,7 +1536,7 @@ The starting lights turn Green. Both cars accelerate in perfect sync on the wet 
 ```
 
 <a id="action-53"></a>
-### 84. 落日懸崖龍袍劍客聚暗能劈碎山岩
+### 88. 落日懸崖龍袍劍客聚暗能劈碎山岩
 
 作者 [@draavenai](https://x.com/draavenai) · 15 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-53#action-53)** · [原帖](https://x.com/draavenai/status/2123635495976788233)
 
@@ -1550,7 +1551,7 @@ A cinematic ancient Chinese fantasy warrior standing on a massive rocky cliff du
 ```
 
 <a id="action-54"></a>
-### 85. 月夜古村金紋戰士揮藍劍抗巨龍
+### 89. 月夜古村金紋戰士揮藍劍抗巨龍
 
 作者 [@draavenai](https://x.com/draavenai) · 15 秒 · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-54#action-54)** · [原帖](https://x.com/draavenai/status/2123315564932223039)
 
@@ -1562,6 +1563,21 @@ A cinematic ancient Chinese fantasy warrior standing on a massive rocky cliff du
 
 ```text
 A breathtaking cinematic dark fantasy scene set in an ancient Chinese-inspired village at night. A mysterious warrior wearing magnificent black and golden armor with glowing magical patterns walks through an atmospheric stone courtyard. His armor radiates powerful golden energy, with fiery light illuminating his body. In the background, a gigantic shadowy dragon emerges through thick mist beneath a bright full moon. Traditional Asian temples, glowing red lanterns, dramatic storm clouds, floating sparks, and magical particles create an epic atmosphere. The warrior draws his glowing blue sword and releases a powerful energy attack, creating a spectacular golden explosion. Smooth cinematic camera movements, dramatic close-ups, ultra-detailed 3D CGI, realistic lighting, fantasy movie style, 4K.
+```
+
+<a id="action-55"></a>
+### 90. 女子跳台跳水起跳入水連貫動作
+
+作者 [@Ratul_AI](https://x.com/Ratul_AI) · 10 秒 · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-55#action-55)** · [原帖](https://x.com/Ratul_AI/status/2056969972556222690)
+
+動感連貫體育鏡頭，完整追蹤女子奧運跳水運動員從高台起跳、空中翻騰到完美入水的全過程。
+
+<a href="https://apiko.app/zh-tw/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-55#action-55"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/action-55.webp" width="560" alt="女子跳台跳水起跳入水連貫動作 – Seedance 2.0"></a>
+
+**提示詞:**
+
+```text
+Female Olympic diver from platform takeoff to mid-air perfect dive into blue pool, full sequence action, colorful swimsuit, dynamic shot.
 ```
 
 [← 回到 README](../README_zh-TW.md)

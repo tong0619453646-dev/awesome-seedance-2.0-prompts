@@ -3,7 +3,7 @@
 <a href="https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-seedance-2.0-prompts"><img src="../assets/banner.jpg" alt="Awesome Seedance 2.0 Prompts" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-291_cases-111111)](../README.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-314_cases-111111)](../README.md#menu)
 [![Try Seedance 2.0 on APIKO](https://img.shields.io/badge/Try_Seedance_2.0-on_APIKO-4F46E5)](https://apiko.app/models/seedance-2.0?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.0-prompts&utm_content=model_try)
 [![Seedance 2.0 API docs](https://img.shields.io/badge/Seedance_2.0-API_docs-111111)](https://apiko.app/docs/api-manual/video-series/seedance/seedance-2.0?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.0-prompts&utm_content=docs)
 
@@ -16,7 +16,7 @@
 
 # 🥊 Action · Awesome Seedance 2.0 Prompts
 
-[← Back to the README](../README.md) · 54 cases on this page. The prompts are not translated.
+[← Back to the README](../README.md) · 55 cases on this page. The prompts are not translated.
 
 > Fights, chases and stunts, from wuxia duels to motorcycle escapes.
 
@@ -74,9 +74,10 @@
 - [Over-the-Top Tollywood Quarry Action Brawl](#action-52)
 - [Sunset Cliff Swordswave Shatters Stones](#action-53)
 - [Moonlit Village Warrior Strikes Shadow Dragon](#action-54)
+- [Olympic Platform Diver Full Mid-Air Sequence](#action-55)
 
 <a id="action-01"></a>
-### 32. Running with a bag of gold, diving off a ship
+### 36. Running with a bag of gold, diving off a ship
 
 by [@CoffeeVectors](https://x.com/CoffeeVectors) · 14s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-01#action-01)** · [Original post](https://x.com/CoffeeVectors/status/2021713445855355226)
 
@@ -90,7 +91,7 @@ camera follow him underwater.
 ```
 
 <a id="action-02"></a>
-### 33. A martial arts fight inside a jewelry boutique
+### 37. A martial arts fight inside a jewelry boutique
 
 by [@mimu_ai1](https://x.com/mimu_ai1) · 10s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-02#action-02)** · [Original post](https://x.com/mimu_ai1/status/2091215411341930633)
 
@@ -103,7 +104,7 @@ A dynamic, cinematic action sequence inside a luxury jewelry boutique at night. 
 ```
 
 <a id="action-03"></a>
-### 34. A motorcycle carving a mountain road
+### 38. A motorcycle carving a mountain road
 
 by [@Just_sharon7](https://x.com/Just_sharon7) · 17s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-03#action-03)** · [Original post](https://x.com/Just_sharon7/status/2091546827212636576)
 
@@ -185,7 +186,7 @@ Premium AAA quality, photorealistic cinematic rendering, pure speed and freedom 
 ```
 
 <a id="action-04"></a>
-### 35. An action heroine bursts out of a subway pillar
+### 39. An action heroine bursts out of a subway pillar
 
 by [@ayzalnooor24521](https://x.com/ayzalnooor24521) · 20s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-04#action-04)** · [Original post](https://x.com/ayzalnooor24521/status/2099725642736845113)
 
@@ -198,7 +199,7 @@ Created a 20-second cinematic video in a realistic Korean action-drama style, fe
 ```
 
 <a id="action-05"></a>
-### 36. A dragon rider strikes an armored giant
+### 40. A dragon rider strikes an armored giant
 
 by [@Zyrellix](https://x.com/Zyrellix) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-05#action-05)** · [Original post](https://x.com/Zyrellix/status/2092828997662978051)
 
@@ -211,7 +212,7 @@ A low-angle dynamic action tracking shot in a apocalyptic, ruined city modern ur
 ```
 
 <a id="action-06"></a>
-### 37. A heroine with mechanical wings fights a giant beast
+### 41. A heroine with mechanical wings fights a giant beast
 
 by [@Aiwithmaha](https://x.com/Aiwithmaha) · 32s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-06#action-06)** · [Original post](https://x.com/Aiwithmaha/status/2104390191352103147)
 
@@ -224,7 +225,7 @@ Create a 31-second ultra-realistic cinematic action sequence set in a destroyed 
 ```
 
 <a id="action-07"></a>
-### 38. An acrobat leaps across poles above a lake
+### 42. An acrobat leaps across poles above a lake
 
 by [@ayzalnooor24521](https://x.com/ayzalnooor24521) · 30s · 9:16 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-07#action-07)** · [Original post](https://x.com/ayzalnooor24521/status/2113128549930729895)
 
@@ -237,7 +238,7 @@ Create it 30-second video featuring a breathtaking cinematic acrobatic performan
 ```
 
 <a id="action-08"></a>
-### 39. A martial artist in a Korean courtyard
+### 43. A martial artist in a Korean courtyard
 
 by [@AIwithMinal](https://x.com/AIwithMinal) · 30s · 21:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-08#action-08)** · [Original post](https://x.com/AIwithMinal/status/2100444829880914240)
 
@@ -250,7 +251,7 @@ Ultra-realistic cinematic scene of a fierce young woman standing confidently in 
 ```
 
 <a id="action-09"></a>
-### 40. A lion leaps at a woman taking photos at the zoo
+### 44. A lion leaps at a woman taking photos at the zoo
 
 by [@Aiwithmaha](https://x.com/Aiwithmaha) · 20s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-09#action-09)** · [Original post](https://x.com/Aiwithmaha/status/2111646777187450940)
 
@@ -263,7 +264,7 @@ Create a 20-second cinematic, ultra-realistic AI video featuring a young Korean 
 ```
 
 <a id="action-10"></a>
-### 41. A dragon chases a woman through a container port
+### 45. A dragon chases a woman through a container port
 
 by [@Aiwithmaha](https://x.com/Aiwithmaha) · 46s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-10#action-10)** · [Original post](https://x.com/Aiwithmaha/status/2108380075796418791)
 
@@ -276,7 +277,7 @@ Create a 45-second ultra-realistic cinematic action video set in a large shippin
 ```
 
 <a id="action-11"></a>
-### 42. A struggle and chase on a rainy street
+### 46. A struggle and chase on a rainy street
 
 by [@Lianaalane](https://x.com/Lianaalane) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-11#action-11)** · [Original post](https://x.com/Lianaalane/status/2100088243492385019)
 
@@ -289,7 +290,7 @@ Create a 30-second cinematic, ultra-realistic live-action video set on a rainy c
 ```
 
 <a id="action-12"></a>
-### 43. Escaping a war-torn city with a rifle
+### 47. Escaping a war-torn city with a rifle
 
 by [@Aiwithmaha](https://x.com/Aiwithmaha) · 28s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-12#action-12)** · [Original post](https://x.com/Aiwithmaha/status/2112389039341113538)
 
@@ -311,7 +312,7 @@ Avoid cartoon effects, distorted anatomy, extra fingers, flickering, unwanted te
 ```
 
 <a id="action-13"></a>
-### 44. A tiger warrior fights in burning ruins
+### 48. A tiger warrior fights in burning ruins
 
 by [@Aiwithmaha](https://x.com/Aiwithmaha) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-13#action-13)** · [Original post](https://x.com/Aiwithmaha/status/2106938584431526162)
 
@@ -324,7 +325,7 @@ Create a cinematic 14.6-second action scene featuring a powerful anthropomorphic
 ```
 
 <a id="action-14"></a>
-### 45. Running through an old Korean market in hanbok
+### 49. Running through an old Korean market in hanbok
 
 by [@Aiwithmaha](https://x.com/Aiwithmaha) · 50s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-14#action-14)** · [Original post](https://x.com/Aiwithmaha/status/2102260032348078455)
 
@@ -337,7 +338,7 @@ Created a beautiful Korean girl walking confidently through a traditional Korean
 ```
 
 <a id="action-15"></a>
-### 46. A silver-haired warrior charges with a flaming spear
+### 50. A silver-haired warrior charges with a flaming spear
 
 by [@Aiwithmaha](https://x.com/Aiwithmaha) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-15#action-15)** · [Original post](https://x.com/Aiwithmaha/status/2109137173224337478)
 
@@ -350,7 +351,7 @@ Created a 15-second ultra-realistic cinematic fantasy action video featuring a p
 ```
 
 <a id="action-16"></a>
-### 47. A swordswoman in red fights at night in a village
+### 51. A swordswoman in red fights at night in a village
 
 by [@Aiwithmaha](https://x.com/Aiwithmaha) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-16#action-16)** · [Original post](https://x.com/Aiwithmaha/status/2105162931847807476)
 
@@ -363,7 +364,7 @@ Create a 30-second cinematic, ultra-realistic wuxia-style video set at night in 
 ```
 
 <a id="action-17"></a>
-### 48. One-shot jet attack on a sea monster
+### 52. One-shot jet attack on a sea monster
 
 by [@Weeleey6](https://x.com/Weeleey6) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-17#action-17)** · [Original post](https://x.com/Weeleey6/status/2089244905960821226)
 
@@ -397,7 +398,7 @@ RULES: References are appearance only, do not recreate. The monster is a stylize
 ```
 
 <a id="action-18"></a>
-### 49. Close-quarters combat at the Shibuya crossing
+### 53. Close-quarters combat at the Shibuya crossing
 
 by [@yourPlugAI](https://x.com/yourPlugAI) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-18#action-18)** · [Original post](https://x.com/yourPlugAI/status/2089009512854200745)
 
@@ -455,7 +456,7 @@ Flow: rapid circular redirects (Tai Chi) into lightning-fast hard strikes (Muay 
 ```
 
 <a id="action-19"></a>
-### 50. A parkour sequence written in YAML
+### 54. A parkour sequence written in YAML
 
 by [@yudotanaka](https://x.com/yudotanaka) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-19#action-19)** · [Original post](https://x.com/yudotanaka/status/2079900274064490842)
 
@@ -609,7 +610,7 @@ output_rules:
 ```
 
 <a id="action-20"></a>
-### 51. A cyberpunk blade fight in 7 seconds
+### 55. A cyberpunk blade fight in 7 seconds
 
 by [@luxaios](https://x.com/luxaios) · 9s · 9:16 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-20#action-20)** · [Original post](https://x.com/luxaios/status/2080628740955218120)
 
@@ -650,7 +651,7 @@ Negative prompt: blood, gore, wounds, severed limbs, visible injury, slow clumsy
 ```
 
 <a id="action-21"></a>
-### 52. A convoy breakout between two walls of water
+### 56. A convoy breakout between two walls of water
 
 by [@DanaGreenAI](https://x.com/DanaGreenAI) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-21#action-21)** · [Original post](https://x.com/DanaGreenAI/status/2022060390411383290)
 
@@ -663,7 +664,7 @@ A multi shot high action epic video about exodus story in the style of mad max
 ```
 
 <a id="action-22"></a>
-### 53. A warrior clears a hanbok-era street
+### 57. A warrior clears a hanbok-era street
 
 by [@AIwithMinal](https://x.com/AIwithMinal) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-22#action-22)** · [Original post](https://x.com/AIwithMinal/status/2113849008812872170)
 
@@ -676,7 +677,7 @@ Create a cinematic, ultra-realistic video of a fearless warrior with intense eye
 ```
 
 <a id="action-23"></a>
-### 54. Two boxers sparring, handheld
+### 58. Two boxers sparring, handheld
 
 by [@AIVideoDotCom](https://x.com/AIVideoDotCom) · 7s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-23#action-23)** · [Original post](https://x.com/AIVideoDotCom/status/2021708002286501951)
 
@@ -693,7 +694,7 @@ movement: smooth parallax, consistent objects, stable faces; no text
 ```
 
 <a id="action-24"></a>
-### 55. A WWII motorcycle escape
+### 59. A WWII motorcycle escape
 
 by [@pewdenai](https://x.com/pewdenai) · 20s · 21:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-24#action-24)** · [Original post](https://x.com/pewdenai/status/2021648907915411795)
 
@@ -706,7 +707,7 @@ Create a cinematic WW2 motorcycle escape sequence that makes sora and veo questi
 ```
 
 <a id="action-25"></a>
-### 56. A duel through a bamboo forest at dusk
+### 60. A duel through a bamboo forest at dusk
 
 by [@hckinz](https://x.com/hckinz) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-25#action-25)** · [Original post](https://x.com/hckinz/status/2022062799732777214)
 
@@ -726,7 +727,7 @@ back-to-back. The straw-caped blademaster's bamboo hat splits open, and the scen
 ```
 
 <a id="action-26"></a>
-### 57. Hand-to-hand fight in a tiled subway station
+### 61. Hand-to-hand fight in a tiled subway station
 
 by [@laviniavelle](https://x.com/laviniavelle) · 20s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-26#action-26)** · [Original post](https://x.com/laviniavelle/status/2093162800747282739)
 
@@ -739,7 +740,7 @@ A dynamic, cinematic action scene set inside a underground subway station. A you
 ```
 
 <a id="action-27"></a>
-### 58. Bathroom Mirror Reflection Glitch Comedy
+### 62. Bathroom Mirror Reflection Glitch Comedy
 
 by [@johnAGI168](https://x.com/johnAGI168) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-27#action-27)** · [Original post](https://x.com/johnAGI168/status/2020788951678607813)
 
@@ -754,7 +755,7 @@ A 15-second fixed-camera mockumentary vlog where a woman brushing her teeth leav
 ```
 
 <a id="action-28"></a>
-### 59. Giant Hand Unzips Blue Sky to Cyberpunk World
+### 63. Giant Hand Unzips Blue Sky to Cyberpunk World
 
 by [@johnAGI168](https://x.com/johnAGI168) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-28#action-28)** · [Original post](https://x.com/johnAGI168/status/2020727853281628276)
 
@@ -784,7 +785,7 @@ A 15-second surreal megalophobia spectacle where a colossal translucent hand unz
 ```
 
 <a id="action-29"></a>
-### 60. Water Dragon vs Golden Lightning Sword Duel
+### 64. Water Dragon vs Golden Lightning Sword Duel
 
 by [@johnAGI168](https://x.com/johnAGI168) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-29#action-29)** · [Original post](https://x.com/johnAGI168/status/2021610292979876208)
 
@@ -821,7 +822,7 @@ A 15-second live-action anime duel in a muddy moonlit forest pitting a surging b
 ```
 
 <a id="action-30"></a>
-### 61. Helicopter Arrival Twist at Luxury Wedding
+### 65. Helicopter Arrival Twist at Luxury Wedding
 
 by [@johnAGI168](https://x.com/johnAGI168) · 15s · 9:16 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-30#action-30)** · [Original post](https://x.com/johnAGI168/status/2020688711172620665)
 
@@ -836,7 +837,7 @@ A 15-second vertical viral CEO drama where a humiliated groom tears up an annulm
 ```
 
 <a id="action-31"></a>
-### 62. Godzilla-Sized Orange Cat Stuck Between Skyscrapers
+### 66. Godzilla-Sized Orange Cat Stuck Between Skyscrapers
 
 by [@johnAGI168](https://x.com/johnAGI168) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-31#action-31)** · [Original post](https://x.com/johnAGI168/status/2020717903134204344)
 
@@ -851,7 +852,7 @@ A 15-second 8K Chongqing phone-vlog mockumentary featuring a kaiju-sized chubby 
 ```
 
 <a id="action-32"></a>
-### 63. Jet-Ski Shark Circle & Dramatic Orca Rescue
+### 67. Jet-Ski Shark Circle & Dramatic Orca Rescue
 
 by [@AvelyrahnAI](https://x.com/AvelyrahnAI) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-32#action-32)** · [Original post](https://x.com/AvelyrahnAI/status/2121113408485617748)
 
@@ -868,7 +869,7 @@ Cinematic 4K action shot, low-angle perspective. A young blonde woman in a schoo
 ```
 
 <a id="action-33"></a>
-### 64. Reference-Locked Mirror Reflection Glitch Thriller
+### 68. Reference-Locked Mirror Reflection Glitch Thriller
 
 by [@msjiaozhu](https://x.com/msjiaozhu) · 15s · 4:3 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-33#action-33)** · [Original post](https://x.com/msjiaozhu/status/2021777584913363052)
 
@@ -892,7 +893,7 @@ A 15-second reference-image bathroom vlog thriller where the subject exits frame
 ```
 
 <a id="action-34"></a>
-### 65. 80-Year-Old Silver-Haired Grandma Street Rap MV
+### 69. 80-Year-Old Silver-Haired Grandma Street Rap MV
 
 by [@songguoxiansen](https://x.com/songguoxiansen) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-34#action-34)** · [Original post](https://x.com/songguoxiansen/status/2033175478765289598)
 
@@ -907,7 +908,7 @@ A 16:9 neon purple-blue hip-hop music video featuring a sharp-eyed 80-year-old g
 ```
 
 <a id="action-35"></a>
-### 66. Electric-Scythe Subway Skeleton Slasher Combo
+### 70. Electric-Scythe Subway Skeleton Slasher Combo
 
 by [@liluocheng13](https://x.com/liluocheng13) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-35#action-35)** · [Original post](https://x.com/liluocheng13/status/2119302185263743113)
 
@@ -950,7 +951,7 @@ A 15-second high-velocity action sequence in a flickering neon subway where a gl
 ```
 
 <a id="action-36"></a>
-### 67. Real-Time Vintage Train Car Fight Against Iron Chain
+### 71. Real-Time Vintage Train Car Fight Against Iron Chain
 
 by [@Adam38363368936](https://x.com/Adam38363368936) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-36#action-36)** · [Original post](https://x.com/Adam38363368936/status/2123082060323754024)
 
@@ -995,7 +996,7 @@ A 15-second 16:9 no-slow-motion fight inside a dusty evening train carriage wher
 ```
 
 <a id="action-37"></a>
-### 68. Lone Black Knight vs Giant Magma Stone Monster
+### 72. Lone Black Knight vs Giant Magma Stone Monster
 
 by [@draavenai](https://x.com/draavenai) · 31s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-37#action-37)** · [Original post](https://x.com/draavenai/status/2125631977210720296)
 
@@ -1010,7 +1011,7 @@ A dark cinematic medieval fantasy battle in a ruined wasteland under a cloudy gr
 ```
 
 <a id="action-38"></a>
-### 69. Real-Time 1v2 Close-Quarters Brawl (10 Shots)
+### 73. Real-Time 1v2 Close-Quarters Brawl (10 Shots)
 
 by [@Adam38363368936](https://x.com/Adam38363368936) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-38#action-38)** · [Original post](https://x.com/Adam38363368936/status/2121537568961384863)
 
@@ -1090,7 +1091,7 @@ Seedance 2.0 prompt
 ```
 
 <a id="action-39"></a>
-### 70. Dragon Riders Aerial Fire-Sword Clash in Storm
+### 74. Dragon Riders Aerial Fire-Sword Clash in Storm
 
 by [@draavenai](https://x.com/draavenai) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-39#action-39)** · [Original post](https://x.com/draavenai/status/2123036871651704840)
 
@@ -1105,7 +1106,7 @@ Epic cinematic fantasy scene of two powerful dragon riders battling in the skies
 ```
 
 <a id="action-40"></a>
-### 71. Dragon-Armored Sorcerer & Fiery Mini-Dragon Orb
+### 75. Dragon-Armored Sorcerer & Fiery Mini-Dragon Orb
 
 by [@draavenai](https://x.com/draavenai) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-40#action-40)** · [Original post](https://x.com/draavenai/status/2123414771961872677)
 
@@ -1120,7 +1121,7 @@ A powerful dark fantasy sorcerer wearing majestic black and silver dragon-themed
 ```
 
 <a id="action-41"></a>
-### 72. Dark Sci-Fi Muddy Battlefield Squad & Tanks
+### 76. Dark Sci-Fi Muddy Battlefield Squad & Tanks
 
 by [@draavenai](https://x.com/draavenai) · 22s · 4:3 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-41#action-41)** · [Original post](https://x.com/draavenai/status/2122648114737840216)
 
@@ -1135,7 +1136,7 @@ Create an ultra-realistic cinematic dark sci-fi battlefield video. A team of fut
 ```
 
 <a id="action-42"></a>
-### 73. Dragon Sorcerer & Multi-Armed Shadow Demon Army
+### 77. Dragon Sorcerer & Multi-Armed Shadow Demon Army
 
 by [@draavenai](https://x.com/draavenai) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-42#action-42)** · [Original post](https://x.com/draavenai/status/2124796323593424900)
 
@@ -1150,7 +1151,7 @@ A powerful dark fantasy sorcerer wearing magnificent black and silver dragon arm
 ```
 
 <a id="action-43"></a>
-### 74. Electric-Blue Greatsword vs Giant Red Tentacle Monster
+### 78. Electric-Blue Greatsword vs Giant Red Tentacle Monster
 
 by [@draavenai](https://x.com/draavenai) · 17s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-43#action-43)** · [Original post](https://x.com/draavenai/status/2123786562139984156)
 
@@ -1165,7 +1166,7 @@ A breathtaking cinematic fantasy battle between a fearless young warrior and a g
 ```
 
 <a id="action-44"></a>
-### 75. Real-Time Ring Fight: Braided Fighter vs Heavyweight
+### 79. Real-Time Ring Fight: Braided Fighter vs Heavyweight
 
 by [@Adam38363368936](https://x.com/Adam38363368936) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-44#action-44)** · [Original post](https://x.com/Adam38363368936/status/2121952543366648318)
 
@@ -1240,7 +1241,7 @@ A 15-second 16:9 zero-slow-motion MMA bout where a lean braided East Asian woman
 ```
 
 <a id="action-45"></a>
-### 76. Pouring-Rain Night Alley Baton Disarm Brawl
+### 80. Pouring-Rain Night Alley Baton Disarm Brawl
 
 by [@Adam38363368936](https://x.com/Adam38363368936) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-45#action-45)** · [Original post](https://x.com/Adam38363368936/status/2120891700050903324)
 
@@ -1316,7 +1317,7 @@ A 15-second 16:9 real-time rain-drenched alley brawl where a soaked hero disarms
 ```
 
 <a id="action-46"></a>
-### 77. Republican-Era Kung Fu 1v2 Long-Gown Fight
+### 81. Republican-Era Kung Fu 1v2 Long-Gown Fight
 
 by [@Adam38363368936](https://x.com/Adam38363368936) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-46#action-46)** · [Original post](https://x.com/Adam38363368936/status/2122687390368284951)
 
@@ -1394,7 +1395,7 @@ A 15-second 16:9 real-time traditional Chinese kung fu brawl where a calm long-g
 ```
 
 <a id="action-47"></a>
-### 78. Orange Cat & Shiba Caught Scrolling Phones in Bed
+### 82. Orange Cat & Shiba Caught Scrolling Phones in Bed
 
 by [@Michell81147285](https://x.com/Michell81147285) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-47#action-47)** · [Original post](https://x.com/Michell81147285/status/2021625396027088907)
 
@@ -1419,7 +1420,7 @@ A 15-second 8K cozy bedtime pet film where an orange tabby and a Shiba Inu laugh
 ```
 
 <a id="action-48"></a>
-### 79. Black-Robed Wuxia Warrior Fire Sword & Shadow Beasts
+### 83. Black-Robed Wuxia Warrior Fire Sword & Shadow Beasts
 
 by [@ZDuo_MoreAi](https://x.com/ZDuo_MoreAi) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-48#action-48)** · [Original post](https://x.com/ZDuo_MoreAi/status/2121076838600487401)
 
@@ -1436,7 +1437,7 @@ Cinematic dark fantasy wuxia action scene, low angle dynamic tracking shot. A ma
 ```
 
 <a id="action-49"></a>
-### 80. Spy-Movie Suit Brawl With Dramatic Floor Finish
+### 84. Spy-Movie Suit Brawl With Dramatic Floor Finish
 
 by [@Restlessperson1](https://x.com/Restlessperson1) · 17s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-49#action-49)** · [Original post](https://x.com/Restlessperson1/status/2022059501348856015)
 
@@ -1451,7 +1452,7 @@ Man in green suit with logo fighting with man in black, in style of spy movies, 
 ```
 
 <a id="action-50"></a>
-### 81. Rainy Night Le Mans Race Start
+### 85. Rainy Night Le Mans Race Start
 
 by [@johnAGI168](https://x.com/johnAGI168) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-50#action-50)** · [Original post](https://x.com/johnAGI168/status/2020515830874636716)
 
@@ -1478,7 +1479,7 @@ The starting lights turn Green. Both cars accelerate in perfect sync on the wet 
 ```
 
 <a id="action-51"></a>
-### 82. Porcelain Gown Shatters Into Ink Swallows
+### 86. Porcelain Gown Shatters Into Ink Swallows
 
 by [@johnAGI168](https://x.com/johnAGI168) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-51#action-51)** · [Original post](https://x.com/johnAGI168/status/2025849650654122348)
 
@@ -1493,7 +1494,7 @@ A high-fashion model walks across a mirrored salt flat in a liquid blue-and-whit
 ```
 
 <a id="action-52"></a>
-### 83. Over-the-Top Tollywood Quarry Action Brawl
+### 87. Over-the-Top Tollywood Quarry Action Brawl
 
 by [@johnAGI168](https://x.com/johnAGI168) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-52#action-52)** · [Original post](https://x.com/johnAGI168/status/2021472044295070168)
 
@@ -1535,7 +1536,7 @@ A sunglasses-wearing hero defies gravity in a dusty quarry, sending waves of hen
 ```
 
 <a id="action-53"></a>
-### 84. Sunset Cliff Swordswave Shatters Stones
+### 88. Sunset Cliff Swordswave Shatters Stones
 
 by [@draavenai](https://x.com/draavenai) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-53#action-53)** · [Original post](https://x.com/draavenai/status/2123635495976788233)
 
@@ -1550,7 +1551,7 @@ A cinematic ancient Chinese fantasy warrior standing on a massive rocky cliff du
 ```
 
 <a id="action-54"></a>
-### 85. Moonlit Village Warrior Strikes Shadow Dragon
+### 89. Moonlit Village Warrior Strikes Shadow Dragon
 
 by [@draavenai](https://x.com/draavenai) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-54#action-54)** · [Original post](https://x.com/draavenai/status/2123315564932223039)
 
@@ -1562,6 +1563,21 @@ Inside a lantern-lit ancient Chinese courtyard under a towering shadow dragon, a
 
 ```text
 A breathtaking cinematic dark fantasy scene set in an ancient Chinese-inspired village at night. A mysterious warrior wearing magnificent black and golden armor with glowing magical patterns walks through an atmospheric stone courtyard. His armor radiates powerful golden energy, with fiery light illuminating his body. In the background, a gigantic shadowy dragon emerges through thick mist beneath a bright full moon. Traditional Asian temples, glowing red lanterns, dramatic storm clouds, floating sparks, and magical particles create an epic atmosphere. The warrior draws his glowing blue sword and releases a powerful energy attack, creating a spectacular golden explosion. Smooth cinematic camera movements, dramatic close-ups, ultra-detailed 3D CGI, realistic lighting, fantasy movie style, 4K.
+```
+
+<a id="action-55"></a>
+### 90. Olympic Platform Diver Full Mid-Air Sequence
+
+by [@Ratul_AI](https://x.com/Ratul_AI) · 10s · 1:1 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-55#action-55)** · [Original post](https://x.com/Ratul_AI/status/2056969972556222690)
+
+A dynamic full-sequence sports video tracking a female Olympic diver from platform takeoff through a clean mid-air dive into a blue pool.
+
+<a href="https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-55#action-55"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/action-55.webp" width="560" alt="Olympic Platform Diver Full Mid-Air Sequence – Seedance 2.0"></a>
+
+**Prompt:**
+
+```text
+Female Olympic diver from platform takeoff to mid-air perfect dive into blue pool, full sequence action, colorful swimsuit, dynamic shot.
 ```
 
 [← Back to the README](../README.md)
