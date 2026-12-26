@@ -3,7 +3,7 @@
 <a href="https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-seedance-2.0-prompts"><img src="../assets/banner.jpg" alt="Awesome Seedance 2.0 프롬프트" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-314_cases-111111)](../README_ko.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-329_cases-111111)](../README_ko.md#menu)
 [![Try Seedance 2.0 on APIKO](https://img.shields.io/badge/Try_Seedance_2.0-on_APIKO-4F46E5)](https://apiko.app/ko/models/seedance-2.0?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.0-prompts&utm_content=model_try)
 [![Seedance 2.0 API docs](https://img.shields.io/badge/Seedance_2.0-API_docs-111111)](https://apiko.app/docs/api-manual/video-series/seedance/seedance-2.0?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.0-prompts&utm_content=docs)
 
@@ -16,7 +16,7 @@
 
 # 🥊 액션 · Awesome Seedance 2.0 프롬프트
 
-[← README로 돌아가기](../README_ko.md) · 이 페이지에 55개가 있습니다. 프롬프트는 번역하지 않은 원문입니다.
+[← README로 돌아가기](../README_ko.md) · 이 페이지에 57개가 있습니다. 프롬프트는 번역하지 않은 원문입니다.
 
 > 무협 결투부터 오토바이 탈출까지, 격투·추격·스턴트.
 
@@ -75,9 +75,11 @@
 - [석양 절벽 위 무협 검사의 파쇄 검격](#action-53)
 - [달밤 고대 마을 그림자 용과 검사의 대결](#action-54)
 - [올림픽 여자 플랫폼 다이빙 풀 시퀀스](#action-55)
+- [안개 낀 고대 숲 초고속 소년 vs 거대 괴수 추격](#action-56)
+- [불타는 고대 사원 물의 용 vs 불꽃 불사조 원소 결투](#action-57)
 
 <a id="action-01"></a>
-### 36. 금화 자루를 안고 배에서 뛰어내리기
+### 37. 금화 자루를 안고 배에서 뛰어내리기
 
 작성자 [@CoffeeVectors](https://x.com/CoffeeVectors) · 14초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-01#action-01)** · [원본 게시물](https://x.com/CoffeeVectors/status/2021713445855355226)
 
@@ -91,7 +93,7 @@ camera follow him underwater.
 ```
 
 <a id="action-02"></a>
-### 37. 보석 매장 안의 무술 액션
+### 38. 보석 매장 안의 무술 액션
 
 작성자 [@mimu_ai1](https://x.com/mimu_ai1) · 10초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-02#action-02)** · [원본 게시물](https://x.com/mimu_ai1/status/2091215411341930633)
 
@@ -104,7 +106,7 @@ A dynamic, cinematic action sequence inside a luxury jewelry boutique at night. 
 ```
 
 <a id="action-03"></a>
-### 38. 산길을 누비는 모터사이클
+### 39. 산길을 누비는 모터사이클
 
 작성자 [@Just_sharon7](https://x.com/Just_sharon7) · 17초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-03#action-03)** · [원본 게시물](https://x.com/Just_sharon7/status/2091546827212636576)
 
@@ -186,7 +188,7 @@ Premium AAA quality, photorealistic cinematic rendering, pure speed and freedom 
 ```
 
 <a id="action-04"></a>
-### 39. 지하철 기둥을 부수고 나오는 액션 히로인
+### 40. 지하철 기둥을 부수고 나오는 액션 히로인
 
 작성자 [@ayzalnooor24521](https://x.com/ayzalnooor24521) · 20초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-04#action-04)** · [원본 게시물](https://x.com/ayzalnooor24521/status/2099725642736845113)
 
@@ -199,7 +201,7 @@ Created a 20-second cinematic video in a realistic Korean action-drama style, fe
 ```
 
 <a id="action-05"></a>
-### 40. 장갑 거인을 내려치는 드래곤 라이더
+### 41. 장갑 거인을 내려치는 드래곤 라이더
 
 작성자 [@Zyrellix](https://x.com/Zyrellix) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-05#action-05)** · [원본 게시물](https://x.com/Zyrellix/status/2092828997662978051)
 
@@ -212,7 +214,7 @@ A low-angle dynamic action tracking shot in a apocalyptic, ruined city modern ur
 ```
 
 <a id="action-06"></a>
-### 41. 기계 날개 히로인과 거대 괴수의 결투
+### 42. 기계 날개 히로인과 거대 괴수의 결투
 
 작성자 [@Aiwithmaha](https://x.com/Aiwithmaha) · 32초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-06#action-06)** · [원본 게시물](https://x.com/Aiwithmaha/status/2104390191352103147)
 
@@ -225,7 +227,7 @@ Create a 31-second ultra-realistic cinematic action sequence set in a destroyed 
 ```
 
 <a id="action-07"></a>
-### 42. 호수 위 기둥을 넘나드는 곡예사
+### 43. 호수 위 기둥을 넘나드는 곡예사
 
 작성자 [@ayzalnooor24521](https://x.com/ayzalnooor24521) · 30초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-07#action-07)** · [원본 게시물](https://x.com/ayzalnooor24521/status/2113128549930729895)
 
@@ -238,7 +240,7 @@ Create it 30-second video featuring a breathtaking cinematic acrobatic performan
 ```
 
 <a id="action-08"></a>
-### 43. 한옥 마당의 여성 무술가
+### 44. 한옥 마당의 여성 무술가
 
 작성자 [@AIwithMinal](https://x.com/AIwithMinal) · 30초 · 21:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-08#action-08)** · [원본 게시물](https://x.com/AIwithMinal/status/2100444829880914240)
 
@@ -251,7 +253,7 @@ Ultra-realistic cinematic scene of a fierce young woman standing confidently in 
 ```
 
 <a id="action-09"></a>
-### 44. 동물원에서 사진 찍다 사자에게 덮쳐지기
+### 45. 동물원에서 사진 찍다 사자에게 덮쳐지기
 
 작성자 [@Aiwithmaha](https://x.com/Aiwithmaha) · 20초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-09#action-09)** · [원본 게시물](https://x.com/Aiwithmaha/status/2111646777187450940)
 
@@ -264,7 +266,7 @@ Create a 20-second cinematic, ultra-realistic AI video featuring a young Korean 
 ```
 
 <a id="action-10"></a>
-### 45. 컨테이너 항구에서 여자를 쫓는 드래곤
+### 46. 컨테이너 항구에서 여자를 쫓는 드래곤
 
 작성자 [@Aiwithmaha](https://x.com/Aiwithmaha) · 46초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-10#action-10)** · [원본 게시물](https://x.com/Aiwithmaha/status/2108380075796418791)
 
@@ -277,7 +279,7 @@ Create a 45-second ultra-realistic cinematic action video set in a large shippin
 ```
 
 <a id="action-11"></a>
-### 46. 비 오는 거리의 몸싸움과 추격
+### 47. 비 오는 거리의 몸싸움과 추격
 
 작성자 [@Lianaalane](https://x.com/Lianaalane) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-11#action-11)** · [원본 게시물](https://x.com/Lianaalane/status/2100088243492385019)
 
@@ -290,7 +292,7 @@ Create a 30-second cinematic, ultra-realistic live-action video set on a rainy c
 ```
 
 <a id="action-12"></a>
-### 47. 소총을 들고 전쟁터 도시 탈출하기
+### 48. 소총을 들고 전쟁터 도시 탈출하기
 
 작성자 [@Aiwithmaha](https://x.com/Aiwithmaha) · 28초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-12#action-12)** · [원본 게시물](https://x.com/Aiwithmaha/status/2112389039341113538)
 
@@ -312,7 +314,7 @@ Avoid cartoon effects, distorted anatomy, extra fingers, flickering, unwanted te
 ```
 
 <a id="action-13"></a>
-### 48. 불타는 폐허 속 호랑이 전사의 전투
+### 49. 불타는 폐허 속 호랑이 전사의 전투
 
 작성자 [@Aiwithmaha](https://x.com/Aiwithmaha) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-13#action-13)** · [원본 게시물](https://x.com/Aiwithmaha/status/2106938584431526162)
 
@@ -325,7 +327,7 @@ Create a cinematic 14.6-second action scene featuring a powerful anthropomorphic
 ```
 
 <a id="action-14"></a>
-### 49. 한복 입고 옛 시장을 달리기
+### 50. 한복 입고 옛 시장을 달리기
 
 작성자 [@Aiwithmaha](https://x.com/Aiwithmaha) · 50초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-14#action-14)** · [원본 게시물](https://x.com/Aiwithmaha/status/2102260032348078455)
 
@@ -338,7 +340,7 @@ Created a beautiful Korean girl walking confidently through a traditional Korean
 ```
 
 <a id="action-15"></a>
-### 50. 불꽃 창을 든 은발 전사의 돌격
+### 51. 불꽃 창을 든 은발 전사의 돌격
 
 작성자 [@Aiwithmaha](https://x.com/Aiwithmaha) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-15#action-15)** · [원본 게시물](https://x.com/Aiwithmaha/status/2109137173224337478)
 
@@ -351,7 +353,7 @@ Created a 15-second ultra-realistic cinematic fantasy action video featuring a p
 ```
 
 <a id="action-16"></a>
-### 51. 붉은 옷 검객의 야간 마을 결투
+### 52. 붉은 옷 검객의 야간 마을 결투
 
 작성자 [@Aiwithmaha](https://x.com/Aiwithmaha) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-16#action-16)** · [원본 게시물](https://x.com/Aiwithmaha/status/2105162931847807476)
 
@@ -364,7 +366,7 @@ Create a 30-second cinematic, ultra-realistic wuxia-style video set at night in 
 ```
 
 <a id="action-17"></a>
-### 52. 원테이크 전투기 vs 바다 괴물
+### 53. 원테이크 전투기 vs 바다 괴물
 
 작성자 [@Weeleey6](https://x.com/Weeleey6) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-17#action-17)** · [원본 게시물](https://x.com/Weeleey6/status/2089244905960821226)
 
@@ -398,7 +400,7 @@ RULES: References are appearance only, do not recreate. The monster is a stylize
 ```
 
 <a id="action-18"></a>
-### 53. 골든아워 시부야 교차로 근접 격투
+### 54. 골든아워 시부야 교차로 근접 격투
 
 작성자 [@yourPlugAI](https://x.com/yourPlugAI) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-18#action-18)** · [원본 게시물](https://x.com/yourPlugAI/status/2089009512854200745)
 
@@ -456,7 +458,7 @@ Flow: rapid circular redirects (Tai Chi) into lightning-fast hard strikes (Muay 
 ```
 
 <a id="action-19"></a>
-### 54. YAML로 쓴 파쿠르 시퀀스
+### 55. YAML로 쓴 파쿠르 시퀀스
 
 작성자 [@yudotanaka](https://x.com/yudotanaka) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-19#action-19)** · [원본 게시물](https://x.com/yudotanaka/status/2079900274064490842)
 
@@ -610,7 +612,7 @@ output_rules:
 ```
 
 <a id="action-20"></a>
-### 55. 7초 사이버펑크 칼싸움
+### 56. 7초 사이버펑크 칼싸움
 
 작성자 [@luxaios](https://x.com/luxaios) · 9초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-20#action-20)** · [원본 게시물](https://x.com/luxaios/status/2080628740955218120)
 
@@ -651,7 +653,7 @@ Negative prompt: blood, gore, wounds, severed limbs, visible injury, slow clumsy
 ```
 
 <a id="action-21"></a>
-### 56. 갈라진 바다 사이 차량 행렬의 탈출
+### 57. 갈라진 바다 사이 차량 행렬의 탈출
 
 작성자 [@DanaGreenAI](https://x.com/DanaGreenAI) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-21#action-21)** · [원본 게시물](https://x.com/DanaGreenAI/status/2022060390411383290)
 
@@ -664,7 +666,7 @@ A multi shot high action epic video about exodus story in the style of mad max
 ```
 
 <a id="action-22"></a>
-### 57. 한복 차림 전사의 밤거리 결투
+### 58. 한복 차림 전사의 밤거리 결투
 
 작성자 [@AIwithMinal](https://x.com/AIwithMinal) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-22#action-22)** · [원본 게시물](https://x.com/AIwithMinal/status/2113849008812872170)
 
@@ -677,7 +679,7 @@ Create a cinematic, ultra-realistic video of a fearless warrior with intense eye
 ```
 
 <a id="action-23"></a>
-### 58. 핸드헬드로 도는 두 복서의 스파링
+### 59. 핸드헬드로 도는 두 복서의 스파링
 
 작성자 [@AIVideoDotCom](https://x.com/AIVideoDotCom) · 7초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-23#action-23)** · [원본 게시물](https://x.com/AIVideoDotCom/status/2021708002286501951)
 
@@ -694,7 +696,7 @@ movement: smooth parallax, consistent objects, stable faces; no text
 ```
 
 <a id="action-24"></a>
-### 59. 2차 대전 오토바이 탈출
+### 60. 2차 대전 오토바이 탈출
 
 작성자 [@pewdenai](https://x.com/pewdenai) · 20초 · 21:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-24#action-24)** · [원본 게시물](https://x.com/pewdenai/status/2021648907915411795)
 
@@ -707,7 +709,7 @@ Create a cinematic WW2 motorcycle escape sequence that makes sora and veo questi
 ```
 
 <a id="action-25"></a>
-### 60. 해 질 녘 대나무 숲의 결투
+### 61. 해 질 녘 대나무 숲의 결투
 
 작성자 [@hckinz](https://x.com/hckinz) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-25#action-25)** · [원본 게시물](https://x.com/hckinz/status/2022062799732777214)
 
@@ -727,7 +729,7 @@ back-to-back. The straw-caped blademaster's bamboo hat splits open, and the scen
 ```
 
 <a id="action-26"></a>
-### 61. 지하철역에서의 맨손 격투 액션
+### 62. 지하철역에서의 맨손 격투 액션
 
 작성자 [@laviniavelle](https://x.com/laviniavelle) · 20초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-26#action-26)** · [원본 게시물](https://x.com/laviniavelle/status/2093162800747282739)
 
@@ -740,7 +742,7 @@ A dynamic, cinematic action scene set inside a underground subway station. A you
 ```
 
 <a id="action-27"></a>
-### 62. 양치 후 거울 속 잔상이 따라오지 않는 호러 코미디
+### 63. 양치 후 거울 속 잔상이 따라오지 않는 호러 코미디
 
 작성자 [@johnAGI168](https://x.com/johnAGI168) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-27#action-27)** · [원본 게시물](https://x.com/johnAGI168/status/2020788951678607813)
 
@@ -755,7 +757,7 @@ A dynamic, cinematic action scene set inside a underground subway station. A you
 ```
 
 <a id="action-28"></a>
-### 63. 거대한 손이 푸른 하늘 지퍼를 여는 사이버펑크 기현상
+### 64. 거대한 손이 푸른 하늘 지퍼를 여는 사이버펑크 기현상
 
 작성자 [@johnAGI168](https://x.com/johnAGI168) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-28#action-28)** · [원본 게시물](https://x.com/johnAGI168/status/2020727853281628276)
 
@@ -785,7 +787,7 @@ A dynamic, cinematic action scene set inside a underground subway station. A you
 ```
 
 <a id="action-29"></a>
-### 64. 푸른 물의 용 vs 황금 번개 검사의 실사 대결
+### 65. 푸른 물의 용 vs 황금 번개 검사의 실사 대결
 
 작성자 [@johnAGI168](https://x.com/johnAGI168) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-29#action-29)** · [원본 게시물](https://x.com/johnAGI168/status/2021610292979876208)
 
@@ -822,7 +824,7 @@ A dynamic, cinematic action scene set inside a underground subway station. A you
 ```
 
 <a id="action-30"></a>
-### 65. 결혼식 파혼 선언 직후 헬기가 등장하는 사이다 반전극
+### 66. 결혼식 파혼 선언 직후 헬기가 등장하는 사이다 반전극
 
 작성자 [@johnAGI168](https://x.com/johnAGI168) · 15초 · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-30#action-30)** · [원본 게시물](https://x.com/johnAGI168/status/2020688711172620665)
 
@@ -837,7 +839,7 @@ A dynamic, cinematic action scene set inside a underground subway station. A you
 ```
 
 <a id="action-31"></a>
-### 66. 충칭 고층 빌딩 사이에 낀 괴수급 치즈 태비 고양이
+### 67. 충칭 고층 빌딩 사이에 낀 괴수급 치즈 태비 고양이
 
 작성자 [@johnAGI168](https://x.com/johnAGI168) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-31#action-31)** · [원본 게시물](https://x.com/johnAGI168/status/2020717903134204344)
 
@@ -852,7 +854,7 @@ A dynamic, cinematic action scene set inside a underground subway station. A you
 ```
 
 <a id="action-32"></a>
-### 67. 백상아리 떼에 둘러싸인 제트스키 사고와 범고래 구출
+### 68. 백상아리 떼에 둘러싸인 제트스키 사고와 범고래 구출
 
 작성자 [@AvelyrahnAI](https://x.com/AvelyrahnAI) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-32#action-32)** · [원본 게시물](https://x.com/AvelyrahnAI/status/2121113408485617748)
 
@@ -869,7 +871,7 @@ Cinematic 4K action shot, low-angle perspective. A young blonde woman in a schoo
 ```
 
 <a id="action-33"></a>
-### 68. 캐릭터 레퍼런스 고정 거울 잔상 스릴러 브이로그
+### 69. 캐릭터 레퍼런스 고정 거울 잔상 스릴러 브이로그
 
 작성자 [@msjiaozhu](https://x.com/msjiaozhu) · 15초 · 4:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-33#action-33)** · [원본 게시물](https://x.com/msjiaozhu/status/2021777584913363052)
 
@@ -893,7 +895,7 @@ Cinematic 4K action shot, low-angle perspective. A young blonde woman in a schoo
 ```
 
 <a id="action-34"></a>
-### 69. 네온 거리에서 랩을 쏟아내는 80세 은발 힙합 할머니 MV
+### 70. 네온 거리에서 랩을 쏟아내는 80세 은발 힙합 할머니 MV
 
 작성자 [@songguoxiansen](https://x.com/songguoxiansen) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-34#action-34)** · [원본 게시물](https://x.com/songguoxiansen/status/2033175478765289598)
 
@@ -908,7 +910,7 @@ Cinematic 4K action shot, low-angle perspective. A young blonde woman in a schoo
 ```
 
 <a id="action-35"></a>
-### 70. 네온 지하철 속 전기 대낫의 초고속 콤보 액션
+### 71. 네온 지하철 속 전기 대낫의 초고속 콤보 액션
 
 작성자 [@liluocheng13](https://x.com/liluocheng13) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-35#action-35)** · [원본 게시물](https://x.com/liluocheng13/status/2119302185263743113)
 
@@ -951,7 +953,7 @@ Cinematic 4K action shot, low-angle perspective. A young blonde woman in a schoo
 ```
 
 <a id="action-36"></a>
-### 71. 낡은 열차 객실 안 리얼타임 쇠사슬 근접 격투
+### 72. 낡은 열차 객실 안 리얼타임 쇠사슬 근접 격투
 
 작성자 [@Adam38363368936](https://x.com/Adam38363368936) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-36#action-36)** · [원본 게시물](https://x.com/Adam38363368936/status/2123082060323754024)
 
@@ -996,7 +998,7 @@ Cinematic 4K action shot, low-angle perspective. A young blonde woman in a schoo
 ```
 
 <a id="action-37"></a>
-### 72. 폐허 황야에서 용암 괴수와 맞서는 고독한 흑기사
+### 73. 폐허 황야에서 용암 괴수와 맞서는 고독한 흑기사
 
 작성자 [@draavenai](https://x.com/draavenai) · 31초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-37#action-37)** · [원본 게시물](https://x.com/draavenai/status/2125631977210720296)
 
@@ -1011,7 +1013,7 @@ A dark cinematic medieval fantasy battle in a ruined wasteland under a cloudy gr
 ```
 
 <a id="action-38"></a>
-### 73. 거구 남성 두 명을 제압하는 10컷 리얼타임 1:2 격투
+### 74. 거구 남성 두 명을 제압하는 10컷 리얼타임 1:2 격투
 
 작성자 [@Adam38363368936](https://x.com/Adam38363368936) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-38#action-38)** · [원본 게시물](https://x.com/Adam38363368936/status/2121537568961384863)
 
@@ -1091,7 +1093,7 @@ Seedance 2.0 prompt
 ```
 
 <a id="action-39"></a>
-### 74. 설산 폭풍우 상공에서 격돌하는 두 드래곤 라이더
+### 75. 설산 폭풍우 상공에서 격돌하는 두 드래곤 라이더
 
 작성자 [@draavenai](https://x.com/draavenai) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-39#action-39)** · [원본 게시물](https://x.com/draavenai/status/2123036871651704840)
 
@@ -1106,7 +1108,7 @@ Epic cinematic fantasy scene of two powerful dragon riders battling in the skies
 ```
 
 <a id="action-40"></a>
-### 75. 화산 전장에서 미니 드래곤 오브를 쥔 흑은갑 마법사
+### 76. 화산 전장에서 미니 드래곤 오브를 쥔 흑은갑 마법사
 
 작성자 [@draavenai](https://x.com/draavenai) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-40#action-40)** · [원본 게시물](https://x.com/draavenai/status/2123414771961872677)
 
@@ -1121,7 +1123,7 @@ A powerful dark fantasy sorcerer wearing majestic black and silver dragon-themed
 ```
 
 <a id="action-41"></a>
-### 76. 진흙 황야의 미래 기갑 부대 다크 SF 전장
+### 77. 진흙 황야의 미래 기갑 부대 다크 SF 전장
 
 작성자 [@draavenai](https://x.com/draavenai) · 22초 · 4:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-41#action-41)** · [원본 게시물](https://x.com/draavenai/status/2122648114737840216)
 
@@ -1136,7 +1138,7 @@ Create an ultra-realistic cinematic dark sci-fi battlefield video. A team of fut
 ```
 
 <a id="action-42"></a>
-### 77. 다중 팔 그림자 악마가 강림한 화염 전장의 용갑 마법사
+### 78. 다중 팔 그림자 악마가 강림한 화염 전장의 용갑 마법사
 
 작성자 [@draavenai](https://x.com/draavenai) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-42#action-42)** · [원본 게시물](https://x.com/draavenai/status/2124796323593424900)
 
@@ -1151,7 +1153,7 @@ A powerful dark fantasy sorcerer wearing magnificent black and silver dragon arm
 ```
 
 <a id="action-43"></a>
-### 78. 전격의 푸른 대검 vs 거대 붉은 촉수 괴물
+### 79. 전격의 푸른 대검 vs 거대 붉은 촉수 괴물
 
 작성자 [@draavenai](https://x.com/draavenai) · 17초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-43#action-43)** · [원본 게시물](https://x.com/draavenai/status/2123786562139984156)
 
@@ -1166,7 +1168,7 @@ A breathtaking cinematic fantasy battle between a fearless young warrior and a g
 ```
 
 <a id="action-44"></a>
-### 79. 체급 차이를 뒤집는 브레이드 헤어 여전사의 10컷 격투
+### 80. 체급 차이를 뒤집는 브레이드 헤어 여전사의 10컷 격투
 
 작성자 [@Adam38363368936](https://x.com/Adam38363368936) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-44#action-44)** · [원본 게시물](https://x.com/Adam38363368936/status/2121952543366648318)
 
@@ -1241,7 +1243,7 @@ A breathtaking cinematic fantasy battle between a fearless young warrior and a g
 ```
 
 <a id="action-45"></a>
-### 80. 폭우 속 좁은 뒷골목 맨손 무장해제 난투극
+### 81. 폭우 속 좁은 뒷골목 맨손 무장해제 난투극
 
 작성자 [@Adam38363368936](https://x.com/Adam38363368936) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-45#action-45)** · [원본 게시물](https://x.com/Adam38363368936/status/2120891700050903324)
 
@@ -1317,7 +1319,7 @@ A breathtaking cinematic fantasy battle between a fearless young warrior and a g
 ```
 
 <a id="action-46"></a>
-### 81. 근대 장삼 무술가의 1대2 전통 쿵푸 근접 격투
+### 82. 근대 장삼 무술가의 1대2 전통 쿵푸 근접 격투
 
 작성자 [@Adam38363368936](https://x.com/Adam38363368936) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-46#action-46)** · [원본 게시물](https://x.com/Adam38363368936/status/2122687390368284951)
 
@@ -1395,7 +1397,7 @@ A breathtaking cinematic fantasy battle between a fearless young warrior and a g
 ```
 
 <a id="action-47"></a>
-### 82. 이불 속 폰 몰래 보다가 골든리트리버에게 들킬 뻔한 고양이와 시바견
+### 83. 이불 속 폰 몰래 보다가 골든리트리버에게 들킬 뻔한 고양이와 시바견
 
 작성자 [@Michell81147285](https://x.com/Michell81147285) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-47#action-47)** · [원본 게시물](https://x.com/Michell81147285/status/2021625396027088907)
 
@@ -1420,7 +1422,7 @@ A breathtaking cinematic fantasy battle between a fearless young warrior and a g
 ```
 
 <a id="action-48"></a>
-### 83. 화염 검과 충격파로 그림자 야수 떼를 베는 흑포 무협 액션
+### 84. 화염 검과 충격파로 그림자 야수 떼를 베는 흑포 무협 액션
 
 작성자 [@ZDuo_MoreAi](https://x.com/ZDuo_MoreAi) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-48#action-48)** · [원본 게시물](https://x.com/ZDuo_MoreAi/status/2121076838600487401)
 
@@ -1437,7 +1439,7 @@ Cinematic dark fantasy wuxia action scene, low angle dynamic tracking shot. A ma
 ```
 
 <a id="action-49"></a>
-### 84. 스파이 영화 스타일의 그린 슈트 vs 블랙 슈트 난투
+### 85. 스파이 영화 스타일의 그린 슈트 vs 블랙 슈트 난투
 
 작성자 [@Restlessperson1](https://x.com/Restlessperson1) · 17초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-49#action-49)** · [원본 게시물](https://x.com/Restlessperson1/status/2022059501348856015)
 
@@ -1452,7 +1454,7 @@ Man in green suit with logo fighting with man in black, in style of spy movies, 
 ```
 
 <a id="action-50"></a>
-### 85. 빗속 르망 야간 레이스 출발 대결
+### 86. 빗속 르망 야간 레이스 출발 대결
 
 작성자 [@johnAGI168](https://x.com/johnAGI168) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-50#action-50)** · [원본 게시물](https://x.com/johnAGI168/status/2020515830874636716)
 
@@ -1479,7 +1481,7 @@ The starting lights turn Green. Both cars accelerate in perfect sync on the wet 
 ```
 
 <a id="action-51"></a>
-### 86. 수묵 제비로 흩어지는 청화백자 드레스
+### 87. 수묵 제비로 흩어지는 청화백자 드레스
 
 작성자 [@johnAGI168](https://x.com/johnAGI168) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-51#action-51)** · [원본 게시물](https://x.com/johnAGI168/status/2025849650654122348)
 
@@ -1494,7 +1496,7 @@ The starting lights turn Green. Both cars accelerate in perfect sync on the wet 
 ```
 
 <a id="action-52"></a>
-### 87. 과장된 물리 액션 톨리우드 채석장 격투
+### 88. 과장된 물리 액션 톨리우드 채석장 격투
 
 작성자 [@johnAGI168](https://x.com/johnAGI168) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-52#action-52)** · [원본 게시물](https://x.com/johnAGI168/status/2021472044295070168)
 
@@ -1536,7 +1538,7 @@ The starting lights turn Green. Both cars accelerate in perfect sync on the wet 
 ```
 
 <a id="action-53"></a>
-### 88. 석양 절벽 위 무협 검사의 파쇄 검격
+### 89. 석양 절벽 위 무협 검사의 파쇄 검격
 
 작성자 [@draavenai](https://x.com/draavenai) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-53#action-53)** · [원본 게시물](https://x.com/draavenai/status/2123635495976788233)
 
@@ -1551,7 +1553,7 @@ A cinematic ancient Chinese fantasy warrior standing on a massive rocky cliff du
 ```
 
 <a id="action-54"></a>
-### 89. 달밤 고대 마을 그림자 용과 검사의 대결
+### 90. 달밤 고대 마을 그림자 용과 검사의 대결
 
 작성자 [@draavenai](https://x.com/draavenai) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-54#action-54)** · [원본 게시물](https://x.com/draavenai/status/2123315564932223039)
 
@@ -1566,7 +1568,7 @@ A breathtaking cinematic dark fantasy scene set in an ancient Chinese-inspired v
 ```
 
 <a id="action-55"></a>
-### 90. 올림픽 여자 플랫폼 다이빙 풀 시퀀스
+### 91. 올림픽 여자 플랫폼 다이빙 풀 시퀀스
 
 작성자 [@Ratul_AI](https://x.com/Ratul_AI) · 10초 · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-55#action-55)** · [원본 게시물](https://x.com/Ratul_AI/status/2056969972556222690)
 
@@ -1578,6 +1580,56 @@ A breathtaking cinematic dark fantasy scene set in an ancient Chinese-inspired v
 
 ```text
 Female Olympic diver from platform takeoff to mid-air perfect dive into blue pool, full sequence action, colorful swimsuit, dynamic shot.
+```
+
+<a id="action-56"></a>
+### 92. 안개 낀 고대 숲 초고속 소년 vs 거대 괴수 추격
+
+작성자 [@Aiwithmaha](https://x.com/Aiwithmaha) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-56#action-56)** · [원본 게시물](https://x.com/Aiwithmaha/status/2107309003781087381)
+
+어두운 고대 숲속을 붉은 에너지 잔상을 남기며 질주하는 소년이 붉은 눈의 거대한 괴수의 손아귀를 피해서 빛 속으로 도약하는 15초 액션입니다.
+
+<a href="https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-56#action-56"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/action-56.webp" width="560" alt="안개 낀 고대 숲 초고속 소년 vs 거대 괴수 추격 – Seedance 2.0"></a>
+
+**프롬프트:**
+
+```text
+Create a 15-second cinematic photorealistic action sequence set in a dark, misty ancient forest with towering trees and dramatic sunlight filtering through the canopy. A young man in a red hoodie and black pants runs at incredible speed through the forest while a huge muscular gray monster with white spiky hair, glowing red eyes, sharp teeth, and long claws aggressively chases him. Show red energy trails and strong motion blur around the runner to emphasize his supernatural speed. Use dynamic tracking shots, low-angle camera movements, close-ups of the frightened runner and the roaring monster, with dust and leaves flying from their footsteps. The monster gets very close and reaches toward him, creating intense tension and fast-paced action. The young man suddenly turns and performs an athletic dodge, twisting his body and avoiding the monster’s attack at the last moment. Continue with a dramatic wide shot as the man launches himself high into the air above the forest while the monster follows behind him. End with both characters suspended against the bright sunlight shining through the tree canopy, creating a powerful cinematic silhouette. Keep character appearance, clothing, monster design, environment, lighting, and proportions consistent throughout, with realistic physics, detailed textures, natural motion, cinematic depth of field, and high-quality action-movie visuals.
+```
+
+<a id="action-57"></a>
+### 93. 불타는 고대 사원 물의 용 vs 불꽃 불사조 원소 결투
+
+작성자 [@noorlewisx](https://x.com/noorlewisx) · 15초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-57#action-57)** · [원본 게시물](https://x.com/noorlewisx/status/2095039305555263672)
+
+무너진 고대 사원 폐허에서 불의 여전사와 물의 여전사가 근접 격투 끝에 거대한 수룡과 화염 불사조를 소환해 정면 충돌시키는 15초 시네마틱 액션입니다.
+
+<a href="https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=action-57#action-57"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/action-57.webp" width="560" alt="불타는 고대 사원 물의 용 vs 불꽃 불사조 원소 결투 – Seedance 2.0"></a>
+
+**프롬프트:**
+
+```text
+15s cinematic photorealistic action video, 5 shots, 16:9. ARRI ALEXA 65, 35mm anamorphic, film grain, rich contrast, natural bokeh, volumetric god rays, realistic smoke, dust, sparks, fire, water, hair and cloth physics. No text, logos, UI or watermark.
+
+Environment: Abandoned ancient temple ruins, broken pillars, rubble, burning temple, heavy smoke, sparks, dramatic sunset. Keep architecture, damage, lighting and atmosphere consistent.
+
+Woman 1 – Fire: Short pink hair, red horns, deep red/gold ornate battle outfit, chains, black belt, tassels, platform boots. Lock face, body and outfit perfectly.
+
+Woman 2 – Water: Long navy-black hair with straight bangs, deep blue-silver flowing battle robe, transparent layers, decorative belt, silver ornaments, tassels and boots. Lock face, body and outfit perfectly.
+
+0–2.5s: Wide tracking circle. Fighters clash aggressively. Fire woman attacks with flame punches/kicks; water woman dodges and counters with water whips. Fire and water collide into steam explosions.
+
+2.5–6s: Tight tracking shot. Close-range brutal exchange. Fire elbow + knee; water blocks with a water shield and counters with a pressurized palm, sending her across rubble.
+
+6–9.5s: Low-angle tracking. Both charge and leap. Water woman launches spinning water spheres; fire woman breaks through with explosive flames and close-range attacks.
+
+9.5–12.5s: Medium-wide push-in. Water woman summons a massive serpentine water dragon. Fire woman releases a majestic flame phoenix. Both charge toward each other.
+
+12.5–15s: Epic wide pull-back/crane up. Dragon and phoenix collide, creating a huge explosion of steam, fire, water, light and debris. Shockwave, sparks and droplets fill the frame; energy slowly dissipates.
+
+Audio: Cinematic orchestral-electronic score, heavy percussion, rising strings, synths, impacts, whooshes, water, fire, steam, dragon roar and phoenix cry.
+
+Smooth cinematic camera only, no handheld shake or unnecessary cuts. Perfect character consistency and realistic elemental physics.
 ```
 
 [← README로 돌아가기](../README_ko.md)

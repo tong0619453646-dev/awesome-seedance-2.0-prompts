@@ -3,7 +3,7 @@
 <a href="https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-seedance-2.0-prompts"><img src="../assets/banner.jpg" alt="Awesome Seedance 2.0 Prompts" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-314_cases-111111)](../README.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-329_cases-111111)](../README.md#menu)
 [![Try Seedance 2.0 on APIKO](https://img.shields.io/badge/Try_Seedance_2.0-on_APIKO-4F46E5)](https://apiko.app/models/seedance-2.0?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.0-prompts&utm_content=model_try)
 [![Seedance 2.0 API docs](https://img.shields.io/badge/Seedance_2.0-API_docs-111111)](https://apiko.app/docs/api-manual/video-series/seedance/seedance-2.0?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.0-prompts&utm_content=docs)
 
@@ -16,7 +16,7 @@
 
 # 👟 Products, beauty and fashion · Awesome Seedance 2.0 Prompts
 
-[← Back to the README](../README.md) · 66 cases on this page. The prompts are not translated.
+[← Back to the README](../README.md) · 72 cases on this page. The prompts are not translated.
 
 > Skincare, jewelry, food and fashion spots, many in a UGC style.
 
@@ -86,9 +86,15 @@
 - [Crocodile Leather Luxury Handbag Trio Showcase](#product-67)
 - [Minimal Concrete Studio Garment Product Showcase](#product-69)
 - [Holographic Sunshine Summer Fashion 3-Shot Ad](#product-70)
+- [Early-2000s DV Camcorder Korean Alley Life](#product-71)
+- [K-Pop Idol Backstage Hair & Makeup POV Vlog](#product-74)
+- [Minimalist Iced Latte Coffee Jar Commercial](#product-75)
+- [Chinese Cutout-Collage Cola Beat Transition Ad](#product-76)
+- [Golden-Hour Street Scooter Stumble Encounter](#product-77)
+- [Morning Fitness GRWM & Smoothie Routine](#product-78)
 
 <a id="product-01"></a>
-### 222. A jeweled scorpion turns into a high heel
+### 231. A jeweled scorpion turns into a high heel
 
 by [@juliaevee](https://x.com/juliaevee) · 15s · 9:16 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-01#product-01)** · [Original post](https://x.com/juliaevee/status/2092783528887083290)
 
@@ -101,7 +107,7 @@ A close-up vertical shot in 4K resolution depicting a magical transformation. A 
 ```
 
 <a id="product-02"></a>
-### 223. A mugshot-style fashion editorial
+### 232. A mugshot-style fashion editorial
 
 by [@Caden_Flux](https://x.com/Caden_Flux) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-02#product-02)** · [Original post](https://x.com/Caden_Flux/status/2103788406392213575)
 
@@ -201,7 +207,7 @@ Overall feeling: playful troublemaker + luxury fashion campaign + cinematic mugs
 ```
 
 <a id="product-03"></a>
-### 224. A skincare vlog with a rubber duck
+### 233. A skincare vlog with a rubber duck
 
 by [@IsabellaHan_](https://x.com/IsabellaHan_) · 15s · 3:4 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-03#product-03)** · [Original post](https://x.com/IsabellaHan_/status/2081055849556877749)
 
@@ -236,7 +242,7 @@ Cinematic vertical 9:16 beauty vlog style, 4k resolution, ultra-realistic textur
 ```
 
 <a id="product-04"></a>
-### 225. A red-dress transformation on a Paris street
+### 234. A red-dress transformation on a Paris street
 
 by [@ayzalnooor24521](https://x.com/ayzalnooor24521) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-04#product-04)** · [Original post](https://x.com/ayzalnooor24521/status/2100456445900710158)
 
@@ -249,7 +255,7 @@ Created a cinematic fashion transformation video featuring a beautiful young wom
 ```
 
 <a id="product-05"></a>
-### 226. A sunlit skincare ritual
+### 235. A sunlit skincare ritual
 
 by [@Aiwithmaha](https://x.com/Aiwithmaha) · 15s · 3:4 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-05#product-05)** · [Original post](https://x.com/Aiwithmaha/status/2101138386132386252)
 
@@ -262,7 +268,7 @@ Create a 15-second photorealistic skincare video featuring a young Korean woman 
 ```
 
 <a id="product-06"></a>
-### 227. Outfit changes through a pixel field
+### 236. Outfit changes through a pixel field
 
 by [@Just_sharon7](https://x.com/Just_sharon7) · 9s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-06#product-06)** · [Original post](https://x.com/Just_sharon7/status/2093171913698988151)
 
@@ -871,7 +877,7 @@ THE PERSON NEVER CHANGES.
 ```
 
 <a id="product-07"></a>
-### 228. A UGC steak ad with a cartoon cat
+### 237. A UGC steak ad with a cartoon cat
 
 by [@RuzainaMeer](https://x.com/RuzainaMeer) · 12s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-07#product-07)** · [Original post](https://x.com/RuzainaMeer/status/2079141591449739775)
 
@@ -884,7 +890,7 @@ A highly realistic 12-second vertical UGC-style commercial filmed on a smartphon
 ```
 
 <a id="product-08"></a>
-### 229. A facial at a luxury skincare clinic
+### 238. A facial at a luxury skincare clinic
 
 by [@Lianaalane](https://x.com/Lianaalane) · 28s · 9:16 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-08#product-08)** · [Original post](https://x.com/Lianaalane/status/2109148182873845918)
 
@@ -909,7 +915,7 @@ Maintain consistent facial identity, hairstyle, body proportions, and clothing t
 ```
 
 <a id="product-09"></a>
-### 230. A blue gemstone necklace in morning light
+### 239. A blue gemstone necklace in morning light
 
 by [@ayzalnooor24521](https://x.com/ayzalnooor24521) · 30s · 9:16 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-09#product-09)** · [Original post](https://x.com/ayzalnooor24521/status/2097194787564658942)
 
@@ -931,7 +937,7 @@ Soft cinematic lighting, warm golden tones, luxury commercial aesthetic, smooth 
 ```
 
 <a id="product-10"></a>
-### 231. Air-fried chicken and fries in one basket
+### 240. Air-fried chicken and fries in one basket
 
 by [@Lianaalane](https://x.com/Lianaalane) · 15s · 1:1 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-10#product-10)** · [Original post](https://x.com/Lianaalane/status/2091392675912221176)
 
@@ -976,7 +982,7 @@ Important: Keep the air fryer design consistent with the reference. Do not chang
 ```
 
 <a id="product-11"></a>
-### 232. A serum ad on a dark mirror surface
+### 241. A serum ad on a dark mirror surface
 
 by [@Zyrellix](https://x.com/Zyrellix) · 15s · 9:16 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-11#product-11)** · [Original post](https://x.com/Zyrellix/status/2091393149805756450)
 
@@ -991,7 +997,7 @@ Shot at 60fps slow motion, smooth cinematic camera pans, dramatic rim lighting, 
 ```
 
 <a id="product-12"></a>
-### 233. A face cream surrounded by water and flowers
+### 242. A face cream surrounded by water and flowers
 
 by [@Aiwithmaha](https://x.com/Aiwithmaha) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-12#product-12)** · [Original post](https://x.com/Aiwithmaha/status/2101887507059351894)
 
@@ -1004,7 +1010,7 @@ Create a 15-second ultra-realistic luxury skincare commercial featuring an elega
 ```
 
 <a id="product-13"></a>
-### 234. Unboxing and swatching a pink lip gloss
+### 243. Unboxing and swatching a pink lip gloss
 
 by [@Aiwithmaha](https://x.com/Aiwithmaha) · 10s · 9:16 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-13#product-13)** · [Original post](https://x.com/Aiwithmaha/status/2102952087823044888)
 
@@ -1017,7 +1023,7 @@ Create a realistic 10-second vertical beauty product video showing hands opening
 ```
 
 <a id="product-14"></a>
-### 235. A morning gym ad with strength training
+### 244. A morning gym ad with strength training
 
 by [@Lianaalane](https://x.com/Lianaalane) · 16s · 9:16 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-14#product-14)** · [Original post](https://x.com/Lianaalane/status/2093553083104350554)
 
@@ -1030,7 +1036,7 @@ Create a 15-second ultra-realistic  morning gym advertisement featuring the same
 ```
 
 <a id="product-15"></a>
-### 236. An 8-second spice commercial
+### 245. An 8-second spice commercial
 
 by [@olivajaneAI](https://x.com/olivajaneAI) · 8s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-15#product-15)** · [Original post](https://x.com/olivajaneAI/status/2113142343675297826)
 
@@ -1072,7 +1078,7 @@ No people. No kitchen. No utensils. Only premium ingredients, luxury food-commer
 ```
 
 <a id="product-16"></a>
-### 237. A wireless earbuds product review
+### 246. A wireless earbuds product review
 
 by [@Goodmanprotocol](https://x.com/Goodmanprotocol) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-16#product-16)** · [Original post](https://x.com/Goodmanprotocol/status/2078490755958780363)
 
@@ -1085,7 +1091,7 @@ A young creator walks into a bright living room holding a pair of sleek wireless
 ```
 
 <a id="product-17"></a>
-### 238. A UGC fashion ad for an embroidered dress
+### 247. A UGC fashion ad for an embroidered dress
 
 by [@Diplomeme](https://x.com/Diplomeme) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-17#product-17)** · [Original post](https://x.com/Diplomeme/status/2079455816772649210)
 
@@ -1127,7 +1133,7 @@ The video should have realistic smartphone camera quality, natural handheld move
 ```
 
 <a id="product-18"></a>
-### 239. A luxury car cruising a city at golden hour
+### 248. A luxury car cruising a city at golden hour
 
 by [@AIwithMinal](https://x.com/AIwithMinal) · 17s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-18#product-18)** · [Original post](https://x.com/AIwithMinal/status/2114590512208638086)
 
@@ -1140,7 +1146,7 @@ Create a cinematic luxury car video featuring a sleek, premium vehicle cruising 
 ```
 
 <a id="product-19"></a>
-### 240. A futuristic sneaker in exploded view
+### 249. A futuristic sneaker in exploded view
 
 by [@ZarnishNael](https://x.com/ZarnishNael) · 10s · 9:16 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-19#product-19)** · [Original post](https://x.com/ZarnishNael/status/2118559810035593407)
 
@@ -1156,7 +1162,7 @@ Next, show hands assembling the sneaker layer by layer with precise mechanical m
 ```
 
 <a id="product-20"></a>
-### 241. A papercut-style perfume showcase
+### 250. A papercut-style perfume showcase
 
 by [@thesocialalpha_](https://x.com/thesocialalpha_) · 6s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-20#product-20)** · [Original post](https://x.com/thesocialalpha_/status/2073075642996777159)
 
@@ -1180,7 +1186,7 @@ Constraints: no new text, no misspellings, no duplicated labels, no warped produ
 ```
 
 <a id="product-21"></a>
-### 242. A luxury salon makeover
+### 251. A luxury salon makeover
 
 by [@KrevixAi](https://x.com/KrevixAi) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-21#product-21)** · [Original post](https://x.com/KrevixAi/status/2080960631180570913)
 
@@ -1193,7 +1199,7 @@ Ultra-realistic cinematic beauty transformation, 15s, luxury salon commercial, h
 ```
 
 <a id="product-22"></a>
-### 243. Selfie travel vlog through a rainy English village
+### 252. Selfie travel vlog through a rainy English village
 
 by [@Lianaalane](https://x.com/Lianaalane) · 30s · 9:16 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-22#product-22)** · [Original post](https://x.com/Lianaalane/status/2125089432965632262)
 
@@ -1230,7 +1236,7 @@ Maintain exactly the same woman's face, hairstyle, clothing, and backpack throug
 ```
 
 <a id="product-23"></a>
-### 244. Handheld iPhone tour of a clifftop sea-view villa
+### 253. Handheld iPhone tour of a clifftop sea-view villa
 
 by [@techhalla](https://x.com/techhalla) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-23#product-23)** · [Original post](https://x.com/techhalla/status/2077516915195736088)
 
@@ -1265,7 +1271,7 @@ Real iPhone 16 Pro footage look, natural bright daylight, authentic mobile camer
 ```
 
 <a id="product-24"></a>
-### 245. Mom serves crepes and Nutella, then steals the chair
+### 254. Mom serves crepes and Nutella, then steals the chair
 
 by [@Just_sharon7](https://x.com/Just_sharon7) · 20s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-24#product-24)** · [Original post](https://x.com/Just_sharon7/status/2091529113425297759)
 
@@ -1298,7 +1304,7 @@ Warm, wholesome mother-son atmosphere, natural movements, soft kitchen lighting,
 ```
 
 <a id="product-25"></a>
-### 246. Sunlit bathroom commercial for a brightening face wash
+### 255. Sunlit bathroom commercial for a brightening face wash
 
 by [@Itswsm105f](https://x.com/Itswsm105f) · 15s · 1:1 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-25#product-25)** · [Original post](https://x.com/Itswsm105f/status/2077666970707890376)
 
@@ -1337,7 +1343,7 @@ Luxury skincare commercial, beauty ad, cinematic lighting, realistic skin textur
 ```
 
 <a id="product-26"></a>
-### 247. Schoolgirl walks from classroom to a coastal railway
+### 256. Schoolgirl walks from classroom to a coastal railway
 
 by [@ayzalnooor24521](https://x.com/ayzalnooor24521) · 31s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-26#product-26)** · [Original post](https://x.com/ayzalnooor24521/status/2096440173072674962)
 
@@ -1350,7 +1356,7 @@ A korean girl, approximately 30-second cinematic video of a young East Asian sch
 ```
 
 <a id="product-27"></a>
-### 248. Neon-lit stage K-pop dance performance with beat sync
+### 257. Neon-lit stage K-pop dance performance with beat sync
 
 by [@CaliraVal](https://x.com/CaliraVal) · 15s · 2:3 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-27#product-27)** · [Original post](https://x.com/CaliraVal/status/2095734903883342292)
 
@@ -1367,7 +1373,7 @@ Smooth cinematic camera movement, realistic human motion, detailed skin and fabr
 ```
 
 <a id="product-28"></a>
-### 249. Mediterranean cliffside 3D commercial for a luxury perfume
+### 258. Mediterranean cliffside 3D commercial for a luxury perfume
 
 by [@Zyrellix](https://x.com/Zyrellix) · 15s · 9:16 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-28#product-28)** · [Original post](https://x.com/Zyrellix/status/2091760321866186908)
 
@@ -1380,7 +1386,7 @@ A cinematic 3D product commercial for a luxury fragrance set against a sun-drenc
 ```
 
 <a id="product-29"></a>
-### 250. Fast-cut UGC haul featuring five everyday fashion favorites
+### 259. Fast-cut UGC haul featuring five everyday fashion favorites
 
 by [@sophiaparkerr_](https://x.com/sophiaparkerr_) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-29#product-29)** · [Original post](https://x.com/sophiaparkerr_/status/2088966649659764899)
 
@@ -1423,7 +1429,7 @@ STYLE: Natural influencer delivery, conversational tone, subtle facial expressio
 ```
 
 <a id="product-30"></a>
-### 251. Blush-pink studio UGC ad for a glossy lipstick
+### 260. Blush-pink studio UGC ad for a glossy lipstick
 
 by [@AIwithSynthia](https://x.com/AIwithSynthia) · 13s · 4:5 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-30#product-30)** · [Original post](https://x.com/AIwithSynthia/status/2077621815598592445)
 
@@ -1460,7 +1466,7 @@ Negative Prompt: No text, no subtitles, no logos, no watermarks, no kissing, no 
 ```
 
 <a id="product-31"></a>
-### 252. Burgundy studio beauty commercial for a four-pan blush
+### 261. Burgundy studio beauty commercial for a four-pan blush
 
 by [@sophiaparkerr_](https://x.com/sophiaparkerr_) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-31#product-31)** · [Original post](https://x.com/sophiaparkerr_/status/2095862309285421150)
 
@@ -1507,7 +1513,7 @@ FINAL FEEL: Playful, glamorous, feminine, expensive, editorial, instantly eye-ca
 ```
 
 <a id="product-32"></a>
-### 253. Bus wipe and streetlight flashes in a night sprint
+### 262. Bus wipe and streetlight flashes in a night sprint
 
 by [@bmx_ai13](https://x.com/bmx_ai13) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-32#product-32)** · [Original post](https://x.com/bmx_ai13/status/2081091640857702427)
 
@@ -1520,7 +1526,7 @@ Open on an extreme close up of his face reflected in a rain covered bus stop gla
 ```
 
 <a id="product-33"></a>
-### 254. Golden-hour home office snack break UGC ad
+### 263. Golden-hour home office snack break UGC ad
 
 by [@abs_crea8or](https://x.com/abs_crea8or) · 5s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-33#product-33)** · [Original post](https://x.com/abs_crea8or/status/2080969538032611779)
 
@@ -1533,7 +1539,7 @@ premium UGC-style bitbyte ad showing a young professional taking a relaxing brea
 ```
 
 <a id="product-34"></a>
-### 255. Retro VHS-style treadmill cardio vlog in an indoor gym
+### 264. Retro VHS-style treadmill cardio vlog in an indoor gym
 
 by [@sereinworld](https://x.com/sereinworld) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-34#product-34)** · [Original post](https://x.com/sereinworld/status/2081218658618188267)
 
@@ -1583,7 +1589,7 @@ POV 第一人称视角，由 CHASE 自己拍摄。她偶尔手持拍摄，偶尔
 ```
 
 <a id="product-35"></a>
-### 256. Anime Nissan R34 speeds through a graffiti tunnel
+### 265. Anime Nissan R34 speeds through a graffiti tunnel
 
 by [@TechieBySA](https://x.com/TechieBySA) · 14s · 4:5 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-35#product-35)** · [Original post](https://x.com/TechieBySA/status/2081354591925305667)
 
@@ -1610,7 +1616,7 @@ Cinematic cel-shaded 3D anime, semi-realistic CGI, hand-painted textures, Unreal
 ```
 
 <a id="product-36"></a>
-### 257. 2D sticker capybara pranks a live-action stir-fry
+### 266. 2D sticker capybara pranks a live-action stir-fry
 
 by [@Soranlan](https://x.com/Soranlan) · 10s · 9:16 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-36#product-36)** · [Original post](https://x.com/Soranlan/status/2081386564525953050)
 
@@ -1623,7 +1629,7 @@ by [@Soranlan](https://x.com/Soranlan) · 10s · 9:16 · **[▶ Run on APIKO](ht
 ```
 
 <a id="product-37"></a>
-### 258. Wuxia water-walking master exposed by hidden stone pillars
+### 267. Wuxia water-walking master exposed by hidden stone pillars
 
 by [@Soranlan](https://x.com/Soranlan) · 10s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-37#product-37)** · [Original post](https://x.com/Soranlan/status/2081379282442420321)
 
@@ -1636,7 +1642,7 @@ by [@Soranlan](https://x.com/Soranlan) · 10s · 16:9 · **[▶ Run on APIKO](ht
 ```
 
 <a id="product-38"></a>
-### 259. Late-night study to rooftop spicy-strip snack ad
+### 268. Late-night study to rooftop spicy-strip snack ad
 
 by [@kentdhani](https://x.com/kentdhani) · 15s · 4:5 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-38#product-38)** · [Original post](https://x.com/kentdhani/status/2080945278392406294)
 
@@ -1671,7 +1677,7 @@ End with a cinematic macro shot of the glossy latiao arranged on a black plate, 
 ```
 
 <a id="product-39"></a>
-### 260. Quiet day-to-night city ad for wireless earbuds
+### 269. Quiet day-to-night city ad for wireless earbuds
 
 by [@hiapi_ai](https://x.com/hiapi_ai) · 15s · 9:16 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-39#product-39)** · [Original post](https://x.com/hiapi_ai/status/2081294040415482322)
 
@@ -1697,7 +1703,7 @@ by [@hiapi_ai](https://x.com/hiapi_ai) · 15s · 9:16 · **[▶ Run on APIKO](ht
 ```
 
 <a id="product-40"></a>
-### 261. Natural-Light Perfume Ad From Script & Bottle Ref
+### 270. Natural-Light Perfume Ad From Script & Bottle Ref
 
 by [@BFAVicky](https://x.com/BFAVicky) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-40#product-40)** · [Original post](https://x.com/BFAVicky/status/2020267913316561195)
 
@@ -1715,7 +1721,7 @@ Pairs an uploaded script and perfume bottle reference with natural lighting inte
 ```
 
 <a id="product-41"></a>
-### 262. Miniature Modern Bridge DIY Engineering Timelapse
+### 271. Miniature Modern Bridge DIY Engineering Timelapse
 
 by [@OliviaRose10un](https://x.com/OliviaRose10un) · 53s · 9:16 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-41#product-41)** · [Original post](https://x.com/OliviaRose10un/status/2125822470519472466)
 
@@ -1730,7 +1736,7 @@ Watch a stunning miniature modern bridge come to life through realistic DIY cons
 ```
 
 <a id="product-42"></a>
-### 263. Warm One-Take Pearl-Headpiece Portrait Short Film
+### 272. Warm One-Take Pearl-Headpiece Portrait Short Film
 
 by [@tongqinai](https://x.com/tongqinai) · 10s · 9:16 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-42#product-42)** · [Original post](https://x.com/tongqinai/status/2126284904606666792)
 
@@ -1759,7 +1765,7 @@ Aspect ratio: 9:16, 15s, 720p
 ```
 
 <a id="product-43"></a>
-### 264. Dewy Skin Morning Vanity Luxury Skincare Commercial
+### 273. Dewy Skin Morning Vanity Luxury Skincare Commercial
 
 by [@AIwithRubii](https://x.com/AIwithRubii) · 15s · 3:4 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-43#product-43)** · [Original post](https://x.com/AIwithRubii/status/2125814942603563083)
 
@@ -1794,7 +1800,7 @@ Aspect Ratio: 9:16 vertical.
 ```
 
 <a id="product-44"></a>
-### 265. Miniature Two-Story Luxury Mansion DIY Timelapse
+### 274. Miniature Two-Story Luxury Mansion DIY Timelapse
 
 by [@OliviaRose10un](https://x.com/OliviaRose10un) · 65s · 9:16 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-44#product-44)** · [Original post](https://x.com/OliviaRose10un/status/2124834716192747660)
 
@@ -1809,7 +1815,7 @@ Watch a stunning miniature two-story luxury mansion come to life through realist
 ```
 
 <a id="product-45"></a>
-### 266. High-Ponytail Luxury Glass Perfume Commercial
+### 275. High-Ponytail Luxury Glass Perfume Commercial
 
 by [@AIwithRubii](https://x.com/AIwithRubii) · 20s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-45#product-45)** · [Original post](https://x.com/AIwithRubii/status/2125469696275497437)
 
@@ -1830,7 +1836,7 @@ Camera: Cinematic macro shots, slow-motion movements, smooth transitions, shallo
 ```
 
 <a id="product-46"></a>
-### 267. Burgundy Mask Tube & Exploding Crimson Petals
+### 276. Burgundy Mask Tube & Exploding Crimson Petals
 
 by [@AIwithRubii](https://x.com/AIwithRubii) · 5s · 9:16 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-46#product-46)** · [Original post](https://x.com/AIwithRubii/status/2124737214777282802)
 
@@ -1845,7 +1851,7 @@ Create a luxurious cinematic skincare product advertisement featuring a deep bur
 ```
 
 <a id="product-47"></a>
-### 268. Black Ribbed Perfume Bottle Water Splash & Smoke
+### 277. Black Ribbed Perfume Bottle Water Splash & Smoke
 
 by [@AIwithRubii](https://x.com/AIwithRubii) · 10s · 9:16 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-47#product-47)** · [Original post](https://x.com/AIwithRubii/status/2123825895358279903)
 
@@ -1860,7 +1866,7 @@ Create a cinematic luxury perfume commercial featuring a sophisticated black rib
 ```
 
 <a id="product-49"></a>
-### 269. Colorful Metal Bottle-Cap Mosaic Epoxy Floor Renovation
+### 278. Colorful Metal Bottle-Cap Mosaic Epoxy Floor Renovation
 
 by [@Rajrana12476547](https://x.com/Rajrana12476547) · 24s · 9:16 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-49#product-49)** · [Original post](https://x.com/Rajrana12476547/status/2119092317059481917)
 
@@ -1875,7 +1881,7 @@ Vertical satisfying renovation video in a bright empty room with white walls and
 ```
 
 <a id="product-50"></a>
-### 270. Teal & Bronze Pebble Epoxy Terrazzo Floor
+### 279. Teal & Bronze Pebble Epoxy Terrazzo Floor
 
 by [@Rajrana12476547](https://x.com/Rajrana12476547) · 24s · 9:16 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-50#product-50)** · [Original post](https://x.com/Rajrana12476547/status/2117619279042363438)
 
@@ -1890,7 +1896,7 @@ A man in blue overalls uses a long rake to spread a large pile of smooth colorfu
 ```
 
 <a id="product-51"></a>
-### 271. Wood Log-Slice Mosaic Epoxy Floor Timelapse
+### 280. Wood Log-Slice Mosaic Epoxy Floor Timelapse
 
 by [@Ruslanchain](https://x.com/Ruslanchain) · 24s · 9:16 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-51#product-51)** · [Original post](https://x.com/Ruslanchain/status/2117620262606614546)
 
@@ -1905,7 +1911,7 @@ Vertical timelapse-style renovation video, fixed wide shot of a bright empty roo
 ```
 
 <a id="product-52"></a>
-### 272. Blue & Purple Acrylic Gem Floor Spread Timelapse
+### 281. Blue & Purple Acrylic Gem Floor Spread Timelapse
 
 by [@Rajrana12476547](https://x.com/Rajrana12476547) · 30s · 9:16 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-52#product-52)** · [Original post](https://x.com/Rajrana12476547/status/2117570244390629582)
 
@@ -1920,7 +1926,7 @@ Vertical 9:16 video, fast-motion timelapse style in a bright empty room with whi
 ```
 
 <a id="product-53"></a>
-### 273. Xianxia Birthday Gift Misunderstanding Comedy
+### 282. Xianxia Birthday Gift Misunderstanding Comedy
 
 by [@Soranlan](https://x.com/Soranlan) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-53#product-53)** · [Original post](https://x.com/Soranlan/status/2119271742443327736)
 
@@ -2352,7 +2358,7 @@ blurry, bad quality, low quality, low resolution, noisy, jpeg artifacts, waterma
 ```
 
 <a id="product-54"></a>
-### 274. Secret Sword Practice on Day Off Comedy
+### 283. Secret Sword Practice on Day Off Comedy
 
 by [@Soranlan](https://x.com/Soranlan) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-54#product-54)** · [Original post](https://x.com/Soranlan/status/2117171375064719437)
 
@@ -3222,7 +3228,7 @@ blurry, bad quality, low quality, low resolution, noisy, jpeg artifacts, waterma
 ```
 
 <a id="product-55"></a>
-### 275. 30-Year Lifespan Cultivation Sacrifice Drama
+### 284. 30-Year Lifespan Cultivation Sacrifice Drama
 
 by [@Soranlan](https://x.com/Soranlan) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-55#product-55)** · [Original post](https://x.com/Soranlan/status/2117152909758730271)
 
@@ -3871,7 +3877,7 @@ blurry, bad quality, low quality, low resolution, noisy, jpeg artifacts, waterma
 ```
 
 <a id="product-56"></a>
-### 276. Severing Ascension to Remember a Forgotten Sister
+### 285. Severing Ascension to Remember a Forgotten Sister
 
 by [@Soranlan](https://x.com/Soranlan) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-56#product-56)** · [Original post](https://x.com/Soranlan/status/2117159952251040147)
 
@@ -4691,7 +4697,7 @@ blurry, bad quality, low quality, low resolution, noisy, jpeg artifacts, waterma
 ```
 
 <a id="product-57"></a>
-### 277. Modern Rural Kitchen Harvest and Cooking ASMR
+### 286. Modern Rural Kitchen Harvest and Cooking ASMR
 
 by [@johnAGI168](https://x.com/johnAGI168) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-57#product-57)** · [Original post](https://x.com/johnAGI168/status/2021818021354848258)
 
@@ -4729,7 +4735,7 @@ A countryside creator picks dewy tomatoes from a sunlit garden, chops fresh ingr
 ```
 
 <a id="product-58"></a>
-### 278. Salt Flat Maiden Awakens Into Cyberpunk
+### 287. Salt Flat Maiden Awakens Into Cyberpunk
 
 by [@johnAGI168](https://x.com/johnAGI168) · 10s · 21:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-58#product-58)** · [Original post](https://x.com/johnAGI168/status/2021577731826213121)
 
@@ -4760,7 +4766,7 @@ A zoom into a maiden's eye on a serene salt lake glitch-cuts to a neon cyberpunk
 ```
 
 <a id="product-59"></a>
-### 279. Cyberpunk Supercar Transforms for Vertical Takeoff
+### 288. Cyberpunk Supercar Transforms for Vertical Takeoff
 
 by [@johnAGI168](https://x.com/johnAGI168) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-59#product-59)** · [Original post](https://x.com/johnAGI168/status/2021928568272412985)
 
@@ -4793,7 +4799,7 @@ Trapped in rain-slicked neon traffic, a sleek silver supercar flips its wheels i
 ```
 
 <a id="product-61"></a>
-### 280. High-Energy Puffer Jacket Studio Fashion Commercial
+### 289. High-Energy Puffer Jacket Studio Fashion Commercial
 
 by [@sophiaparkerr_](https://x.com/sophiaparkerr_) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-61#product-61)** · [Original post](https://x.com/sophiaparkerr_/status/2080117119694602738)
 
@@ -4853,7 +4859,7 @@ Modern upbeat electronic instrumental with cinematic bass and rhythmic beats. No
 ```
 
 <a id="product-62"></a>
-### 281. São Paulo Rooftop Night Stunt Jump UGC
+### 290. São Paulo Rooftop Night Stunt Jump UGC
 
 by [@doctorwasif](https://x.com/doctorwasif) · 15s · 9:16 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-62#product-62)** · [Original post](https://x.com/doctorwasif/status/2064221412420948212)
 
@@ -4868,7 +4874,7 @@ Vertical handheld night smartphone footage of a daredevil leaping off a 25-story
 ```
 
 <a id="product-64"></a>
-### 282. Jeweled Spider Brooch Transforming Into Necklace
+### 291. Jeweled Spider Brooch Transforming Into Necklace
 
 by [@juliaevee](https://x.com/juliaevee) · 10s · 9:16 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-64#product-64)** · [Original post](https://x.com/juliaevee/status/2095038505046978886)
 
@@ -4883,7 +4889,7 @@ Hyper-realistic cinematic video of a woman wearing a strapless royal blue dress.
 ```
 
 <a id="product-65"></a>
-### 283. Underground Garage Motorsport Perfume Commercial
+### 292. Underground Garage Motorsport Perfume Commercial
 
 by [@AIwithMinal](https://x.com/AIwithMinal) · 10s · 9:16 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-65#product-65)** · [Original post](https://x.com/AIwithMinal/status/2116387165341110470)
 
@@ -4903,7 +4909,7 @@ Important: Maintain consistent character identity, outfit design, product appear
 ```
 
 <a id="product-66"></a>
-### 284. Futuristic Dark Showroom Leather Backpack Ad
+### 293. Futuristic Dark Showroom Leather Backpack Ad
 
 by [@AIwithRubii](https://x.com/AIwithRubii) · 10s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-66#product-66)** · [Original post](https://x.com/AIwithRubii/status/2130518312232931400)
 
@@ -4926,7 +4932,7 @@ Ultra-realistic 3D product advertising, 4K quality, luxury brand aesthetic, cine
 ```
 
 <a id="product-67"></a>
-### 285. Crocodile Leather Luxury Handbag Trio Showcase
+### 294. Crocodile Leather Luxury Handbag Trio Showcase
 
 by [@AIwithRubii](https://x.com/AIwithRubii) · 32s · 9:16 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-67#product-67)** · [Original post](https://x.com/AIwithRubii/status/2121808985217266135)
 
@@ -4943,7 +4949,7 @@ Ultra-realistic luxury fashion photography, cinematic studio lighting, editorial
 ```
 
 <a id="product-69"></a>
-### 286. Minimal Concrete Studio Garment Product Showcase
+### 295. Minimal Concrete Studio Garment Product Showcase
 
 by [@insmind_com](https://x.com/insmind_com) · 20s · 4:5 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-69#product-69)** · [Original post](https://x.com/insmind_com/status/2086097705340964918)
 
@@ -4962,7 +4968,7 @@ See the final version 👏
 ```
 
 <a id="product-70"></a>
-### 287. Holographic Sunshine Summer Fashion 3-Shot Ad
+### 296. Holographic Sunshine Summer Fashion 3-Shot Ad
 
 by [@carolletta](https://x.com/carolletta) · 10s · 9:16 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-70#product-70)** · [Original post](https://x.com/carolletta/status/2113964100166525208)
 
@@ -4981,6 +4987,194 @@ Luxury fashion advertisement, multi-shot, 9:16, bright summer sun, deep cobalt-b
 Shot 1: Low-angle slow zoom-out from her face to a waist-up shot. She runs her hand back throughher windswept blonde hair, and the oversized peach holographic jacket billows in the breeze.
 Shot 2: Macro detail. The camera slowly tracks across the iridescent PVC jacket as sunlight passesthrough the plastic and peach, gold and aqua reflections shimmer and shift.
 Shot 3: Slow push-in to a close-up of her face. She tilts her head down toward the camera, a sun glintflashes across her rimless glasses, and she gives a confident, subtle smile.Elegant, graceful, slow motion, the same model throughout, warm and luminous, no text.
+```
+
+<a id="product-71"></a>
+### 297. Early-2000s DV Camcorder Korean Alley Life
+
+by [@john_my07](https://x.com/john_my07) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-71#product-71)** · [Original post](https://x.com/john_my07/status/2071977017474789557)
+
+An authentic 15-second handheld consumer-camcorder clip of a young Korean woman petting a stray cat, hanging laundry, and sipping coffee in quiet alleys.
+
+<a href="https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-71#product-71"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/product-71.webp" width="560" alt="Early-2000s DV Camcorder Korean Alley Life – Seedance 2.0"></a>
+
+**Prompt:**
+
+```text
+Main subject: young Korean woman, early 20s, natural everyday appearance, faded charcoal-grey sleeveless crop top, loose high-waisted light-wash jeans, black canvas sneakers, black cord necklace, black wavy hair in a messy side ponytail with wispy bangs. Realistic skin texture, minimal makeup, warm and approachable personality. Maintain consistent identity, clothing, hairstyle, and appearance throughout the entire video.
+Location: Authentic Korean residential neighborhood during a calm late morning. Narrow concrete alleys, low-rise homes, small terraces, potted plants, laundry lines, bicycles, utility poles, overhead wires, mature trees casting moving shadows, quiet residential atmosphere. No stores, advertisements, cafés, crowds, or commercial activity.
+Visual Style: Ultra-realistic documentary realism. Genuine candid behavior. Natural body language. Unscripted slice-of-life feeling. Strong environmental authenticity. Rich real-world details and believable human motion.
+Camera Style: Early-2000s consumer DV camcorder aesthetic. Friend casually recording everyday moments. Heavy handheld shake, imperfect framing, frequent autofocus hunting, lens breathing, exposure pumping when moving between sun and shade, occasional motion blur, subtle rolling shutter, mild digital compression artifacts, faded colors, soft contrast, slight sensor noise. No stabilization. No cinematic camera moves. No modern color grading.
+00:00–00:02
+Outside a small house entrance. She sits on a low concrete wall adjusting her ponytail with both hands raised. A light breeze moves loose strands of hair. She smiles naturally while the camera struggles to hold focus.
+00:02–00:04
+The camera follows her into a narrow alley lined with potted plants and concrete walls. She notices a stray cat approaching and crouches down. Framing drifts off-center as the operator tries to keep up.
+00:04–00:06
+She gently pets and feeds the cat. Autofocus repeatedly shifts between her face and the animal. Morning sunlight flickers through leaves overhead.
+00:06–00:08
+Small front yard beside her house. She hangs laundry on a clothesline while fabrics sway in the breeze. Exposure changes as clouds briefly pass overhead.
+00:08–00:10
+On a quiet terrace with a ceramic coffee cup. She sits comfortably watching the neighborhood, occasionally brushing hair behind her ear. Loose handheld side angle with natural camera drift.
+00:10–00:12
+Close side profile. Someone off-camera greets her. She turns, raises her hand, smiles warmly, and casually says, “Annyeong.” The camera catches the moment slightly late.
+00:12–00:15
+Walking slowly down a tree-lined residential lane holding her coffee cup. She notices the camera, gives a small genuine smile, then looks away and continues walking. Recording cuts abruptly to black mid-motion as if the camcorder was switched off.
+
+Audio: Natural ambient sound only — morning birds, distant motorcycles, light wind, leaves rustling, faint neighborhood chatter, cat sounds, footsteps on concrete, fabric moving on clotheslines, subtle residential ambience. No music. No sound design. No narration.
+
+Goal: Authentic Korean neighborhood life captured like a forgotten home video from the early 2000s — candid, imperfect, realistic, warm, and deeply believable.
+```
+
+<a id="product-74"></a>
+### 298. K-Pop Idol Backstage Hair & Makeup POV Vlog
+
+by [@AI__TSUBAKI](https://x.com/AI__TSUBAKI) · 15s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-74#product-74)** · [Original post](https://x.com/AI__TSUBAKI/status/2081399474971373885)
+
+An 8-shot backstage dressing room beauty vlog with Korean dialogue as idol RENA chats to a vanity-propped camera while getting her hair styled.
+
+<a href="https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-74#product-74"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/product-74.webp" width="560" alt="K-Pop Idol Backstage Hair &amp; Makeup POV Vlog – Seedance 2.0"></a>
+
+**Prompt:**
+
+```text
+CAMERA: Modern full-frame digital cinema camera with handheld POV by RENA, occasionally propped on the vanity. Natural handheld movement, subtle camera shake, imperfect framing, occasional delayed autofocus, gentle zoom adjustments, face occasionally cropped. Camera never visible.
+
+LOOK: Clean, high-end digital image with soft flattering vanity lighting. Subtle bloom from vanity bulbs, realistic skin texture, shallow depth of field, cinematic dynamic range, natural colors, premium mirrorless camera quality.
+
+STYLE: Casual beauty vlog. Relaxed, chatty, slow pacing with quiet mirror moments.
+
+CHARACTER: RENA, Korean female idol in her early 20s, long straight jet-black hair with a natural center part, fair dewy skin, soft brown eyes, natural makeup with glossy coral lips. She is wearing a glamorous black K-pop stage outfit embellished with crystals and metallic details, completely covered by a professional black makeup cape draped over her shoulders, with only subtle glimpses of the sparkling stage costume visible around the neckline, sleeves, and lower body. Unseen stylist's hands occasionally enter frame to brush, section, curl, and style her hair.
+
+SETTING: A professional K-pop idol dressing room backstage before a performance, featuring a large bulb-lit vanity mirror, styling chair, hair dryers, curling irons, brushes, styling sprays, makeup products, garment racks filled with stage outfits, mirrors, and an authentic backstage atmosphere.
+
+STORYBOARD:
+1. Camera is propped on the vanity. RENA smiles warmly and waves at the camera.
+Korean: "안녕하세요 여러분! 오늘 헤어랑 메이크업 받으러 왔어요."
+
+2. Handheld close-up as the stylist gently separates and pulls sections of RENA's hair while preparing the hairstyle.
+Korean: "준비하는 데 항상 시간이 오래 걸려요."
+
+3. Insert close-up of the stylist clipping and arranging her hair with professional tools.
+Ambient backstage salon sounds only.
+
+4. Camera is propped on the vanity again. RENA smiles naturally while looking into the mirror.
+Korean: "이제 거의 다 됐어요."
+
+5. Handheld close-up of RENA quietly watching the stylist through the mirror, smiling softly as the finishing touches are applied.
+Ambient sounds only.
+
+6. Handheld shot as RENA uses a handheld mirror to check the back of her hairstyle from multiple angles.
+Korean: "뒤도 한번 볼게요."
+
+7. Tight close-up as RENA's expression brightens after seeing the completed hairstyle.
+Korean: "너무 마음에 들어요!"
+
+8. Selfie shot. RENA gives a thumbs-up, waves enthusiastically at the camera, and smiles brightly.
+Korean: "완성! 다음에 또 만나요. 안녕!
+```
+
+<a id="product-75"></a>
+### 299. Minimalist Iced Latte Coffee Jar Commercial
+
+by [@AIwithRubii](https://x.com/AIwithRubii) · 5s · 9:16 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-75#product-75)** · [Original post](https://x.com/AIwithRubii/status/2130166141037486360)
+
+A vertical 9:16 coffee ad moving from scooping powder out of a yellow-labeled jar to ice, milk, and espresso swirling into a studio iced latte.
+
+<a href="https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-75#product-75"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/product-75.webp" width="320" alt="Minimalist Iced Latte Coffee Jar Commercial – Seedance 2.0"></a>
+
+**Prompt:**
+
+```text
+Create a premium cinematic coffee advertisement featuring a rich brown coffee powder jar with a minimalist yellow label. Start with a close-up shot of the jar, then show coffee powder being scooped from the container. Transition to crystal-clear ice cubes dropping into a transparent glass, followed by fresh milk being poured in and rich espresso slowly flowing over it, creating beautiful natural coffee swirls and layered textures. End with an aesthetic product shot of the finished iced latte beside the coffee jar. Warm beige studio background, soft natural lighting, realistic liquid movement, elegant product photography, smooth cinematic transitions, ultra-realistic details, luxury commercial aesthetic, vertical 9:16.
+```
+
+<a id="product-76"></a>
+### 300. Chinese Cutout-Collage Cola Beat Transition Ad
+
+by [@johnAGI168](https://x.com/johnAGI168) · 15s · 9:16 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-76#product-76)** · [Original post](https://x.com/johnAGI168/status/2079810430252331482)
+
+A 15-second Chinese 9:16 cutout-collage fashion transition ad with floating red-white props, 3D typography, and a classic bottle silhouette frame.
+
+<a href="https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-76#product-76"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/product-76.webp" width="320" alt="Chinese Cutout-Collage Cola Beat Transition Ad – Seedance 2.0"></a>
+
+> 📎 Upload your own reference image or clip for this one.
+
+**Prompt:**
+
+```text
+【风格】潮流饮料变装广告（Fashion Transition Ad），竖屏9:16，真实摄影（Photorealistic）+ 平面抠像拼贴风（Cutout Collage Graphic），丝滑卡点变装，8K超清，可乐红#E61A27/纯黑/纯白三色体系
+【时长】15秒
+【场景】开场为纯白摄影棚背景；第2秒起切换为可乐红纯色背景+画面中央巨大白色曲线可乐瓶形抠像框（经典弧线瓶身剪影），背景压一层深红色"COLA"斜体大字；全程无真实品牌logo
+【角色】主角@图片1（保持参考图容貌与发型；开场穿黑色插肩长袖+黑色阔腿短裤；各段变装均为红黑白配色）
+
+[00:00-00:02] 镜头1：拧盖卡点（White Studio Open）
+纯白背景中景：主角@图片1手持无标识可乐瓶（深棕色汽水+红色瓶标），双臂交叉做两次卡点拧盖动作，第三拍"啵"一声拧开瓶盖，气泡嘶声升起。
+音效：两声节拍音、瓶盖"啵"、碳酸气泡嘶嘶声。
+
+[00:02-00:03] 镜头2：一口切世界（Snap Transition）
+她仰头喝一口，吞咽瞬间背景"啪"地整体切换：可乐红背景+白色瓶形抠像框罩住全身，深红"COLA"斜体字横贯背景。
+音效：吞咽声+重低音"咚"一声定格。
+
+[00:03-00:07] 镜头3：变装1·街头节奏（Transition Pop / Floating Props）
+瞬切变装：反戴红色棒球帽、头架白色墨镜、黑色马甲叠穿红色背心、白底黑波点裤袜+黑色短裤、红色厚底鞋，手持可乐瓶。
+她在瓶形框内做轻快跳跃舞步：单脚跳、扭胯、举瓶摆拍。
+周围漂浮红白配色道具：磁带随身听、拍立得相机、头戴耳机、采样器，白色3D立体字"气泡拉满"分布四角。
+音效：卡点节拍+道具飞入的"咻咻"声。
+
+[00:07-00:10] 镜头4：变装2·活力当下（Kick Jump Pose）
+瞬切变装：白色棒球帽、白T印红色图案、红黑外套系在腰间、黑色短裤、红色高帮帆布鞋。
+她做踢腿跳跃定格姿态，随后落地转身摆胯。
+漂浮道具换成：红色帆布鞋、白色鸭舌帽、红白相机、墨镜，3D立体字换为"痛快当夏"。
+音效：节拍延续+跳跃落地"砰"。
+
+[00:10-00:13] 镜头5：变装3·夏日漂浮（Floating Summer）
+瞬切变装：白色一字肩短上衣、红白条纹短裤、赤足，身体呈漂浮泳姿斜躺在瓶形框中，手持可乐瓶。
+周围漂浮：红白条纹泳圈、小黄鸭、红色人字拖、白色网兜包，3D立体字"离开地心引力"。
+音效：节拍转轻盈+水泡"咕噜"声。
+
+[00:13-00:15] 镜头6：产品海报收尾（End Card）
+瞬切至海报画面：红黑斜切双色背景，中央一瓶无标识可乐瓶特写（深棕汽水、红瓶标、白色"COLA"字样），瓶身挂着细密水珠。
+白色斜体大字从两侧弹入："可乐爽人瓶"，下方一行小字"#爽出你的痛快#"。
+画面定格，不淡出。
+音效：最后一记重音+气泡嘶声收尾。
+```
+
+<a id="product-77"></a>
+### 301. Golden-Hour Street Scooter Stumble Encounter
+
+by [@Aiwithmaha](https://x.com/Aiwithmaha) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-77#product-77)** · [Original post](https://x.com/Aiwithmaha/status/2114561253398261881)
+
+A 30-second golden-hour street slice-of-life scene where a light-blue-haired woman accidentally startles a yellow-scooter rider into tipping over.
+
+<a href="https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-77#product-77"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/product-77.webp" width="560" alt="Golden-Hour Street Scooter Stumble Encounter – Seedance 2.0"></a>
+
+**Prompt:**
+
+```text
+Create a 30-second ultra-realistic cinematic video on a quiet residential street during warm golden-hour lighting. A beautiful young woman with short, light-blue hair walks toward the camera, wearing a white mini dress, a light-blue cardigan, and white sneakers. She suddenly notices something, turns around, and runs toward a small object lying on the road, accidentally losing her balance near a young man riding a yellow electric scooter. The man in a red sweatshirt and black pants stops his scooter immediately as the woman approaches him. He loses his balance and falls onto the street while the scooter tips sideways beside him. The woman stops in front of him, looking concerned as he begins to get back up and lifts the scooter from the ground. He stands up, steadies the scooter, and looks toward the woman as she watches him calmly. She then turns away and walks down the street toward the camera with a relaxed expression. Use smooth cinematic camera tracking, realistic body movements, natural facial expressions, detailed clothing textures, warm sunlight, soft shadows, and a shallow depth of field for a polished, lifelike film aesthetic.
+```
+
+<a id="product-78"></a>
+### 302. Morning Fitness GRWM & Smoothie Routine
+
+by [@AIwithkhan](https://x.com/AIwithkhan) · 14s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-78#product-78)** · [Original post](https://x.com/AIwithkhan/status/2081222954659234074)
+
+A 15-second 16:9 golden-hour lifestyle sequence following a Korean woman from waking up and skincare to lawn yoga, jogging, and a strawberry smoothie.
+
+<a href="https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=product-78#product-78"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/product-78.webp" width="560" alt="Morning Fitness GRWM &amp; Smoothie Routine – Seedance 2.0"></a>
+
+**Prompt:**
+
+```text
+Using the attached character reference, create a 15-second ultra-realistic cinematic GRWM (Get Ready With Me) video featuring the exact same young Korean East Asian woman with consistent facial features, hairstyle, glowing skin, body proportions, and identity throughout the sequence. She wears a white fitted athletic crop top, high-waisted red leggings, white running sneakers, a lightweight smartwatch, and a high ponytail throughout the outdoor workout.
+
+The video opens with her peacefully waking up in a bright modern bedroom as soft sunrise light streams through the curtains. She smiles, stretches naturally, washes her face, brushes her teeth, completes a quick skincare routine, and changes into her white crop top and red leggings. She ties her hair into a neat high ponytail, fastens her smartwatch, laces her sneakers, picks up a yoga mat, reusable water bottle, and wireless earbuds, then heads outside.
+
+She steps onto a lush green lawn surrounded by blooming flowers and tall trees glowing in the golden morning light. She begins with gentle stretching, yoga poses, squats, lunges, planks, push-ups, jumping jacks, and light jogging across the grass. Cinematic tracking shots capture realistic hair movement, natural breathing, and dew sparkling beneath her shoes. Macro shots highlight her smartwatch tracking heart rate, shoes brushing fresh grass, hands reaching toward the sky, and sunlight illuminating her face.
+
+After finishing her workout, she drinks water, sits cross-legged on the yoga mat for mindful breathing, smiles peacefully, then returns home. She prepares a fresh strawberry smoothie in a modern kitchen, pours it into a glass, walks to a sunlit window, notices the camera, smiles warmly, raises the smoothie toward the viewer in a friendly toast, and enjoys the peaceful morning as the camera slowly pulls back.
+
+Use smooth cinematic transitions, seamless match cuts, gentle handheld and gimbal camera movement, shallow depth of field, premium lifestyle cinematography, realistic skin texture, natural hair physics, physically accurate sunrise lighting, warm golden-hour atmosphere, glossy commercial-quality color grading, 4K HDR, 16:9, with natural ambient audio only (birds chirping, gentle breeze, rustling leaves, footsteps on grass, breathing, water bottle opening, smoothie blending), no background music, subtitles, logos, watermarks, or on-screen text.
 ```
 
 [← Back to the README](../README.md)

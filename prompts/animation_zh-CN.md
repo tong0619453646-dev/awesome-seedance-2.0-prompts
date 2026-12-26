@@ -3,7 +3,7 @@
 <a href="https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-seedance-2.0-prompts"><img src="../assets/banner.jpg" alt="Awesome Seedance 2.0 提示词" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-314_cases-111111)](../README_zh-CN.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-329_cases-111111)](../README_zh-CN.md#menu)
 [![Try Seedance 2.0 on APIKO](https://img.shields.io/badge/Try_Seedance_2.0-on_APIKO-4F46E5)](https://apiko.app/zh/models/seedance-2.0?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.0-prompts&utm_content=model_try)
 [![Seedance 2.0 API docs](https://img.shields.io/badge/Seedance_2.0-API_docs-111111)](https://apiko.app/zh/docs/api-manual/video-series/seedance/seedance-2.0?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.0-prompts&utm_content=docs)
 
@@ -16,7 +16,7 @@
 
 # 🧸 动画 · Awesome Seedance 2.0 提示词
 
-[← 返回 README](../README_zh-CN.md) · 本页共 54 条。提示词保持原文，未翻译。
+[← 返回 README](../README_zh-CN.md) · 本页共 60 条。提示词保持原文，未翻译。
 
 > 日式动画、3D 卡通、黏土、水墨和手绘定格。
 
@@ -74,9 +74,15 @@
 - [阿马尔菲海岸复古敞篷珠宝广告](#animation-56)
 - [千禧复古粉色梳妆台时尚杂志短片](#animation-57)
 - [巴黎落日街头五场景潮流短片](#animation-58)
+- [晨光公寓气泡果饮UGC生活方式广告](#animation-60)
+- [可乐气泡遮挡转场四套穿搭竖屏广告](#animation-61)
+- [银甲小猫驾驶巨型机甲对抗远古巨龙](#animation-62)
+- [激浪汽水实拍叠加2D手绘涂鸦特效广告](#animation-63)
+- [热带海滩落日秋千气泡饮品UGC广告](#animation-64)
+- [韩系都市全场景奢华智能手表商业短片](#animation-65)
 
 <a id="animation-01"></a>
-### 133. 水獭驾驶机甲大战章鱼
+### 136. 水獭驾驶机甲大战章鱼
 
 作者 [@emollick](https://x.com/emollick) · 15 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-01#animation-01)** · [原帖](https://x.com/emollick/status/2021412306291392535)
 
@@ -89,7 +95,7 @@ An anime where an otter goes into a large mech, with lots of quick shots of mech
 ```
 
 <a id="animation-02"></a>
-### 134. 一条提示词，十种动画风格
+### 137. 一条提示词，十种动画风格
 
 作者 [@Framer_X](https://x.com/Framer_X) · 10 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-02#animation-02)** · [原帖](https://x.com/Framer_X/status/2028144981631029408)
 
@@ -106,7 +112,7 @@ Seedance 2.0 nails style consistency.
 ```
 
 <a id="animation-03"></a>
-### 135. 河狸与猩猩的水果之争
+### 138. 河狸与猩猩的水果之争
 
 作者 [@Zarnab_with_Ai](https://x.com/Zarnab_with_Ai) · 53 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-03#animation-03)** · [原帖](https://x.com/Zarnab_with_Ai/status/2105256819623129130)
 
@@ -155,7 +161,7 @@ Use cinematic establishing shots, extreme close-ups, medium shots, tracking shot
 ```
 
 <a id="animation-04"></a>
-### 136. 红色卷发高髻突然散开
+### 139. 红色卷发高髻突然散开
 
 作者 [@soulful__ai](https://x.com/soulful__ai) · 15 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-04#animation-04)** · [原帖](https://x.com/soulful__ai/status/2100050884835332169)
 
@@ -215,7 +221,7 @@ No text, subtitles, logos, watermark, extra characters, or changes to her appear
 ```
 
 <a id="animation-05"></a>
-### 137. 两个孩子与风筝的 2D 动画
+### 140. 两个孩子与风筝的 2D 动画
 
 作者 [@Lianaalane](https://x.com/Lianaalane) · 16 秒 · 2:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-05#animation-05)** · [原帖](https://x.com/Lianaalane/status/2089563357074559014)
 
@@ -228,7 +234,7 @@ Create a cute cinematic 14-second 2D anime-style video featuring two completely 
 ```
 
 <a id="animation-06"></a>
-### 138. 动态图形风角色登场预告
+### 141. 动态图形风角色登场预告
 
 作者 [@ChillaiKalan__](https://x.com/ChillaiKalan__) · 30 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-06#animation-06)** · [原帖](https://x.com/ChillaiKalan__/status/2095005119134020059)
 
@@ -277,7 +283,7 @@ Premium AAA quality, anime-inspired cinematic rendering, stylish and explosive, 
 ```
 
 <a id="animation-07"></a>
-### 139. 蒙眼女战士跃入霓虹都市
+### 142. 蒙眼女战士跃入霓虹都市
 
 作者 [@laviniavelle](https://x.com/laviniavelle) · 18 秒 · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-07#animation-07)** · [原帖](https://x.com/laviniavelle/status/2092793943599755621)
 
@@ -290,7 +296,7 @@ A cinematic 3D anime action sequence featuring a blindfolded woman with long pas
 ```
 
 <a id="animation-08"></a>
-### 140. 少女与白狼的魔法旅程
+### 143. 少女与白狼的魔法旅程
 
 作者 [@ayzalnooor24521](https://x.com/ayzalnooor24521) · 30 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-08#animation-08)** · [原帖](https://x.com/ayzalnooor24521/status/2100036712873488488)
 
@@ -303,7 +309,7 @@ Created a 30-second cinematic 3D animated video in a premium fantasy-adventure s
 ```
 
 <a id="animation-09"></a>
-### 141. 银发骑手的霓虹公路逃亡
+### 144. 银发骑手的霓虹公路逃亡
 
 作者 [@Zyrellix](https://x.com/Zyrellix) · 30 秒 · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-09#animation-09)** · [原帖](https://x.com/Zyrellix/status/2093340253755232681)
 
@@ -316,7 +322,7 @@ High-octane 3D animated cinematic action scene. A young female protagonist with 
 ```
 
 <a id="animation-10"></a>
-### 142. 手绘风治愈系烤鸡料理
+### 145. 手绘风治愈系烤鸡料理
 
 作者 [@AiwithLariab](https://x.com/AiwithLariab) · 11 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-10#animation-10)** · [原帖](https://x.com/AiwithLariab/status/2088848553863233935)
 
@@ -329,7 +335,7 @@ A cozy Studio Ghibli-inspired cinematic cooking animation showing a delicious gr
 ```
 
 <a id="animation-11"></a>
-### 143. 潮池里笨拙起舞的石头小人
+### 146. 潮池里笨拙起舞的石头小人
 
 作者 [@arsalannazir07](https://x.com/arsalannazir07) · 21 秒 · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-11#animation-11)** · [原帖](https://x.com/arsalannazir07/status/2096791786807275583)
 
@@ -358,7 +364,7 @@ Negative prompt: cartoon, plastic-looking stones, exaggerated facial features, s
 ```
 
 <a id="animation-12"></a>
-### 144. 两个卡通角色追蝴蝶
+### 147. 两个卡通角色追蝴蝶
 
 作者 [@ayzalnooor24521](https://x.com/ayzalnooor24521) · 15 秒 · 3:2 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-12#animation-12)** · [原帖](https://x.com/ayzalnooor24521/status/2089559741718548578)
 
@@ -373,7 +379,7 @@ Create a cute cinematic 14-second 3D cartoon using the two reference characters,
 ```
 
 <a id="animation-13"></a>
-### 145. 雨中魔法都市的少女战斗
+### 148. 雨中魔法都市的少女战斗
 
 作者 [@haruuraeadss](https://x.com/haruuraeadss) · 8 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-13#animation-13)** · [原帖](https://x.com/haruuraeadss/status/2080976327231107259)
 
@@ -411,7 +417,7 @@ https://github.com/user-attachments/assets/781372e6-14b1-4faf-b0ef-5e9e8b3585f2
 ```
 
 <a id="animation-14"></a>
-### 146. 蓬松白猫的动画早晨
+### 149. 蓬松白猫的动画早晨
 
 作者 [@ayzalnooor24521](https://x.com/ayzalnooor24521) · 25 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-14#animation-14)** · [原帖](https://x.com/ayzalnooor24521/status/2096085776735912274)
 
@@ -424,7 +430,7 @@ Created a video in soft anime style of a fluffy white cat with big sparkling tea
 ```
 
 <a id="animation-15"></a>
-### 147. 手绘动画里的麻婆豆腐
+### 150. 手绘动画里的麻婆豆腐
 
 作者 [@ozuozuai99](https://x.com/ozuozuai99) · 15 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-15#animation-15)** · [原帖](https://x.com/ozuozuai99/status/2078854293818622124)
 
@@ -461,7 +467,7 @@ https://github.com/user-attachments/assets/93b16300-bd28-43e5-8faf-94b4ec558f7f
 ```
 
 <a id="animation-16"></a>
-### 148. 3D 卡通女孩烤纸杯蛋糕
+### 151. 3D 卡通女孩烤纸杯蛋糕
 
 作者 [@HaniaAi12](https://x.com/HaniaAi12) · 10 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-16#animation-16)** · [原帖](https://x.com/HaniaAi12/status/2076979039747920309)
 
@@ -498,7 +504,7 @@ Important: Treat the uploaded storyboard only as a reference. Never animate the 
 ```
 
 <a id="animation-17"></a>
-### 149. 手绘定格：暴风雪营地
+### 152. 手绘定格：暴风雪营地
 
 作者 [@piotrbinkowski](https://x.com/piotrbinkowski) · 15 秒 · 21:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-17#animation-17)** · [原帖](https://x.com/piotrbinkowski/status/2078515110855753844)
 
@@ -513,7 +519,7 @@ Style: STOP-MOTION ANIMATION — stepped, frame-by-frame motion brought to a HAN
 ```
 
 <a id="animation-18"></a>
-### 150. 屋顶上的动画剑战
+### 153. 屋顶上的动画剑战
 
 作者 [@haruuraeadss](https://x.com/haruuraeadss) · 8 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-18#animation-18)** · [原帖](https://x.com/haruuraeadss/status/2080539077603172597)
 
@@ -580,7 +586,7 @@ Aの攻撃色とBの防御色が別々に立ち上がり、中心の狭い白熱
 ```
 
 <a id="animation-19"></a>
-### 151. 黏土版奥德修斯遇独眼巨人
+### 154. 黏土版奥德修斯遇独眼巨人
 
 作者 [@miilesus](https://x.com/miilesus) · 15 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-19#animation-19)** · [原帖](https://x.com/miilesus/status/2080744222571848176)
 
@@ -593,7 +599,7 @@ Create a 3D claymation style animation of a cute caricature of Odysseus, wearing
 ```
 
 <a id="animation-20"></a>
-### 152. 在 2D 与 3D 间故障切换的脸
+### 155. 在 2D 与 3D 间故障切换的脸
 
 作者 [@Ushizaru_LAB](https://x.com/Ushizaru_LAB) · 10 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-20#animation-20)** · [原帖](https://x.com/Ushizaru_LAB/status/2081258810405175362)
 
@@ -606,7 +612,7 @@ https://github.com/user-attachments/assets/7d5b926e-f77b-4c43-a69b-22e364f2710d
 ```
 
 <a id="animation-21"></a>
-### 153. 动画 ASMR：压花书签
+### 156. 动画 ASMR：压花书签
 
 作者 [@noorwithwifi](https://x.com/noorwithwifi) · 15 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-21#animation-21)** · [原帖](https://x.com/noorwithwifi/status/2076415711375970372)
 
@@ -619,7 +625,7 @@ ASMR anime scene of hands creating a pressed-flower bookmark on a warm wooden de
 ```
 
 <a id="animation-22"></a>
-### 154. 黏土猫把世界涂上颜色
+### 157. 黏土猫把世界涂上颜色
 
 作者 [@noorwithwifi](https://x.com/noorwithwifi) · 15 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-22#animation-22)** · [原帖](https://x.com/noorwithwifi/status/2078535850745626926)
 
@@ -632,7 +638,7 @@ Create a whimsical, cinematic claymation-style animation of a playful black-and-
 ```
 
 <a id="animation-23"></a>
-### 155. 墨线风 2D 海盗决斗
+### 158. 墨线风 2D 海盗决斗
 
 作者 [@itsshara_ai](https://x.com/itsshara_ai) · 15 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-23#animation-23)** · [原帖](https://x.com/itsshara_ai/status/2079565454436426187)
 
@@ -673,7 +679,7 @@ Overall: premium stylized 2D/cel-shaded animated quality throughout, bold consis
 ```
 
 <a id="animation-24"></a>
-### 156. 雪中神社的浪人与纸鹤
+### 159. 雪中神社的浪人与纸鹤
 
 作者 [@yourPlugAI](https://x.com/yourPlugAI) · 15 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-24#animation-24)** · [原帖](https://x.com/yourPlugAI/status/2092269036167934445)
 
@@ -709,7 +715,7 @@ Fast camera tracking, dynamic angle cuts, close-up blade clangs, wide dramatic e
 ```
 
 <a id="animation-25"></a>
-### 157. 手绘定格：山脊上的狼群
+### 160. 手绘定格：山脊上的狼群
 
 作者 [@ai_animer](https://x.com/ai_animer) · 15 秒 · 21:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-25#animation-25)** · [原帖](https://x.com/ai_animer/status/2078023536992735573)
 
@@ -751,7 +757,7 @@ Constraints: stop-motion stepped cadence on twos at 12fps with painterly boil, f
 ```
 
 <a id="animation-26"></a>
-### 158. 黏土海盗鸭在浴缸里航行
+### 161. 黏土海盗鸭在浴缸里航行
 
 作者 [@CharaspowerAI](https://x.com/CharaspowerAI) · 15 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-26#animation-26)** · [原帖](https://x.com/CharaspowerAI/status/2078072313686184334)
 
@@ -767,7 +773,7 @@ Bathroom fantasy world with bubbles, towels as cliffs and warm light reflecting 
 ```
 
 <a id="animation-27"></a>
-### 159. 3D 卡通里手忙脚乱的早晨
+### 162. 3D 卡通里手忙脚乱的早晨
 
 作者 [@noorwithwifi](https://x.com/noorwithwifi) · 15 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-27#animation-27)** · [原帖](https://x.com/noorwithwifi/status/2080354151750668360)
 
@@ -780,7 +786,7 @@ Create a humorous animated short showing a chaotic morning where a man oversleep
 ```
 
 <a id="animation-28"></a>
-### 160. 按动画分镜做芦笋肉卷
+### 163. 按动画分镜做芦笋肉卷
 
 作者 [@tanabe_fragm](https://x.com/tanabe_fragm) · 15 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-28#animation-28)** · [原帖](https://x.com/tanabe_fragm/status/2076508810190225846)
 
@@ -864,7 +870,7 @@ NO UI ELEMENTS. NO SPEECH BUBBLES.
 ```
 
 <a id="animation-29"></a>
-### 161. 一叠扑克牌上的定格动画
+### 164. 一叠扑克牌上的定格动画
 
 作者 [@bmx_ai13](https://x.com/bmx_ai13) · 8 秒 · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-29#animation-29)** · [原帖](https://x.com/bmx_ai13/status/2077208527840391188)
 
@@ -893,7 +899,7 @@ Avoid: moving camera, zooming, human hands, floating cards, cards flying away, m
 ```
 
 <a id="animation-30"></a>
-### 162. 水墨画中跃出的老虎
+### 165. 水墨画中跃出的老虎
 
 作者 [@AllaAisling](https://x.com/AllaAisling) · 15 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-30#animation-30)** · [原帖](https://x.com/AllaAisling/status/2118872216741749097)
 
@@ -913,7 +919,7 @@ Mountain wind, creaking rope bridge, rustling bamboo, a brush sweeping across pa
 ```
 
 <a id="animation-31"></a>
-### 163. 昭和客厅里奶奶喊孙女洗澡
+### 166. 昭和客厅里奶奶喊孙女洗澡
 
 作者 [@SanShiroH_X](https://x.com/SanShiroH_X) · 6 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-31#animation-31)** · [原帖](https://x.com/SanShiroH_X/status/2081189582553657528)
 
@@ -926,7 +932,7 @@ https://github.com/user-attachments/assets/d8087cb6-26da-4a66-8f87-da1ee4baf4d0
 ```
 
 <a id="animation-32"></a>
-### 164. 按分镜海报做的奶昔小店动画
+### 167. 按分镜海报做的奶昔小店动画
 
 作者 [@gptproto](https://x.com/gptproto) · 15 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-32#animation-32)** · [原帖](https://x.com/gptproto/status/2071501518679998922)
 
@@ -939,7 +945,7 @@ Create a crisp, clean infographic storyboard poster for THE MILKSHAKE MAKER. Wid
 ```
 
 <a id="animation-33"></a>
-### 165. 12 帧动起来的京都旅行 Vlog
+### 168. 12 帧动起来的京都旅行 Vlog
 
 作者 [@MrDasCreates](https://x.com/MrDasCreates) · 15 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-33#animation-33)** · [原帖](https://x.com/MrDasCreates/status/2080908954079760476)
 
@@ -954,7 +960,7 @@ https://github.com/user-attachments/assets/81e87b95-53c2-4b0c-ba89-167339009639
 ```
 
 <a id="animation-34"></a>
-### 166. 手绘森林里的野餐小意外
+### 169. 手绘森林里的野餐小意外
 
 作者 [@samaote](https://x.com/samaote) · 15 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-34#animation-34)** · [原帖](https://x.com/samaote/status/2080638821557731785)
 
@@ -967,7 +973,7 @@ Classic 1990s Disney-style hand-drawn animation, colorful forest, expressive ani
 ```
 
 <a id="animation-35"></a>
-### 167. 暮色高楼露台上的礼服群像四分镜
+### 170. 暮色高楼露台上的礼服群像四分镜
 
 作者 [@lanshu](https://x.com/lanshu) · 15 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-35#animation-35)** · [原帖](https://x.com/lanshu/status/2081365529101815987)
 
@@ -991,7 +997,7 @@ Classic 1990s Disney-style hand-drawn animation, colorful forest, expressive ani
 ```
 
 <a id="animation-36"></a>
-### 168. 森林溪边现捞银鱼做野炊热汤
+### 171. 森林溪边现捞银鱼做野炊热汤
 
 作者 [@0xluffy_eth](https://x.com/0xluffy_eth) · 11 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-36#animation-36)** · [原帖](https://x.com/0xluffy_eth/status/2079374857159270882)
 
@@ -1012,7 +1018,7 @@ Classic 1990s Disney-style hand-drawn animation, colorful forest, expressive ani
 ```
 
 <a id="animation-37"></a>
-### 169. 浮岛神战与底部 16 宫格运镜演示
+### 172. 浮岛神战与底部 16 宫格运镜演示
 
 作者 [@noorwithwifi](https://x.com/noorwithwifi) · 15 秒 · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-37#animation-37)** · [原帖](https://x.com/noorwithwifi/status/2079150941648150607)
 
@@ -1025,7 +1031,7 @@ Create an epic cinematic 3D animation/VFX camera showcase featuring a golden Gar
 ```
 
 <a id="animation-38"></a>
-### 170. 薯片定格动画堆叠成品牌标志后炸开
+### 173. 薯片定格动画堆叠成品牌标志后炸开
 
 作者 [@abs_crea8or](https://x.com/abs_crea8or) · 10 秒 · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-38#animation-38)** · [原帖](https://x.com/abs_crea8or/status/2074744763505324502)
 
@@ -1038,7 +1044,7 @@ Stop-Motion Chip Stacking — Chips stack themselves into the logo shape or bran
 ```
 
 <a id="animation-39"></a>
-### 171. 荒漠前哨站里的绿色等离子剑动作蒙太奇
+### 174. 荒漠前哨站里的绿色等离子剑动作蒙太奇
 
 作者 [@itsPixieVerse](https://x.com/itsPixieVerse) · 15 秒 · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-39#animation-39)** · [原帖](https://x.com/itsPixieVerse/status/2081161446671651074)
 
@@ -1086,7 +1092,7 @@ whip-pans between beats; kinetic precision.
 ```
 
 <a id="animation-40"></a>
-### 172. 月夜迷雾森林真人版“水之呼吸”流体特效
+### 175. 月夜迷雾森林真人版“水之呼吸”流体特效
 
 作者 [@johnAGI168](https://x.com/johnAGI168) · 15 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-40#animation-40)** · [原帖](https://x.com/johnAGI168/status/2021786934536740871)
 
@@ -1118,7 +1124,7 @@ whip-pans between beats; kinetic precision.
 ```
 
 <a id="animation-41"></a>
-### 173. 硝烟废墟战场上持武士刀的白兔小武士
+### 176. 硝烟废墟战场上持武士刀的白兔小武士
 
 作者 [@draavenai](https://x.com/draavenai) · 30 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-41#animation-41)** · [原帖](https://x.com/draavenai/status/2126313066413642091)
 
@@ -1133,7 +1139,7 @@ A cinematic dark fantasy scene featuring a small anthropomorphic white rabbit wa
 ```
 
 <a id="animation-42"></a>
-### 174. 暮色森林举火把护童对抗狼群 3D 奇幻动画
+### 177. 暮色森林举火把护童对抗狼群 3D 奇幻动画
 
 作者 [@CodesWithAli](https://x.com/CodesWithAli) · 30 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-42#animation-42)** · [原帖](https://x.com/CodesWithAli/status/2124166885826871631)
 
@@ -1154,7 +1160,7 @@ Maintain consistent character appearances throughout the video. Make the action 
 ```
 
 <a id="animation-43"></a>
-### 175. 雨夜日式古木长廊里的斗笠武士 9:16 3D 短片
+### 178. 雨夜日式古木长廊里的斗笠武士 9:16 3D 短片
 
 作者 [@CodesWithAli](https://x.com/CodesWithAli) · 20 秒 · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-43#animation-43)** · [原帖](https://x.com/CodesWithAli/status/2123125816213299296)
 
@@ -1181,7 +1187,7 @@ Style: Hyper-realistic 3D animation, Japanese historical atmosphere, dark moody 
 ```
 
 <a id="animation-44"></a>
-### 176. 阳光房间男孩拼装乐高积木 3D 延时动画
+### 179. 阳光房间男孩拼装乐高积木 3D 延时动画
 
 作者 [@siveill](https://x.com/siveill) · 14 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-44#animation-44)** · [原帖](https://x.com/siveill/status/2021635240985604526)
 
@@ -1201,7 +1207,7 @@ Style: Hyper-realistic 3D animation, Japanese historical atmosphere, dark moody 
 ```
 
 <a id="animation-45"></a>
-### 177. 九十年代港风雨夜电话亭独白
+### 180. 九十年代港风雨夜电话亭独白
 
 作者 [@johnAGI168](https://x.com/johnAGI168) · 10 秒 · 21:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-45#animation-45)** · [原帖](https://x.com/johnAGI168/status/2020415877993156966)
 
@@ -1240,7 +1246,7 @@ Style: Hyper-realistic 3D animation, Japanese historical atmosphere, dark moody 
 ```
 
 <a id="animation-46"></a>
-### 178. 梵高后印象派厚涂星空流动动画
+### 181. 梵高后印象派厚涂星空流动动画
 
 作者 [@johnAGI168](https://x.com/johnAGI168) · 15 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-46#animation-46)** · [原帖](https://x.com/johnAGI168/status/2020778466405159207)
 
@@ -1255,7 +1261,7 @@ Style: Hyper-realistic 3D animation, Japanese historical atmosphere, dark moody 
 ```
 
 <a id="animation-47"></a>
-### 179. 暗夜密林女战士举火圈护幼童战群狼
+### 182. 暗夜密林女战士举火圈护幼童战群狼
 
 作者 [@draavenai](https://x.com/draavenai) · 30 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-47#animation-47)** · [原帖](https://x.com/draavenai/status/2124003994762903950)
 
@@ -1270,7 +1276,7 @@ A cinematic dark fantasy adventure in a mysterious ancient forest at night. A br
 ```
 
 <a id="animation-48"></a>
-### 180. 浮空古刹齐天猴将大战紫甲泰坦
+### 183. 浮空古刹齐天猴将大战紫甲泰坦
 
 作者 [@draavenai](https://x.com/draavenai) · 15 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-48#animation-48)** · [原帖](https://x.com/draavenai/status/2122907719191470174)
 
@@ -1285,7 +1291,7 @@ Create an epic ultra-realistic 3D fantasy action movie set in an ancient Chinese
 ```
 
 <a id="animation-50"></a>
-### 181. 九零年代复古动画阿努比斯赠花
+### 184. 九零年代复古动画阿努比斯赠花
 
 作者 [@migrok293703](https://x.com/migrok293703) · 14 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-50#animation-50)** · [原帖](https://x.com/migrok293703/status/2061102860004098310)
 
@@ -1314,7 +1320,7 @@ Create an epic ultra-realistic 3D fantasy action movie set in an ancient Chinese
 ```
 
 <a id="animation-54"></a>
-### 182. 韩剧风教室反击高燃动作长镜头
+### 185. 韩剧风教室反击高燃动作长镜头
 
 作者 [@iam_mian7](https://x.com/iam_mian7) · 13 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-54#animation-54)** · [原帖](https://x.com/iam_mian7/status/2058146351326593219)
 
@@ -1362,7 +1368,7 @@ Cartoon, anime, CGI-looking textures, fake skin, extra limbs, distorted faces, e
 ```
 
 <a id="animation-55"></a>
-### 183. 赛博废土双枪破窗高燃动作短片
+### 186. 赛博废土双枪破窗高燃动作短片
 
 作者 [@iam_mian7](https://x.com/iam_mian7) · 15 秒 · 4:3 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-55#animation-55)** · [原帖](https://x.com/iam_mian7/status/2061371826320933043)
 
@@ -1398,7 +1404,7 @@ Cinematic lighting, dramatic rim lighting, heavy smoke and sparks, realistic phy
 ```
 
 <a id="animation-56"></a>
-### 184. 阿马尔菲海岸复古敞篷珠宝广告
+### 187. 阿马尔菲海岸复古敞篷珠宝广告
 
 作者 [@Just_sharon7](https://x.com/Just_sharon7) · 15 秒 · 1:1 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-56#animation-56)** · [原帖](https://x.com/Just_sharon7/status/2080973878705434901)
 
@@ -1444,7 +1450,7 @@ Premium luxury logo animation. Fade to black.
 ```
 
 <a id="animation-57"></a>
-### 185. 千禧复古粉色梳妆台时尚杂志短片
+### 188. 千禧复古粉色梳妆台时尚杂志短片
 
 作者 [@Caden_Flux](https://x.com/Caden_Flux) · 15 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-57#animation-57)** · [原帖](https://x.com/Caden_Flux/status/2106000754922184872)
 
@@ -1484,7 +1490,7 @@ Visual style: late-90s/early-2000s fashion editorial, vintage Hollywood glamour,
 ```
 
 <a id="animation-58"></a>
-### 186. 巴黎落日街头五场景潮流短片
+### 189. 巴黎落日街头五场景潮流短片
 
 作者 [@ZDuo_MoreAi](https://x.com/ZDuo_MoreAi) · 15 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-58#animation-58)** · [原帖](https://x.com/ZDuo_MoreAi/status/2121229090678313268)
 
@@ -1512,6 +1518,336 @@ camera movement, real people in background every scene, hyper-realistic photogra
 AVOID: cartoon, CGI, plastic skin, robotic movement, stiff poses, blurry face, overexposed, watermark, text overlay, logo, AI generated look, jerky motion, empty streets, studio background, fake crowd, extra fingers, deformed
 
 #aivideo #seedance2 #StreetStyle ☀️
+```
+
+<a id="animation-60"></a>
+### 190. 晨光公寓气泡果饮UGC生活方式广告
+
+作者 [@AIwithkhan](https://x.com/AIwithkhan) · 15 秒 · 4:5 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-60#animation-60)** · [原帖](https://x.com/AIwithkhan/status/2076893397256695952)
+
+结合明亮公寓居家自拍感与微距开罐气泡、慢动作鲜果冰块飞溅及公园漫步，打造清新自然的16:9商业饮品广告。
+
+<a href="https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-60#animation-60"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/animation-60.webp" width="320" alt="晨光公寓气泡果饮UGC生活方式广告 – Seedance 2.0"></a>
+
+**提示词:**
+
+```text
+Create a premium UGC-style beverage commercial featuring a beautiful young woman with long silky dark hair, radiant skin, and a fresh natural look. Bright modern apartment, soft morning sunlight, clean minimalist interior, cinematic handheld camera, ultra-realistic lifestyle photography.
+
+The video opens with the woman smiling directly into the camera while holding an ice-cold sparkling fruit drink beside her face. She rotates the chilled can playfully in her hand as condensation glistens under the sunlight, then looks into the lens with an excited expression.
+
+She walks into the kitchen, pops the can open with a satisfying fizz, and immediately takes a refreshing sip. Cinematic macro shots capture sparkling bubbles, tiny water droplets, and cold vapor escaping from the can.
+
+Fresh lemons, strawberries, mint leaves, and ice cubes splash through the air in beautiful slow motion as the camera circles around the floating drink. Crystal-clear sparkling liquid pours elegantly into a glass filled with ice, creating refreshing splashes and rising bubbles.
+
+The woman enjoys another sip while relaxing beside a large window. She smiles naturally, closes her eyes for a moment, and enjoys the refreshing taste as sunlight highlights the cold drink and glowing skin.
+
+She heads outside for a sunny afternoon walk carrying the drink through a modern park filled with greenery. She laughs, enjoys the weather, and refreshes herself with another sip while walking. Cinematic tracking shots follow her naturally.
+
+The product becomes the focus with premium rotating hero shots surrounded by floating citrus slices, fresh berries, mint leaves, sparkling water droplets, and shimmering light reflections against a bright clean background.
+
+The final sequence shows the woman raising the chilled can toward the camera with a bright smile before taking one last refreshing sip. The camera slowly pulls back as she walks away through warm golden sunlight holding the drink.
+
+Style: premium UGC commercial, realistic lifestyle cinematography, luxury beverage advertising, macro product photography, cinematic handheld and gimbal shots, vibrant fruit colors, sparkling liquid effects, realistic condensation, shallow depth of field, photorealistic, 4K HDR, 16:9 widescreen.
+
+Negative Prompt: No text, no captions, no subtitles, no logos, no labels, no product branding, no watermarks, no duplicate people, no cartoon style, no distorted anatomy, no UI elements, no packaging text visible.
+```
+
+<a id="animation-61"></a>
+### 191. 可乐气泡遮挡转场四套穿搭竖屏广告
+
+作者 [@johnAGI168](https://x.com/johnAGI168) · 15 秒 · 9:16 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-61#animation-61)** · [原帖](https://x.com/johnAGI168/status/2079547623917195490)
+
+9:16竖屏红黑白撞色广告：锁定参考图人物，利用冰可乐瓶横扫、气泡爆破、红色瓶盖旋转与液浪遮挡实现四套穿搭丝滑卡点变装。
+
+<a href="https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-61#animation-61"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/animation-61.webp" width="320" alt="可乐气泡遮挡转场四套穿搭竖屏广告 – Seedance 2.0"></a>
+
+**提示词:**
+
+```text
+Referencing the face, hairstyle, and body proportions of image_1 — this exact young Asian woman with shoulder-length black hair with bangs, delicate features, and slender figure must remain 100% identical across all outfit changes. Face never changes. 9:16 vertical, 15 seconds, high-saturation commercial style: photo-realistic character on flat graphic animation backgrounds, red-black-white color palette.
+
+[0–1.7s] Pure white studio background. Full-body 35mm shot. Character wears simple grey-black outfit, faces camera, holds a transparent plastic cola bottle filled with deep-brown carbonated liquid, red label, red cap. She leans in and twists the cap open with effort.
+
+[1.7–2.2s] Cap pops off with a burst — dense bubbles rush upward, cold mist sprays out. Her face shows delighted surprise. A red flash wipes the frame.
+
+[2.2–3.5s] Background instantly transforms: deep crimson flat-design. A giant matte-black cola bottle silhouette dominates center frame. Character shrinks and stands inside the silhouette, tilts head back to drink. Bold red and black geometric shapes slide rapidly behind her.
+
+[3.5–4s] A giant condensation-covered cola bottle sweeps horizontally across the full frame at high speed with motion blur — TRANSITION 1.
+
+[4–6s] Bottle clears. OUTFIT 1 — sporty sweet: red-black cropped top, black shorts, red cap, black sneakers. Same face. She raises one leg, holds cola bottle, energetic jump pose. Floating props: red headphones, black camera, ice cubes, red bottle caps.
+
+[6–8s] Cola bubbles explode across frame — TRANSITION 2. OUTFIT 2 — street casual: black oversized tee with red graphic, black wide shorts, red jacket tied at waist, red-black sneakers. Same face. She spins, lands, turns back to camera and raises cola bottle with cool confidence.
+
+[8–10s] Giant red bottle cap spins into frame — TRANSITION 3. OUTFIT 3 — hot athletic: red off-shoulder crop top, black high-waist shorts, red-black wristbands, black ankle boots. Same face. She leaps sideways mid-air, one hand drinking from cola. Floating: skewers, straws, ice cubes, cola bubbles.
+
+[10–12s] Dark brown cola liquid splashes across body — TRANSITION 4. OUTFIT 4 — cool summer: black cropped top with red trim, red-black shorts, light summer shoes. Same face. Hair gently blown by air current. She floats sideways, holds cola bottle. Floating: red-black swim ring, sunglasses, walkman, small tote bag.
+
+[12–13s] A giant ice-frosted cola bottle rises fast from bottom of frame. Character shrinks, floats beside the bottle. Red-black accessories explode outward in a shockwave. Background: deep red and black diagonal geometric blocks.
+
+[13–15s] Cut to product close-up: cola bottle front view, transparent body filled with deep-brown carbonated liquid, dense fine bubbles rising continuously, real condensation droplets coating the glass, red label with clean white 'COLA' text only. Black ice cubes and red bottle cap float around it. Character peeks from behind the bottle, smiling warmly, raises the cola joyfully, and says with accurate lip-sync: '啊——爽！'
+
+Camera: fixed frontal composition throughout, 35mm full-body for character shots, 50mm product close-up for final. All outfit transitions use in-frame occlusion only — bottle sweep, bubble burst, cap spin, liquid splash — never direct cut. All action beats hit heavy bass downbeats. Character face, hairstyle, and body proportions are identical in every shot. No subtitles. No music. Sound: bottle pop 'bō', carbonation hiss, ice clink, bubble fizz, bass drum hit on each transition beat, brief whoosh on each change, final Chinese line lip-synced precisely.
+```
+
+<a id="animation-62"></a>
+### 192. 银甲小猫驾驶巨型机甲对抗远古巨龙
+
+作者 [@ayzalnooor24521](https://x.com/ayzalnooor24521) · 30 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-62#animation-62)** · [原帖](https://x.com/ayzalnooor24521/status/2108045351143997517)
+
+30秒好莱坞级CG特效大片：系粉色蝴蝶结的银甲金毛小猫剑士在野花草地直面巨龙轰炸，随后坐进拔地而起的巨型机甲驾驶舱与龙激战。
+
+<a href="https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-62#animation-62"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/animation-62.webp" width="560" alt="银甲小猫驾驶巨型机甲对抗远古巨龙 – Seedance 2.0"></a>
+
+**提示词:**
+
+```text
+Create a cinematic 30-second fantasy sci-fi action sequence with photorealistic CGI quality.
+
+MAIN CHARACTER:
+A tiny adorable fluffy golden-brown kitten with a round face, soft detailed fur, expressive large dark eyes, small pink nose, and a tiny pink bow on top of its head. The kitten wears detailed medieval silver knight armor with engraved metal shoulder plates, chest armor, small armored gloves and boots, plus a flowing white cape. Keep the kitten's face, fur pattern, pink bow, armor design, body proportions and appearance perfectly consistent throughout the entire video.
+
+OPENING SHOT — 0-3 SECONDS:
+Wide cinematic shot of a vast green meadow covered with tiny white wildflowers under a cold, cloudy and foggy sky. The tiny kitten warrior stands bravely in the grass holding a long medieval sword. The environment feels enormous compared to the kitten. Slowly reveal the enormous head of a terrifying ancient dragon entering the frame from the right side. The dragon has dark brown-gray rough scales, huge amber-orange reptilian eyes, sharp horns, spikes around its head, massive teeth and realistic skin texture. Strong size contrast between the tiny kitten and gigantic dragon.
+
+3-6 SECONDS:
+Cut to an intimate close-up of the kitten's face. Its fur moves naturally in the cold wind, its eyes remain focused and determined. The silver armor catches soft overcast light. The white cape flows behind it. Camera slowly pushes toward the kitten while the enormous dragon remains blurred in the distant background.
+
+6-9 SECONDS:
+The dragon suddenly attacks. Multiple explosions and dirt eruptions burst from the meadow around the kitten. Large clouds of soil, grass and flower petals fly through the air. The kitten stands its ground, gripping its sword tightly. Use dramatic slow motion for flying debris while maintaining realistic physics and cinematic depth of field.
+
+9-12 SECONDS:
+Extreme close-up of the dragon facing directly toward camera. Show its detailed scaly face, glowing amber eyes, horns, sharp teeth and intimidating expression. The dragon opens its mouth aggressively as if roaring. Subtle facial and eye movement, realistic breathing, detailed skin pores and natural creature animation.
+
+12-15 SECONDS:
+Suddenly reveal a gigantic futuristic humanoid combat robot/mecha entering the battlefield. The robot has white and dark metallic armor, blue mechanical sections, a large golden V-shaped crest on its head and glowing green visor-like eyes. Camera moves upward from its feet to its face, emphasizing its enormous scale. The kitten appears tiny beside it.
+
+15-18 SECONDS:
+Dynamic action shot: the giant mecha confronts another huge reptilian dragon-like creature in the battlefield. The robot moves with heavy mechanical weight and realistic hydraulic motion. The creature attacks while the mecha prepares to defend. Sparks, dust, smoke and flying debris fill the environment. Cinematic handheld camera movement adds intensity.
+
+18-21 SECONDS:
+The dragon fires a powerful energy attack across the foggy battlefield. Bright orange muzzle flash / energy blast illuminates the mist. The mecha reacts and moves defensively. The grass and flowers bend from the force of the attack. Keep realistic atmospheric lighting, volumetric fog and particle effects.
+
+21-24 SECONDS:
+Cut back to the tiny kitten sitting inside the cockpit of the futuristic mecha. Show the kitten through the open cockpit hatch, wearing the same silver knight armor and pink bow. The interior is dark metallic blue with futuristic controls and subtle illuminated panels. The giant dragon's head is visible outside the cockpit in the foreground, creating a dramatic scale contrast.
+
+24-27 SECONDS:
+Close-up of the dragon's face looking toward the cockpit. Then cut to the kitten's determined expression. The kitten looks calm and fearless despite the enormous monster outside. Slow cinematic camera movement, shallow depth of field, realistic fur detail and subtle facial animation.
+
+27-30 SECONDS:
+Final heroic close-up of the kitten inside the cockpit. Soft light falls across its face and silver armor. Its pink bow moves slightly with the airflow. The kitten looks toward the battlefield with determination. End with a dramatic cinematic pull-back revealing the tiny armored kitten, gigantic futuristic mech and massive dragon standing together in the foggy flower-covered battlefield.
+
+VISUAL STYLE:
+Photorealistic cinematic CGI, high-end Hollywood fantasy science-fiction film, extremely detailed fur, realistic dragon scales, physically accurate metal reflections, realistic mechanical surfaces, volumetric fog, atmospheric perspective, natural wind, floating dust particles, flying grass and flower petals, realistic explosions and sparks, dramatic depth of field, cinematic composition, soft overcast daylight, muted cool environment with subtle warm highlights, realistic shadows, film-quality rendering.
+
+CAMERA:
+Use a combination of wide establishing shots, low-angle heroic shots, extreme close-ups, slow camera pushes, tracking shots, dramatic reveal shots and subtle handheld movement during action scenes. Use shallow depth of field for character close-ups and deep focus for large battlefield shots. Smooth cinematic camera transitions.
+
+MOTION:
+Natural animal movement, realistic kitten breathing and blinking, physically accurate fur movement, realistic cape movement, heavy mechanical robot movement, believable dragon body motion, realistic explosions, debris and particle physics. Avoid cartoon-like movement.
+
+CONTINUITY:
+Keep the kitten's identity, face, fur color, pink bow, armor, sword and cape identical in every shot. Keep the dragon's appearance, scale, facial structure, horns and eye color consistent. Keep the futuristic mecha design consistent whenever it appears.
+
+QUALITY:
+Ultra-detailed, photorealistic, cinematic 4K look, realistic textures, natural lighting, realistic shadows, high dynamic range, professional VFX, film-grade color grading, sharp subject detail, atmospheric depth, no text, no subtitles, no watermark.
+```
+
+<a id="animation-63"></a>
+### 193. 激浪汽水实拍叠加2D手绘涂鸦特效广告
+
+作者 [@Caden_Flux](https://x.com/Caden_Flux) · 29 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-63#animation-63)** · [原帖](https://x.com/Caden_Flux/status/2093959770579554517)
+
+两段式16:9快节奏实拍与二维手绘混合广告：青年饮下汽水后迸发出绕柱跳跃的闪电、柠檬与星爆涂鸦，结合甩镜变速推向微距罐身定格。
+
+<a href="https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-63#animation-63"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/animation-63.webp" width="560" alt="激浪汽水实拍叠加2D手绘涂鸦特效广告 – Seedance 2.0"></a>
+
+**提示词:**
+
+```text
+MOUNTAIN DEW SPARK — “TOO MUCH SPARK”
+Duration: 15 seconds
+Aspect Ratio: 16:9
+Style: Premium live-action commercial + playful 2D hand-drawn doodle animation, funky, energetic, youthful, colorful, fast-paced.
+Visual Quality: Ultra-realistic cinematic 4K, crisp product photography, natural skin texture, vibrant commercial lighting, smooth motion, dynamic camera work.
+
+CHARACTER:
+A cool young male in his early 20s, confident and playful, short dark slightly messy hair, expressive face, trendy oversized graphic T-shirt, relaxed baggy cargo pants and clean sneakers. Maintain STRICT face, hairstyle, clothing and identity consistency throughout.
+
+0–4s — THE SPARK
+Open with a stylish low-angle tracking shot of the boy casually walking through a colorful modern city street while holding a chilled Mountain Dew Spark can. Tiny cute hand-drawn doodles subtly appear around him: stars, lightning bolts, hearts and lemons.
+
+He stops.
+
+Cut to a macro close-up of the cold can covered in condensation. He cracks it open.
+
+PSHHHH!
+
+A tiny hand-drawn lightning bolt appears above the can and vibrates with the sound.
+
+4–8s — TOO MUCH SPARK
+He takes a big sip.
+
+Instantly, colorful 2D doodles explode from behind him. Lightning bolts race across the screen, cute lemons bounce past camera, stars pop around his head and cartoon speed lines surround his body.
+
+He looks surprised, then grins.
+
+Use a quick punch-in camera movement.
+
+8–15s — THE BOOST
+Suddenly, he launches forward at ridiculous speed.
+
+Use rapid whip pans, low-angle tracking shots, dynamic handheld movement and energetic speed ramps as he runs through the city.
+
+Every movement triggers a doodle:
+Footstep → star burst
+Arm swing → lightning bolt
+Jump → comic explosion
+Turn → curved hand-drawn speed lines
+Smile → tiny floating hearts
+
+The doodles physically interact with the live-action environment, wrapping around poles, bouncing off walls and following his movement.
+
+At 15 seconds, he races toward a city staircase, preparing to jump onto it. End with a fast forward-moving camera transition that naturally continues into Part 2.
+
+CAMERA & EDITING:
+Fast commercial editing with smooth continuous motion. Use whip pans, crash zooms, low-angle tracking, speed ramps and match cuts. Keep movement flowing naturally so the video feels like one continuous sequence, not separate clips.
+
+DOODLE ANIMATION:
+Cute hand-drawn 2D doodles with imperfect sketch lines, playful expressions and bouncy animation. Playful and cute, never childish. Doodles must interact naturally with the live-action environment.
+
+PART 2:
+MOUNTAIN DEW SPARK — “TOO MUCH SPARK”
+Duration: 15 seconds
+Aspect Ratio: 16:9
+Style: Premium live-action commercial + playful 2D hand-drawn doodle animation, funky, energetic, youthful, colorful, fast-paced.
+Visual Quality: Ultra-realistic cinematic 4K, crisp product photography, natural skin texture, vibrant commercial lighting, smooth motion, dynamic camera work.
+
+CHARACTER:
+Continue with EXACTLY the same young male from Part 1. Same face, hairstyle, oversized graphic T-shirt, baggy cargo pants, sneakers and overall identity. STRICT IDENTITY AND OUTFIT LOCK.
+
+0–6s — DOODLE CHAOS
+Continue directly from Part 1 as the boy jumps onto a city staircase and races upward.
+
+Hundreds of cute hand-drawn doodles chase after him.
+
+Animated lemons bounce down the stairs. Lightning bolts zigzag beside him. Tiny stars spin through the air. Cartoon flames briefly appear behind his sneakers.
+
+Rapidly alternate between:
+Low-angle running shot
+Side tracking shot
+Close-up of sneakers
+Close-up of his excited expression
+Overhead shot as doodles spiral around him
+
+Use energetic whip transitions synchronized with the music.
+
+6–11s — PRODUCT HERO
+The boy suddenly stops.
+
+Everything freezes.
+
+The doodles freeze mid-air around him.
+
+He casually spins the Mountain Dew Spark can toward the camera.
+
+Transition into a premium macro product close-up: cold condensation, sharp label detail, vibrant commercial lighting and fizzy energy.
+
+Hand-drawn lemons and lightning bolts begin orbiting around the can.
+
+The camera slowly pushes toward the product while the background remains softly blurred.
+
+11–15s — FINAL EXPLOSION
+He takes one final sip and smirks directly at camera.
+
+On the beat, every doodle in the scene rushes toward him:
+
+⭐ ⚡ 🍋 ❤️ 💥
+
+They explode outward into a giant colorful hand-drawn burst behind him.
+
+He stands confidently in the center, holding the Mountain Dew Spark can toward camera.
+
+End on a clean premium hero shot of the Mountain Dew Spark can surrounded by playful doodle lightning, stars and fruit.
+
+Final feeling: refreshing, energetic, mischievous, funky and irresistibly fun.
+
+CAMERA & EDITING:
+Fast commercial editing with smooth continuous motion. Use whip pans, speed ramps, macro product photography, orbiting camera movement, crash zooms and match cuts. Transitions should be motivated by the character's movement and preserve visual continuity from Part 1.
+
+DOODLE ANIMATION:
+Cute hand-drawn 2D doodles with imperfect sketch lines, playful expressions and bouncy animation. Doodles should physically interact with the live-action world rather than appearing as static overlays. Keep them playful and stylish, never childish.
+
+NEGATIVE PROMPT:
+No character identity changes, no outfit changes, no inconsistent face, no extra fingers, no distorted hands, no warped product, no incorrect can shape, no unreadable logo, no duplicate cans, no floating character, no stiff movement, no random scene changes, no disconnected clips, no excessive motion blur, no dull lighting, no childish cartoon environment, no photorealistic doodles, no messy compositing, no deformed facial features, no text artifacts.
+```
+
+<a id="animation-64"></a>
+### 194. 热带海滩落日秋千气泡饮品UGC广告
+
+作者 [@AIwithSynthia](https://x.com/AIwithSynthia) · 14 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-64#animation-64)** · [原帖](https://x.com/AIwithSynthia/status/2076908363913613653)
+
+碧海白沙与椰林阳光下，女模特赤足踩浪、开罐微距冰果飞溅、坐海边木秋千迎晚霞畅饮，以罐身漂浮水花微距特写收尾。
+
+<a href="https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-64#animation-64"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/animation-64.webp" width="560" alt="热带海滩落日秋千气泡饮品UGC广告 – Seedance 2.0"></a>
+
+**提示词:**
+
+```text
+Create a premium UGC-style tropical beverage commercial featuring a beautiful young woman with long wavy dark hair, glowing sun-kissed skin, and a fresh natural look. Tropical beach with crystal-clear turquoise water, white sand, swaying palm trees, bright summer sunshine, cinematic handheld camera, ultra-realistic lifestyle photography.
+
+The video opens with the woman smiling directly into the camera while holding an ice-cold tropical sparkling drink beside her face. She playfully rotates the chilled can in her hand as condensation glistens under the bright sunlight. Ocean waves roll gently behind her while the breeze naturally moves her hair.
+
+She walks barefoot along the shoreline carrying the drink, smiling and looking back toward the camera. Close-up shots capture her footprints in the sand as waves gently wash over her feet.
+
+She pops the can open with a satisfying crisp fizz. Cinematic macro shots reveal sparkling bubbles, cold vapor, and water droplets exploding into the air. The sparkling drink pours elegantly into a glass filled with crystal-clear ice cubes as floating lemon slices, strawberries, mint leaves, and sparkling bubbles surround the glass in slow motion.
+
+She relaxes on a beach towel beneath a colorful umbrella, takes a long refreshing sip, closes her eyes, and smiles while enjoying the ocean breeze. Warm sunlight reflects across the chilled can and her glowing skin.
+
+The scene transitions to her playfully running into the shallow waves while holding the drink. Water splashes around her legs as she laughs naturally. Slow-motion tracking shots capture sparkling droplets flying through the air.
+
+As golden hour approaches, she sits on a wooden beach swing facing the ocean, gently swinging while enjoying another refreshing sip. The sunset creates warm reflections across the water and the aluminum can.
+
+The product becomes the focus as the chilled can floats among splashing water, crystal-clear ice cubes, floating strawberries, lemon slices, mint leaves, and shimmering droplets. The camera slowly circles around the product with premium commercial lighting.
+
+The final sequence shows the woman standing at the shoreline during sunset, smiling toward the camera as she raises the chilled drink for one final refreshing sip. She then walks barefoot along the beach with the can in her hand while the camera slowly pulls back to reveal the glowing tropical coastline under the golden sky.
+
+Style: premium UGC beverage commercial, luxury tropical lifestyle, realistic commercial cinematography, cinematic handheld and drone shots, macro product photography, vibrant tropical colors, realistic water physics, sparkling condensation, shallow depth of field, photorealistic, commercial-quality visuals, 4K HDR, 16:9 widescreen.
+
+Negative Prompt: No text, no captions, no subtitles, no logos, no product labels, no watermarks, no UI elements, no duplicate people, no cartoon style, no distorted anatomy.
+```
+
+<a id="animation-65"></a>
+### 195. 韩系都市全场景奢华智能手表商业短片
+
+作者 [@AIwithkhan](https://x.com/AIwithkhan) · 20 秒 · 16:9 · **[▶ 在 APIKO 运行](https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-65#animation-65)** · [原帖](https://x.com/AIwithkhan/status/2080519081959276735)
+
+纯环境音无配乐的24fps智能手表大片：涵盖清晨林荫跑监测心率、咖啡馆抬腕闪付、街头导航与落日天台蓝宝石镜面特写，全程丝滑运镜。
+
+<a href="https://apiko.app/zh/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=animation-65#animation-65"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/animation-65.webp" width="560" alt="韩系都市全场景奢华智能手表商业短片 – Seedance 2.0"></a>
+
+**提示词:**
+
+```text
+Create an ultra-realistic premium smartwatch commercial featuring the same young Korean woman throughout the entire sequence. Maintain identical facial features, shoulder-length soft ash-brown wavy hair, glowing glass skin, natural makeup, and body proportions in every shot. She wears a fitted white athletic crop top, high-waisted beige tennis skirt, white sneakers, delicate gold hoop earrings, and a premium silver smartwatch on her wrist. Bright summer morning, luxury lifestyle aesthetic, premium commercial cinematography, ultra-realistic storytelling.
+
+The video opens with the young Korean woman already in frame, smiling naturally toward the camera while walking through a beautiful tree-lined city street. As she approaches the camera, she gracefully raises her wrist toward the lens, revealing the premium smartwatch catching the warm morning sunlight. She gently taps the display, and the screen instantly lights up with an elegant animation. She smiles confidently and says, "Let's make today count."
+
+A cinematic macro hero shot showcases the smartwatch from every angle. Close-ups reveal the premium metal frame, crystal-clear display, rotating crown, textured strap, elegant reflections, and beautifully animated watch face as sunlight glides across the polished surface.
+
+She continues her morning jog through peaceful parks while the smartwatch tracks her pace, heart rate, calories, and distance. Smooth tracking shots capture her checking workout progress, receiving encouraging fitness notifications, and smiling naturally as she enjoys the run.
+
+The scene transitions to a stylish café where she effortlessly pays for her coffee using the smartwatch. Cinematic close-ups highlight the contactless payment animation, subtle wrist gestures, and premium design.
+
+Later she walks through vibrant city streets, using the smartwatch for navigation, controlling her music, reading messages, checking the weather, and setting reminders. Natural lifestyle moments show her confidently interacting with the watch without ever reaching for her phone.
+
+Golden hour arrives as she relaxes on a rooftop overlooking the city skyline. She raises her wrist toward the sunset, and the smartwatch display transitions into a beautiful golden watch face. Macro shots emphasize the premium craftsmanship, slim profile, sapphire glass reflections, and luxury finish.
+
+The final cinematic hero shot shows her smiling warmly toward the camera while gently holding her wrist forward, making the smartwatch the focal point. The camera slowly circles around her before pulling back to reveal the glowing city skyline bathed in golden evening light.
+
+Natural ambient audio only: birds chirping, footsteps, gentle breeze, smartwatch tap sounds, subtle notification chimes, café ambience, coffee machine sounds, city ambience, leaves rustling. No background music, no subtitles, no logos, no watermarks, and no on-screen text.
+
+Style: Premium luxury smartwatch advertisement, ultra-realistic commercial cinematography, smooth handheld and gimbal camera movement, cinematic push-ins, elegant orbit shots, realistic skin texture, physically accurate lighting, shallow depth of field, luxury lifestyle aesthetic, photorealistic product reflections, 4K HDR, 24fps, 16:9 widescreen.
 ```
 
 [← 返回 README](../README_zh-CN.md)

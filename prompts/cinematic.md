@@ -3,7 +3,7 @@
 <a href="https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-seedance-2.0-prompts"><img src="../assets/banner.jpg" alt="Awesome Seedance 2.0 Prompts" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-314_cases-111111)](../README.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-329_cases-111111)](../README.md#menu)
 [![Try Seedance 2.0 on APIKO](https://img.shields.io/badge/Try_Seedance_2.0-on_APIKO-4F46E5)](https://apiko.app/models/seedance-2.0?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.0-prompts&utm_content=model_try)
 [![Seedance 2.0 API docs](https://img.shields.io/badge/Seedance_2.0-API_docs-111111)](https://apiko.app/docs/api-manual/video-series/seedance/seedance-2.0?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.0-prompts&utm_content=docs)
 
@@ -16,7 +16,7 @@
 
 # 🎬 Cinematic · Awesome Seedance 2.0 Prompts
 
-[← Back to the README](../README.md) · 35 cases on this page. The prompts are not translated.
+[← Back to the README](../README.md) · 36 cases on this page. The prompts are not translated.
 
 > Single scenes with a strong camera idea: animals behaving like people, macro shots, surreal moments.
 
@@ -55,6 +55,7 @@
 - [El Clasico Live Broadcast Fan Close-Up](#cinematic-33)
 - [Professor Chalkboard Trigonometry Proof Lecture](#cinematic-35)
 - [World Cup Six-Nation Kinetic Hype Reel](#cinematic-39)
+- [Cherry Blossom Railway Japanese Schoolgirl Walk](#cinematic-41)
 
 <a id="cinematic-01"></a>
 ### 1. Two cats ride a red scooter, filmed from a car
@@ -836,6 +837,21 @@ A 15-second broadcast-grade World Cup promo cutting from a live studio anchor th
 【旁白】"France! ...Who's your hero?"
 
 结尾：画面定格，金色字幕"2026 FIFA WORLD CUP"浮现，配观众欢呼声浪。
+```
+
+<a id="cinematic-41"></a>
+### 36. Cherry Blossom Railway Japanese Schoolgirl Walk
+
+by [@Aiwithmaha](https://x.com/Aiwithmaha) · 30s · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=cinematic-41#cinematic-41)** · [Original post](https://x.com/Aiwithmaha/status/2111294203095629930)
+
+A nostalgic 30-second sequence following a masked Japanese schoolgirl in a sailor uniform walking beside cherry-blossom-lined railway tracks.
+
+<a href="https://apiko.app/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=cinematic-41#cinematic-41"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/cinematic-41.webp" width="560" alt="Cherry Blossom Railway Japanese Schoolgirl Walk – Seedance 2.0"></a>
+
+**Prompt:**
+
+```text
+Create a 30-second ultra-realistic cinematic video of a young Japanese schoolgirl walking along a railway crossing surrounded by breathtaking cherry blossom trees in full bloom. She wears a traditional navy-blue Japanese sailor-style school uniform with white stripes, a matching pleated skirt, black shoes, and a black shoulder bag, with a neat short black bob hairstyle and a black face mask. Begin with a wide cinematic shot from behind as she walks slowly beside the railway tracks, surrounded by delicate pale-pink and white blossoms. The camera gently follows her from behind, capturing the natural movement of her hair, school uniform, and bag as a soft breeze moves through the trees. Transition into beautiful close-up shots of her shoulders, hairstyle, and uniform while she quietly admires the cherry blossoms above her. Capture the intricate petals, delicate branches, and soft natural daylight with shallow depth of field and realistic cinematic color grading. Slowly tilt the camera upward to reveal a dreamy canopy of cherry blossoms stretching across the sky. Finish with an elevated wide aerial-style shot showing the girl walking near the railway crossing, framed by the tracks and endless blooming trees. Maintain consistent character appearance, realistic anatomy, smooth camera movements, natural lighting, and a peaceful nostalgic Japanese film atmosphere throughout the entire 30-second video, with no text, logos, or watermarks.
 ```
 
 [← Back to the README](../README.md)

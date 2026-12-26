@@ -19140,6 +19140,1011 @@
      ]
     }
    }
+  },
+  {
+   "id": "product-71",
+   "category": "product",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "product-71.mp4"
+    ],
+    "poster": "product-71.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 15,
+   "ratio": "16:9",
+   "author": {
+    "name": "john_my07",
+    "url": "https://x.com/john_my07"
+   },
+   "sourceUrl": "https://x.com/john_my07/status/2071977017474789557",
+   "needsReference": false,
+   "preview": "Main subject: young Korean woman, early 20s, natural everyday appearance, faded charcoal-grey sleeveless crop top, loose high-waisted light-wash jeans, black canvas sneakers, black cord necklace, black wavy hair in a messy side ponytail with wispy bangs. Realistic skin texture",
+   "complete": false,
+   "prompt": "Main subject: young Korean woman, early 20s, natural everyday appearance, faded charcoal-grey sleeveless crop top, loose high-waisted light-wash jeans, black canvas sneakers, black cord necklace, black wavy hair in a messy side ponytail with wispy bangs. Realistic skin texture, minimal makeup, warm and approachable personality. Maintain consistent identity, clothing, hairstyle, and appearance throughout the entire video.\nLocation: Authentic Korean residential neighborhood during a calm late morning. Narrow concrete alleys, low-rise homes, small terraces, potted plants, laundry lines, bicycles, utility poles, overhead wires, mature trees casting moving shadows, quiet residential atmosphere. No stores, advertisements, cafés, crowds, or commercial activity.\nVisual Style: Ultra-realistic documentary realism. Genuine candid behavior. Natural body language. Unscripted slice-of-life feeling. Strong environmental authenticity. Rich real-world details and believable human motion.\nCamera Style: Early-2000s consumer DV camcorder aesthetic. Friend casually recording everyday moments. Heavy handheld shake, imperfect framing, frequent autofocus hunting, lens breathing, exposure pumping when moving between sun and shade, occasional motion blur, subtle rolling shutter, mild digital compression artifacts, faded colors, soft contrast, slight sensor noise. No stabilization. No cinematic camera moves. No modern color grading.\n00:00–00:02\nOutside a small house entrance. She sits on a low concrete wall adjusting her ponytail with both hands raised. A light breeze moves loose strands of hair. She smiles naturally while the camera struggles to hold focus.\n00:02–00:04\nThe camera follows her into a narrow alley lined with potted plants and concrete walls. She notices a stray cat approaching and crouches down. Framing drifts off-center as the operator tries to keep up.\n00:04–00:06\nShe gently pets and feeds the cat. Autofocus repeatedly shifts between her face and the animal. Morning sunlight flickers through leaves overhead.\n00:06–00:08\nSmall front yard beside her house. She hangs laundry on a clothesline while fabrics sway in the breeze. Exposure changes as clouds briefly pass overhead.\n00:08–00:10\nOn a quiet terrace with a ceramic coffee cup. She sits comfortably watching the neighborhood, occasionally brushing hair behind her ear. Loose handheld side angle with natural camera drift.\n00:10–00:12\nClose side profile. Someone off-camera greets her. She turns, raises her hand, smiles warmly, and casually says, “Annyeong.” The camera catches the moment slightly late.\n00:12–00:15\nWalking slowly down a tree-lined residential lane holding her coffee cup. She notices the camera, gives a small genuine smile, then looks away and continues walking. Recording cuts abruptly to black mid-motion as if the camcorder was switched off.\n\nAudio: Natural ambient sound only — morning birds, distant motorcycles, light wind, leaves rustling, faint neighborhood chatter, cat sounds, footsteps on concrete, fabric moving on clotheslines, subtle residential ambience. No music. No sound design. No narration.\n\nGoal: Authentic Korean neighborhood life captured like a forgotten home video from the early 2000s — candid, imperfect, realistic, warm, and deeply believable.",
+   "text": {
+    "en": {
+     "title": "Early-2000s DV Camcorder Korean Alley Life",
+     "summary": "An authentic 15-second handheld consumer-camcorder clip of a young Korean woman petting a stray cat, hanging laundry, and sipping coffee in quiet alleys.",
+     "tags": [
+      "2000s DV camcorder",
+      "Korean alley",
+      "slice of life",
+      "ambient only"
+     ]
+    },
+    "zh": {
+     "title": "2000年代DV机实拍首尔巷弄生活碎片",
+     "summary": "摒弃电影运镜与后期调色，用千禧年家用DV的轻微晃动、拉风箱对焦和曝光波动，记录韩国女生在安静窄巷喂猫、晾衣与喝咖啡的真实日常。",
+     "tags": [
+      "复古DV质感",
+      "韩国巷弄",
+      "生活切片",
+      "去电影感"
+     ]
+    },
+    "zh-TW": {
+     "title": "2000年代DV機實拍首爾巷弄生活碎片",
+     "summary": "摒棄電影運鏡與後期調色，以千禧年家用DV的輕微晃動、對焦呼吸與曝光波動，記錄韓國女生在安靜窄巷餵貓、晾衣與喝咖啡的真實日常。",
+     "tags": [
+      "復古DV質感",
+      "韓國巷弄",
+      "生活切片",
+      "去電影感"
+     ]
+    },
+    "ko": {
+     "title": "2000년대 초반 DV 캠코더 한국 골목길 일상",
+     "summary": "과장된 시네마틱 연출 없이 흔들리는 핸드헬드, 오토포커스 지연, 빛 번짐 등 옛 가정용 캠코더 질감으로 한국 주택가 골목의 소소한 오전을 담았습니다.",
+     "tags": [
+      "레트로 DV 캠코더",
+      "한국 골목",
+      "일상 기록",
+      "환경음"
+     ]
+    }
+   }
+  },
+  {
+   "id": "animation-60",
+   "category": "animation",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "animation-60.mp4"
+    ],
+    "poster": "animation-60.webp",
+    "width": 1056,
+    "height": 1280
+   },
+   "seconds": 15,
+   "ratio": "4:5",
+   "author": {
+    "name": "AIwithkhan",
+    "url": "https://x.com/AIwithkhan"
+   },
+   "sourceUrl": "https://x.com/AIwithkhan/status/2076893397256695952",
+   "needsReference": false,
+   "preview": "Create a premium UGC-style beverage commercial featuring a beautiful young woman with long silky dark hair, radiant skin, and a fresh natural look. Bright modern apartment, soft morning sunlight, clean minimalist interior, cinematic handheld camera, ultra-realistic lifestyle",
+   "complete": false,
+   "prompt": "Create a premium UGC-style beverage commercial featuring a beautiful young woman with long silky dark hair, radiant skin, and a fresh natural look. Bright modern apartment, soft morning sunlight, clean minimalist interior, cinematic handheld camera, ultra-realistic lifestyle photography.\n\nThe video opens with the woman smiling directly into the camera while holding an ice-cold sparkling fruit drink beside her face. She rotates the chilled can playfully in her hand as condensation glistens under the sunlight, then looks into the lens with an excited expression.\n\nShe walks into the kitchen, pops the can open with a satisfying fizz, and immediately takes a refreshing sip. Cinematic macro shots capture sparkling bubbles, tiny water droplets, and cold vapor escaping from the can.\n\nFresh lemons, strawberries, mint leaves, and ice cubes splash through the air in beautiful slow motion as the camera circles around the floating drink. Crystal-clear sparkling liquid pours elegantly into a glass filled with ice, creating refreshing splashes and rising bubbles.\n\nThe woman enjoys another sip while relaxing beside a large window. She smiles naturally, closes her eyes for a moment, and enjoys the refreshing taste as sunlight highlights the cold drink and glowing skin.\n\nShe heads outside for a sunny afternoon walk carrying the drink through a modern park filled with greenery. She laughs, enjoys the weather, and refreshes herself with another sip while walking. Cinematic tracking shots follow her naturally.\n\nThe product becomes the focus with premium rotating hero shots surrounded by floating citrus slices, fresh berries, mint leaves, sparkling water droplets, and shimmering light reflections against a bright clean background.\n\nThe final sequence shows the woman raising the chilled can toward the camera with a bright smile before taking one last refreshing sip. The camera slowly pulls back as she walks away through warm golden sunlight holding the drink.\n\nStyle: premium UGC commercial, realistic lifestyle cinematography, luxury beverage advertising, macro product photography, cinematic handheld and gimbal shots, vibrant fruit colors, sparkling liquid effects, realistic condensation, shallow depth of field, photorealistic, 4K HDR, 16:9 widescreen.\n\nNegative Prompt: No text, no captions, no subtitles, no logos, no labels, no product branding, no watermarks, no duplicate people, no cartoon style, no distorted anatomy, no UI elements, no packaging text visible.",
+   "text": {
+    "en": {
+     "title": "UGC Sparkling Fruit Drink Lifestyle Ad",
+     "summary": "A bright modern-apartment UGC beverage commercial mixing candid sipping moments with macro fizz shots and slow-motion fruit-and-ice splashes.",
+     "tags": [
+      "UGC commercial",
+      "sparkling drink",
+      "macro splash",
+      "16:9 lifestyle"
+     ]
+    },
+    "zh": {
+     "title": "晨光公寓气泡果饮UGC生活方式广告",
+     "summary": "结合明亮公寓居家自拍感与微距开罐气泡、慢动作鲜果冰块飞溅及公园漫步，打造清新自然的16:9商业饮品广告。",
+     "tags": [
+      "UGC广告",
+      "气泡果饮",
+      "微距水花",
+      "阳光生活方式"
+     ]
+    },
+    "zh-TW": {
+     "title": "晨光公寓氣泡果飲UGC生活風格廣告",
+     "summary": "結合明亮公寓居家自拍感與微距開罐氣泡、慢動作鮮果冰塊飛濺及公園漫步，打造清新自然的16:9商業飲品廣告。",
+     "tags": [
+      "UGC廣告",
+      "氣泡果飲",
+      "微距水花",
+      "陽光生活風格"
+     ]
+    },
+    "ko": {
+     "title": "햇살 가득한 스파클링 과일 음료 UGC 광고",
+     "summary": "아침 햇살이 드는 모던 아파트에서의 자연스러운 시음 장면과 탄산 거품·과일·얼음 슬로우 모션 매크로 샷을 결합한 16:9 라이프스타일 음료 광고입니다.",
+     "tags": [
+      "UGC 광고",
+      "스파클링 음료",
+      "매크로 슬로우",
+      "라이프스타일"
+     ]
+    }
+   }
+  },
+  {
+   "id": "cinematic-41",
+   "category": "cinematic",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "cinematic-41.mp4"
+    ],
+    "poster": "cinematic-41.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 30,
+   "ratio": "16:9",
+   "author": {
+    "name": "Aiwithmaha",
+    "url": "https://x.com/Aiwithmaha"
+   },
+   "sourceUrl": "https://x.com/Aiwithmaha/status/2111294203095629930",
+   "needsReference": false,
+   "preview": "Create a 30-second ultra-realistic cinematic video of a young Japanese schoolgirl walking along a railway crossing surrounded by breathtaking cherry blossom trees in full bloom. She wears a traditional navy-blue Japanese sailor-style school uniform with white stripes, a matching",
+   "complete": false,
+   "prompt": "Create a 30-second ultra-realistic cinematic video of a young Japanese schoolgirl walking along a railway crossing surrounded by breathtaking cherry blossom trees in full bloom. She wears a traditional navy-blue Japanese sailor-style school uniform with white stripes, a matching pleated skirt, black shoes, and a black shoulder bag, with a neat short black bob hairstyle and a black face mask. Begin with a wide cinematic shot from behind as she walks slowly beside the railway tracks, surrounded by delicate pale-pink and white blossoms. The camera gently follows her from behind, capturing the natural movement of her hair, school uniform, and bag as a soft breeze moves through the trees. Transition into beautiful close-up shots of her shoulders, hairstyle, and uniform while she quietly admires the cherry blossoms above her. Capture the intricate petals, delicate branches, and soft natural daylight with shallow depth of field and realistic cinematic color grading. Slowly tilt the camera upward to reveal a dreamy canopy of cherry blossoms stretching across the sky. Finish with an elevated wide aerial-style shot showing the girl walking near the railway crossing, framed by the tracks and endless blooming trees. Maintain consistent character appearance, realistic anatomy, smooth camera movements, natural lighting, and a peaceful nostalgic Japanese film atmosphere throughout the entire 30-second video, with no text, logos, or watermarks.",
+   "text": {
+    "en": {
+     "title": "Cherry Blossom Railway Japanese Schoolgirl Walk",
+     "summary": "A nostalgic 30-second sequence following a masked Japanese schoolgirl in a sailor uniform walking beside cherry-blossom-lined railway tracks.",
+     "tags": [
+      "cherry blossoms",
+      "Japanese film",
+      "railway crossing",
+      "nostalgic"
+     ]
+    },
+    "zh": {
+     "title": "樱花满开铁道口日本水手服少女漫步",
+     "summary": "30秒日系清冷胶片氛围：戴黑口罩的水手服短发少女沿落樱缤纷的铁道口缓步前行，镜头从背影跟拍缓缓摇升至漫天樱花穹顶。",
+     "tags": [
+      "樱花铁道",
+      "日系胶片感",
+      "水手服少女",
+      "唯美治愈"
+     ]
+    },
+    "zh-TW": {
+     "title": "櫻花滿開鐵道口日本水手服少女漫步",
+     "summary": "30秒日系清冷底片氛圍：戴黑口罩的水手服短髮少女沿落櫻繽紛的鐵道口緩步前行，鏡頭從背影跟拍緩緩搖升至漫天櫻花穹頂。",
+     "tags": [
+      "櫻花鐵道",
+      "日系底片感",
+      "水手服少女",
+      "唯美治癒"
+     ]
+    },
+    "ko": {
+     "title": "벚꽃 만개 철길 건널목 일본 여고생 산책",
+     "summary": "만개한 벚꽃 나무로 둘러싸인 철길 건널목을 천천히 걷는 세일러복 차림 일본 여학생의 뒷모습과 벚꽃 하늘을 서정적으로 담아낸 30초 영상입니다.",
+     "tags": [
+      "벚꽃 철길",
+      "일본 영화 감성",
+      "노스탤지어",
+      "힐링 영상"
+     ]
+    }
+   }
+  },
+  {
+   "id": "action-56",
+   "category": "action",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "action-56.mp4"
+    ],
+    "poster": "action-56.webp",
+    "width": 940,
+    "height": 540
+   },
+   "seconds": 15,
+   "ratio": "16:9",
+   "author": {
+    "name": "Aiwithmaha",
+    "url": "https://x.com/Aiwithmaha"
+   },
+   "sourceUrl": "https://x.com/Aiwithmaha/status/2107309003781087381",
+   "needsReference": false,
+   "preview": "Create a 15-second cinematic photorealistic action sequence set in a dark, misty ancient forest with towering trees and dramatic sunlight filtering through the canopy. A young man in a red hoodie and black pants runs at incredible speed through the forest while a huge muscular",
+   "complete": false,
+   "prompt": "Create a 15-second cinematic photorealistic action sequence set in a dark, misty ancient forest with towering trees and dramatic sunlight filtering through the canopy. A young man in a red hoodie and black pants runs at incredible speed through the forest while a huge muscular gray monster with white spiky hair, glowing red eyes, sharp teeth, and long claws aggressively chases him. Show red energy trails and strong motion blur around the runner to emphasize his supernatural speed. Use dynamic tracking shots, low-angle camera movements, close-ups of the frightened runner and the roaring monster, with dust and leaves flying from their footsteps. The monster gets very close and reaches toward him, creating intense tension and fast-paced action. The young man suddenly turns and performs an athletic dodge, twisting his body and avoiding the monster’s attack at the last moment. Continue with a dramatic wide shot as the man launches himself high into the air above the forest while the monster follows behind him. End with both characters suspended against the bright sunlight shining through the tree canopy, creating a powerful cinematic silhouette. Keep character appearance, clothing, monster design, environment, lighting, and proportions consistent throughout, with realistic physics, detailed textures, natural motion, cinematic depth of field, and high-quality action-movie visuals.",
+   "text": {
+    "en": {
+     "title": "Misty Forest Speedster vs. Clawed Monster",
+     "summary": "A 15-second forest chase as a red-hoodied runner leaves crimson speed trails while dodging a massive gray clawed beast into a sunlit aerial leap.",
+     "tags": [
+      "forest chase",
+      "superhuman speed",
+      "monster",
+      "silhouette leap"
+     ]
+    },
+    "zh": {
+     "title": "迷雾古林红帽极速者躲避巨爪怪兽",
+     "summary": "15秒高能追逐：穿红卫衣青年带出红色残影在幽暗古林高速穿梭，极限闪避白刺发灰肤巨兽扑击，并跃向林冠强光剪影。",
+     "tags": [
+      "丛林追逐",
+      "红色残影",
+      "怪兽动作",
+      "逆光剪影"
+     ]
+    },
+    "zh-TW": {
+     "title": "迷霧古林紅帽極速者躲避巨爪怪獸",
+     "summary": "15秒高能追逐：穿紅帽T青年帶出紅色殘影在幽暗古林高速穿梭，極限閃避白刺髮灰膚巨獸撲擊，並躍向林冠強光剪影。",
+     "tags": [
+      "叢林追逐",
+      "紅色殘影",
+      "怪獸動作",
+      "逆光剪影"
+     ]
+    },
+    "ko": {
+     "title": "안개 낀 고대 숲 초고속 소년 vs 거대 괴수 추격",
+     "summary": "어두운 고대 숲속을 붉은 에너지 잔상을 남기며 질주하는 소년이 붉은 눈의 거대한 괴수의 손아귀를 피해서 빛 속으로 도약하는 15초 액션입니다.",
+     "tags": [
+      "숲속 추격전",
+      "초고속 잔상",
+      "괴수 액션",
+      "역광 실루엣"
+     ]
+    }
+   }
+  },
+  {
+   "id": "product-74",
+   "category": "product",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "product-74.mp4"
+    ],
+    "poster": "product-74.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 15,
+   "ratio": "16:9",
+   "author": {
+    "name": "AI__TSUBAKI",
+    "url": "https://x.com/AI__TSUBAKI"
+   },
+   "sourceUrl": "https://x.com/AI__TSUBAKI/status/2081399474971373885",
+   "needsReference": false,
+   "preview": "CAMERA: Modern full-frame digital cinema camera with handheld POV by RENA, occasionally propped on the vanity. Natural handheld movement, subtle camera shake, imperfect framing, occasional delayed autofocus, gentle zoom adjustments, face occasionally cropped. Camera never",
+   "complete": false,
+   "prompt": "CAMERA: Modern full-frame digital cinema camera with handheld POV by RENA, occasionally propped on the vanity. Natural handheld movement, subtle camera shake, imperfect framing, occasional delayed autofocus, gentle zoom adjustments, face occasionally cropped. Camera never visible.\n\nLOOK: Clean, high-end digital image with soft flattering vanity lighting. Subtle bloom from vanity bulbs, realistic skin texture, shallow depth of field, cinematic dynamic range, natural colors, premium mirrorless camera quality.\n\nSTYLE: Casual beauty vlog. Relaxed, chatty, slow pacing with quiet mirror moments.\n\nCHARACTER: RENA, Korean female idol in her early 20s, long straight jet-black hair with a natural center part, fair dewy skin, soft brown eyes, natural makeup with glossy coral lips. She is wearing a glamorous black K-pop stage outfit embellished with crystals and metallic details, completely covered by a professional black makeup cape draped over her shoulders, with only subtle glimpses of the sparkling stage costume visible around the neckline, sleeves, and lower body. Unseen stylist's hands occasionally enter frame to brush, section, curl, and style her hair.\n\nSETTING: A professional K-pop idol dressing room backstage before a performance, featuring a large bulb-lit vanity mirror, styling chair, hair dryers, curling irons, brushes, styling sprays, makeup products, garment racks filled with stage outfits, mirrors, and an authentic backstage atmosphere.\n\nSTORYBOARD:\n1. Camera is propped on the vanity. RENA smiles warmly and waves at the camera.\nKorean: \"안녕하세요 여러분! 오늘 헤어랑 메이크업 받으러 왔어요.\"\n\n2. Handheld close-up as the stylist gently separates and pulls sections of RENA's hair while preparing the hairstyle.\nKorean: \"준비하는 데 항상 시간이 오래 걸려요.\"\n\n3. Insert close-up of the stylist clipping and arranging her hair with professional tools.\nAmbient backstage salon sounds only.\n\n4. Camera is propped on the vanity again. RENA smiles naturally while looking into the mirror.\nKorean: \"이제 거의 다 됐어요.\"\n\n5. Handheld close-up of RENA quietly watching the stylist through the mirror, smiling softly as the finishing touches are applied.\nAmbient sounds only.\n\n6. Handheld shot as RENA uses a handheld mirror to check the back of her hairstyle from multiple angles.\nKorean: \"뒤도 한번 볼게요.\"\n\n7. Tight close-up as RENA's expression brightens after seeing the completed hairstyle.\nKorean: \"너무 마음에 들어요!\"\n\n8. Selfie shot. RENA gives a thumbs-up, waves enthusiastically at the camera, and smiles brightly.\nKorean: \"완성! 다음에 또 만나요. 안녕!",
+   "text": {
+    "en": {
+     "title": "K-Pop Idol Backstage Hair & Makeup POV Vlog",
+     "summary": "An 8-shot backstage dressing room beauty vlog with Korean dialogue as idol RENA chats to a vanity-propped camera while getting her hair styled.",
+     "tags": [
+      "K-pop backstage",
+      "beauty vlog",
+      "Korean dialogue",
+      "handheld POV"
+     ]
+    },
+    "zh": {
+     "title": "K-POP女爱豆后台妆发镜前Vlog实拍",
+     "summary": "8段分镜还原偶像演出后台化妆间：女爱豆RENA面对置于灯泡镜台的相机用自然韩语互动，穿插造型师打理长发的近景与自拍收尾。",
+     "tags": [
+      "女团后台",
+      "妆发Vlog",
+      "韩语口播",
+      "手部特写"
+     ]
+    },
+    "zh-TW": {
+     "title": "K-POP女偶像後台妝髮鏡前Vlog實拍",
+     "summary": "8段分鏡還原偶像演出後台化妝間：女偶像RENA面對置於燈泡鏡台的相機以自然韓語互動，穿插造型師打理長髮的近景與自拍收尾。",
+     "tags": [
+      "女團後台",
+      "妝髮Vlog",
+      "韓語口播",
+      "手部特寫"
+     ]
+    },
+    "ko": {
+     "title": "K-POP 아이돌 대기실 헤어·메이크업 브이로그",
+     "summary": "공연 전 백스테이지 분장실에서 아이돌 레나가 화장대 거울 앞 카메라를 향해 한국어로 수다를 떨며 헤어 스타일링을 받는 8컷 뷰티 브이로그입니다.",
+     "tags": [
+      "아이돌 대기실",
+      "뷰티 브이로그",
+      "한국어 대사",
+      "1인칭 POV"
+     ]
+    }
+   }
+  },
+  {
+   "id": "product-75",
+   "category": "product",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "product-75.mp4"
+    ],
+    "poster": "product-75.webp",
+    "width": 720,
+    "height": 1280
+   },
+   "seconds": 5,
+   "ratio": "9:16",
+   "author": {
+    "name": "AIwithRubii",
+    "url": "https://x.com/AIwithRubii"
+   },
+   "sourceUrl": "https://x.com/AIwithRubii/status/2130166141037486360",
+   "needsReference": false,
+   "preview": "Create a premium cinematic coffee advertisement featuring a rich brown coffee powder jar with a minimalist yellow label. Start with a close-up shot of the jar, then show coffee powder being scooped from the container. Transition to crystal-clear ice cubes dropping into a",
+   "complete": false,
+   "prompt": "Create a premium cinematic coffee advertisement featuring a rich brown coffee powder jar with a minimalist yellow label. Start with a close-up shot of the jar, then show coffee powder being scooped from the container. Transition to crystal-clear ice cubes dropping into a transparent glass, followed by fresh milk being poured in and rich espresso slowly flowing over it, creating beautiful natural coffee swirls and layered textures. End with an aesthetic product shot of the finished iced latte beside the coffee jar. Warm beige studio background, soft natural lighting, realistic liquid movement, elegant product photography, smooth cinematic transitions, ultra-realistic details, luxury commercial aesthetic, vertical 9:16.",
+   "text": {
+    "en": {
+     "title": "Minimalist Iced Latte Coffee Jar Commercial",
+     "summary": "A vertical 9:16 coffee ad moving from scooping powder out of a yellow-labeled jar to ice, milk, and espresso swirling into a studio iced latte.",
+     "tags": [
+      "coffee commercial",
+      "vertical 9:16",
+      "liquid swirl",
+      "product ad"
+     ]
+    },
+    "zh": {
+     "title": "极简咖啡粉罐与冰拿铁融合竖屏广告",
+     "summary": "9:16竖屏暖米色影棚广告：从极简黄标咖啡罐舀粉特写过渡到冰块落杯、鲜奶注入与浓缩咖啡缓缓晕染分层，定格冰拿铁成品大片。",
+     "tags": [
+      "咖啡广告",
+      "竖屏9:16",
+      "液体融合",
+      "影棚质感"
+     ]
+    },
+    "zh-TW": {
+     "title": "極簡咖啡粉罐與冰拿鐵融合直式廣告",
+     "summary": "9:16直式暖米色影棚廣告：從極簡黃標咖啡罐舀粉特寫過渡到冰塊落杯、鮮奶注入與濃縮咖啡緩緩暈染分層，定格冰拿鐵成品大片。",
+     "tags": [
+      "咖啡廣告",
+      "直式9:16",
+      "液體融合",
+      "影棚質感"
+     ]
+    },
+    "ko": {
+     "title": "미니멀 원두 파우더 & 아이스 라떼 9:16 광고",
+     "summary": "노란 라벨이 붙은 커피 파우더 병에서 가루를 떠내는 장면부터 투명한 유리잔 속 얼음, 우유, 에스프레소가 층을 이루며 섞이는 9:16 고급 제품 광고입니다.",
+     "tags": [
+      "커피 광고",
+      "세로 9:16",
+      "액체 연출",
+      "제품 촬영"
+     ]
+    }
+   }
+  },
+  {
+   "id": "animation-61",
+   "category": "animation",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "animation-61.mp4"
+    ],
+    "poster": "animation-61.webp",
+    "width": 720,
+    "height": 1280
+   },
+   "seconds": 15,
+   "ratio": "9:16",
+   "author": {
+    "name": "johnAGI168",
+    "url": "https://x.com/johnAGI168"
+   },
+   "sourceUrl": "https://x.com/johnAGI168/status/2079547623917195490",
+   "needsReference": false,
+   "preview": "Referencing the face, hairstyle, and body proportions of image_1 — this exact young Asian woman with shoulder-length black hair with bangs, delicate features, and slender figure must remain 100% identical across all outfit changes. Face never changes. 9:16 vertical, 15 seconds",
+   "complete": false,
+   "prompt": "Referencing the face, hairstyle, and body proportions of image_1 — this exact young Asian woman with shoulder-length black hair with bangs, delicate features, and slender figure must remain 100% identical across all outfit changes. Face never changes. 9:16 vertical, 15 seconds, high-saturation commercial style: photo-realistic character on flat graphic animation backgrounds, red-black-white color palette.\n\n[0–1.7s] Pure white studio background. Full-body 35mm shot. Character wears simple grey-black outfit, faces camera, holds a transparent plastic cola bottle filled with deep-brown carbonated liquid, red label, red cap. She leans in and twists the cap open with effort.\n\n[1.7–2.2s] Cap pops off with a burst — dense bubbles rush upward, cold mist sprays out. Her face shows delighted surprise. A red flash wipes the frame.\n\n[2.2–3.5s] Background instantly transforms: deep crimson flat-design. A giant matte-black cola bottle silhouette dominates center frame. Character shrinks and stands inside the silhouette, tilts head back to drink. Bold red and black geometric shapes slide rapidly behind her.\n\n[3.5–4s] A giant condensation-covered cola bottle sweeps horizontally across the full frame at high speed with motion blur — TRANSITION 1.\n\n[4–6s] Bottle clears. OUTFIT 1 — sporty sweet: red-black cropped top, black shorts, red cap, black sneakers. Same face. She raises one leg, holds cola bottle, energetic jump pose. Floating props: red headphones, black camera, ice cubes, red bottle caps.\n\n[6–8s] Cola bubbles explode across frame — TRANSITION 2. OUTFIT 2 — street casual: black oversized tee with red graphic, black wide shorts, red jacket tied at waist, red-black sneakers. Same face. She spins, lands, turns back to camera and raises cola bottle with cool confidence.\n\n[8–10s] Giant red bottle cap spins into frame — TRANSITION 3. OUTFIT 3 — hot athletic: red off-shoulder crop top, black high-waist shorts, red-black wristbands, black ankle boots. Same face. She leaps sideways mid-air, one hand drinking from cola. Floating: skewers, straws, ice cubes, cola bubbles.\n\n[10–12s] Dark brown cola liquid splashes across body — TRANSITION 4. OUTFIT 4 — cool summer: black cropped top with red trim, red-black shorts, light summer shoes. Same face. Hair gently blown by air current. She floats sideways, holds cola bottle. Floating: red-black swim ring, sunglasses, walkman, small tote bag.\n\n[12–13s] A giant ice-frosted cola bottle rises fast from bottom of frame. Character shrinks, floats beside the bottle. Red-black accessories explode outward in a shockwave. Background: deep red and black diagonal geometric blocks.\n\n[13–15s] Cut to product close-up: cola bottle front view, transparent body filled with deep-brown carbonated liquid, dense fine bubbles rising continuously, real condensation droplets coating the glass, red label with clean white 'COLA' text only. Black ice cubes and red bottle cap float around it. Character peeks from behind the bottle, smiling warmly, raises the cola joyfully, and says with accurate lip-sync: '啊——爽！'\n\nCamera: fixed frontal composition throughout, 35mm full-body for character shots, 50mm product close-up for final. All outfit transitions use in-frame occlusion only — bottle sweep, bubble burst, cap spin, liquid splash — never direct cut. All action beats hit heavy bass downbeats. Character face, hairstyle, and body proportions are identical in every shot. No subtitles. No music. Sound: bottle pop 'bō', carbonation hiss, ice clink, bubble fizz, bass drum hit on each transition beat, brief whoosh on each change, final Chinese line lip-synced precisely.",
+   "text": {
+    "en": {
+     "title": "Cola Occlusion-Cut 4-Outfit Pop Art Ad",
+     "summary": "A 15-second 9:16 reference-locked soda commercial using bottle sweeps, bubble bursts, and cap spins for seamless four-outfit beat transitions.",
+     "tags": [
+      "outfit transition",
+      "9:16 pop art",
+      "occlusion cut",
+      "beverage ad"
+     ]
+    },
+    "zh": {
+     "title": "可乐气泡遮挡转场四套穿搭竖屏广告",
+     "summary": "9:16竖屏红黑白撞色广告：锁定参考图人物，利用冰可乐瓶横扫、气泡爆破、红色瓶盖旋转与液浪遮挡实现四套穿搭丝滑卡点变装。",
+     "tags": [
+      "卡点变装",
+      "竖屏9:16",
+      "遮挡转场",
+      "红黑白撞色"
+     ]
+    },
+    "zh-TW": {
+     "title": "可樂氣泡遮擋轉場四套穿搭直式廣告",
+     "summary": "9:16直式紅黑白撞色廣告：鎖定參考圖人物，利用冰可樂瓶橫掃、氣泡爆破、紅色瓶蓋旋轉與液浪遮擋實現四套穿搭絲滑卡點變裝。",
+     "tags": [
+      "卡點變裝",
+      "直式9:16",
+      "遮擋轉場",
+      "紅黑白撞色"
+     ]
+    },
+    "ko": {
+     "title": "콜라 거품·병뚜껑 가림 전환 4벌 룩북 광고",
+     "summary": "참고 인물 얼굴을 100% 고정한 채 9:16 세로 화면에서 거대 콜라병 스윕, 탄산 폭발, 병뚜껑 회전 등 오브젝트 가림 기법으로 4가지 의상을 전환하는 15초 광고입니다.",
+     "tags": [
+      "의상 전환",
+      "세로 9:16",
+      "트랜지션 광고",
+      "레드블랙"
+     ]
+    }
+   }
+  },
+  {
+   "id": "product-76",
+   "category": "product",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "product-76.mp4"
+    ],
+    "poster": "product-76.webp",
+    "width": 720,
+    "height": 1280
+   },
+   "seconds": 15,
+   "ratio": "9:16",
+   "author": {
+    "name": "johnAGI168",
+    "url": "https://x.com/johnAGI168"
+   },
+   "sourceUrl": "https://x.com/johnAGI168/status/2079810430252331482",
+   "needsReference": true,
+   "preview": "【风格】潮流饮料变装广告（Fashion Transition Ad），竖屏9:16，真实摄影（Photorealistic）+ 平面抠像拼贴风（Cutout Collage Graphic），丝滑卡点变装，8K超清，可乐红#E61A27/纯黑/纯白三色体系 【时长】15秒 【场景】开场为纯白摄影棚背景；第2秒起切换为可乐红纯色背景+画面中央巨大白色曲线可乐瓶形抠像框（经典弧线瓶身剪影），背景压一层深红色\"COLA\"斜体大字；全程无真实品牌logo 【角色】主角@图片1（保持参考图容貌与发型；开场穿黑色插肩长袖+黑色阔腿短裤；各段变装均为红黑白配色）",
+   "complete": false,
+   "prompt": "【风格】潮流饮料变装广告（Fashion Transition Ad），竖屏9:16，真实摄影（Photorealistic）+ 平面抠像拼贴风（Cutout Collage Graphic），丝滑卡点变装，8K超清，可乐红#E61A27/纯黑/纯白三色体系\n【时长】15秒\n【场景】开场为纯白摄影棚背景；第2秒起切换为可乐红纯色背景+画面中央巨大白色曲线可乐瓶形抠像框（经典弧线瓶身剪影），背景压一层深红色\"COLA\"斜体大字；全程无真实品牌logo\n【角色】主角@图片1（保持参考图容貌与发型；开场穿黑色插肩长袖+黑色阔腿短裤；各段变装均为红黑白配色）\n\n[00:00-00:02] 镜头1：拧盖卡点（White Studio Open）\n纯白背景中景：主角@图片1手持无标识可乐瓶（深棕色汽水+红色瓶标），双臂交叉做两次卡点拧盖动作，第三拍\"啵\"一声拧开瓶盖，气泡嘶声升起。\n音效：两声节拍音、瓶盖\"啵\"、碳酸气泡嘶嘶声。\n\n[00:02-00:03] 镜头2：一口切世界（Snap Transition）\n她仰头喝一口，吞咽瞬间背景\"啪\"地整体切换：可乐红背景+白色瓶形抠像框罩住全身，深红\"COLA\"斜体字横贯背景。\n音效：吞咽声+重低音\"咚\"一声定格。\n\n[00:03-00:07] 镜头3：变装1·街头节奏（Transition Pop / Floating Props）\n瞬切变装：反戴红色棒球帽、头架白色墨镜、黑色马甲叠穿红色背心、白底黑波点裤袜+黑色短裤、红色厚底鞋，手持可乐瓶。\n她在瓶形框内做轻快跳跃舞步：单脚跳、扭胯、举瓶摆拍。\n周围漂浮红白配色道具：磁带随身听、拍立得相机、头戴耳机、采样器，白色3D立体字\"气泡拉满\"分布四角。\n音效：卡点节拍+道具飞入的\"咻咻\"声。\n\n[00:07-00:10] 镜头4：变装2·活力当下（Kick Jump Pose）\n瞬切变装：白色棒球帽、白T印红色图案、红黑外套系在腰间、黑色短裤、红色高帮帆布鞋。\n她做踢腿跳跃定格姿态，随后落地转身摆胯。\n漂浮道具换成：红色帆布鞋、白色鸭舌帽、红白相机、墨镜，3D立体字换为\"痛快当夏\"。\n音效：节拍延续+跳跃落地\"砰\"。\n\n[00:10-00:13] 镜头5：变装3·夏日漂浮（Floating Summer）\n瞬切变装：白色一字肩短上衣、红白条纹短裤、赤足，身体呈漂浮泳姿斜躺在瓶形框中，手持可乐瓶。\n周围漂浮：红白条纹泳圈、小黄鸭、红色人字拖、白色网兜包，3D立体字\"离开地心引力\"。\n音效：节拍转轻盈+水泡\"咕噜\"声。\n\n[00:13-00:15] 镜头6：产品海报收尾（End Card）\n瞬切至海报画面：红黑斜切双色背景，中央一瓶无标识可乐瓶特写（深棕汽水、红瓶标、白色\"COLA\"字样），瓶身挂着细密水珠。\n白色斜体大字从两侧弹入：\"可乐爽人瓶\"，下方一行小字\"#爽出你的痛快#\"。\n画面定格，不淡出。\n音效：最后一记重音+气泡嘶声收尾。",
+   "text": {
+    "en": {
+     "title": "Chinese Cutout-Collage Cola Beat Transition Ad",
+     "summary": "A 15-second Chinese 9:16 cutout-collage fashion transition ad with floating red-white props, 3D typography, and a classic bottle silhouette frame.",
+     "tags": [
+      "cutout collage",
+      "Chinese copy",
+      "9:16 fashion ad",
+      "beat sync"
+     ]
+    },
+    "zh": {
+     "title": "潮流可乐抠像拼贴风卡点变装广告",
+     "summary": "9:16竖屏红黑白拼贴风中文广告脚本：拧开瓶盖即切入可乐瓶形抠像框，伴随随身听、泳圈等漂浮道具与3D中文立体字完成三段卡点变装。",
+     "tags": [
+      "拼贴风广告",
+      "中文提示词",
+      "卡点变装",
+      "竖屏9:16"
+     ]
+    },
+    "zh-TW": {
+     "title": "潮流可樂去背拼貼風卡點變裝廣告",
+     "summary": "9:16直式紅黑白拼貼風廣告腳本：擰開瓶蓋即切入可樂瓶形去背框，伴隨隨身聽、泳圈等漂浮道具與3D立體字完成三段卡點變裝。",
+     "tags": [
+      "拼貼風廣告",
+      "中文腳本",
+      "卡點變裝",
+      "直式9:16"
+     ]
+    },
+    "ko": {
+     "title": "컷아웃 콜라주 스타일 콜라 룩북 비트 전환 광고",
+     "summary": "참조 인물(@사진1)이 콜라 병뚜껑을 따는 순간 클래식 병 실루엣 컷아웃 프레임으로 전환되며 3D 타이포와 소품이 둥둥 뜨는 15초 세로형 패션 광고입니다.",
+     "tags": [
+      "컷아웃 콜라주",
+      "중국어 프롬프트",
+      "비트 변신",
+      "세로 9:16"
+     ]
+    }
+   }
+  },
+  {
+   "id": "product-77",
+   "category": "product",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "product-77.mp4"
+    ],
+    "poster": "product-77.webp",
+    "width": 960,
+    "height": 540
+   },
+   "seconds": 30,
+   "ratio": "16:9",
+   "author": {
+    "name": "Aiwithmaha",
+    "url": "https://x.com/Aiwithmaha"
+   },
+   "sourceUrl": "https://x.com/Aiwithmaha/status/2114561253398261881",
+   "needsReference": false,
+   "preview": "Create a 30-second ultra-realistic cinematic video on a quiet residential street during warm golden-hour lighting. A beautiful young woman with short, light-blue hair walks toward the camera, wearing a white mini dress, a light-blue cardigan, and white sneakers. She suddenly",
+   "complete": false,
+   "prompt": "Create a 30-second ultra-realistic cinematic video on a quiet residential street during warm golden-hour lighting. A beautiful young woman with short, light-blue hair walks toward the camera, wearing a white mini dress, a light-blue cardigan, and white sneakers. She suddenly notices something, turns around, and runs toward a small object lying on the road, accidentally losing her balance near a young man riding a yellow electric scooter. The man in a red sweatshirt and black pants stops his scooter immediately as the woman approaches him. He loses his balance and falls onto the street while the scooter tips sideways beside him. The woman stops in front of him, looking concerned as he begins to get back up and lifts the scooter from the ground. He stands up, steadies the scooter, and looks toward the woman as she watches him calmly. She then turns away and walks down the street toward the camera with a relaxed expression. Use smooth cinematic camera tracking, realistic body movements, natural facial expressions, detailed clothing textures, warm sunlight, soft shadows, and a shallow depth of field for a polished, lifelike film aesthetic.",
+   "text": {
+    "en": {
+     "title": "Golden-Hour Street Scooter Stumble Encounter",
+     "summary": "A 30-second golden-hour street slice-of-life scene where a light-blue-haired woman accidentally startles a yellow-scooter rider into tipping over.",
+     "tags": [
+      "street encounter",
+      "golden hour",
+      "scooter",
+      "cinematic tracking"
+     ]
+    },
+    "zh": {
+     "title": "金色街巷浅蓝发女孩与黄色滑板车偶遇",
+     "summary": "30秒柔和日光住宅街景：浅蓝短发白裙女孩回头捡拾路面物件时险些撞上黄色电动滑板车少年，少年急停摔倒扶车后相视而笑、各自离去。",
+     "tags": [
+      "街头偶遇",
+      "黄金日光",
+      "滑板车",
+      "电影级跟拍"
+     ]
+    },
+    "zh-TW": {
+     "title": "金色街巷淺藍髮女孩與黃色滑板車偶遇",
+     "summary": "30秒柔和日光住宅街景：淺藍短髮白裙女孩回頭撿拾路面物件時險些撞上黃色電動滑板車少年，少年急停摔倒扶車後相視而看、平靜道別離去。",
+     "tags": [
+      "街頭偶遇",
+      "黃金日光",
+      "滑板車",
+      "電影級跟拍"
+     ]
+    },
+    "ko": {
+     "title": "노을 골목길 숏컷 여성과 노란 스쿠터 우연한 마주침",
+     "summary": "노을 지는 조용한 주택가 도로에서 물건을 주우려던 연하늘색 머리 여성과 노란 전동 스쿠터를 타던 남성이 엉켜 넘어졌다 일어나는 30초 영화적 일상 신입니다.",
+     "tags": [
+      "거리의 만남",
+      "골든아워",
+      "전동 스쿠터",
+      "시네마틱 트래킹"
+     ]
+    }
+   }
+  },
+  {
+   "id": "animation-62",
+   "category": "animation",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "animation-62.mp4"
+    ],
+    "poster": "animation-62.webp",
+    "width": 1024,
+    "height": 576
+   },
+   "seconds": 30,
+   "ratio": "16:9",
+   "author": {
+    "name": "ayzalnooor24521",
+    "url": "https://x.com/ayzalnooor24521"
+   },
+   "sourceUrl": "https://x.com/ayzalnooor24521/status/2108045351143997517",
+   "needsReference": false,
+   "preview": "Create a cinematic 30-second fantasy sci-fi action sequence with photorealistic CGI quality. MAIN CHARACTER: A tiny adorable fluffy golden-brown kitten with a round face, soft detailed fur, expressive large dark eyes, small pink nose, and a tiny pink bow on top of its head. The",
+   "complete": false,
+   "prompt": "Create a cinematic 30-second fantasy sci-fi action sequence with photorealistic CGI quality.\n\nMAIN CHARACTER:\nA tiny adorable fluffy golden-brown kitten with a round face, soft detailed fur, expressive large dark eyes, small pink nose, and a tiny pink bow on top of its head. The kitten wears detailed medieval silver knight armor with engraved metal shoulder plates, chest armor, small armored gloves and boots, plus a flowing white cape. Keep the kitten's face, fur pattern, pink bow, armor design, body proportions and appearance perfectly consistent throughout the entire video.\n\nOPENING SHOT — 0-3 SECONDS:\nWide cinematic shot of a vast green meadow covered with tiny white wildflowers under a cold, cloudy and foggy sky. The tiny kitten warrior stands bravely in the grass holding a long medieval sword. The environment feels enormous compared to the kitten. Slowly reveal the enormous head of a terrifying ancient dragon entering the frame from the right side. The dragon has dark brown-gray rough scales, huge amber-orange reptilian eyes, sharp horns, spikes around its head, massive teeth and realistic skin texture. Strong size contrast between the tiny kitten and gigantic dragon.\n\n3-6 SECONDS:\nCut to an intimate close-up of the kitten's face. Its fur moves naturally in the cold wind, its eyes remain focused and determined. The silver armor catches soft overcast light. The white cape flows behind it. Camera slowly pushes toward the kitten while the enormous dragon remains blurred in the distant background.\n\n6-9 SECONDS:\nThe dragon suddenly attacks. Multiple explosions and dirt eruptions burst from the meadow around the kitten. Large clouds of soil, grass and flower petals fly through the air. The kitten stands its ground, gripping its sword tightly. Use dramatic slow motion for flying debris while maintaining realistic physics and cinematic depth of field.\n\n9-12 SECONDS:\nExtreme close-up of the dragon facing directly toward camera. Show its detailed scaly face, glowing amber eyes, horns, sharp teeth and intimidating expression. The dragon opens its mouth aggressively as if roaring. Subtle facial and eye movement, realistic breathing, detailed skin pores and natural creature animation.\n\n12-15 SECONDS:\nSuddenly reveal a gigantic futuristic humanoid combat robot/mecha entering the battlefield. The robot has white and dark metallic armor, blue mechanical sections, a large golden V-shaped crest on its head and glowing green visor-like eyes. Camera moves upward from its feet to its face, emphasizing its enormous scale. The kitten appears tiny beside it.\n\n15-18 SECONDS:\nDynamic action shot: the giant mecha confronts another huge reptilian dragon-like creature in the battlefield. The robot moves with heavy mechanical weight and realistic hydraulic motion. The creature attacks while the mecha prepares to defend. Sparks, dust, smoke and flying debris fill the environment. Cinematic handheld camera movement adds intensity.\n\n18-21 SECONDS:\nThe dragon fires a powerful energy attack across the foggy battlefield. Bright orange muzzle flash / energy blast illuminates the mist. The mecha reacts and moves defensively. The grass and flowers bend from the force of the attack. Keep realistic atmospheric lighting, volumetric fog and particle effects.\n\n21-24 SECONDS:\nCut back to the tiny kitten sitting inside the cockpit of the futuristic mecha. Show the kitten through the open cockpit hatch, wearing the same silver knight armor and pink bow. The interior is dark metallic blue with futuristic controls and subtle illuminated panels. The giant dragon's head is visible outside the cockpit in the foreground, creating a dramatic scale contrast.\n\n24-27 SECONDS:\nClose-up of the dragon's face looking toward the cockpit. Then cut to the kitten's determined expression. The kitten looks calm and fearless despite the enormous monster outside. Slow cinematic camera movement, shallow depth of field, realistic fur detail and subtle facial animation.\n\n27-30 SECONDS:\nFinal heroic close-up of the kitten inside the cockpit. Soft light falls across its face and silver armor. Its pink bow moves slightly with the airflow. The kitten looks toward the battlefield with determination. End with a dramatic cinematic pull-back revealing the tiny armored kitten, gigantic futuristic mech and massive dragon standing together in the foggy flower-covered battlefield.\n\nVISUAL STYLE:\nPhotorealistic cinematic CGI, high-end Hollywood fantasy science-fiction film, extremely detailed fur, realistic dragon scales, physically accurate metal reflections, realistic mechanical surfaces, volumetric fog, atmospheric perspective, natural wind, floating dust particles, flying grass and flower petals, realistic explosions and sparks, dramatic depth of field, cinematic composition, soft overcast daylight, muted cool environment with subtle warm highlights, realistic shadows, film-quality rendering.\n\nCAMERA:\nUse a combination of wide establishing shots, low-angle heroic shots, extreme close-ups, slow camera pushes, tracking shots, dramatic reveal shots and subtle handheld movement during action scenes. Use shallow depth of field for character close-ups and deep focus for large battlefield shots. Smooth cinematic camera transitions.\n\nMOTION:\nNatural animal movement, realistic kitten breathing and blinking, physically accurate fur movement, realistic cape movement, heavy mechanical robot movement, believable dragon body motion, realistic explosions, debris and particle physics. Avoid cartoon-like movement.\n\nCONTINUITY:\nKeep the kitten's identity, face, fur color, pink bow, armor, sword and cape identical in every shot. Keep the dragon's appearance, scale, facial structure, horns and eye color consistent. Keep the futuristic mecha design consistent whenever it appears.\n\nQUALITY:\nUltra-detailed, photorealistic, cinematic 4K look, realistic textures, natural lighting, realistic shadows, high dynamic range, professional VFX, film-grade color grading, sharp subject detail, atmospheric depth, no text, no subtitles, no watermark.",
+   "text": {
+    "en": {
+     "title": "Armored Kitten Pilots Mecha vs. Ancient Dragon",
+     "summary": "A 30-second photorealistic CGI epic where a tiny knight-armored golden kitten faces a colossal dragon before piloting a towering futuristic mecha.",
+     "tags": [
+      "armored kitten",
+      "giant mecha",
+      "dragon battle",
+      "photorealistic CGI"
+     ]
+    },
+    "zh": {
+     "title": "银甲小猫驾驶巨型机甲对抗远古巨龙",
+     "summary": "30秒好莱坞级CG特效大片：系粉色蝴蝶结的银甲金毛小猫剑士在野花草地直面巨龙轰炸，随后坐进拔地而起的巨型机甲驾驶舱与龙激战。",
+     "tags": [
+      "铠甲小猫",
+      "巨型机甲",
+      "巨龙对决",
+      "好莱坞CG"
+     ]
+    },
+    "zh-TW": {
+     "title": "銀甲小貓駕駛巨型機甲對抗遠古巨龍",
+     "summary": "30秒好萊塢級CG特效大片：繫粉色蝴蝶結的銀甲金毛小貓劍士在野花草地直面巨龍轟炸，隨後坐進拔地而起的巨型機甲駕駛艙與龍激戰。",
+     "tags": [
+      "鎧甲小貓",
+      "巨型機甲",
+      "巨龍對決",
+      "好萊塢CG"
+     ]
+    },
+    "ko": {
+     "title": "은갑옷 아기 고양이의 거대 메카 탑승 드래곤 결전",
+     "summary": "분홍 리본을 단 갑옷 입은 아기 고양이가 안개 낀 들판에서 거대 드래곤의 포격을 견디다 마침내 거대 휴머노이드 메카 조종석에 올라 맞서는 30초 CGI 대작입니다.",
+     "tags": [
+      "갑옷 고양이",
+      "거대 메카",
+      "드래곤 전투",
+      "실사 CGI"
+     ]
+    }
+   }
+  },
+  {
+   "id": "animation-63",
+   "category": "animation",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "animation-63.mp4"
+    ],
+    "poster": "animation-63.webp",
+    "width": 1280,
+    "height": 736
+   },
+   "seconds": 29,
+   "ratio": "16:9",
+   "author": {
+    "name": "Caden_Flux",
+    "url": "https://x.com/Caden_Flux"
+   },
+   "sourceUrl": "https://x.com/Caden_Flux/status/2093959770579554517",
+   "needsReference": false,
+   "preview": "MOUNTAIN DEW SPARK — “TOO MUCH SPARK” Duration: 15 seconds Aspect Ratio: 16:9 Style: Premium live-action commercial + playful 2D hand-drawn doodle animation, funky, energetic, youthful, colorful, fast-paced. Visual Quality: Ultra-realistic cinematic 4K, crisp product photography",
+   "complete": false,
+   "prompt": "MOUNTAIN DEW SPARK — “TOO MUCH SPARK”\nDuration: 15 seconds\nAspect Ratio: 16:9\nStyle: Premium live-action commercial + playful 2D hand-drawn doodle animation, funky, energetic, youthful, colorful, fast-paced.\nVisual Quality: Ultra-realistic cinematic 4K, crisp product photography, natural skin texture, vibrant commercial lighting, smooth motion, dynamic camera work.\n\nCHARACTER:\nA cool young male in his early 20s, confident and playful, short dark slightly messy hair, expressive face, trendy oversized graphic T-shirt, relaxed baggy cargo pants and clean sneakers. Maintain STRICT face, hairstyle, clothing and identity consistency throughout.\n\n0–4s — THE SPARK\nOpen with a stylish low-angle tracking shot of the boy casually walking through a colorful modern city street while holding a chilled Mountain Dew Spark can. Tiny cute hand-drawn doodles subtly appear around him: stars, lightning bolts, hearts and lemons.\n\nHe stops.\n\nCut to a macro close-up of the cold can covered in condensation. He cracks it open.\n\nPSHHHH!\n\nA tiny hand-drawn lightning bolt appears above the can and vibrates with the sound.\n\n4–8s — TOO MUCH SPARK\nHe takes a big sip.\n\nInstantly, colorful 2D doodles explode from behind him. Lightning bolts race across the screen, cute lemons bounce past camera, stars pop around his head and cartoon speed lines surround his body.\n\nHe looks surprised, then grins.\n\nUse a quick punch-in camera movement.\n\n8–15s — THE BOOST\nSuddenly, he launches forward at ridiculous speed.\n\nUse rapid whip pans, low-angle tracking shots, dynamic handheld movement and energetic speed ramps as he runs through the city.\n\nEvery movement triggers a doodle:\nFootstep → star burst\nArm swing → lightning bolt\nJump → comic explosion\nTurn → curved hand-drawn speed lines\nSmile → tiny floating hearts\n\nThe doodles physically interact with the live-action environment, wrapping around poles, bouncing off walls and following his movement.\n\nAt 15 seconds, he races toward a city staircase, preparing to jump onto it. End with a fast forward-moving camera transition that naturally continues into Part 2.\n\nCAMERA & EDITING:\nFast commercial editing with smooth continuous motion. Use whip pans, crash zooms, low-angle tracking, speed ramps and match cuts. Keep movement flowing naturally so the video feels like one continuous sequence, not separate clips.\n\nDOODLE ANIMATION:\nCute hand-drawn 2D doodles with imperfect sketch lines, playful expressions and bouncy animation. Playful and cute, never childish. Doodles must interact naturally with the live-action environment.\n\nPART 2:\nMOUNTAIN DEW SPARK — “TOO MUCH SPARK”\nDuration: 15 seconds\nAspect Ratio: 16:9\nStyle: Premium live-action commercial + playful 2D hand-drawn doodle animation, funky, energetic, youthful, colorful, fast-paced.\nVisual Quality: Ultra-realistic cinematic 4K, crisp product photography, natural skin texture, vibrant commercial lighting, smooth motion, dynamic camera work.\n\nCHARACTER:\nContinue with EXACTLY the same young male from Part 1. Same face, hairstyle, oversized graphic T-shirt, baggy cargo pants, sneakers and overall identity. STRICT IDENTITY AND OUTFIT LOCK.\n\n0–6s — DOODLE CHAOS\nContinue directly from Part 1 as the boy jumps onto a city staircase and races upward.\n\nHundreds of cute hand-drawn doodles chase after him.\n\nAnimated lemons bounce down the stairs. Lightning bolts zigzag beside him. Tiny stars spin through the air. Cartoon flames briefly appear behind his sneakers.\n\nRapidly alternate between:\nLow-angle running shot\nSide tracking shot\nClose-up of sneakers\nClose-up of his excited expression\nOverhead shot as doodles spiral around him\n\nUse energetic whip transitions synchronized with the music.\n\n6–11s — PRODUCT HERO\nThe boy suddenly stops.\n\nEverything freezes.\n\nThe doodles freeze mid-air around him.\n\nHe casually spins the Mountain Dew Spark can toward the camera.\n\nTransition into a premium macro product close-up: cold condensation, sharp label detail, vibrant commercial lighting and fizzy energy.\n\nHand-drawn lemons and lightning bolts begin orbiting around the can.\n\nThe camera slowly pushes toward the product while the background remains softly blurred.\n\n11–15s — FINAL EXPLOSION\nHe takes one final sip and smirks directly at camera.\n\nOn the beat, every doodle in the scene rushes toward him:\n\n⭐ ⚡ 🍋 ❤️ 💥\n\nThey explode outward into a giant colorful hand-drawn burst behind him.\n\nHe stands confidently in the center, holding the Mountain Dew Spark can toward camera.\n\nEnd on a clean premium hero shot of the Mountain Dew Spark can surrounded by playful doodle lightning, stars and fruit.\n\nFinal feeling: refreshing, energetic, mischievous, funky and irresistibly fun.\n\nCAMERA & EDITING:\nFast commercial editing with smooth continuous motion. Use whip pans, speed ramps, macro product photography, orbiting camera movement, crash zooms and match cuts. Transitions should be motivated by the character's movement and preserve visual continuity from Part 1.\n\nDOODLE ANIMATION:\nCute hand-drawn 2D doodles with imperfect sketch lines, playful expressions and bouncy animation. Doodles should physically interact with the live-action world rather than appearing as static overlays. Keep them playful and stylish, never childish.\n\nNEGATIVE PROMPT:\nNo character identity changes, no outfit changes, no inconsistent face, no extra fingers, no distorted hands, no warped product, no incorrect can shape, no unreadable logo, no duplicate cans, no floating character, no stiff movement, no random scene changes, no disconnected clips, no excessive motion blur, no dull lighting, no childish cartoon environment, no photorealistic doodles, no messy compositing, no deformed facial features, no text artifacts.",
+   "text": {
+    "en": {
+     "title": "Mountain Dew Spark 2D-Doodle Mixed-Media Ad",
+     "summary": "A two-part 16:9 commercial blending live-action street parkour with energetic 2D hand-drawn lightning, lemon, and star doodles reacting to every sip.",
+     "tags": [
+      "mixed media",
+      "2D doodle VFX",
+      "soda commercial",
+      "whip pan"
+     ]
+    },
+    "zh": {
+     "title": "激浪汽水实拍叠加2D手绘涂鸦特效广告",
+     "summary": "两段式16:9快节奏实拍与二维手绘混合广告：青年饮下汽水后迸发出绕柱跳跃的闪电、柠檬与星爆涂鸦，结合甩镜变速推向微距罐身定格。",
+     "tags": [
+      "实拍+2D涂鸦",
+      "汽水广告",
+      "甩镜转场",
+      "高燃快剪"
+     ]
+    },
+    "zh-TW": {
+     "title": "激浪汽水實拍疊加2D手繪塗鴉特效廣告",
+     "summary": "兩段式16:9快節奏實拍與二維手繪混合廣告：青年飲下汽水後迸發出繞柱跳躍的閃電、檸檬與星爆塗鴉，結合甩鏡變速推向微距罐身定格。",
+     "tags": [
+      "實拍+2D塗鴉",
+      "汽水廣告",
+      "甩鏡轉場",
+      "高燃快剪"
+     ]
+    },
+    "ko": {
+     "title": "실사 + 2D 손그림 낙서 믹스미디어 스파크 음료 광고",
+     "summary": "음료를 마신 청년 주변으로 번개, 레몬, 별 손그림 낙서가 실사 공간과 상호작용하며 폭발적으로 터져 나오는 2파트 구성의 역동적인 16:9 커머셜입니다.",
+     "tags": [
+      "믹스미디어",
+      "2D 낙서 VFX",
+      "음료 광고",
+      "휘프 팬"
+     ]
+    }
+   }
+  },
+  {
+   "id": "product-78",
+   "category": "product",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "product-78.mp4"
+    ],
+    "poster": "product-78.webp",
+    "width": 1080,
+    "height": 620
+   },
+   "seconds": 14,
+   "ratio": "16:9",
+   "author": {
+    "name": "AIwithkhan",
+    "url": "https://x.com/AIwithkhan"
+   },
+   "sourceUrl": "https://x.com/AIwithkhan/status/2081222954659234074",
+   "needsReference": false,
+   "preview": "Using the attached character reference, create a 15-second ultra-realistic cinematic GRWM (Get Ready With Me) video featuring the exact same young Korean East Asian woman with consistent facial features, hairstyle, glowing skin, body proportions, and identity throughout the",
+   "complete": false,
+   "prompt": "Using the attached character reference, create a 15-second ultra-realistic cinematic GRWM (Get Ready With Me) video featuring the exact same young Korean East Asian woman with consistent facial features, hairstyle, glowing skin, body proportions, and identity throughout the sequence. She wears a white fitted athletic crop top, high-waisted red leggings, white running sneakers, a lightweight smartwatch, and a high ponytail throughout the outdoor workout.\n\nThe video opens with her peacefully waking up in a bright modern bedroom as soft sunrise light streams through the curtains. She smiles, stretches naturally, washes her face, brushes her teeth, completes a quick skincare routine, and changes into her white crop top and red leggings. She ties her hair into a neat high ponytail, fastens her smartwatch, laces her sneakers, picks up a yoga mat, reusable water bottle, and wireless earbuds, then heads outside.\n\nShe steps onto a lush green lawn surrounded by blooming flowers and tall trees glowing in the golden morning light. She begins with gentle stretching, yoga poses, squats, lunges, planks, push-ups, jumping jacks, and light jogging across the grass. Cinematic tracking shots capture realistic hair movement, natural breathing, and dew sparkling beneath her shoes. Macro shots highlight her smartwatch tracking heart rate, shoes brushing fresh grass, hands reaching toward the sky, and sunlight illuminating her face.\n\nAfter finishing her workout, she drinks water, sits cross-legged on the yoga mat for mindful breathing, smiles peacefully, then returns home. She prepares a fresh strawberry smoothie in a modern kitchen, pours it into a glass, walks to a sunlit window, notices the camera, smiles warmly, raises the smoothie toward the viewer in a friendly toast, and enjoys the peaceful morning as the camera slowly pulls back.\n\nUse smooth cinematic transitions, seamless match cuts, gentle handheld and gimbal camera movement, shallow depth of field, premium lifestyle cinematography, realistic skin texture, natural hair physics, physically accurate sunrise lighting, warm golden-hour atmosphere, glossy commercial-quality color grading, 4K HDR, 16:9, with natural ambient audio only (birds chirping, gentle breeze, rustling leaves, footsteps on grass, breathing, water bottle opening, smoothie blending), no background music, subtitles, logos, watermarks, or on-screen text.",
+   "text": {
+    "en": {
+     "title": "Morning Fitness GRWM & Smoothie Routine",
+     "summary": "A 15-second 16:9 golden-hour lifestyle sequence following a Korean woman from waking up and skincare to lawn yoga, jogging, and a strawberry smoothie.",
+     "tags": [
+      "GRWM",
+      "morning workout",
+      "ambient audio",
+      "16:9 lifestyle"
+     ]
+    },
+    "zh": {
+     "title": "韩系女孩晨起护肤草坪瑜伽与果昔日常",
+     "summary": "15秒纯环境音16:9生活方式短片：从卧室晨光起床护肤、换运动装到草坪拉伸慢跑，最后回家打一杯草莓奶昔向镜头微笑举杯。",
+     "tags": [
+      "GRWM日常",
+      "户外晨练",
+      "纯环境音",
+      "生活方式"
+     ]
+    },
+    "zh-TW": {
+     "title": "韓系女孩晨起護膚草坪瑜伽與果昔日常",
+     "summary": "15秒純環境音16:9生活風格短片：從臥室晨光起床保養、換運動裝到草坪伸展慢跑，最後回家打一杯草莓果昔向鏡頭微笑舉杯。",
+     "tags": [
+      "GRWM日常",
+      "戶外晨練",
+      "純環境音",
+      "生活風格"
+     ]
+    },
+    "ko": {
+     "title": "아침 햇살 GRWM 야외 요가 & 스무디 루틴",
+     "summary": "아침 햇살 속 기상과 스킨케어부터 야외 잔디밭 요가, 조깅, 딸기 스무디 완성까지 배경음악 없이 자연 환경음만으로 채운 15초 16:9 라이프스타일 영상입니다.",
+     "tags": [
+      "모닝 GRWM",
+      "야외 요가",
+      "자연 환경음",
+      "라이프스타일"
+     ]
+    }
+   }
+  },
+  {
+   "id": "action-57",
+   "category": "action",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "action-57.mp4"
+    ],
+    "poster": "action-57.webp",
+    "width": 1280,
+    "height": 720
+   },
+   "seconds": 15,
+   "ratio": "16:9",
+   "author": {
+    "name": "noorlewisx",
+    "url": "https://x.com/noorlewisx"
+   },
+   "sourceUrl": "https://x.com/noorlewisx/status/2095039305555263672",
+   "needsReference": false,
+   "preview": "15s cinematic photorealistic action video, 5 shots, 16:9. ARRI ALEXA 65, 35mm anamorphic, film grain, rich contrast, natural bokeh, volumetric god rays, realistic smoke, dust, sparks, fire, water, hair and cloth physics. No text, logos, UI or watermark. Environment: Abandoned",
+   "complete": false,
+   "prompt": "15s cinematic photorealistic action video, 5 shots, 16:9. ARRI ALEXA 65, 35mm anamorphic, film grain, rich contrast, natural bokeh, volumetric god rays, realistic smoke, dust, sparks, fire, water, hair and cloth physics. No text, logos, UI or watermark.\n\nEnvironment: Abandoned ancient temple ruins, broken pillars, rubble, burning temple, heavy smoke, sparks, dramatic sunset. Keep architecture, damage, lighting and atmosphere consistent.\n\nWoman 1 – Fire: Short pink hair, red horns, deep red/gold ornate battle outfit, chains, black belt, tassels, platform boots. Lock face, body and outfit perfectly.\n\nWoman 2 – Water: Long navy-black hair with straight bangs, deep blue-silver flowing battle robe, transparent layers, decorative belt, silver ornaments, tassels and boots. Lock face, body and outfit perfectly.\n\n0–2.5s: Wide tracking circle. Fighters clash aggressively. Fire woman attacks with flame punches/kicks; water woman dodges and counters with water whips. Fire and water collide into steam explosions.\n\n2.5–6s: Tight tracking shot. Close-range brutal exchange. Fire elbow + knee; water blocks with a water shield and counters with a pressurized palm, sending her across rubble.\n\n6–9.5s: Low-angle tracking. Both charge and leap. Water woman launches spinning water spheres; fire woman breaks through with explosive flames and close-range attacks.\n\n9.5–12.5s: Medium-wide push-in. Water woman summons a massive serpentine water dragon. Fire woman releases a majestic flame phoenix. Both charge toward each other.\n\n12.5–15s: Epic wide pull-back/crane up. Dragon and phoenix collide, creating a huge explosion of steam, fire, water, light and debris. Shockwave, sparks and droplets fill the frame; energy slowly dissipates.\n\nAudio: Cinematic orchestral-electronic score, heavy percussion, rising strings, synths, impacts, whooshes, water, fire, steam, dragon roar and phoenix cry.\n\nSmooth cinematic camera only, no handheld shake or unnecessary cuts. Perfect character consistency and realistic elemental physics.",
+   "text": {
+    "en": {
+     "title": "Fire Phoenix vs. Water Dragon Temple Duel",
+     "summary": "A 15-second 5-shot anamorphic battle in burning temple ruins where a fire warrior and water warrior summon a phoenix and water dragon that collide.",
+     "tags": [
+      "elemental duel",
+      "water vs fire",
+      "temple ruins",
+      "anamorphic 16:9"
+     ]
+    },
+    "zh": {
+     "title": "古刹废墟水龙与火凤双女战士元素激战",
+     "summary": "ARRI变形宽银幕15秒五镜头动作戏：火焰角女战神与水系银饰女侠在燃烧古庙废墟近身过招，终幕分别召唤水龙与火凤凌空对撞爆裂。",
+     "tags": [
+      "水火元素战",
+      "龙凤对撞",
+      "古庙废墟",
+      "变形宽银幕"
+     ]
+    },
+    "zh-TW": {
+     "title": "古剎廢墟水龍與火鳳雙女戰士元素激戰",
+     "summary": "ARRI變形寬銀幕15秒五鏡頭動作戲：火焰角女戰神與水系銀飾女俠在燃燒古廟廢墟近身過招，終幕分別召喚水龍與火鳳凌空對撞爆裂。",
+     "tags": [
+      "水火元素戰",
+      "龍鳳對撞",
+      "古廟廢墟",
+      "變形寬銀幕"
+     ]
+    },
+    "ko": {
+     "title": "불타는 고대 사원 물의 용 vs 불꽃 불사조 원소 결투",
+     "summary": "무너진 고대 사원 폐허에서 불의 여전사와 물의 여전사가 근접 격투 끝에 거대한 수룡과 화염 불사조를 소환해 정면 충돌시키는 15초 시네마틱 액션입니다.",
+     "tags": [
+      "원소 대결",
+      "용과 불사조",
+      "고대 사원",
+      "아나모픽 16:9"
+     ]
+    }
+   }
+  },
+  {
+   "id": "animation-64",
+   "category": "animation",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "animation-64.mp4"
+    ],
+    "poster": "animation-64.webp",
+    "width": 1070,
+    "height": 616
+   },
+   "seconds": 14,
+   "ratio": "16:9",
+   "author": {
+    "name": "AIwithSynthia",
+    "url": "https://x.com/AIwithSynthia"
+   },
+   "sourceUrl": "https://x.com/AIwithSynthia/status/2076908363913613653",
+   "needsReference": false,
+   "preview": "Create a premium UGC-style tropical beverage commercial featuring a beautiful young woman with long wavy dark hair, glowing sun-kissed skin, and a fresh natural look. Tropical beach with crystal-clear turquoise water, white sand, swaying palm trees, bright summer sunshine",
+   "complete": false,
+   "prompt": "Create a premium UGC-style tropical beverage commercial featuring a beautiful young woman with long wavy dark hair, glowing sun-kissed skin, and a fresh natural look. Tropical beach with crystal-clear turquoise water, white sand, swaying palm trees, bright summer sunshine, cinematic handheld camera, ultra-realistic lifestyle photography.\n\nThe video opens with the woman smiling directly into the camera while holding an ice-cold tropical sparkling drink beside her face. She playfully rotates the chilled can in her hand as condensation glistens under the bright sunlight. Ocean waves roll gently behind her while the breeze naturally moves her hair.\n\nShe walks barefoot along the shoreline carrying the drink, smiling and looking back toward the camera. Close-up shots capture her footprints in the sand as waves gently wash over her feet.\n\nShe pops the can open with a satisfying crisp fizz. Cinematic macro shots reveal sparkling bubbles, cold vapor, and water droplets exploding into the air. The sparkling drink pours elegantly into a glass filled with crystal-clear ice cubes as floating lemon slices, strawberries, mint leaves, and sparkling bubbles surround the glass in slow motion.\n\nShe relaxes on a beach towel beneath a colorful umbrella, takes a long refreshing sip, closes her eyes, and smiles while enjoying the ocean breeze. Warm sunlight reflects across the chilled can and her glowing skin.\n\nThe scene transitions to her playfully running into the shallow waves while holding the drink. Water splashes around her legs as she laughs naturally. Slow-motion tracking shots capture sparkling droplets flying through the air.\n\nAs golden hour approaches, she sits on a wooden beach swing facing the ocean, gently swinging while enjoying another refreshing sip. The sunset creates warm reflections across the water and the aluminum can.\n\nThe product becomes the focus as the chilled can floats among splashing water, crystal-clear ice cubes, floating strawberries, lemon slices, mint leaves, and shimmering droplets. The camera slowly circles around the product with premium commercial lighting.\n\nThe final sequence shows the woman standing at the shoreline during sunset, smiling toward the camera as she raises the chilled drink for one final refreshing sip. She then walks barefoot along the beach with the can in her hand while the camera slowly pulls back to reveal the glowing tropical coastline under the golden sky.\n\nStyle: premium UGC beverage commercial, luxury tropical lifestyle, realistic commercial cinematography, cinematic handheld and drone shots, macro product photography, vibrant tropical colors, realistic water physics, sparkling condensation, shallow depth of field, photorealistic, commercial-quality visuals, 4K HDR, 16:9 widescreen.\n\nNegative Prompt: No text, no captions, no subtitles, no logos, no product labels, no watermarks, no UI elements, no duplicate people, no cartoon style, no distorted anatomy.",
+   "text": {
+    "en": {
+     "title": "Tropical Beach Sunset Beverage UGC Spot",
+     "summary": "A sun-drenched tropical beach beverage ad moving from barefoot shoreline walks and ice-cold fruit pours to a sunset wooden swing hero shot.",
+     "tags": [
+      "tropical beach",
+      "UGC beverage ad",
+      "sunset swing",
+      "macro droplets"
+     ]
+    },
+    "zh": {
+     "title": "热带海滩落日秋千气泡饮品UGC广告",
+     "summary": "碧海白沙与椰林阳光下，女模特赤足踩浪、开罐微距冰果飞溅、坐海边木秋千迎晚霞畅饮，以罐身漂浮水花微距特写收尾。",
+     "tags": [
+      "热带海滩",
+      "海滨UGC广告",
+      "日落秋千",
+      "微距水珠"
+     ]
+    },
+    "zh-TW": {
+     "title": "熱帶海灘落日鞦韆氣泡飲品UGC廣告",
+     "summary": "碧海白沙與椰林陽光下，女模特赤足踩浪、開罐微距冰果飛濺、坐海邊木鞦韆迎晚霞暢飲，以罐身漂浮水花微距特寫收尾。",
+     "tags": [
+      "熱帶海灘",
+      "海濱UGC廣告",
+      "日落鞦韆",
+      "微距水珠"
+     ]
+    },
+    "ko": {
+     "title": "열대 해변 노을 그네 스파클링 음료 UGC 광고",
+     "summary": "에메랄드빛 열대 해변을 맨발로 거닐고 바닷물 그네에서 노을을 바라보며 시원한 과일 탄산음료를 즐기는 16:9 프리미엄 UGC 음료 광고입니다.",
+     "tags": [
+      "열대 해변",
+      "음료 UGC 광고",
+      "노을 그네",
+      "매크로 물방울"
+     ]
+    }
+   }
+  },
+  {
+   "id": "animation-65",
+   "category": "animation",
+   "kind": "prompt",
+   "media": {
+    "type": "video",
+    "files": [
+     "animation-65.mp4"
+    ],
+    "poster": "animation-65.webp",
+    "width": 1080,
+    "height": 610
+   },
+   "seconds": 20,
+   "ratio": "16:9",
+   "author": {
+    "name": "AIwithkhan",
+    "url": "https://x.com/AIwithkhan"
+   },
+   "sourceUrl": "https://x.com/AIwithkhan/status/2080519081959276735",
+   "needsReference": false,
+   "preview": "Create an ultra-realistic premium smartwatch commercial featuring the same young Korean woman throughout the entire sequence. Maintain identical facial features, shoulder-length soft ash-brown wavy hair, glowing glass skin, natural makeup, and body proportions in every shot. She",
+   "complete": false,
+   "prompt": "Create an ultra-realistic premium smartwatch commercial featuring the same young Korean woman throughout the entire sequence. Maintain identical facial features, shoulder-length soft ash-brown wavy hair, glowing glass skin, natural makeup, and body proportions in every shot. She wears a fitted white athletic crop top, high-waisted beige tennis skirt, white sneakers, delicate gold hoop earrings, and a premium silver smartwatch on her wrist. Bright summer morning, luxury lifestyle aesthetic, premium commercial cinematography, ultra-realistic storytelling.\n\nThe video opens with the young Korean woman already in frame, smiling naturally toward the camera while walking through a beautiful tree-lined city street. As she approaches the camera, she gracefully raises her wrist toward the lens, revealing the premium smartwatch catching the warm morning sunlight. She gently taps the display, and the screen instantly lights up with an elegant animation. She smiles confidently and says, \"Let's make today count.\"\n\nA cinematic macro hero shot showcases the smartwatch from every angle. Close-ups reveal the premium metal frame, crystal-clear display, rotating crown, textured strap, elegant reflections, and beautifully animated watch face as sunlight glides across the polished surface.\n\nShe continues her morning jog through peaceful parks while the smartwatch tracks her pace, heart rate, calories, and distance. Smooth tracking shots capture her checking workout progress, receiving encouraging fitness notifications, and smiling naturally as she enjoys the run.\n\nThe scene transitions to a stylish café where she effortlessly pays for her coffee using the smartwatch. Cinematic close-ups highlight the contactless payment animation, subtle wrist gestures, and premium design.\n\nLater she walks through vibrant city streets, using the smartwatch for navigation, controlling her music, reading messages, checking the weather, and setting reminders. Natural lifestyle moments show her confidently interacting with the watch without ever reaching for her phone.\n\nGolden hour arrives as she relaxes on a rooftop overlooking the city skyline. She raises her wrist toward the sunset, and the smartwatch display transitions into a beautiful golden watch face. Macro shots emphasize the premium craftsmanship, slim profile, sapphire glass reflections, and luxury finish.\n\nThe final cinematic hero shot shows her smiling warmly toward the camera while gently holding her wrist forward, making the smartwatch the focal point. The camera slowly circles around her before pulling back to reveal the glowing city skyline bathed in golden evening light.\n\nNatural ambient audio only: birds chirping, footsteps, gentle breeze, smartwatch tap sounds, subtle notification chimes, café ambience, coffee machine sounds, city ambience, leaves rustling. No background music, no subtitles, no logos, no watermarks, and no on-screen text.\n\nStyle: Premium luxury smartwatch advertisement, ultra-realistic commercial cinematography, smooth handheld and gimbal camera movement, cinematic push-ins, elegant orbit shots, realistic skin texture, physically accurate lighting, shallow depth of field, luxury lifestyle aesthetic, photorealistic product reflections, 4K HDR, 24fps, 16:9 widescreen.",
+   "text": {
+    "en": {
+     "title": "Korean Lifestyle Luxury Smartwatch Commercial",
+     "summary": "A 24fps 16:9 smartwatch spot following a Korean woman from a morning jog and café tap-to-pay to a rooftop golden-hour watch-face reveal.",
+     "tags": [
+      "smartwatch ad",
+      "ambient audio",
+      "tap-to-pay",
+      "rooftop sunset"
+     ]
+    },
+    "zh": {
+     "title": "韩系都市全场景奢华智能手表商业短片",
+     "summary": "纯环境音无配乐的24fps智能手表大片：涵盖清晨林荫跑监测心率、咖啡馆抬腕闪付、街头导航与落日天台蓝宝石镜面特写，全程丝滑运镜。",
+     "tags": [
+      "智能手表广告",
+      "纯环境音",
+      "腕表闪付",
+      "落日天台"
+     ]
+    },
+    "zh-TW": {
+     "title": "韓系都市全場景奢華智慧手錶商業短片",
+     "summary": "純環境音無配樂的24fps智慧手錶大片：涵蓋清晨林蔭跑監測心率、咖啡館抬腕感應付款、街頭導航與落日天台藍寶石鏡面特寫，全程絲滑運鏡。",
+     "tags": [
+      "智慧手錶廣告",
+      "純環境音",
+      "感應付款",
+      "落日天台"
+     ]
+    },
+    "ko": {
+     "title": "도시 라이프스타일 프리미엄 스마트워치 광고",
+     "summary": "아침 공원 조깅 측정부터 카페 비접촉 결제, 도심 내비게이션, 루프탑 노을 속 골드 워치페이스 전환까지 자연 환경음으로 담은 16:9 워치 광고입니다.",
+     "tags": [
+      "스마트워치 광고",
+      "자연 환경음",
+      "비접촉 결제",
+      "루프탑 노을"
+     ]
+    }
+   }
   }
  ]
 }

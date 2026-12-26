@@ -3,7 +3,7 @@
 <a href="https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-seedance-2.0-prompts"><img src="../assets/banner.jpg" alt="Awesome Seedance 2.0 프롬프트" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](../LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-314_cases-111111)](../README_ko.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-329_cases-111111)](../README_ko.md#menu)
 [![Try Seedance 2.0 on APIKO](https://img.shields.io/badge/Try_Seedance_2.0-on_APIKO-4F46E5)](https://apiko.app/ko/models/seedance-2.0?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.0-prompts&utm_content=model_try)
 [![Seedance 2.0 API docs](https://img.shields.io/badge/Seedance_2.0-API_docs-111111)](https://apiko.app/docs/api-manual/video-series/seedance/seedance-2.0?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.0-prompts&utm_content=docs)
 
@@ -16,7 +16,7 @@
 
 # 🎬 시네마틱 · Awesome Seedance 2.0 프롬프트
 
-[← README로 돌아가기](../README_ko.md) · 이 페이지에 35개가 있습니다. 프롬프트는 번역하지 않은 원문입니다.
+[← README로 돌아가기](../README_ko.md) · 이 페이지에 36개가 있습니다. 프롬프트는 번역하지 않은 원문입니다.
 
 > 카메라 아이디어 하나로 만든 장면: 사람처럼 구는 동물, 매크로, 초현실적인 순간.
 
@@ -55,6 +55,7 @@
 - [축구 생중계 관중석 팬 클로즈업 샷](#cinematic-33)
 - [칠판 삼각함수 증명 강의 교수 영상](#cinematic-35)
 - [월드컵 6개국 키네틱 타이포 하이프 릴](#cinematic-39)
+- [벚꽃 만개 철길 건널목 일본 여고생 산책](#cinematic-41)
 
 <a id="cinematic-01"></a>
 ### 1. 차 안에서 찍은 빨간 스쿠터 탄 고양이 두 마리
@@ -836,6 +837,21 @@ A professor writes out a mathematical proof for trigonometric identities on a tr
 【旁白】"France! ...Who's your hero?"
 
 结尾：画面定格，金色字幕"2026 FIFA WORLD CUP"浮现，配观众欢呼声浪。
+```
+
+<a id="cinematic-41"></a>
+### 36. 벚꽃 만개 철길 건널목 일본 여고생 산책
+
+작성자 [@Aiwithmaha](https://x.com/Aiwithmaha) · 30초 · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=cinematic-41#cinematic-41)** · [원본 게시물](https://x.com/Aiwithmaha/status/2111294203095629930)
+
+만개한 벚꽃 나무로 둘러싸인 철길 건널목을 천천히 걷는 세일러복 차림 일본 여학생의 뒷모습과 벚꽃 하늘을 서정적으로 담아낸 30초 영상입니다.
+
+<a href="https://apiko.app/ko/seedance-2-0-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedance-2.0-prompts&utm_content=cinematic-41#cinematic-41"><img src="https://media.apiko.app/prompts/seedance-2-0-prompts/cinematic-41.webp" width="560" alt="벚꽃 만개 철길 건널목 일본 여고생 산책 – Seedance 2.0"></a>
+
+**프롬프트:**
+
+```text
+Create a 30-second ultra-realistic cinematic video of a young Japanese schoolgirl walking along a railway crossing surrounded by breathtaking cherry blossom trees in full bloom. She wears a traditional navy-blue Japanese sailor-style school uniform with white stripes, a matching pleated skirt, black shoes, and a black shoulder bag, with a neat short black bob hairstyle and a black face mask. Begin with a wide cinematic shot from behind as she walks slowly beside the railway tracks, surrounded by delicate pale-pink and white blossoms. The camera gently follows her from behind, capturing the natural movement of her hair, school uniform, and bag as a soft breeze moves through the trees. Transition into beautiful close-up shots of her shoulders, hairstyle, and uniform while she quietly admires the cherry blossoms above her. Capture the intricate petals, delicate branches, and soft natural daylight with shallow depth of field and realistic cinematic color grading. Slowly tilt the camera upward to reveal a dreamy canopy of cherry blossoms stretching across the sky. Finish with an elevated wide aerial-style shot showing the girl walking near the railway crossing, framed by the tracks and endless blooming trees. Maintain consistent character appearance, realistic anatomy, smooth camera movements, natural lighting, and a peaceful nostalgic Japanese film atmosphere throughout the entire 30-second video, with no text, logos, or watermarks.
 ```
 
 [← README로 돌아가기](../README_ko.md)
